@@ -322,7 +322,7 @@ def enrich_stories(stories: list[dict[str, Any]]) -> tuple[list[dict[str, Any]],
         return stories, "deterministic_no_api_key"
 
     active_model: str | None = None
-    batch_size = 5
+    batch_size = 8
     by_id = {s["id"]: s for s in stories}
 
     for i in range(0, len(stories), batch_size):
@@ -366,7 +366,7 @@ def enrich_stories(stories: list[dict[str, Any]]) -> tuple[list[dict[str, Any]],
             _apply_deterministic_fallback(s)
 
         if i + batch_size < len(stories):
-            time.sleep(4)
+            time.sleep(6)
 
     return stories, f"gemini:{active_model}" if active_model else "deterministic_fallback"
 

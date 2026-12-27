@@ -5,7 +5,7 @@
     {
       "id": "divisare",
       "name": "Divisare",
-      "rss_url": "https://divisare.com/rss",
+      "rss_url": "https://news.google.com/rss/search?q=site:divisare.com&hl=en-US&gl=US&ceid=US:en",
       "site_url": "https://divisare.com",
       "lang": "en",
       "region": "europa",
@@ -22,7 +22,7 @@
     {
       "id": "arquitectura-viva",
       "name": "Arquitectura Viva",
-      "rss_url": "https://arquitecturaviva.com/rss",
+      "rss_url": "https://news.google.com/rss/search?q=site:arquitecturaviva.com&hl=es-419&gl=ES&ceid=ES:es",
       "site_url": "https://arquitecturaviva.com",
       "lang": "es",
       "region": "europa",
@@ -57,7 +57,7 @@
     {
       "id": "gooood",
       "name": "Gooood",
-      "rss_url": "https://www.gooood.cn/feed",
+      "rss_url": "https://news.google.com/rss/search?q=site:gooood.cn&hl=en-US&gl=US&ceid=US:en",
       "site_url": "https://www.gooood.cn",
       "lang": "en",
       "region": "asia_oriental",
@@ -454,7 +454,7 @@
     {
       "id": "mit-tr-es",
       "name": "MIT Technology Review en Español",
-      "rss_url": "https://www.technologyreview.es/rss.xml",
+      "rss_url": "https://news.google.com/rss/search?q=site:technologyreview.es&hl=es-419&gl=ES&ceid=ES:es",
       "site_url": "https://www.technologyreview.es",
       "lang": "es",
       "region": "europa",
@@ -541,7 +541,7 @@
     {
       "id": "xataka-ar-ia",
       "name": "Xataka Argentina (Robótica e IA)",
-      "rss_url": "https://www.xataka.com.ar/categoria/robotica-e-ia/feed",
+      "rss_url": "https://news.google.com/rss/search?q=site:xataka.com.ar+(IA+OR+inteligencia+artificial+OR+rob%C3%B3tica)&hl=es-419&gl=AR&ceid=AR:es-419",
       "site_url": "https://www.xataka.com.ar/categoria/robotica-e-ia",
       "lang": "es",
       "region": "america_sur",
@@ -771,7 +771,7 @@
     {
       "id": "eflux",
       "name": "e-flux",
-      "rss_url": "https://www.e-flux.com/announcements/feed/rss/",
+      "rss_url": "https://news.google.com/rss/search?q=site:e-flux.com&hl=en-US&gl=US&ceid=US:en",
       "site_url": "https://www.e-flux.com",
       "lang": "en",
       "region": "america_norte",
