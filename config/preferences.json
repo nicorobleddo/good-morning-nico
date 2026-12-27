@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-27T12:45:00-03:00",
+  "description": "Preferencias personales de curaduría para good morning Nico!. El motor Python y Gemini leen este archivo automáticamente en cada edición para descartar ruido y afinar el criterio.",
+  "blocked_keywords": [
+    "horóscopo",
+    "farándula",
+    "gran hermano",
+    "quiniela",
+    "lotería",
+    "apuestas deportivas",
+    "celebrity gossip",
+    "best deals",
+    "black friday deals"
+  ],
+  "deprioritized_patterns": [
+    "Notas puramente promocionales de electrodomésticos o gadgets de consumo sin valor de diseño o arquitectura",
+    "Listados SEO genéricos del estilo 'los 10 mejores...' sin tesis editorial",
+    "Polémicas menores de redes sociales sin impacto institucional, urbano o tecnológico"
+  ],
+  "preferred_angles": [
+    "Arquitectura crítica, urbanismo, vivienda, espacio público y obra contemporánea con rigor",
+    "Diseño gráfico, industrial, editorial y sistemas visuales",
+    "Inteligencia artificial aplicada, regulación, infraestructura y debate cultural sin humo",
+    "Geopolítica comparada con voces locales de América del Sur, Asia Oriental, Asia Occidental y África"
+  ],
+  "dismissed_examples": []
+}

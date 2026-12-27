@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es-AR" data-theme="day">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>good morning Nico! — Noticias, sesgos y verificación</title>
+  <meta name="description" content="Edición personal de arquitectura, diseño, IA, tecnología, gobiernos y verificación de desinformación en Argentina y Buenos Aires." />
+  <meta name="theme-color" content="#FAF8F4" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="good morning Nico!" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Cabecera editorial limpia en una sola línea -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <div class="brand-group">
+          <button type="button" class="brand-wordmark" id="brand-home-btn">good morning Nico!</button>
+          <span class="edition-dateline" id="edition-timestamp">Cargando edición...</span>
+        </div>
+
+        <nav class="desktop-nav" aria-label="Secciones principales">
+          <button type="button" class="nav-link is-active" data-view="panorama">Portada</button>
+          <button type="button" class="nav-link" data-view="blindspots">Puntos ciegos</button>
+          <button type="button" class="nav-link" data-view="factchecks">Fake news AR/BA</button>
+          <button type="button" class="nav-link" data-view="diet">Mi dieta</button>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="pill-btn pill-btn-accent" id="btn-install-pwa" hidden>Instalar</button>
+          <button type="button" class="pill-btn" id="btn-manual-refresh" title="Actualizar edición o abrir GitHub Actions">Actualizar</button>
+          <button type="button" class="pill-btn" id="btn-theme-toggle" aria-label="Cambiar entre modo día y modo noche">Noche</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="main-stage">
+
+      <!-- VISTA: PORTADA / PANORAMA -->
+      <section class="view-section is-active" id="view-panorama" aria-label="Portada de noticias">
+        <!-- Franja limpia de temáticas y búsqueda -->
+        <div class="topic-bar-wrap">
+          <div class="container topic-bar-inner">
+            <div class="topic-tabs" id="topic-strip" role="tablist" aria-label="Filtrar por temática"></div>
+            <div class="topic-tools">
+              <div class="search-field">
+                <label for="search-input" class="sr-only">Buscar historias</label>
+                <input type="search" id="search-input" class="search-input" placeholder="Buscar tema o medio..." />
+              </div>
+              <select id="region-select" class="select-clean" aria-label="Filtrar por región del mundo">
+                <option value="all">Todo el mundo</option>
+              </select>
+              <label class="switch-inline" title="Mostrar únicamente historias cubiertas por más de un medio">
+                <input type="checkbox" id="filter-multisource" />
+                <span>Multi-fuente</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contenedor dinámico de la portada editorial (Tapa + Radar AR/BA + Revista + Puntos ciegos) -->
+        <div id="panorama-content"></div>
+
+        <div id="stories-empty" class="container empty-state" hidden>
+          <p class="empty-title">No encontramos historias para esa combinación de filtros.</p>
+          <button type="button" class="pill-btn pill-btn-dark" id="btn-reset-filters">Volver a toda la portada</button>
+        </div>
+      </section>
+
+      <!-- VISTA: PUNTOS CIEGOS -->
+      <section class="view-section" id="view-blindspots" aria-label="Puntos ciegos de cobertura">
+        <div class="container section-intro">
+          <div class="section-intro-copy">
+            <h1 class="page-title">Puntos ciegos</h1>
+            <p class="page-lead">Historias relevantes que hoy circulan de un solo lado: sea por cobertura política unilateral o porque aparecieron únicamente como comunicado promocional sin lectura crítica.</p>
+          </div>
+          <div class="segmented-control" id="blindspot-filters" role="group" aria-label="Filtrar tipo de punto ciego">
+            <button type="button" class="seg-btn is-active" data-bs="all">Todos</button>
+            <button type="button" class="seg-btn" data-bs="left">Solo izquierda</button>
+            <button type="button" class="seg-btn" data-bs="right">Solo derecha</button>
+            <button type="button" class="seg-btn" data-bs="pr_only">Solo PR / Hype</button>
+            <button type="button" class="seg-btn" data-bs="critique_only">Solo crítica</button>
+          </div>
+        </div>
+        <div class="container">
+          <div id="blindspots-grid" class="magazine-grid"></div>
+          <div id="blindspots-empty" class="empty-state" hidden>
+            <p class="empty-title">No hay puntos ciegos bajo este filtro en la edición actual.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISTA: TOP 10 FAKE NEWS AR/BA -->
+      <section class="view-section" id="view-factchecks" aria-label="Top 10 desinformaciones verificadas en Argentina y Buenos Aires">
+        <div class="container section-intro">
+          <div class="section-intro-copy">
+            <h1 class="page-title">Las 10 desinformaciones activas en Argentina y Buenos Aires</h1>
+            <p class="page-lead" id="factcheck-methodology">Ventana móvil de los 10 engaños virales más recientes verificados con prueba documental por organizaciones IFCN (Chequeado, AFP Factual, Reverso). Sin rumores ni especulación.</p>
+          </div>
+          <div class="segmented-control" id="factcheck-filters" role="group" aria-label="Filtrar alcance geográfico">
+            <button type="button" class="seg-btn is-active" data-fc-scope="all">Todas (10)</button>
+            <button type="button" class="seg-btn" data-fc-scope="Buenos Aires / AMBA">Buenos Aires / AMBA</button>
+            <button type="button" class="seg-btn" data-fc-scope="Argentina">Argentina nacional</button>
+          </div>
+        </div>
+
+        <div class="container">
+          <div id="factchecks-list" class="factchecks-dossier"></div>
+        </div>
+      </section>
+
+      <!-- VISTA: MI DIETA Y FUENTES -->
+      <section class="view-section" id="view-diet" aria-label="Mi dieta informativa y directorio de fuentes">
+        <div class="container section-intro">
+          <div class="section-intro-copy">
+            <h1 class="page-title">Mi dieta informativa</h1>
+            <p class="page-lead">Cada historia que abrís se contabiliza solo en este dispositivo para medir tu balance real de fuentes, propiedad mediática y temas.</p>
+          </div>
+          <div class="diet-toolbar">
+            <button type="button" class="pill-btn" id="btn-export-diet">Exportar respaldo</button>
+            <label class="pill-btn file-btn">
+              Importar
+              <input type="file" id="input-import-diet" accept="application/json" hidden />
+            </label>
+            <button type="button" class="pill-btn pill-btn-warn" id="btn-reset-diet">Reiniciar</button>
+          </div>
+        </div>
+
+        <div class="container">
+          <div id="diet-alert" class="diet-alert" hidden></div>
+
+          <div class="diet-panels">
+            <article class="diet-card">
+              <div class="diet-card-head">
+                <h2 class="diet-card-title">Espectro editorial leído</h2>
+                <span class="meta-muted" id="diet-total-reads">0 lecturas</span>
+              </div>
+              <p class="diet-card-sub">Sobre las notas de Gobiernos y Argentina/BA que abriste.</p>
+              <div id="diet-political-chart" class="meter-stack"></div>
+            </article>
+
+            <article class="diet-card">
+              <div class="diet-card-head">
+                <h2 class="diet-card-title">Distribución por tema</h2>
+                <span class="meta-muted">6 ejes</span>
+              </div>
+              <p class="diet-card-sub">Cómo repartís tu atención entre arquitectura, diseño, IA, tech y política.</p>
+              <div id="diet-topics-chart" class="meter-stack"></div>
+            </article>
+
+            <article class="diet-card">
+              <div class="diet-card-head">
+                <h2 class="diet-card-title">Quién financia lo que leés</h2>
+                <span class="meta-muted">Propiedad</span>
+              </div>
+              <p class="diet-card-sub">Balance entre medios independientes, sin fines de lucro, públicos y conglomerados.</p>
+              <div id="diet-ownership-chart" class="meter-stack"></div>
+            </article>
+
+            <article class="diet-card">
+              <div class="diet-card-head">
+                <h2 class="diet-card-title">Temas visibles y actualización</h2>
+                <span class="meta-muted">Local</span>
+              </div>
+              <p class="diet-card-sub">Ocultá o activá ejes en tu portada y vinculá tu repo GitHub para actualizar con un toque.</p>
+              <div id="topic-toggles" class="topic-toggles"></div>
+              <div class="repo-row">
+                <label for="repo-url-input" class="field-label">URL de tu repositorio GitHub</label>
+                <div class="repo-input-group">
+                  <input type="url" id="repo-url-input" class="search-input" placeholder="https://github.com/tu-usuario/good-morning-nico" />
+                  <button type="button" class="pill-btn pill-btn-dark" id="btn-save-repo">Guardar</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <section class="tuning-section">
+            <div class="sources-head">
+              <div>
+                <h2 class="subsection-title">Afinar mi criterio (Lo que marcaste como "No me interesa")</h2>
+                <p class="diet-card-sub">Cada historia que descartás se oculta al instante y alimenta tu perfil de curaduría. Copiá el reporte para pegármelo en el chat o descargá <code>preferences.json</code> para que el motor filtre solo.</p>
+              </div>
+              <div class="diet-toolbar">
+                <button type="button" class="pill-btn pill-btn-dark" id="btn-copy-feedback">Copiar para afinar en chat</button>
+                <button type="button" class="pill-btn" id="btn-download-prefs">Descargar preferences.json</button>
+              </div>
+            </div>
+            <div class="tuning-grid">
+              <div class="diet-card">
+                <div class="diet-card-head">
+                  <h3 class="diet-card-title">Temas o palabras que querés evitar</h3>
+                  <span class="meta-muted" id="blocked-count">0 reglas</span>
+                </div>
+                <p class="diet-card-sub">Escribí un tema o palabra clave para bajarle prioridad en tu portada y en el motor.</p>
+                <div class="repo-input-group" style="margin-bottom:14px;">
+                  <input type="text" id="custom-block-input" class="search-input" placeholder="Ej: farándula, electrodomésticos, crypto..." />
+                  <button type="button" class="pill-btn pill-btn-dark" id="btn-add-block">Agregar</button>
+                </div>
+                <div id="custom-blocks-list" class="dismissed-list"></div>
+              </div>
+              <div class="diet-card">
+                <div class="diet-card-head">
+                  <h3 class="diet-card-title">Historias descartadas</h3>
+                  <span class="meta-muted" id="dismissed-count">0 descartes</span>
+                </div>
+                <p class="diet-card-sub">Podés restaurar cualquiera o exportarlas para recalibrar fuentes y prompts.</p>
+                <div id="dismissed-list" class="dismissed-list"></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="sources-section">
+            <div class="sources-head">
+              <div>
+                <h2 class="subsection-title">Directorio de fuentes monitoreadas</h2>
+                <p class="diet-card-sub" id="sources-summary-line">Transparencia sobre propiedad, perfil editorial y salud RSS de cada medio.</p>
+              </div>
+              <select id="sources-topic-filter" class="select-clean" aria-label="Filtrar fuentes por temática">
+                <option value="all">Todas las temáticas</option>
+              </select>
+            </div>
+            <div class="table-wrap">
+              <table class="sources-table">
+                <thead>
+                  <tr>
+                    <th>Medio</th>
+                    <th>Temas</th>
+                    <th>Enfoque y sesgo</th>
+                    <th>Propiedad</th>
+                    <th>Confiabilidad</th>
+                    <th>RSS</th>
+                  </tr>
+                </thead>
+                <tbody id="sources-tbody"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie editorial sobrio -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span class="footer-brand">good morning Nico!</span>
+        <span class="footer-meta" id="footer-edition-info">Edición personal · RSS oficiales + Gemini + verificadores IFCN</span>
+      </div>
+    </footer>
+
+    <!-- Navegación inferior fija en celular -->
+    <nav class="mobile-dock" aria-label="Navegación móvil">
+      <button type="button" class="dock-btn is-active" data-view="panorama">Portada</button>
+      <button type="button" class="dock-btn" data-view="blindspots">Ciegos</button>
+      <button type="button" class="dock-btn" data-view="factchecks">Fake AR</button>
+      <button type="button" class="dock-btn" data-view="diet">Mi dieta</button>
+    </nav>
+  </div>
+
+  <!-- Lector comparativo lateral / pantalla completa en móvil -->
+  <div class="drawer-backdrop" id="story-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer-sheet">
+      <div class="drawer-bar">
+        <span class="drawer-bar-meta" id="drawer-topic-tag">Tema</span>
+        <div class="drawer-bar-actions">
+          <button type="button" class="pill-btn pill-btn-warn" id="drawer-dismiss-btn">No me interesa</button>
+          <button type="button" class="pill-btn" id="drawer-save-btn">Guardar</button>
+          <button type="button" class="pill-btn pill-btn-dark" id="drawer-close-btn" aria-label="Cerrar lector">Cerrar</button>
+        </div>
+      </div>
+      <div class="drawer-scroll" id="drawer-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="app-toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Datos locales para apertura instantánea en Windows -->
+  <script src="./data/edition_data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

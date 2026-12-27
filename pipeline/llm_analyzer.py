@@ -1,0 +1,323 @@
+"""
+Módulo de curaduría semántica, síntesis editorial y análisis de encuadre con Gemini API (gratuita).
+1. Agrupa titulares crudos entre inglés y español (clustering multilingüe) descartando ruido según preferences.json.
+2. Genera para cada historia:
+   - headline_es (titular claro y neutral)
+   - plain_tldr ("Trata sobre..." en lenguaje llano de 1 línea para discriminar rápido)
+   - summary_neutral (síntesis factual basada en titulares y primeros párrafos)
+   - framing_comparison (contraste real de encuadres y omisiones)
+   - disciplinary_lenses y blindspot_reason
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import time
+from typing import Any
+
+import requests
+
+DEFAULT_MODELS = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"]
+BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+
+
+def _call_gemini(prompt: str, api_key: str, model: str) -> str | None:
+    url = BASE_URL.format(model=model)
+    headers = {
+        "Content-Type": "application/json",
+        "x-goog-api-key": api_key,
+    }
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.2,
+            "responseMimeType": "application/json",
+        },
+    }
+    resp = requests.post(url, headers=headers, json=payload, timeout=55)
+    if resp.status_code == 404:
+        return None
+    if resp.status_code == 429:
+        time.sleep(12)
+        resp = requests.post(url, headers=headers, json=payload, timeout=55)
+    resp.raise_for_status()
+    data = resp.json()
+    candidates = data.get("candidates") or []
+    if not candidates:
+        return None
+    parts = candidates[0].get("content", {}).get("parts") or []
+    if not parts:
+        return None
+    return parts[0].get("text")
+
+
+def _get_models() -> list[str]:
+    preferred = os.environ.get("GEMINI_MODEL", "").strip()
+    return ([preferred] if preferred else []) + [m for m in DEFAULT_MODELS if m != preferred]
+
+
+def semantic_cluster_articles(
+    articles: list[dict[str, Any]],
+    preferences: dict[str, Any],
+    max_clusters: int = 24,
+) -> list[dict[str, Any]] | None:
+    """
+    Usa 1 sola llamada a Gemini Flash para agrupar eventos equivalentes entre inglés y español,
+    filtrar ruido/farándula/PR banal y aplicar las preferencias aprendidas de Nicolás.
+    Devuelve una lista de {topic, region, article_indices} o None si falla / no hay API key.
+    """
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key or not articles:
+        return None
+
+    # Seleccionar hasta 150 artículos priorizando Capa 1 y diversidad regional/temática
+    ranked = sorted(
+        enumerate(articles),
+        key=lambda pair: (-(pair[1].get("tier", 2)), pair[1].get("published_at", "")),
+        reverse=True,
+    )[:150]
+
+    compact_pool = [
+        {
+            "idx": idx,
+            "src": a["source_name"],
+            "tier": a.get("tier", 2),
+            "topic": a["topic"],
+            "region": a["region"],
+            "lang": a["lang"],
+            "title": a["original_title"][:140],
+        }
+        for idx, a in ranked
+    ]
+
+    deprioritized = preferences.get("deprioritized_patterns") or []
+    dismissed = (preferences.get("dismissed_examples") or [])[-25:]
+
+    prompt = (
+        "Sos el editor jefe de 'good morning Nico!', una app de noticias curadas para un lector de Arquitectura, Diseño, IA, Tecnología, Gobiernos y Argentina/BA.\n"
+        "Tu tarea es seleccionar y agrupar los artículos más sustanciales del lote recibido en un máximo de "
+        f"{max_clusters} historias.\n\n"
+        "REGLAS ESTRICTAS:\n"
+        "1. Agrupá en un mismo cluster artículos que cubran el MISMO hecho aunque estén en idiomas distintos (inglés + español) o en regiones distintas.\n"
+        "2. Priorizá historias con múltiples fuentes, medios de tier 1 y contraste entre voces locales (América del Sur, Asia Oriental, Asia Occidental, África) y prensa occidental.\n"
+        "3. Asegurá representación equilibrada de los 6 temas (arquitectura, diseno, ia, tecnologia, gobiernos, argentina) y de las 6 regiones (america_sur, america_norte, europa, asia_oriental, asia_occidental, africa) cuando existan notas relevantes.\n"
+        "4. DESCARTÁ por completo: farándula, deportes menores, horóscopo, notas SEO tipo 'los mejores gadgets', chismes y ruido banal.\n"
+        f"5. Respetá estos patrones a evitar del usuario: {json.dumps(deprioritized, ensure_ascii=False)}\n"
+        f"6. Ejemplos concretos que el usuario marcó como 'No me interesa': {json.dumps(dismissed, ensure_ascii=False)}\n\n"
+        'Devolvé JSON estricto con este formato: {"clusters": [{"topic": "arquitectura|diseno|ia|tecnologia|gobiernos|argentina", "region": "america_sur|america_norte|europa|asia_oriental|asia_occidental|africa", "article_indices": [0, 14]}]}\n\n'
+        f"ARTÍCULOS:\n{json.dumps(compact_pool, ensure_ascii=False)}"
+    )
+
+    for model in _get_models():
+        try:
+            raw = _call_gemini(prompt, api_key, model)
+            if not raw:
+                continue
+            parsed = json.loads(raw)
+            clusters = parsed.get("clusters")
+            if isinstance(clusters, list) and clusters:
+                return clusters
+        except Exception as exc:
+            print(f"[llm_analyzer] Clustering semántico falló con {model}: {exc}")
+
+    return None
+
+
+def _build_batch_prompt(batch: list[dict[str, Any]]) -> str:
+    compact_input = []
+    for story in batch:
+        compact_input.append({
+            "id": story["id"],
+            "topic": story["topic"],
+            "region": story.get("region", "europa"),
+            "model": story["analysis_model"],
+            "is_blindspot": story["is_blindspot"],
+            "blindspot_side": story["blindspot_side"],
+            "articles": [
+                {
+                    "source": a["source_name"],
+                    "region": a.get("region", ""),
+                    "lang": a["lang"],
+                    "bias": a["bias"],
+                    "pr_risk": a["pr_risk"],
+                    "ownership": a["owner_detail"],
+                    "title": a["original_title"],
+                    "excerpt": (a.get("body_excerpt") or a.get("snippet") or "")[:650],
+                }
+                for a in story["articles"][:6]
+            ],
+        })
+
+    return (
+        "Sos el editor periodístico de 'good morning Nico!'. Escribí SIEMPRE en español rioplatense claro, directo y sobrio (cero emojis, cero sensacionalismo).\n"
+        "Regla de rigor: basate ÚNICAMENTE en los titulares y extractos provistos; nunca inventes cifras, citas ni hechos ausentes.\n\n"
+        "Devolvé JSON estricto con la clave 'stories' (un objeto por cada id recibido):\n"
+        "{\n"
+        '  "stories": [\n'
+        "    {\n"
+        '      "id": "igual al recibido",\n'
+        '      "headline_es": "Titular descriptivo y claro en español rioplatense (máx 105 caracteres)",\n'
+        '      "plain_tldr": "Frase ultra simple y directa que complete la idea \'Trata sobre ...\' (SIN escribir las palabras \'Trata sobre\', empezando en minúscula, máx 115 caracteres, explicando en criollo qué pasó para que el lector decida en 2 segundos si le importa).",\n'
+        '      "summary_neutral": "Síntesis factual de 2 a 3 oraciones con lo confirmado entre fuentes.",\n'
+        '      "framing_comparison": "1 a 2 oraciones contrastando qué enfatiza, cita u omite cada medio (incluyendo contraste geográfico si hay voces locales vs occidentales).",\n'
+        '      "blindspot_reason": "Si is_blindspot es true, explicar en 1 oración qué lado o enfoque falta; sino cadena vacía.",\n'
+        '      "disciplinary_lenses": {\n'
+        '        "pr_vs_critique": "Uno de: Comunicado / PR | Cobertura informativa | Crítica independiente (solo si model == disciplinary, sino null)",\n'
+        '        "hype_vs_evidence": "Uno de: Alto hype | Equilibrado | Basado en evidencia (solo si model == disciplinary, sino null)",\n'
+        '        "primary_source": "Uno de: Cita fuente primaria | Mixto | Refrito secundario (solo si model == disciplinary, sino null)",\n'
+        '        "lens_note": "Justificación técnica breve en 1 oración (solo si model == disciplinary, sino cadena vacía)"\n'
+        "      }\n"
+        "    }\n"
+        "  ]\n"
+        "}\n\n"
+        f"HISTORIAS:\n{json.dumps(compact_input, ensure_ascii=False)}"
+    )
+
+
+def _apply_deterministic_fallback(story: dict[str, Any]) -> None:
+    lead = story["articles"][0]
+    if not story.get("headline_es"):
+        story["headline_es"] = lead["original_title"]
+    if not story.get("plain_tldr"):
+        base = (story.get("summary_neutral") or lead.get("snippet") or lead["original_title"]).strip()
+        short = base.split(".")[0][:110].strip()
+        if short:
+            short = short[0].lower() + short[1:]
+        story["plain_tldr"] = short
+    if not story.get("summary_neutral"):
+        snippet = lead.get("snippet") or ""
+        story["summary_neutral"] = snippet[:280] if snippet else (
+            f"Cobertura registrada en {story['source_count']} fuente(s). Abrí el comparador para revisar titulares y propiedad editorial."
+        )
+    if not story.get("framing_comparison"):
+        if story["source_count"] > 1:
+            names = ", ".join(a["source_name"] for a in story["articles"][:4])
+            story["framing_comparison"] = f"Cubierto en paralelo por {names}. Contrastá los titulares originales para ver qué destaca cada redacción."
+        else:
+            story["framing_comparison"] = f"Por ahora reportado por {lead['source_name']}. Conviene verificar si otros medios suman cobertura."
+
+    if story["analysis_model"] == "disciplinary" and not story.get("disciplinary_lenses"):
+        pr_levels = [a.get("pr_risk", "medio") for a in story["articles"]]
+        if all(p == "alto" for p in pr_levels):
+            pr_label, hype_label = "Comunicado / PR", "Alto hype"
+        elif any(p == "bajo" for p in pr_levels):
+            pr_label = "Crítica independiente" if len(pr_levels) == 1 else "Cobertura informativa"
+            hype_label = "Basado en evidencia"
+        else:
+            pr_label, hype_label = "Cobertura informativa", "Equilibrado"
+        story["disciplinary_lenses"] = {
+            "pr_vs_critique": pr_label,
+            "hype_vs_evidence": hype_label,
+            "primary_source": "Mixto",
+            "lens_note": "Clasificación preliminar según perfil editorial de las fuentes.",
+        }
+
+    if story["is_blindspot"] and not story.get("blindspot_reason"):
+        side_map = {
+            "left": "Cobertura concentrada en medios de centro-izquierda/izquierda; ausente en centro-derecha/derecha.",
+            "right": "Cobertura concentrada en medios de centro-derecha/derecha; ausente en centro-izquierda/izquierda.",
+            "pr_only": "Difundido únicamente por medios de alto perfil promocional/PR sin lectura crítica independiente.",
+            "critique_only": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
+        }
+        story["blindspot_reason"] = side_map.get(story.get("blindspot_side") or "", "Asimetría marcada de cobertura entre fuentes.")
+
+
+def enrich_stories(stories: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], str]:
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    models_to_try = _get_models()
+
+    if not api_key:
+        for s in stories:
+            _apply_deterministic_fallback(s)
+        return stories, "deterministic_no_api_key"
+
+    active_model: str | None = None
+    batch_size = 5
+    by_id = {s["id"]: s for s in stories}
+
+    for i in range(0, len(stories), batch_size):
+        batch = stories[i : i + batch_size]
+        prompt = _build_batch_prompt(batch)
+        raw_text = None
+
+        for model in ([active_model] if active_model else models_to_try):
+            try:
+                raw_text = _call_gemini(prompt, api_key, model)
+                if raw_text is not None:
+                    active_model = model
+                    break
+            except Exception as exc:
+                print(f"[llm_analyzer] Error con {model} en lote {i // batch_size + 1}: {exc}")
+
+        if raw_text:
+            try:
+                parsed = json.loads(raw_text)
+                for item in parsed.get("stories", []):
+                    sid = item.get("id")
+                    if sid not in by_id:
+                        continue
+                    target = by_id[sid]
+                    for field in ("headline_es", "plain_tldr", "summary_neutral", "framing_comparison", "blindspot_reason"):
+                        if item.get(field):
+                            target[field] = str(item[field]).strip()
+                    lenses = item.get("disciplinary_lenses")
+                    if target["analysis_model"] == "disciplinary" and isinstance(lenses, dict) and lenses.get("pr_vs_critique"):
+                        target["disciplinary_lenses"] = {
+                            "pr_vs_critique": lenses.get("pr_vs_critique"),
+                            "hype_vs_evidence": lenses.get("hype_vs_evidence"),
+                            "primary_source": lenses.get("primary_source"),
+                            "lens_note": lenses.get("lens_note") or "",
+                        }
+            except Exception as exc:
+                print(f"[llm_analyzer] JSON inválido en lote {i // batch_size + 1}: {exc}")
+
+        for s in batch:
+            _apply_deterministic_fallback(s)
+
+        if i + batch_size < len(stories):
+            time.sleep(4)
+
+    return stories, f"gemini:{active_model}" if active_model else "deterministic_fallback"
+
+
+def enrich_factchecks(factcheck_payload: dict[str, Any]) -> dict[str, Any]:
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    items = factcheck_payload.get("items") or []
+    if not api_key or not items:
+        return factcheck_payload
+
+    compact = [
+        {
+            "id": it["id"],
+            "claim": it["claim"],
+            "headline": it["headline"],
+            "verdict": it["verdict"],
+            "verdict_raw": it["verdict_raw"],
+            "verifier": it["verifier"],
+        }
+        for it in items
+    ]
+    prompt = (
+        "Sos un editor de verificación de datos en Argentina. Sin inventar datos ajenos a los provistos, "
+        "redactá en español rioplatense claro una explicación breve de 1 oración ('explanation') sobre por qué es falsa o engañosa cada afirmación.\n"
+        'Devolvé JSON estricto: {"items": [{"id": "...", "explanation": "..."}]}\n\n'
+        f"DATOS:\n{json.dumps(compact, ensure_ascii=False)}"
+    )
+
+    for model in _get_models():
+        try:
+            raw_text = _call_gemini(prompt, api_key, model)
+            if not raw_text:
+                continue
+            parsed = json.loads(raw_text)
+            by_id = {it["id"]: it for it in items}
+            for row in parsed.get("items", []):
+                target = by_id.get(row.get("id"))
+                if target and row.get("explanation"):
+                    target["explanation"] = str(row["explanation"]).strip()
+            break
+        except Exception as exc:
+            print(f"[llm_analyzer] No se pudieron enriquecer fact-checks con {model}: {exc}")
+
+    return factcheck_payload

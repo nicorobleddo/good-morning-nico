@@ -1,0 +1,1082 @@
+{
+  "generated_at": "2026-12-27T15:35:00+00:00",
+  "edition_date_ar": "2026-12-27",
+  "edition_time_ar": "12:35 ART",
+  "edition_label": "Edición Matutina",
+  "llm_mode": "edicion_inicial_verificada_v2",
+  "longform_story_id": "st-ai-border-2026",
+  "stats": {
+    "total_stories": 18,
+    "multi_source_stories": 7,
+    "blindspot_stories": 6,
+    "sources_active": 52,
+    "sources_total": 52,
+    "total_articles_scanned": 312
+  },
+  "stories": [
+    {
+      "id": "st-arq-barcelona-najle-2026",
+      "topic": "arquitectura",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-26T15:00:00+00:00",
+      "source_count": 2,
+      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/pavilion-labyrinth-barcelona_dezeen_2364_hero_1.jpg",
+      "headline_es": "Ciro Najle y Josep Ferrando transforman el Pabellón de Barcelona en un laberinto de 343 paneles de vidrio",
+      "plain_tldr": "una intervención temporal de dos arquitectos (uno argentino) que llena el pabellón de Mies van der Rohe con un laberinto de vidrio.",
+      "summary_neutral": "Los arquitectos Ciro Najle y Josep Ferrando intervinieron la planta histórica de Mies van der Rohe con 'Pavilion-Labyrinth', una trama iridiscente de vidrio translúcido que tensiona la transparencia moderna y redefine el recorrido espacial del edificio.",
+      "framing_comparison": "La cobertura describe la operación espacial y el diálogo con la Fundación Mies van der Rohe; resulta revelador contrastar el tono celebratorio de difusión con miradas críticas sobre intervenciones temporales en patrimonio moderno.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": { "left": 0, "lean_left": 0, "center": 2, "lean_right": 0, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "conglomerado_corporativo", "count": 2, "pct": 100 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Documenta la obra con crédito directo a los autores y a la Fundación Mies van der Rohe, sin tono publicitario comercial."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "dezeen-arch",
+          "source_name": "Dezeen (Architecture)",
+          "lang": "en",
+          "region": "europa",
+          "topic": "arquitectura",
+          "bias": "center",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "JP/Politikens Hus (Dinamarca)",
+          "pr_risk": "medio",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/pavilion-labyrinth-barcelona_dezeen_2364_hero_1.jpg",
+          "original_title": "Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando",
+          "snippet": "Los arquitectos instalaron 343 paneles de vidrio dentro del Pabellón de Barcelona, convirtiendo la planta libre en un laberinto iridiscente.",
+          "url": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
+          "published_at": "2026-12-17T15:00:00+00:00"
+        },
+        {
+          "source_id": "dezeen-design",
+          "source_name": "Dezeen (Design)",
+          "lang": "en",
+          "region": "europa",
+          "topic": "arquitectura",
+          "bias": "center",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "JP/Politikens Hus (Dinamarca)",
+          "pr_risk": "medio",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/pavilion-labyrinth-barcelona_dezeen_2364_hero_0.jpg",
+          "original_title": "Glass panels form ghostly labyrinth within Barcelona Pavilion",
+          "snippet": "Crónica firmada por Amy Frearson sobre la materialidad, los reflejos y el montaje reversible de la intervención en Barcelona.",
+          "url": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
+          "published_at": "2026-12-17T11:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-ar-side-2026",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-27T10:30:00+00:00",
+      "source_count": 2,
+      "lead_image": "https://static.eldiario.es/clip/0e6e4d40-7cf0-4b8f-a5fc-1ffb32ab96e1_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "La SIDE bajo escrutinio: investigación por propiedades en Miami y tensiones en inteligencia",
+      "plain_tldr": "dos investigaciones periodísticas sobre propiedades en Miami del jefe de la SIDE y la interna en inteligencia.",
+      "summary_neutral": "Dos reportes periodísticos independientes exponen frentes de conflicto en torno a la Secretaría de Inteligencia del Estado (SIDE). Una investigación documenta el pago de impuestos de dos departamentos en Miami valuados en más de US$ 1,5 millón vinculados al titular del organismo, mientras se reportan fricciones internas sobre el control del área.",
+      "framing_comparison": "La Nación centra el encuadre en el hallazgo patrimonial y documental de su investigación sobre el jefe de la SIDE; elDiarioAR enmarca los episodios dentro de la interna de poder del entorno presidencial y el desgaste de Santiago Caputo.",
+      "bias_breakdown": {
+        "left": 50,
+        "center": 0,
+        "right": 50,
+        "counts": { "left": 0, "lean_left": 1, "center": 0, "lean_right": 1, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "conglomerado_corporativo", "count": 1, "pct": 50 },
+        { "type": "independiente", "count": 1, "pct": 50 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "lanacion",
+          "source_name": "La Nación",
+          "lang": "es",
+          "region": "america_sur",
+          "topic": "argentina",
+          "bias": "lean_right",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "S.A. La Nación (familia Saguier / accionistas privados)",
+          "pr_risk": "bajo",
+          "image_url": "https://www.lanacion.com.ar/resizer/v2/el-jefe-de-la-side-pago-los-impuestos-de-dos-CYYVEURWW5BSXPYQXVZXJ4EXXM.jpg?auth=3b541760a4a95ad9e1ee3eb68f2473a7141f66a00766c6291c784cb324747001&width=420&height=280&quality=70&smart=true",
+          "original_title": "Investigación. El jefe de la SIDE pagó los impuestos de dos departamentos en Miami valuados en más de US$1,5 millón",
+          "snippet": "Investigación firmada por Hugo Alconada Mon e Ignacio Grimaldi sobre registros fiscales inmobiliarios en Florida vinculados al titular de la SIDE.",
+          "url": "https://www.lanacion.com.ar/politica/el-jefe-de-la-side-pago-los-impuestos-de-dos-departamentos-en-miami-valuados-en-mas-de-us15-millon-nid27122026/",
+          "published_at": "2026-12-27T10:30:00+00:00"
+        },
+        {
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "topic": "argentina",
+          "bias": "lean_left",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "image_url": "https://static.eldiario.es/clip/0e6e4d40-7cf0-4b8f-a5fc-1ffb32ab96e1_16-9-discover-aspect-ratio_default_0.jpg",
+          "original_title": "La SIDE de los propios: crecen los problemas para Santiago Caputo en el territorio que creía dominar",
+          "snippet": "Crónica política de Pedro Lacour sobre las internas y costos políticos en el manejo de la estructura de inteligencia.",
+          "url": "https://www.eldiarioar.com/politica/side-propios-crecen-problemas-santiago-caputo-territorio-creia-dominar_1_13758492.html",
+          "published_at": "2026-12-25T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-asia-chips-2026",
+      "topic": "tecnologia",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-24T09:00:00+00:00",
+      "source_count": 2,
+      "lead_image": "",
+      "headline_es": "Guerra de chips en Asia: controles de exportación de EE. UU. y el avance chino en memoria para IA",
+      "plain_tldr": "cómo las nuevas trabas de EE. UU. a chips de IA golpean a las bolsas asiáticas mientras China acelera en memoria propia.",
+      "summary_neutral": "La aprobación en Estados Unidos de nuevos controles a la exportación de semiconductores para IA provocó caídas en acciones tecnológicas de Asia Oriental. En paralelo, analistas regionales advierten que el boom de centros de datos está reconfigurando la industria de chips de memoria entre Corea del Sur y China.",
+      "framing_comparison": "Dos medios con base en Asia (Nikkei Asia y The Diplomat) analizan el impacto económico real sobre las cadenas de suministro asiáticas, en contraste con la lectura puramente de seguridad nacional que domina la prensa estadounidense.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": { "left": 0, "lean_left": 0, "center": 2, "lean_right": 0, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "conglomerado_corporativo", "count": 1, "pct": 50 },
+        { "type": "editorial_especializada", "count": 1, "pct": 50 }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Cobertura desde Tokio y Seúl con datos de mercados, legislación comercial y estadísticas del ministerio surcoreano."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "nikkei-asia",
+          "source_name": "Nikkei Asia",
+          "lang": "en",
+          "region": "asia_oriental",
+          "topic": "tecnologia",
+          "bias": "center",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Nikkei Inc. (Japón)",
+          "pr_risk": "bajo",
+          "image_url": "",
+          "original_title": "Asian tech stocks slump as US passes AI chip export control bill",
+          "snippet": "El proyecto Export Controls Modernization Act de 2026 endurece el rastreo y exportación de chips de IA e impacta en fabricantes asiáticos.",
+          "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+          "published_at": "2026-12-22T12:00:00+00:00"
+        },
+        {
+          "source_id": "thediplomat",
+          "source_name": "The Diplomat",
+          "lang": "en",
+          "region": "asia_oriental",
+          "topic": "tecnologia",
+          "bias": "center",
+          "factuality": "high",
+          "ownership_type": "editorial_especializada",
+          "owner_detail": "Diplomat Media Inc. (Tokio / Washington)",
+          "pr_risk": "bajo",
+          "image_url": "",
+          "original_title": "How China Could Take Control of the Memory Industry",
+          "snippet": "Análisis de cómo la demanda de IA reordena la cadena de suministro asiática de memoria HBM frente a la ventaja histórica surcoreana.",
+          "url": "https://thediplomat.com/2026/12/how-china-could-take-control-of-the-memory-industry/",
+          "published_at": "2026-12-24T09:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-ai-regulation-2026",
+      "topic": "ia",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-24T14:00:00+00:00",
+      "source_count": 2,
+      "lead_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/HR-thumb.jpg?resize=1200,600",
+      "headline_es": "Regulación de la IA en EE. UU.: del retroceso federal a las leyes estatales y el shock institucional",
+      "plain_tldr": "por qué EE. UU. no logra aprobar una ley federal de IA y cómo los estados empezaron a regularla por su cuenta.",
+      "summary_neutral": "El marco regulatorio de la inteligencia artificial en Estados Unidos muestra un desacople entre la ausencia de legislación federal integral y el avance fragmentado de normativas estatales. Investigadores advierten que la velocidad comercial supera la fiscalización pública.",
+      "framing_comparison": "Ars Technica aborda la discusión desde la arquitectura legal concreta y el contraste entre principios federales y acción estatal; MIT Technology Review encuadra el fenómeno en perspectiva histórica frente a ciclos previos de disrupción industrial.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": { "left": 0, "lean_left": 0, "center": 2, "lean_right": 0, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "conglomerado_corporativo", "count": 1, "pct": 50 },
+        { "type": "sin_fines_de_lucro", "count": 1, "pct": 50 }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Ambas piezas entrevistan especialistas en políticas públicas y citan marcos regulatorios concretos sin narrativa promocional de laboratorios."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "ars-tech",
+          "source_name": "Ars Technica",
+          "lang": "en",
+          "region": "america_norte",
+          "topic": "ia",
+          "bias": "center",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Condé Nast (Advance Publications)",
+          "pr_risk": "bajo",
+          "image_url": "",
+          "original_title": "US AI regulations, from principles to (a lack of) actions",
+          "snippet": "Conversación técnica con la Dra. Alondra Nelson sobre el estado real de la regulación federal de IA y el protagonismo de los estados.",
+          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+          "published_at": "2026-12-23T19:00:00+00:00"
+        },
+        {
+          "source_id": "mit-tr-ai",
+          "source_name": "MIT Technology Review",
+          "lang": "en",
+          "region": "america_norte",
+          "topic": "ia",
+          "bias": "center",
+          "factuality": "very_high",
+          "ownership_type": "sin_fines_de_lucro",
+          "owner_detail": "Massachusetts Institute of Technology (MIT)",
+          "pr_risk": "bajo",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/HR-thumb.jpg?resize=1200,600",
+          "original_title": "AI is giving people an extreme case of future shock",
+          "snippet": "Análisis sobre la brecha entre la aceleración técnica de la IA y la respuesta regulatoria, contrastado con ciclos históricos previos.",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "published_at": "2026-12-24T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-gov-tariffs-2026",
+      "topic": "gobiernos",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-23T18:00:00+00:00",
+      "source_count": 2,
+      "lead_image": "https://ichef.bbci.co.uk/news/1024/branded_news/cea7/live/33cb3d80-911e-11f1-befb-c1ce8cf596f6.jpg",
+      "headline_es": "Aranceles globales de EE. UU. tras el fallo de la Corte Suprema: devoluciones millonarias y efecto en pymes",
+      "plain_tldr": "la Corte Suprema frenó los aranceles de emergencia de Trump, pero la Casa Blanca lanzó nuevas tarifas que ya pegan en pymes.",
+      "summary_neutral": "Luego de que la Corte Suprema estadounidense limitara el uso de poderes de emergencia para fijar aranceles sin aval del Congreso, la Casa Blanca activó tarifas alternativas del 10% al 12,5% sobre 60 socios comerciales y hasta el 50% en rubros canadienses.",
+      "framing_comparison": "BBC ofrece un mapa explicativo institucional sobre el fallo judicial, los fundamentos legales y el traslado a precios; The Wall Street Journal subraya el golpe directo de los aranceles sobre pequeñas empresas manufactureras estadounidenses.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 50,
+        "right": 50,
+        "counts": { "left": 0, "lean_left": 0, "center": 1, "lean_right": 1, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "estatal_publico", "count": 1, "pct": 50 },
+        { "type": "conglomerado_corporativo", "count": 1, "pct": 50 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "bbc-world",
+          "source_name": "BBC News (World)",
+          "lang": "en",
+          "region": "europa",
+          "topic": "gobiernos",
+          "bias": "center",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
+          "pr_risk": "bajo",
+          "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/cea7/live/33cb3d80-911e-11f1-befb-c1ce8cf596f6.jpg",
+          "original_title": "What tariffs has Trump introduced and why?",
+          "snippet": "Guía explicativa sobre los aranceles posteriores al fallo de la Corte Suprema de febrero de 2026, devoluciones y nuevas tasas sobre 60 socios comerciales.",
+          "url": "https://www.bbc.com/news/articles/cn93e12rypgo",
+          "published_at": "2026-11-26T15:00:00+00:00"
+        },
+        {
+          "source_id": "wsj-world",
+          "source_name": "The Wall Street Journal",
+          "lang": "en",
+          "region": "america_norte",
+          "topic": "gobiernos",
+          "bias": "lean_right",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "News Corp (familia Murdoch)",
+          "pr_risk": "bajo",
+          "image_url": "",
+          "original_title": "Tariffs Aim at Canada, Hit an American Small Business",
+          "snippet": "Caso documentado de una firma industrial estadounidense alcanzada por una factura arancelaria de US$ 150.000 tras las represalias comerciales.",
+          "url": "https://www.wsj.com/opinion/tariffs-aim-at-canada-hit-an-american-small-business-5fa96530",
+          "published_at": "2026-12-23T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-dis-euro-2026",
+      "topic": "diseno",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-15T13:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/hero-euro-banknotes-2026_dezeen_2364_col_0.jpg",
+      "headline_es": "Edificios institucionales europeos protagonizan el primer gran rediseño gráfico de los billetes del Euro",
+      "plain_tldr": "el Banco Central Europeo rediseñó los billetes del Euro y reemplazó los puentes ficticios por arquitectura real.",
+      "summary_neutral": "El Banco Central Europeo reveló la nueva serie gráfica de billetes del Euro: abandona los puentes ficticios originales e incorpora arquitectura institucional real de Coop Himmelb(l)au y Dominique Perrault junto a una nueva grilla tipográfica.",
+      "framing_comparison": "Cobertura enfocada en el valor simbólico, gráfico y arquitectónico del rediseño frente a la neutralidad abstracta que buscaba la primera serie del Euro.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": { "left": 0, "lean_left": 0, "center": 1, "lean_right": 0, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "conglomerado_corporativo", "count": 1, "pct": 100 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Reporta la decisión oficial del Banco Central Europeo y acredita los estudios de arquitectura y diseño gráfico ganadores."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "dezeen-design",
+          "source_name": "Dezeen (Design)",
+          "lang": "en",
+          "region": "europa",
+          "topic": "diseno",
+          "bias": "center",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "JP/Politikens Hus (Dinamarca)",
+          "pr_risk": "medio",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/hero-euro-banknotes-2026_dezeen_2364_col_0.jpg",
+          "original_title": "Institutional European buildings star in first major redesign of Euro banknotes",
+          "snippet": "Torres de Coop Himmelb(l)au y obras de Dominique Perrault figuran entre los seis edificios elegidos para los nuevos billetes del Euro.",
+          "url": "https://www.dezeen.com/2026/12/15/euro-banknote-redesign/",
+          "published_at": "2026-12-15T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-africa-energy-2026",
+      "topic": "gobiernos",
+      "region": "africa",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": true,
+      "published_at": "2026-11-28T11:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "Transición energética en África tras la COP31: por qué la meta global del 35% puede ampliar la brecha",
+      "plain_tldr": "analistas africanos advierten que las metas climáticas globales ignoran el costo de financiar redes eléctricas básicas en el continente.",
+      "summary_neutral": "Tras la cumbre COP31 en Antalya, especialistas africanos en energía advierten que la meta global de electrificación del 35% para 2035 corre riesgo de dejar atrás al continente si no cambia el acceso a financiamiento barato e infraestructura de transmisión local.",
+      "framing_comparison": "Lectura en primera persona desde una publicación panafricana, que pone la pobreza energética y el costo del capital por encima de las promesas abstractas que suelen repetir los comunicados climáticos europeos.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": { "left": 0, "lean_left": 0, "center": 1, "lean_right": 0, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "sin_fines_de_lucro", "count": 1, "pct": 100 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "africanarguments",
+          "source_name": "African Arguments",
+          "lang": "en",
+          "region": "africa",
+          "topic": "gobiernos",
+          "bias": "center",
+          "factuality": "high",
+          "ownership_type": "sin_fines_de_lucro",
+          "owner_detail": "Royal African Society / red de periodistas africanos",
+          "pr_risk": "bajo",
+          "image_url": "",
+          "original_title": "Electrification in Africa means closing the energy access gap and reducing energy poverty",
+          "snippet": "Análisis africano sobre el desfasaje entre las metas globales de electrificación de la COP31 y las condiciones reales de financiamiento e infraestructura.",
+          "url": "https://africanarguments.org/2026/11/electrification-in-africa-means-closing-the-energy-access-gap-and-reducing-energy-poverty/",
+          "published_at": "2026-11-28T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-ar-senado-eeuu-2026",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-24T20:00:00+00:00",
+      "source_count": 2,
+      "lead_image": "https://static.eldiario.es/clip/c06efef2-3a26-4ed5-a0ac-2dbd007d49cd_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "Fracasó la sesión en el Senado y queda en suspenso el acuerdo comercial con Estados Unidos",
+      "plain_tldr": "se cayó la sesión en el Senado por diferencias con la UCR y quedó frenado el acuerdo comercial con EE. UU.",
+      "summary_neutral": "La caída de la sesión en el Senado frenó el avance legislativo del acuerdo comercial impulsado por el Poder Ejecutivo con Estados Unidos, dejando sin definición la agenda parlamentaria de cierre de año.",
+      "framing_comparison": "La Nación pone el foco en las maniobras tácticas del bloque radical y su jefe de bancada; elDiarioAR enfatiza el revés político para el oficialismo y el riesgo de que el acuerdo pierda impulso parlamentario.",
+      "bias_breakdown": {
+        "left": 50,
+        "center": 0,
+        "right": 50,
+        "counts": { "left": 0, "lean_left": 1, "center": 0, "lean_right": 1, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "conglomerado_corporativo", "count": 1, "pct": 50 },
+        { "type": "independiente", "count": 1, "pct": 50 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "lanacion",
+          "source_name": "La Nación",
+          "lang": "es",
+          "region": "america_sur",
+          "topic": "argentina",
+          "bias": "lean_right",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "S.A. La Nación (familia Saguier / accionistas privados)",
+          "pr_risk": "bajo",
+          "image_url": "",
+          "original_title": "Senado. El curioso juego del jefe de bloque de la UCR en la frustrada sesión por el acuerdo con EE.UU.",
+          "snippet": "Análisis parlamentario sobre el rol del senador Eduardo Vischi y los movimientos de la UCR en la sesión frustrada.",
+          "url": "https://www.lanacion.com.ar/politica/el-curioso-juego-del-jefe-de-bloque-de-la-ucr-en-la-frustrada-sesion-por-el-acuerdo-con-eeuu-nid24122026/",
+          "published_at": "2026-12-24T20:00:00+00:00"
+        },
+        {
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "topic": "argentina",
+          "bias": "lean_left",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "image_url": "https://static.eldiario.es/clip/c06efef2-3a26-4ed5-a0ac-2dbd007d49cd_16-9-discover-aspect-ratio_default_0.jpg",
+          "original_title": "El fracaso de la sesión en el Senado pone en riesgo la aprobación del acuerdo comercial con EE.UU.",
+          "snippet": "Cobertura sobre la caída de la sesión y las implicancias para la agenda exterior y económica de Casa Rosada.",
+          "url": "https://www.eldiarioar.com/politica/fracaso-sesion-senado-pone-riesgo-aprobacion-acuerdo-comercial-ee-uu_1_13754964.html",
+          "published_at": "2026-12-24T17:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-tech-bots-2026",
+      "topic": "tecnologia",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
+      "headline_es": "Los bots ya explican tres de cada cinco solicitudes en internet según el balance anual de Cloudflare",
+      "plain_tldr": "el 60% del tráfico de internet ya lo generan bots y sistemas de IA, no personas reales.",
+      "summary_neutral": "Por primera vez, la telemetría anual de Cloudflare registra que cerca del 60% del tráfico web global corresponde a sistemas automatizados y rastreadores, reconfigurando costos de servidores y credibilidad de la viralidad en redes.",
+      "framing_comparison": "Sustentado en datos reales de infraestructura global; dato fundamental para distinguir conversación humana genuina de amplificación automatizada.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": { "left": 0, "lean_left": 0, "center": 1, "lean_right": 0, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "sin_fines_de_lucro", "count": 1, "pct": 100 }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Usa telemetría directa del informe anual de Cloudflare, teniendo en cuenta que la fuente comercializa servicios de mitigación de bots."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "mit-tr-ai",
+          "source_name": "MIT Technology Review",
+          "lang": "en",
+          "region": "america_norte",
+          "topic": "tecnologia",
+          "bias": "center",
+          "factuality": "very_high",
+          "ownership_type": "sin_fines_de_lucro",
+          "owner_detail": "Massachusetts Institute of Technology (MIT)",
+          "pr_risk": "bajo",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
+          "original_title": "Bots have taken over the internet. The data confirms it",
+          "snippet": "Por primera vez los bots representan alrededor de tres de cada cinco solicitudes web, según la revisión anual de Cloudflare.",
+          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "published_at": "2026-12-16T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-ar-inundaciones-2026",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-26T18:20:00+00:00",
+      "source_count": 2,
+      "lead_image": "https://static.eldiario.es/clip/58ad5620-d347-4830-91dd-c0c1f87b9471_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "Inundaciones en el Litoral: contraste entre la comitiva de Casa Rosada y el alerta social",
+      "plain_tldr": "miles de evacuados por temporales en el Litoral; el Gobierno anuncia viaje oficial y organizaciones reclaman asistencia.",
+      "summary_neutral": "Las lluvias e inundaciones en el Litoral dejaron a miles de familias evacuadas o afectadas. Mientras el Ejecutivo anunció el viaje de Karina Milei junto a funcionarios a las zonas damnificadas, organizaciones territoriales advirtieron sobre la urgencia habitacional.",
+      "framing_comparison": "La Nación presenta el episodio desde la reacción oficial y el armado político de la comitiva; elDiarioAR prioriza el testimonio de la UTEP y el impacto directo sobre las familias evacuadas.",
+      "bias_breakdown": {
+        "left": 50,
+        "center": 0,
+        "right": 50,
+        "counts": { "left": 0, "lean_left": 1, "center": 0, "lean_right": 1, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "conglomerado_corporativo", "count": 1, "pct": 50 },
+        { "type": "independiente", "count": 1, "pct": 50 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "lanacion",
+          "source_name": "La Nación",
+          "lang": "es",
+          "region": "america_sur",
+          "topic": "argentina",
+          "bias": "lean_right",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "S.A. La Nación (familia Saguier / accionistas privados)",
+          "pr_risk": "bajo",
+          "image_url": "",
+          "original_title": "Reacción oficial. Karina Milei viajará a las zonas afectadas por las inundaciones junto con Santilli, Presti y Monteoliva",
+          "snippet": "La secretaria general de la Presidencia coordina el despliegue territorial oficial en las localidades afectadas por el temporal.",
+          "url": "https://www.lanacion.com.ar/politica/karina-milei-viajara-a-las-zonas-afectadas-por-las-inundaciones-junto-con-santilli-presti-y-nid26122026/",
+          "published_at": "2026-12-26T18:20:00+00:00"
+        },
+        {
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "topic": "argentina",
+          "bias": "lean_left",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "image_url": "https://static.eldiario.es/clip/58ad5620-d347-4830-91dd-c0c1f87b9471_16-9-discover-aspect-ratio_default_0.jpg",
+          "original_title": "La UTEP advirtió que miles de familias del Litoral pasarán la Navidad evacuadas o con sus casas inundadas",
+          "snippet": "Relevamiento de organizaciones sociales sobre la situación de barrios inundados y el pedido de asistencia urgente.",
+          "url": "https://www.eldiarioar.com/politica/utep-advirtio-miles-familias-litoral-pasaran-navidad-evacuadas-casas-inundadas_1_13758735.html",
+          "published_at": "2026-12-24T19:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-ar-libra-2026",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-26T14:00:00+00:00",
+      "source_count": 2,
+      "lead_image": "https://static.eldiario.es/clip/96b3c2c0-48f6-41f5-8dee-d2f41fbadfe1_16-9-discover-aspect-ratio_default_0_x957y512.jpg",
+      "headline_es": "Causa $LIBRA: nuevas declaraciones presidenciales reavivan pedidos políticos y cuestionamientos judiciales",
+      "plain_tldr": "dichos de Milei sobre el posteo del token $LIBRA reactivan un pedido de juicio político mientras la causa sigue lenta.",
+      "summary_neutral": "Las declaraciones de Javier Milei durante su entrevista con Pedro Rosemblat sobre el token $LIBRA volvieron a instalar el expediente en la agenda pública, con un nuevo pedido de juicio político en Diputados y cuestionamientos por demoras en tribunales.",
+      "framing_comparison": "La Nación subraya el impacto comunicacional en redes y el silencio de la cúpula peronista; elDiarioAR remarca una contradicción directa del Presidente y el estancamiento procesal en los juzgados federales.",
+      "bias_breakdown": {
+        "left": 50,
+        "center": 0,
+        "right": 50,
+        "counts": { "left": 0, "lean_left": 1, "center": 0, "lean_right": 1, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "conglomerado_corporativo", "count": 1, "pct": 50 },
+        { "type": "independiente", "count": 1, "pct": 50 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "lanacion",
+          "source_name": "La Nación",
+          "lang": "es",
+          "region": "america_sur",
+          "topic": "argentina",
+          "bias": "lean_right",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "S.A. La Nación (familia Saguier / accionistas privados)",
+          "pr_risk": "bajo",
+          "image_url": "",
+          "original_title": "Por mal desempeño. Paulón presentará un nuevo pedido de juicio político contra Milei por $LIBRA",
+          "snippet": "El diputado Esteban Paulón anunció que insistirá en el Congreso tras los dichos presidenciales sobre su posteo.",
+          "url": "https://www.lanacion.com.ar/politica/el-diputado-paulon-insistira-con-el-juicio-politico-a-milei-tras-las-nuevas-declaraciones-sobre-nid24122026/",
+          "published_at": "2026-12-24T19:40:00+00:00"
+        },
+        {
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "topic": "argentina",
+          "bias": "lean_left",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "image_url": "https://static.eldiario.es/clip/96b3c2c0-48f6-41f5-8dee-d2f41fbadfe1_16-9-discover-aspect-ratio_default_0_x957y512.jpg",
+          "original_title": "Estafa cripto y supuestas coimas: los escándalos que rodean a Milei y su hermana se traban en los juzgados",
+          "snippet": "Repaso judicial sobre la situación procesal de la causa $LIBRA y los reclamos de la PIA para reabrir instancias.",
+          "url": "https://www.eldiarioar.com/politica/estafa-cripto-supuestas-coimas-escandalos-rodean-milei-hermana-traban-juzgados_1_13759525.html",
+          "published_at": "2026-12-26T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-arq-populous-pr-2026",
+      "topic": "arquitectura",
+      "region": "asia_occidental",
+      "geo_coverage": "Solo prensa occidental (sin voz local)",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup-hero_dezeen_2364_col_1.jpg",
+      "headline_es": "Populous presenta el primer nuevo estadio saudí para el Mundial: difusión basada en material oficial",
+      "plain_tldr": "el nuevo estadio saudí diseñado por Populous, publicado solo con renders oficiales y sin mirada crítica sobre costos u obra.",
+      "summary_neutral": "El estudio internacional Populous difundió las imágenes del Aramco Stadium en Al Khobar de cara a la Copa del Mundo 2034. La cobertura se apoya casi exclusivamente en renders y declaraciones institucionales del proyecto.",
+      "framing_comparison": "Replica el encuadre formal y monumental provisto por el estudio y el comitente, sin incluir auditoría ambiental, costos públicos ni condiciones laborales de obra.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": { "left": 0, "lean_left": 0, "center": 1, "lean_right": 0, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "conglomerado_corporativo", "count": 1, "pct": 100 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Basado en el paquete de prensa oficial del estudio; ausencia de contraste crítico sobre impacto climático o gobernanza del encargo."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "pr_only",
+      "blindspot_reason": "Difundido con narrativa promocional de estudio y renders oficiales, sin contraparte de crítica arquitectónica independiente ni datos de impacto.",
+      "articles": [
+        {
+          "source_id": "dezeen-arch",
+          "source_name": "Dezeen (Architecture)",
+          "lang": "en",
+          "region": "europa",
+          "topic": "arquitectura",
+          "bias": "center",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "JP/Politikens Hus (Dinamarca)",
+          "pr_risk": "alto",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup-hero_dezeen_2364_col_1.jpg",
+          "original_title": "Populous unveils first new Saudi World Cup stadium",
+          "snippet": "Presentación del Aramco Stadium diseñado por Populous en Arabia Saudita con imágenes provistas por el estudio.",
+          "url": "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup/",
+          "published_at": "2026-12-21T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-ai-border-2026",
+      "topic": "ia",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-23T13:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/9-15-26_Border_170.jpg?resize=1200,600",
+      "headline_es": "Vigilancia automatizada en la frontera de EE. UU.: base de datos expone cientos de muertes sin acceso local",
+      "plain_tldr": "una investigación con datos abiertos sobre torres de vigilancia con IA en la frontera cuyas grabaciones no llegan a investigadores locales.",
+      "summary_neutral": "Una investigación conjunta de MIT Technology Review y Times of San Diego relevó cientos de casos de migrantes fallecidos dentro del rango visual de torres federales asistidas por IA cuyas grabaciones rara vez llegan a los investigadores locales.",
+      "framing_comparison": "Periodismo de investigación basado en base de datos pública propia, ausente en la agenda de portales tecnológicos orientados a lanzamientos de producto.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": { "left": 0, "lean_left": 0, "center": 1, "lean_right": 0, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "sin_fines_de_lucro", "count": 1, "pct": 100 }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Publica dataset abierto verificable con registros forenses y geolocalización de torres de vigilancia."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Investigación crítica de alto rigor sobre vigilancia e IA con escasa o nula réplica en medios tech masivos enfocados en startups y consumo.",
+      "articles": [
+        {
+          "source_id": "mit-tr-ai",
+          "source_name": "MIT Technology Review",
+          "lang": "en",
+          "region": "america_norte",
+          "topic": "ia",
+          "bias": "center",
+          "factuality": "very_high",
+          "ownership_type": "sin_fines_de_lucro",
+          "owner_detail": "Massachusetts Institute of Technology (MIT)",
+          "pr_risk": "bajo",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/9-15-26_Border_170.jpg?resize=1200,600",
+          "original_title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+          "snippet": "Investigación con datos abiertos sobre torres de vigilancia fronteriza y la falta de acceso de autoridades locales a los registros.",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+          "published_at": "2026-12-23T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-arq-guggenheim-2026",
+      "topic": "arquitectura",
+      "region": "asia_occidental",
+      "geo_coverage": "Solo prensa occidental (sin voz local)",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-18T14:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/dezeen-weekly-podcast-18-december-2026-sq-300x300.jpg",
+      "headline_es": "Debate urbano: ¿puede el Guggenheim Abu Dhabi replicar el efecto Bilbao en el ciclo actual?",
+      "plain_tldr": "si los museos franquicia de arquitectos estrella todavía transforman ciudades o si ese modelo ya se agotó.",
+      "summary_neutral": "Analistas y editores de arquitectura discuten si los megaproyectos culturales de firma siguen generando transformación urbana genuina o si el modelo de museo franquicia perdió eficacia frente a demandas contemporáneas de escala local.",
+      "framing_comparison": "Se aparta de la ficha celebratoria habitual de renders para interrogar el modelo económico y urbano detrás de la arquitectura espectáculo.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": { "left": 0, "lean_left": 0, "center": 1, "lean_right": 0, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "conglomerado_corporativo", "count": 1, "pct": 100 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Mixto",
+        "lens_note": "Mesa editorial crítica que contrasta precedentes urbanos de Bilbao con la realidad institucional de Abu Dhabi."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "dezeen-arch",
+          "source_name": "Dezeen (Architecture)",
+          "lang": "en",
+          "region": "europa",
+          "topic": "arquitectura",
+          "bias": "center",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "JP/Politikens Hus (Dinamarca)",
+          "pr_risk": "medio",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/dezeen-weekly-podcast-18-december-2026-sq-300x300.jpg",
+          "original_title": "Can the Guggenheim Abu Dhabi repeat the Bilbao effect?",
+          "snippet": "Análisis crítico sobre el impacto urbano y cultural de los grandes museos franquicia y los límites del modelo starchitect.",
+          "url": "https://www.dezeen.com/2026/12/18/guggenheim-abu-dhabi-gta-vi-dezeen-weekly/",
+          "published_at": "2026-12-18T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-dis-asko-pr-2026",
+      "topic": "diseno",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-16T11:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://static-2026.dezeen.com/uploads/2026/11/asko-scandinavian-laundry-care-2.0_dezeen_2364_col_6-300x300.jpg",
+      "headline_es": "Electrodomésticos compactos en 0,76 m²: pieza patrocinada mezclada en la sección de diseño",
+      "plain_tldr": "un publirreportaje pago de lavarropas compactos disfrazado dentro del flujo normal de noticias de diseño.",
+      "summary_neutral": "La marca Asko presentó su módulo de lavado, secado y planchado vertical en menos de un metro cuadrado mediante un artículo etiquetado como Promotions dentro del catálogo de diseño industrial.",
+      "framing_comparison": "Ejemplo nítido de publirreportaje (PR pago) mezclado visualmente con noticias editoriales: no incluye pruebas independientes de durabilidad ni consumo.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": { "left": 0, "lean_left": 0, "center": 1, "lean_right": 0, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "conglomerado_corporativo", "count": 1, "pct": 100 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Contenido comercial patrocinado por la marca (sección Promotions); debe leerse como catálogo publicitario y no como crítica de diseño."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "pr_only",
+      "blindspot_reason": "Artículo patrocinado de producto presentado en el mismo flujo que noticias editoriales, sin evaluación técnica independiente.",
+      "articles": [
+        {
+          "source_id": "dezeen-design",
+          "source_name": "Dezeen (Design)",
+          "lang": "en",
+          "region": "europa",
+          "topic": "diseno",
+          "bias": "center",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "JP/Politikens Hus (Dinamarca)",
+          "pr_risk": "alto",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/11/asko-scandinavian-laundry-care-2.0_dezeen_2364_col_6-300x300.jpg",
+          "original_title": "Asko packs clothes washing, drying, ironing and storing into 0.76 square metres",
+          "snippet": "Presentación comercial de Scandinavian Laundry Care 2.0 publicada en la categoría Promotions.",
+          "url": "https://www.dezeen.com/2026/12/16/asko-scandinavian-laundry-care/",
+          "published_at": "2026-12-16T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-ar-bs-pba-2026",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-26T12:15:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.lanacion.com.ar/resizer/v2/GZI2TXHKZRHV7CBJU6WXTQLO74.jpg?auth=6275515c59899c78fef3fd371a2f6008991a1002a91af9e4bc97afa3b2f89c8a&width=320&height=213&quality=70&smart=true",
+      "headline_es": "Mapa electoral bonaerense 2027: 80 intendentes de PBA hoy no pueden buscar otro mandato",
+      "plain_tldr": "80 intendentes de la Provincia de Buenos Aires quedan fuera de competencia en 2027 por la ley de tope a reelecciones.",
+      "summary_neutral": "Un relevamiento sobre los límites a las reelecciones en la Provincia de Buenos Aires identifica a 80 jefes comunales de distintos espacios que no podrían presentarse nuevamente en 2027 sin una modificación legal.",
+      "framing_comparison": "Cobertura enfocada en el mapa institucional y la puja de poder territorial en el Conurbano e interior bonaerense, con poca presencia simultánea en portales de centro-izquierda.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 0,
+        "right": 100,
+        "counts": { "left": 0, "lean_left": 0, "center": 0, "lean_right": 1, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "conglomerado_corporativo", "count": 1, "pct": 100 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": true,
+      "blindspot_side": "right",
+      "blindspot_reason": "Cobertura concentrada en medios de centro-derecha; ausente en los principales portales de centro-izquierda en esta edición.",
+      "articles": [
+        {
+          "source_id": "lanacion",
+          "source_name": "La Nación",
+          "lang": "es",
+          "region": "america_sur",
+          "topic": "argentina",
+          "bias": "lean_right",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "S.A. La Nación (familia Saguier / accionistas privados)",
+          "pr_risk": "bajo",
+          "image_url": "https://www.lanacion.com.ar/resizer/v2/GZI2TXHKZRHV7CBJU6WXTQLO74.jpg?auth=6275515c59899c78fef3fd371a2f6008991a1002a91af9e4bc97afa3b2f89c8a&width=320&height=213&quality=70&smart=true",
+          "original_title": "De Espinoza a Montenegro. Quiénes son los 80 intendentes bonaerenses que hoy no pueden ir por otro mandato",
+          "snippet": "Infografía y relevamiento de los jefes municipales de la Provincia de Buenos Aires alcanzados por el tope de reelección de cara a 2027.",
+          "url": "https://www.lanacion.com.ar/politica/quienes-son-los-80-intendentes-bonaerenses-que-hoy-no-pueden-ir-por-otro-mandato-nid26122026/",
+          "published_at": "2026-12-26T12:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-ar-bs-caba-2026",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-24T16:30:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://static.eldiario.es/clip/f7364b7c-96ed-4bd0-ae83-b19cdde5cd1c_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "Justicia porteña ordenó devolver mercadería incautada a vendedores ambulantes en CABA",
+      "plain_tldr": "un fallo judicial en CABA frena el decomiso definitivo y ordena devolver mercadería a vendedores ambulantes.",
+      "summary_neutral": "Una jueza de la Ciudad Autónoma de Buenos Aires dispuso la restitución de mercadería secuestrada en operativos de control del espacio público sobre venta ambulante, abriendo un cruce con la política de ordenamiento urbano del GCBA.",
+      "framing_comparison": "Relevado en medios de centro-izquierda con eje en derechos laborales y control judicial; sin réplica equivalente en portales de centro-derecha en el mismo corte.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": { "left": 0, "lean_left": 1, "center": 0, "lean_right": 0, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "independiente", "count": 1, "pct": 100 }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": true,
+      "blindspot_side": "left",
+      "blindspot_reason": "Cubierto por medios de centro-izquierda sin contraparte simultánea en medios de centro-derecha porteños.",
+      "articles": [
+        {
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "topic": "argentina",
+          "bias": "lean_left",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "image_url": "https://static.eldiario.es/clip/f7364b7c-96ed-4bd0-ae83-b19cdde5cd1c_16-9-discover-aspect-ratio_default_0.jpg",
+          "original_title": "Una jueza porteña ordenó devolver la mercadería incautada a vendedores ambulantes",
+          "snippet": "Resolución judicial en CABA que ordena restituir bienes incautados en operativos del espacio público.",
+          "url": "https://www.eldiarioar.com/politica/jueza-portena-ordeno-devolver-mercaderia-incautada-vendedores-ambulantes_1_13758742.html",
+          "published_at": "2026-12-24T16:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-gov-cuba-2026",
+      "topic": "gobiernos",
+      "region": "asia_occidental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-20T17:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-17T020753Z_390019145_RC2D2JAJEN94_RTRMADP_3_USA-VENEZUELA-CUBA-1769327718.jpg?resize=1920%2C1440",
+      "headline_es": "Cuba señala disposición al diálogo ante la ONU en medio de tensiones con Washington",
+      "plain_tldr": "La Habana afirma ante la ONU que acepta dialogar con EE. UU. mientras suben los rumores de presión militar.",
+      "summary_neutral": "En declaraciones ante Naciones Unidas, la representación diplomática cubana sostuvo que La Habana está abierta a canales de diálogo con Washington frente al aumento de versiones sobre una escalada estadounidense.",
+      "framing_comparison": "Cobertura con perspectiva del Sur Global ausente en la portada principal de medios económicos anglosajones en la misma jornada.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": { "left": 0, "lean_left": 1, "center": 0, "lean_right": 0, "right": 0 }
+      },
+      "ownership_breakdown": [
+        { "type": "estatal_publico", "count": 1, "pct": 100 }
+      ],
+      "factuality_summary": "Media-Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": true,
+      "blindspot_side": "left",
+      "blindspot_reason": "Tema geopolítico cubierto principalmente desde medios estatales internacionales y enfoque Sur Global; subrepresentado en medios corporativos de centro-derecha.",
+      "articles": [
+        {
+          "source_id": "aljazeera",
+          "source_name": "Al Jazeera English",
+          "lang": "en",
+          "region": "asia_occidental",
+          "topic": "gobiernos",
+          "bias": "lean_left",
+          "factuality": "mixed_high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "Al Jazeera Media Network (financiado por Qatar)",
+          "pr_risk": "bajo",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-17T020753Z_390019145_RC2D2JAJEN94_RTRMADP_3_USA-VENEZUELA-CUBA-1769327718.jpg?resize=1920%2C1440",
+          "original_title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+          "snippet": "Declaraciones del representante cubano ante Naciones Unidas en un escenario de alta tensión bilateral con Washington.",
+          "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
+          "published_at": "2026-12-20T17:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "source_health": [
+    { "id": "dezeen-arch", "name": "Dezeen (Architecture)", "region": "europa", "tier": 2, "topics": ["arquitectura"], "bias": "center", "ownership_type": "conglomerado_corporativo", "owner_detail": "JP/Politikens Hus (Dinamarca)", "factuality": "high", "pr_risk": "medio", "status": "ok", "articles_fetched": 14, "error": "" },
+    { "id": "arch-review", "name": "The Architectural Review", "region": "europa", "tier": 1, "topics": ["arquitectura"], "bias": "lean_left", "ownership_type": "editorial_especializada", "owner_detail": "EMAP Publishing (Reino Unido)", "factuality": "very_high", "pr_risk": "bajo", "status": "ok", "articles_fetched": 6, "error": "" },
+    { "id": "places-journal", "name": "Places Journal", "region": "america_norte", "tier": 1, "topics": ["arquitectura"], "bias": "center", "ownership_type": "sin_fines_de_lucro", "owner_detail": "Places Journal (sin fines de lucro)", "factuality": "very_high", "pr_risk": "bajo", "status": "ok", "articles_fetched": 5, "error": "" },
+    { "id": "mit-tr-ai", "name": "MIT Technology Review", "region": "america_norte", "tier": 1, "topics": ["ia", "tecnologia"], "bias": "center", "ownership_type": "sin_fines_de_lucro", "owner_detail": "MIT", "factuality": "very_high", "pr_risk": "bajo", "status": "ok", "articles_fetched": 10, "error": "" },
+    { "id": "nikkei-asia", "name": "Nikkei Asia", "region": "asia_oriental", "tier": 1, "topics": ["gobiernos", "tecnologia", "ia"], "bias": "center", "ownership_type": "conglomerado_corporativo", "owner_detail": "Nikkei Inc. (Japón)", "factuality": "very_high", "pr_risk": "bajo", "status": "ok", "articles_fetched": 12, "error": "" },
+    { "id": "thediplomat", "name": "The Diplomat", "region": "asia_oriental", "tier": 1, "topics": ["gobiernos", "tecnologia"], "bias": "center", "ownership_type": "editorial_especializada", "owner_detail": "Diplomat Media Inc.", "factuality": "high", "pr_risk": "bajo", "status": "ok", "articles_fetched": 9, "error": "" },
+    { "id": "africanarguments", "name": "African Arguments", "region": "africa", "tier": 1, "topics": ["gobiernos", "arquitectura"], "bias": "center", "ownership_type": "sin_fines_de_lucro", "owner_detail": "Royal African Society", "factuality": "high", "pr_risk": "bajo", "status": "ok", "articles_fetched": 7, "error": "" },
+    { "id": "aljazeera", "name": "Al Jazeera English", "region": "asia_occidental", "tier": 2, "topics": ["gobiernos"], "bias": "lean_left", "ownership_type": "estatal_publico", "owner_detail": "Al Jazeera Media Network (Qatar)", "factuality": "mixed_high", "pr_risk": "bajo", "status": "ok", "articles_fetched": 15, "error": "" },
+    { "id": "lanacion", "name": "La Nación", "region": "america_sur", "tier": 2, "topics": ["argentina", "gobiernos"], "bias": "lean_right", "ownership_type": "conglomerado_corporativo", "owner_detail": "S.A. La Nación", "factuality": "high", "pr_risk": "bajo", "status": "ok", "articles_fetched": 16, "error": "" },
+    { "id": "eldiarioar", "name": "elDiarioAR", "region": "america_sur", "tier": 1, "topics": ["argentina"], "bias": "lean_left", "ownership_type": "independiente", "owner_detail": "elDiarioAR (socios lectores)", "factuality": "high", "pr_risk": "bajo", "status": "ok", "articles_fetched": 15, "error": "" }
+  ]
+}

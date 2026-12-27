@@ -1,0 +1,112 @@
+{
+  "app_name": "good morning Nico!",
+  "app_subtitle": "Tu edición personal de arquitectura, diseño, IA, tecnología, gobiernos y verificación AR/BA",
+  "language": "es-AR",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "schedule_description": "Dos ediciones automáticas por día (07:30 y 18:30 hora AR) + disparo manual",
+  "topics": [
+    {
+      "id": "arquitectura",
+      "label": "Arquitectura",
+      "short_label": "Arq",
+      "model": "disciplinary",
+      "max_age_hours": 96,
+      "description": "Obra contemporánea, urbanismo, vivienda, políticas territoriales y crítica disciplinar.",
+      "keywords": [
+        "architecture", "architect", "architectural", "urbanism", "housing", "museum", "pavilion",
+        "arquitectura", "arquitecto", "urbanismo", "vivienda", "ciudad", "patrimonio", "bienal",
+        "pritzker", "zoning", "masterplan", "timber", "concrete", "adaptive reuse", "public space"
+      ]
+    },
+    {
+      "id": "diseno",
+      "label": "Diseño",
+      "short_label": "Diseño",
+      "model": "disciplinary",
+      "max_age_hours": 96,
+      "description": "Diseño industrial, gráfico, tipografía, sistemas visuales y cultura material.",
+      "keywords": [
+        "design", "designer", "typography", "branding", "industrial design", "furniture",
+        "diseño", "tipografía", "identidad visual", "mobiliario", "gráfico", "packaging",
+        "exhibition", "interface", "ux", "editorial design", "poster", "museum design"
+      ]
+    },
+    {
+      "id": "ia",
+      "label": "Inteligencia Artificial",
+      "short_label": "IA",
+      "model": "disciplinary",
+      "max_age_hours": 72,
+      "description": "Modelos fundacionales, agentes, regulación, copyright, infraestructura e impacto laboral.",
+      "keywords": [
+        "ai", "artificial intelligence", "llm", "openai", "anthropic", "gemini", "deepmind",
+        "claude", "gpt", "machine learning", "inteligencia artificial", "modelo", "agente",
+        "nvidia", "deepseek", "copyright", "training data", "ai act", "synthetic", "automation"
+      ]
+    },
+    {
+      "id": "tecnologia",
+      "label": "Tecnología",
+      "short_label": "Tech",
+      "model": "disciplinary",
+      "max_age_hours": 72,
+      "description": "Plataformas, hardware, semiconductores, privacidad, redes y economía digital.",
+      "keywords": [
+        "tech", "technology", "apple", "google", "meta", "microsoft", "chip", "semiconductor",
+        "privacy", "antitrust", "cybersecurity", "tecnología", "hardware", "smartphone",
+        "robotics", "energy", "data center", "cloud", "open source", "regulation"
+      ]
+    },
+    {
+      "id": "gobiernos",
+      "label": "Gobiernos",
+      "short_label": "Gobiernos",
+      "model": "political",
+      "max_age_hours": 48,
+      "description": "Geopolítica, políticas públicas, elecciones, economía internacional y organismos multilaterales.",
+      "keywords": [
+        "government", "president", "parliament", "congress", "election", "policy", "sanctions",
+        "treaty", "gobierno", "elecciones", "congreso", "estado", "geopolítica", "diplomacy",
+        "economy", "central bank", "tariffs", "un", "european union", "china", "united states",
+        "ukraine", "middle east", "climate policy"
+      ]
+    },
+    {
+      "id": "argentina",
+      "label": "Argentina / BA",
+      "short_label": "AR / BA",
+      "model": "political",
+      "max_age_hours": 48,
+      "description": "Coyuntura nacional, Ciudad de Buenos Aires, Provincia de Buenos Aires, economía y política local.",
+      "keywords": [
+        "argentina", "buenos aires", "caba", "amba", "milei", "congreso", "senado", "diputados",
+        "inflación", "dólar", "bcra", "kicillof", "macri", "subte", "pba", "gobierno nacional",
+        "corte suprema", "presupuesto", "universidad", "unsam", "uba"
+      ]
+    }
+  ],
+  "regions": [
+    { "id": "all", "label": "Todo el mundo" },
+    { "id": "america_sur", "label": "América del Sur" },
+    { "id": "america_norte", "label": "América del Norte" },
+    { "id": "europa", "label": "Europa" },
+    { "id": "asia_oriental", "label": "Asia Oriental" },
+    { "id": "asia_occidental", "label": "Asia Occidental" },
+    { "id": "africa", "label": "África" }
+  ],
+  "political_spectrum": [
+    { "id": "left", "label": "Izquierda", "short": "IZQ" },
+    { "id": "lean_left", "label": "Centro-Izq", "short": "C-IZQ" },
+    { "id": "center", "label": "Centro", "short": "CEN" },
+    { "id": "lean_right", "label": "Centro-Der", "short": "C-DER" },
+    { "id": "right", "label": "Derecha", "short": "DER" }
+  ],
+  "ownership_labels": {
+    "independiente": "Independiente / Cooperativa",
+    "sin_fines_de_lucro": "Sin fines de lucro / Fideicomiso",
+    "estatal_publico": "Estatal / Servicio público",
+    "conglomerado_corporativo": "Conglomerado mediático",
+    "financiero_privado": "Capital privado / Financiero",
+    "editorial_especializada": "Editorial especializada"
+  }
+}

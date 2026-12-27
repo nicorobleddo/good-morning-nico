@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#151513"/>
+  <circle cx="380" cy="134" r="46" fill="#F2C14E"/>
+  <text x="86" y="346" font-family="Georgia, 'Times New Roman', serif" font-size="220" font-weight="600" letter-spacing="-10" fill="#FAF8F4">gm</text>
+  <rect x="86" y="396" width="110" height="10" fill="#5A8EC0"/>
+  <rect x="196" y="396" width="116" height="10" fill="#A9A497"/>
+  <rect x="312" y="396" width="114" height="10" fill="#D46646"/>
+</svg>
