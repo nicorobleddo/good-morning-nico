@@ -1,163 +1,1209 @@
 {
-  "generated_at": "2026-12-27T16:25:34.442515+00:00",
+  "generated_at": "2026-12-27T16:28:41.040343+00:00",
   "edition_date_ar": "2026-12-27",
-  "edition_time_ar": "13:25 ART",
+  "edition_time_ar": "13:28 ART",
   "edition_label": "Edición Matutina",
   "llm_mode": "gemini:gemini-flash-lite-latest",
-  "longform_story_id": "st-a1b4d48538",
+  "longform_story_id": "st-3fd879ed3f",
   "stats": {
     "total_stories": 24,
-    "multi_source_stories": 12,
-    "blindspot_stories": 2,
-    "sources_active": 31,
+    "multi_source_stories": 3,
+    "blindspot_stories": 7,
+    "sources_active": 32,
     "sources_total": 52,
-    "total_articles_scanned": 301
+    "total_articles_scanned": 308
   },
   "stories": [
     {
-      "id": "st-1d99a7be96",
-      "topic": "gobiernos",
-      "region": "asia_occidental",
-      "geo_coverage": "Contraste local + prensa occidental",
-      "analysis_model": "political",
+      "id": "st-3fd879ed3f",
+      "topic": "arquitectura",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-27T12:53:59+00:00",
-      "source_count": 4,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-      "headline_es": "Israel mata a jefe militar de Hezbolá en ataque cerca de Beirut y genera nueva incertidumbre",
-      "plain_tldr": "trata sobre la muerte del jefe militar de Hezbolá en un bombardeo israelí y las protestas que paralizaron vuelos en Beirut.",
-      "summary_neutral": "Un ataque aéreo israelí mató al jefe militar de Hezbolá cerca de Beirut, lo que generó protestas, la cancelación de vuelos y una profunda incertidumbre en el Líbano. La BBC y Al Jazeera reportan que el hecho profundiza la tensión en la región, mientras que desde el inicio de las operaciones israelíes se registraron más de 4.000 muertes.",
-      "framing_comparison": "Los medios occidentales y globales se centran en el impacto militar y el funeral del comandante, mientras que Al Jazeera y fuentes locales profundizan en la incertidumbre política y las protestas que afectan la infraestructura de transporte en Beirut.",
+      "published_at": "2026-12-23T21:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/rammed-earth-house-tuckey-design-studio-architecture-residential-riba-house-of-the-year_dezeen_2364_sq-1024x1024.jpg",
+      "headline_es": "Casa de tierra apisonada gana el premio RIBA House of the Year 2026",
+      "plain_tldr": "una residencia rural británica construida con tierra del mismo terreno fue galardonada por el Real Instituto de Arquitectos Británicos.",
+      "summary_neutral": "Una residencia rural británica diseñada por el estudio londinense Tuckey Design Studio fue nombrada Casa del Año 2026 por el Real Instituto de Arquitectos Británicos (RIBA). La construcción destaca por estar edificada con tierra extraída del mismo terreno donde se emplaza.",
+      "framing_comparison": "El medio se centra en destacar las cualidades artesanales del diseño y la elección material del estudio londinense premiado.",
       "bias_breakdown": {
-        "left": 25,
-        "center": 75,
+        "left": 0,
+        "center": 100,
         "right": 0,
         "counts": {
           "left": 0,
-          "lean_left": 1,
-          "center": 3,
+          "lean_left": 0,
+          "center": 1,
           "lean_right": 0,
           "right": 0
         }
       },
       "ownership_breakdown": [
         {
-          "type": "estatal_publico",
-          "count": 3,
-          "pct": 75
-        },
-        {
           "type": "conglomerado_corporativo",
           "count": 1,
-          "pct": 25
+          "pct": 100
         }
       ],
       "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "La nota reporta un premio institucional verificado sin caer en exageraciones comerciales."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "dezeen-arch",
+          "source_name": "Dezeen (Architecture)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 2,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Cobertura global rápida; mezcla prensa de estudios con debate editorial",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "JP/Politikens Hus (Dinamarca)",
+          "pr_risk": "medio",
+          "original_title": "\"Exceptionally crafted\" rammed-earth house wins RIBA House of the Year 2026",
+          "snippet": "A rural British residence designed by London practice Tuckey Design Studio and built from earth dug from its site has been named House of the Year by the Royal Institute of British Architects. The post \"Exceptionally crafted\" rammed-earth house wins RIBA House of the Year 2026 appeared first on Dezeen .",
+          "body_excerpt": "",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/rammed-earth-house-tuckey-design-studio-architecture-residential-riba-house-of-the-year_dezeen_2364_sq-1024x1024.jpg",
+          "url": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/",
+          "published_at": "2026-12-23T21:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-a5aab71468",
+      "topic": "arquitectura",
+      "region": "america_sur",
+      "geo_coverage": "Contraste local + prensa occidental",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T10:00:00+00:00",
+      "source_count": 2,
+      "lead_image": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
+      "headline_es": "Presentan el proyecto de vivienda colaborativa Cohouse BoGard",
+      "plain_tldr": "un conjunto residencial en la periferia que combina privacidad y comunidad junto a una reserva natural.",
+      "summary_neutral": "El estudio Groep 3 desarrolló Cohouse BoGard, un complejo de vivienda colaborativa a pequeña escala situado en la periferia urbana. El diseño busca equilibrar la privacidad y la vida en comunidad junto a la reserva natural de Wulgenbroeken.",
+      "framing_comparison": "Las versiones en inglés y español comparten el mismo enfoque promocional y descriptivo provisto por la firma de arquitectura.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 2,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Refrito secundario",
+        "lens_note": "El artículo reproduce la gacetilla promocional del estudio sin contrapuntos analíticos."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "pr_only",
+      "blindspot_reason": "Se trata de un contenido con alto riesgo de relaciones públicas que carece de una mirada crítica o independiente sobre el proyecto.",
+      "articles": [
+        {
+          "source_id": "archdaily-en",
+          "source_name": "ArchDaily",
+          "lang": "en",
+          "region": "europa",
+          "tier": 3,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Catálogo global de obras con alta proporción de material provisto por estudios (PR)",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
+          "pr_risk": "alto",
+          "original_title": "Cohouse BoGard / Groep 3",
+          "snippet": "Cohouse BoGard brings a contemporary way of living to the outskirts of the city: small-scale cohousing where privacy and a sense of community reinforce one another, with the open nature reserve of the Wulgenbroeken right on the doorstep.",
+          "body_excerpt": "",
+          "image_url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
+          "url": "https://www.archdaily.com/1189718/cohouse-bogard-groep-3",
+          "published_at": "2026-12-27T10:00:00+00:00"
+        },
+        {
+          "source_id": "archdaily-es",
+          "source_name": "ArchDaily en Español",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 3,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Difusión regional de arquitectura iberoamericana",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
+          "pr_risk": "alto",
+          "original_title": "Cohouse BoGard / Groep 3",
+          "snippet": "Cohouse BoGard aporta una forma de vida contemporánea a la periferia de la ciudad: un proyecto de cohousing a pequeña escala donde la privacidad y el sentido de comunidad se refuerzan mutuamente, con la reserva natural abierta de Wulgenbroeken justo al lado.",
+          "body_excerpt": "",
+          "image_url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
+          "url": "https://www.archdaily.cl/es/1190809/cohouse-bogard-groep-3",
+          "published_at": "2026-12-27T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-52a6b53539",
+      "topic": "arquitectura",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T07:30:00+00:00",
+      "source_count": 2,
+      "lead_image": "https://images.adsttc.com/media/images/6b1c/815a/af8e/cd01/8aa2/1d95/newsletter/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_11.jpg?1797030241",
+      "headline_es": "Analizan el rol de la arquitectura en la salud y el bienestar para 2026",
+      "plain_tldr": "cómo la definición ampliada de salud de la OMS impacta en el diseño de los espacios más allá de los hospitales.",
+      "summary_neutral": "Tomando como base la definición de la Organización Mundial de la Salud sobre el bienestar físico, mental y social, se analiza cómo la arquitectura debe contemplar el cuidado integral más allá de la atención médica tradicional y los espacios clínicos.",
+      "framing_comparison": "Ambas ediciones repiten los mismos argumentos conceptuales sobre la normativa de la OMS aplicada al diseño edilicio.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 2,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Funciona como un artículo conceptual de difusión institucional con sesgo promocional."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "pr_only",
+      "blindspot_reason": "El enfoque proviene enteramente de gacetillas teóricas sin incorporar voces críticas o casos de estudio reales.",
+      "articles": [
+        {
+          "source_id": "archdaily-en",
+          "source_name": "ArchDaily",
+          "lang": "en",
+          "region": "europa",
+          "tier": 3,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Catálogo global de obras con alta proporción de material provisto por estudios (PR)",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
+          "pr_risk": "alto",
+          "original_title": "Health Beyond the Hospital: Architecture for Care and Well-Being in 2026",
+          "snippet": "By defining health as a state of physical, mental, and social well-being , rather than merely the absence of disease, the World Health Organization establishes an understanding of health that extends beyond the scope of medical care. This perspective also broadens our understanding of architecture's role in promoting health. Beyond ensuring healthy indoor en",
+          "body_excerpt": "",
+          "image_url": "https://images.adsttc.com/media/images/6b1c/815a/af8e/cd01/8aa2/1d95/newsletter/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_11.jpg?1797030241",
+          "url": "https://www.archdaily.com/1190196/health-beyond-the-hospital-architecture-for-care-and-well-being-in-2026",
+          "published_at": "2026-12-27T07:30:00+00:00"
+        },
+        {
+          "source_id": "archdaily-es",
+          "source_name": "ArchDaily en Español",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 3,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Difusión regional de arquitectura iberoamericana",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
+          "pr_risk": "alto",
+          "original_title": "Salud más allá del hospital: arquitectura para el cuidado y el bienestar en 2026",
+          "snippet": "Al definir la salud como un estado de bienestar físico, mental y social , y no simplemente como la ausencia de enfermedad, la Organización Mundial de la Salud establece una comprensión de la salud que se extiende más allá del ámbito de la atención médica. Esta perspectiva también amplía nuestra comprensión del papel de la arquitectura en la promoción de la s",
+          "body_excerpt": "",
+          "image_url": "https://images.adsttc.com/media/images/6b1c/815a/af8e/cd01/8aa2/1d95/newsletter/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_11.jpg?1797030241",
+          "url": "https://www.archdaily.cl/es/1190409/salud-mas-alla-del-hospital-arquitectura-para-el-cuidado-y-el-bienestar-en-2026",
+          "published_at": "2026-12-27T07:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-fe7747fc5e",
+      "topic": "arquitectura",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/sun-rock-mvrdv-architecture-taiwan-solar-power-renewables-offices-workshop_dezeen_2364_sq-1024x1024.jpg",
+      "headline_es": "Inauguran en Taiwán un edificio cubierto con paneles solares de MVRDV",
+      "plain_tldr": "la oficina de arquitectura neerlandesa completó Sun Rock, un edificio autosuficiente revestido con más de dos mil paneles fotovoltaicos.",
+      "summary_neutral": "El estudio neerlandés MVRDV finalizó la construcción de Sun Rock en Taichung, Taiwán. Se trata de un edificio de oficinas y mantenimiento equipado con más de 2.000 paneles solares distribuidos en su fachada exterior.",
+      "framing_comparison": "El artículo destaca la innovación técnica y formal de la obra en una región asiática desde una perspectiva de diseño occidental.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Describe un proyecto terminado y concretado con datos técnicos precisos sobre su infraestructura."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "dezeen-arch",
+          "source_name": "Dezeen (Architecture)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 2,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Cobertura global rápida; mezcla prensa de estudios con debate editorial",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "JP/Politikens Hus (Dinamarca)",
+          "pr_risk": "medio",
+          "original_title": "MVRDV \"pushes the boundaries of what we see as normal\" with photovoltaic-covered building in Taiwan",
+          "snippet": "More than 2,000 solar panels are layered across the exterior of Sun Rock, a self-sustaining office and maintenance building that Dutch studio MVRDV has completed in Taichung, Taiwan. The post MVRDV \"pushes the boundaries of what we see as normal\" with photovoltaic-covered building in Taiwan appeared first on Dezeen .",
+          "body_excerpt": "",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/sun-rock-mvrdv-architecture-taiwan-solar-power-renewables-offices-workshop_dezeen_2364_sq-1024x1024.jpg",
+          "url": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/",
+          "published_at": "2026-12-24T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-42b936cedd",
+      "topic": "diseno",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T08:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://graffica.ams3.digitaloceanspaces.com/2026/12/U4PyKCAw-artifices-cafe-barsel-brandsummit-coleccion-768x512.webp",
+      "headline_es": "Brandsummit diseña el packaging para la línea de cafés de tres chefs Michelin",
+      "plain_tldr": "la agencia creó los envases para la marca Artífices inspirándose en la cocina de reconocidos cocineros.",
+      "summary_neutral": "La agencia Brandsummit desarrolló el diseño de packaging para Artífices, la línea de cafés de Café Barsel. Los envases se inspiran en las propuestas culinarias de los chefs José Manuel Miguel, Esperança Cano y Kiko Moya.",
+      "framing_comparison": "El medio especializado local aborda el trabajo de diseño enfocado exclusivamente en la autoría de la agencia y la gastronomía.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Se limita a informar sobre un lanzamiento de diseño local basándose en el comunicado oficial."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Falta una evaluación crítica sobre el impacto comercial o la recepción del diseño en el mercado del café de alta gama.",
+      "articles": [
+        {
+          "source_id": "graffica",
+          "source_name": "Gràffica",
+          "lang": "es",
+          "region": "europa",
+          "tier": 2,
+          "longform": false,
+          "topic": "diseno",
+          "bias": "center",
+          "bias_source": "Diseño gráfico, identidad visual y profesión en español",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Editorial Gràffica (España)",
+          "pr_risk": "bajo",
+          "original_title": "Brandsummit diseña el packaging de Artífices, los cafés de tres chefs Michelin",
+          "snippet": "Brandsummit firma Artífices para Café Barsel: tres envases inspirados en la cocina de José Manuel Miguel, Esperança Cano y Kiko Moya.",
+          "body_excerpt": "",
+          "image_url": "https://graffica.ams3.digitaloceanspaces.com/2026/12/U4PyKCAw-artifices-cafe-barsel-brandsummit-coleccion-768x512.webp",
+          "url": "https://graffica.info/artifices-cafe-barsel-packaging-brandsummit/",
+          "published_at": "2026-12-27T08:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-eee2a1759a",
+      "topic": "diseno",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T07:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://graffica.ams3.digitaloceanspaces.com/2026/12/ZSjtBSUD-uefa-varsovia-2027-identidad-768x432.jpeg",
+      "headline_es": "Varsovia inspira la identidad visual de la Champions League femenina 2027",
+      "plain_tldr": "la UEFA presentó el diseño de la final basado en la arquitectura de la capital polaca.",
+      "summary_neutral": "La UEFA dio a conocer la nueva identidad visual para la final de la Champions League femenina 2027. El diseño está inspirado en la arquitectura de Varsovia y fue realizado por la agencia Vasava.",
+      "framing_comparison": "El medio español se limita a reproducir el anuncio oficial de la UEFA sobre el diseño de la marca sin cuestionamientos.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "El artículo funciona como canal de difusión de la gacetilla oficial de la UEFA."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "La cobertura se limita a reproducir la gacetilla institucional sin incorporar miradas críticas sobre el impacto o costos de la campaña.",
+      "articles": [
+        {
+          "source_id": "graffica",
+          "source_name": "Gràffica",
+          "lang": "es",
+          "region": "europa",
+          "tier": 2,
+          "longform": false,
+          "topic": "diseno",
+          "bias": "center",
+          "bias_source": "Diseño gráfico, identidad visual y profesión en español",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Editorial Gràffica (España)",
+          "pr_risk": "bajo",
+          "original_title": "Varsovia inspira la nueva identidad de la final de la Champions League femenina 2027",
+          "snippet": "La UEFA presenta la marca de la final de Varsovia 2027, inspirada en la arquitectura de la capital polaca. La identidad general de la competición es obra de Vasava.",
+          "body_excerpt": "",
+          "image_url": "https://graffica.ams3.digitaloceanspaces.com/2026/12/ZSjtBSUD-uefa-varsovia-2027-identidad-768x432.jpeg",
+          "url": "https://graffica.info/identidad-final-champions-league-femenina-varsovia-2027/",
+          "published_at": "2026-12-27T07:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-b5e96e6eb6",
+      "topic": "diseno",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-25T11:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91652163-lego-wall-art-trend.jpg",
+      "headline_es": "El balance de la línea Lego Art y sus cambios en el diseño",
+      "plain_tldr": "cómo la marca de bloques evolucionó sus sets artísticos desde los primeros mosaicos planos.",
+      "summary_neutral": "Lego lanzó su línea Art en agosto de 2020 con grillas planas de piezas pequeñas que imitaban imágenes conocidas. Los primeros sets recibieron observaciones por su aspecto plano y su formato repetitivo.",
+      "framing_comparison": "El medio estadounidense analiza de forma crítica la evolución estética de un producto comercial de gran escala.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Aporta una evaluación estética propia sobre el diseño comercial de los sets."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "fastco-design",
+          "source_name": "Fast Company Co.Design",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 2,
+          "longform": false,
+          "topic": "diseno",
+          "bias": "lean_left",
+          "bias_source": "Enfoque de negocios e innovación corporativa en diseño",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Mansueto Ventures (EE. UU.)",
+          "pr_risk": "medio",
+          "original_title": "This was the year Lego got art right",
+          "snippet": "Lego launched its Art line back in August 2020. The sets were all flat grids of tiny round pieces that turned famous pictures into pixels, from Andy Warhol’s Marilyn Monroe to The Beatles. They were never very exciting. They looked flat. And they were boring to make. Take The Sith , a $120 kit that clearly shows the snoozefest this paint-by-numbers building ",
+          "body_excerpt": "",
+          "image_url": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91652163-lego-wall-art-trend.jpg",
+          "url": "https://www.fastcompany.com/91652163/this-was-the-year-lego-got-art-right?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+          "published_at": "2026-12-25T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-00f96ad0bb",
+      "topic": "diseno",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91647564-eoy-design-films-and-shows.jpg",
+      "headline_es": "Un repaso por los documentales de diseño y arquitectura",
+      "plain_tldr": "el cine documental abordó la arquitectura y los procesos constructivos durante el año.",
+      "summary_neutral": "Durante el año se estrenaron diversas producciones audiovisuales centradas en la arquitectura y el mundo construido. Estos filmes exploraron biografías, materiales y métodos vinculados a la disciplina.",
+      "framing_comparison": "El artículo agrupa y sintetiza los lanzamientos documentales más destacados del sector con un enfoque analítico.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Presenta un balance periodístico sobre las producciones culturales del sector."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "fastco-design",
+          "source_name": "Fast Company Co.Design",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 2,
+          "longform": false,
+          "topic": "diseno",
+          "bias": "lean_left",
+          "bias_source": "Enfoque de negocios e innovación corporativa en diseño",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Mansueto Ventures (EE. UU.)",
+          "pr_risk": "medio",
+          "original_title": "2026 was a great year for design documentaries",
+          "snippet": "The built world was a rich topic for documentaries in 2026, with a wide-ranging set of films looking at architecture and the people and forces behind it. From biographical films to genre-specific retrospectives to explorations of materials and methods, these seven documentaries tell the nuanced stories behind buildings and the people who make them. From Insi",
+          "body_excerpt": "",
+          "image_url": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91647564-eoy-design-films-and-shows.jpg",
+          "url": "https://www.fastcompany.com/91647564/2026-best-design-documentaries-film-television?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+          "published_at": "2026-12-24T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-d642f66b13",
+      "topic": "ia",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T16:27:39.318245+00:00",
+      "source_count": 1,
+      "lead_image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F2%2F3%2F7%2F13677322-1-eng-GB%2Fa242f40c0320-photo_SXM2026121800001752.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+      "headline_es": "Empresas chinas de inteligencia artificial adoptan chips de Huawei",
+      "plain_tldr": "deepSeek y Moonshot AI buscan reducir su dependencia tecnológica de Nvidia.",
+      "summary_neutral": "Las firmas chinas de inteligencia artificial DeepSeek y Moonshot AI comenzaron a utilizar procesadores de Huawei. La medida apunta a disminuir la dependencia de la tecnología fabricada por la estadounidense Nvidia.",
+      "framing_comparison": "El medio económico regional destaca los movimientos estratégicos del mercado asiático frente a las restricciones globales.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Informa sobre un hecho concreto del mercado tecnológico sin aditivos promocionales."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "nikkei-asia",
+          "source_name": "Nikkei Asia",
+          "lang": "en",
+          "region": "asia_oriental",
+          "tier": 1,
+          "longform": false,
+          "topic": "ia",
+          "bias": "center",
+          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Nikkei Inc. (Japón)",
+          "pr_risk": "bajo",
+          "original_title": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
+          "snippet": "",
+          "body_excerpt": "",
+          "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F2%2F3%2F7%2F13677322-1-eng-GB%2Fa242f40c0320-photo_SXM2026121800001752.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+          "published_at": "2026-12-27T16:27:39.318245+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-5d6f613980",
+      "topic": "ia",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-26T10:30:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+      "headline_es": "Google libera herramientas de IA para todos los usuarios",
+      "plain_tldr": "las funciones personalizadas de Gemini pasan a estar disponibles sin costo de suscripción.",
+      "summary_neutral": "Google implementó cambios para que sus herramientas de inteligencia artificial Gemini pasen a funcionar como habilidades gratuitas. De este modo, los usuarios pueden utilizarlas sin necesidad de abonar un plan pago.",
+      "framing_comparison": "El medio tecnológico estadounidense detalla las nuevas condiciones de acceso a las funciones de software de la plataforma.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Describe una novedad de producto de una gran empresa tecnológica."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "wired",
+          "source_name": "WIRED",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 2,
+          "longform": false,
+          "topic": "ia",
+          "bias": "lean_left",
+          "bias_source": "Tecnología, poder y política digital",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Condé Nast (Advance Publications)",
+          "pr_risk": "bajo",
+          "original_title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+          "snippet": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+          "body_excerpt": "",
+          "image_url": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "published_at": "2026-12-26T10:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-7674b5142e",
+      "topic": "ia",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-24T18:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+      "headline_es": "El dispositivo IA Rabbit R1 recibe la actualización de software OS3",
+      "plain_tldr": "lanza una actualización de software llamada OS3 para intentar mejorar el rendimiento del dispositivo R1.",
+      "summary_neutral": "La empresa Rabbit actualizó su dispositivo de inteligencia artificial R1 con una nueva versión de software denominada OS3, presentada como un sistema operativo agéntico. Esta actualización llega tras haber sido lanzada previamente en septiembre para macOS, Windows y Linux.",
+      "framing_comparison": "El medio norteamericano se centra en la actualización del dispositivo y la respuesta comercial previa al hardware, sin contrastar con otras perspectivas geográficas.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "El artículo reporta sobre el lanzamiento oficial de la actualización basándose en la información provista por la compañía."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "the-verge-ai",
+          "source_name": "The Verge (AI)",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 2,
+          "longform": false,
+          "topic": "ia",
+          "bias": "lean_left",
+          "bias_source": "Seguimiento ágil de grandes tecnológicas y consumo",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Vox Media",
+          "pr_risk": "medio",
+          "original_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "snippet": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+          "body_excerpt": "",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "published_at": "2026-12-24T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-794d3fa6e5",
+      "topic": "ia",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T15:30:29+00:00",
+      "source_count": 1,
+      "lead_image": "https://i.blogs.es/4f70de/tahlia-doyle-r13rjx_v42a-unsplash/1024_2000.jpeg",
+      "headline_es": "China impulsa la producción masiva de diamantes sintéticos y compite con la industria tradicional",
+      "plain_tldr": "fabrica diamantes sintéticos en masa y desplaza al mercado tradicional de piedras naturales.",
+      "summary_neutral": "China incrementó la producción masiva de diamantes sintéticos baratos, afectando al sector tradicional de la escasez y el lujo. Según Reuters, los consumidores locales prefieren las piedras sintéticas por sobre las naturales, lo que impacta al grupo De Beers con sede en Luxemburgo.",
+      "framing_comparison": "El medio europeo contrasta la producción asiática con el impacto económico directo sobre el gigante tradicional europeo.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Media-Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Analiza una tendencia de mercado global contrastando datos de producción y reacciones de agencias internacionales."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "xataka",
+          "source_name": "Xataka",
+          "lang": "es",
+          "region": "europa",
+          "tier": 3,
+          "longform": false,
+          "topic": "ia",
+          "bias": "center",
+          "bias_source": "Divulgación tecnológica y consumo en español",
+          "factuality": "mixed_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Webedia (Francia / España)",
+          "pr_risk": "medio",
+          "original_title": "El diamante era escaso hasta que China aprendió a fabricarlo en masa",
+          "snippet": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora sustentada en el lujo y la escasez: los diamantes. Y además es que golpea a esta industria por los dos extremos: por un lado está fabricando grandes cantidades de piedras sintéticas baratas y por otro, ",
+          "body_excerpt": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora sustentada en el lujo y la escasez: los diamantes. Y además es que golpea a esta industria por los dos extremos: por un lado está fabricando grandes cantidades de piedras sintéticas baratas y por otro, sus consumidores prefieren estos diamantes sintéticos a los naturales, explica Reuters . El bofetón se oye al otro lado del planeta, en Luxemburgo concretamente, sede del mítico grupo De Beers . Sí, esos que acuñaron el lema de \"un diamante es para siempre\". Un diamante es para siempre, su precio no . Según Paul Zimnisky, especialista en la industria del diamante, los diamantes hechos en laboratorio se venden en la actualidad con un descuento del 90% al 95% respecto a las piedras naturales. Hace una década, la diferencia era de un 10%. Evidentemente, la diferencia de precio es abismal, que no de propiedades. Un diamante de laboratorio no es una imitación ni es circonita: sus propiedades químicas y físicas son prácticamente las del diamante natural. De hecho, en EEUU las guías de la Comisión Federal de Comercio instan a detallar de forma visible que la piedra no es natural. Allá por 2020 China empezó a producir en masa estas piedras de laboratorio y para 2025, ya copaba aproximadamente el 63% de la capacidad mundial de producción de bruto sintético, según el Informe de Desarrollo de la Industria del Diamante Cultivado en Laboratorio 2025 . El epicentro está en Zhengzhou. Y si en 2025 producían 25,2 millones de quilates fr",
+          "image_url": "https://i.blogs.es/4f70de/tahlia-doyle-r13rjx_v42a-unsplash/1024_2000.jpeg",
+          "url": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
+          "published_at": "2026-12-27T15:30:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-8774f4628d",
+      "topic": "tecnologia",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T08:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://i.blogs.es/070262/whatsapp-entre-orbitas-digitales-1-/1024_2000.jpeg",
+      "headline_es": "WhatsApp incorpora cifrado poscuántica híbrido en sus chats",
+      "plain_tldr": "actualiza la seguridad de los mensajes para protegerlos de futuros ataques de ordenadores cuánticos.",
+      "summary_neutral": "Meta comenzó a desplegar una protección poscuántica híbrida en el cifrado de extremo a extremo de WhatsApp. La medida busca prevenir que las comunicaciones actuales sean almacenadas para ser descifradas en el futuro por eventuales ordenadores cuánticos.",
+      "framing_comparison": "El artículo europeo detalla la medida técnica adoptada por la compañía frente a las advertencias de la NSA sobre ciberseguridad.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Media-Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Explica un cambio técnico anunciado oficialmente por la empresa y respaldado por directrices de ciberseguridad."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "xataka",
+          "source_name": "Xataka",
+          "lang": "es",
+          "region": "europa",
+          "tier": 3,
+          "longform": false,
+          "topic": "tecnologia",
+          "bias": "center",
+          "bias_source": "Divulgación tecnológica y consumo en español",
+          "factuality": "mixed_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Webedia (Francia / España)",
+          "pr_risk": "medio",
+          "original_title": "Ya es oficial: WhatsApp está cambiando el cifrado de tus chats para blindarlos contra el ordenador cuántico",
+          "snippet": "En plena oleada de ciberataques y tras la advertencia de la NSA para migrar absolutamente todo hacia la criptografía poscuántica, Meta ha hecho los deberes con WhatsApp y ha anunciado que está desplegando la protección poscuántica híbrida en el cifrado de extremo a extremo de la app de mensajería por excelencia. De momento, ha empezado por los mensajes indiv",
+          "body_excerpt": "En plena oleada de ciberataques y tras la advertencia de la NSA para migrar absolutamente todo hacia la criptografía poscuántica, Meta ha hecho los deberes con WhatsApp y ha anunciado que está desplegando la protección poscuántica híbrida en el cifrado de extremo a extremo de la app de mensajería por excelencia. De momento, ha empezado por los mensajes individuales en móvil y web. Por qué importa . Porque aunque a día de hoy aún no hay un ordenador cuántico capaz de atacar el cifrado actual, lo que sí que puede pasar en la actualidad es que alguien almacene esas comunicaciones cifradas para, años después, intentar descifrarlas. Para que esa información siga siendo secreta y privada, Meta se adelanta y acelera un trabajo que ya había iniciado, en línea con la recomendación de la agencia estadounidense especializada en criptografía y espionaje electrónico, para prevenir y resistir la potencia de cálculo de los futuros ordenadores cuánticos. Cómo funciona . La solución descrita por Meta es híbrida: combina la criptografía clásica con la poscuántica, de modo que para romper la protección no basta con forzar una, hay que superar ambas. Para esa protección con criptografía poscuántica no necesitas un móvil cuántico porque funciona en dispositivos convencionales y se basa en problemas matemáticos para los que no se conoce un ataque cuántico eficiente. Vamos, que hoy no se sabe cómo resolverlos en un tiempo razonable. El estándar de referencia para establecer las claves es ML-KEM ( FIPS 203 ), aunque Meta no ha detallado cómo lo está implementando en el cifrado de extremo a extremo",
+          "image_url": "https://i.blogs.es/070262/whatsapp-entre-orbitas-digitales-1-/1024_2000.jpeg",
+          "url": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
+          "published_at": "2026-12-27T08:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-5fb2d15e0f",
+      "topic": "tecnologia",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T12:30:28+00:00",
+      "source_count": 1,
+      "lead_image": "https://i.blogs.es/dcd6d5/ios-en-android-1-/1024_2000.jpeg",
+      "headline_es": "Herramientas de programación con IA facilitan experimentos para arrancar iOS en hardware Android",
+      "plain_tldr": "usan inteligencia artificial para lograr que el sistema iOS funcione en dispositivos Android.",
+      "summary_neutral": "La escena independiente logró avanzar en la ejecución de iOS sobre hardware Android, una tarea históricamente compleja debido a la arquitectura cerrada del sistema de Apple. El uso de herramientas de programación asistidas por inteligencia artificial aceleró estos experimentos.",
+      "framing_comparison": "El medio de cobertura tecnológica analiza un avance técnico independiente impulsado por nuevas herramientas de desarrollo.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Media-Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Examina un fenómeno técnico actual sin depender de un comunicado institucional directo."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "xataka",
+          "source_name": "Xataka",
+          "lang": "es",
+          "region": "europa",
+          "tier": 3,
+          "longform": false,
+          "topic": "tecnologia",
+          "bias": "center",
+          "bias_source": "Divulgación tecnológica y consumo en español",
+          "factuality": "mixed_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Webedia (Francia / España)",
+          "pr_risk": "medio",
+          "original_title": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha ayudado a cambiar eso",
+          "snippet": "Conseguir que iOS funcione en un móvil Android ha sido desde siempre una frontera imposible de cruzar para la escena independiente . Aunque ambos sistemas operativos comparten la misma arquitectura de chips, ARM , la naturaleza cerrada de iOS (no solo el sistema, sino también los controladores y el bootloader) ha impedido cualquier intento. Pero eso está cam",
+          "body_excerpt": "Conseguir que iOS funcione en un móvil Android ha sido desde siempre una frontera imposible de cruzar para la escena independiente . Aunque ambos sistemas operativos comparten la misma arquitectura de chips, ARM , la naturaleza cerrada de iOS (no solo el sistema, sino también los controladores y el bootloader) ha impedido cualquier intento. Pero eso está cambiando, y a la velocidad de la luz. En los últimos meses, el empujón que las herramientas de programación asistidas por IA ha acelerado experimentos que hasta hace poco parecerían inviables. Y sí, no hablamos de meter iOS dentro de una app para Android ni iniciar sus aplicaciones en el SO de Google , sino de lo más radical: arrancar el kernel de iOS directamente sobre hardware que fue diseñado para Android . El autor de esta hazaña es «OOSexGang», que mantiene el proyecto «HackiOS». ¿Y cómo funciona? Pues básicamente, trata al smartphone como si fuera un ordenador para sustituir su secuencia de inicio a bajo nivel . No hablamos de emulación o máquinas virtuales, sino de modificar el bootloader del dispositivo y lanzar el sistema operativo como si se hubiese hecho para él. A partir de ahí, los detalles técnicos nos hacen entenderlo mejor: HackiOS despliega una implementación UEFI propia basada en OpenCore y OpenDuet que carga en la memoria RAM una versión adaptada del kernel XNU de código abierto de Apple . Este kernel se complementa con el device tree (estructura de datos que describe el hardware exacto, entre otras cosas) y reemplazos para IOKit y otros componentes cerrados de los de Cupertino. Un aspecto a mencionar es",
+          "image_url": "https://i.blogs.es/dcd6d5/ios-en-android-1-/1024_2000.jpeg",
+          "url": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
+          "published_at": "2026-12-27T12:30:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-9e685d99fc",
+      "topic": "tecnologia",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T16:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "headline_es": "TechCrunch publica selecciones de startups del Startup Battlefield",
+      "plain_tldr": "difunde el listado de las startups seleccionadas para su competencia anual de proyectos.",
+      "summary_neutral": "El medio norteamericano TechCrunch difundió el listado completo de las startups seleccionadas en las categorías de consumo, tecnología educativa e impacto social para su competencia Startup Battlefield 200.",
+      "framing_comparison": "El enfoque se limita a replicar la selección oficial de la propia competencia sin ofrecer una mirada crítica externa sobre las empresas elegidas.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "financiero_privado",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Funciona estrictamente como un listado promocional generado por el propio organizador del evento."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "pr_only",
+      "blindspot_reason": "Falta la perspectiva crítica independiente sobre el proceso de selección y el impacto real de las startups elegidas.",
+      "articles": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 3,
+          "longform": false,
+          "topic": "tecnologia",
+          "bias": "center",
+          "bias_source": "Ecosistema startups y capital de riesgo (mayor riesgo de hype)",
+          "factuality": "high",
+          "ownership_type": "financiero_privado",
+          "owner_detail": "Regent LP (capital privado)",
+          "pr_risk": "alto",
+          "original_title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+          "snippet": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "body_excerpt": "",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+          "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+          "published_at": "2026-12-27T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-81ef941b2d",
+      "topic": "tecnologia",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "headline_es": "Las principales startups de biotecnología y salud del Disrupt Startup Battlefield",
+      "plain_tldr": "presenta la lista de las empresas emergentes seleccionadas en el concurso de TechCrunch.",
+      "summary_neutral": "TechCrunch publicó la lista de las startups seleccionadas en su concurso Startup Battlefield, que incluye a decenas de empresas de biotecnología, farmacéutica, salud y bienestar.",
+      "framing_comparison": "El medio se limita a enumerar los proyectos seleccionados sin aportar un análisis crítico ni cuestionar las proyecciones comerciales de las empresas participantes.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "financiero_privado",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Mixto",
+        "lens_note": "El artículo funciona esencialmente como una recopilación promocional de las empresas destacadas por el evento."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "pr_only",
+      "blindspot_reason": "La cobertura omite voces críticas o análisis independientes sobre la viabilidad financiera real de las startups promocionadas.",
+      "articles": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 3,
+          "longform": false,
+          "topic": "tecnologia",
+          "bias": "center",
+          "bias_source": "Ecosistema startups y capital de riesgo (mayor riesgo de hype)",
+          "factuality": "high",
+          "ownership_type": "financiero_privado",
+          "owner_detail": "Regent LP (capital privado)",
+          "pr_risk": "alto",
+          "original_title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+          "snippet": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "body_excerpt": "",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+          "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+          "published_at": "2026-12-27T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-5d43b0b003",
+      "topic": "gobiernos",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-27T16:27:39.318813+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "La OTAN consulta a Japón sobre un pacto de compras conjuntas de defensa",
+      "plain_tldr": "explora posibles acuerdos militares entre la alianza atlántica y Tokio.",
+      "summary_neutral": "La OTAN consultó a Japón sobre la posibilidad de establecer un pacto de compras conjuntas para equipos de defensa.",
+      "framing_comparison": "Nikkei Asia aborda la iniciativa desde una perspectiva regional asiática, enfocándose en la relación estratégica entre Japón y las potencias occidentales.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
       "disciplinary_lenses": null,
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "bbc-world",
-          "source_name": "BBC News (World)",
+          "source_id": "nikkei-asia",
+          "source_name": "Nikkei Asia",
           "lang": "en",
-          "region": "europa",
+          "region": "asia_oriental",
           "tier": 1,
           "longform": false,
           "topic": "gobiernos",
           "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
-          "pr_risk": "bajo",
-          "original_title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-          "snippet": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-          "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T12:53:59+00:00"
-        },
-        {
-          "source_id": "reuters-gn",
-          "source_name": "Reuters (Global)",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
+          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
           "factuality": "very_high",
           "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Thomson Reuters Corporation",
+          "owner_detail": "Nikkei Inc. (Japón)",
           "pr_risk": "bajo",
-          "original_title": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights - Reuters",
-          "snippet": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights Reuters",
+          "original_title": "NATO sounds out Japan on joint procurement pact for defense equipment",
+          "snippet": "",
           "body_excerpt": "",
           "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
-          "published_at": "2026-12-26T21:47:31+00:00"
-        },
-        {
-          "source_id": "bbcmundo",
-          "source_name": "BBC Mundo",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "Servicio internacional en español de la BBC (Center / High)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
-          "pr_risk": "bajo",
-          "original_title": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
-          "snippet": "Desde que iniciaron los ataques al Líbano por parte de Israel han muerto más de 4.000 personas entre civiles y militantes del grupo radical islamista.",
-          "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/66d6/live/b04883d0-01fe-11f2-83aa-1be806eb3ef7.jpg",
-          "url": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T15:54:58+00:00"
-        },
-        {
-          "source_id": "aljazeera",
-          "source_name": "Al Jazeera English",
-          "lang": "en",
-          "region": "asia_occidental",
-          "tier": 2,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "lean_left",
-          "bias_source": "AllSides / MBFC (Lean Left; perspectiva Sur Global / Medio Oriente)",
-          "factuality": "mixed_high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "Al Jazeera Media Network (financiado por Qatar)",
-          "pr_risk": "bajo",
-          "original_title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-          "snippet": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-          "published_at": "2026-12-27T13:03:18+00:00"
+          "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment",
+          "published_at": "2026-12-27T16:27:39.318813+00:00"
         }
       ]
     },
     {
       "id": "st-0685c2ac20",
       "topic": "gobiernos",
-      "region": "asia_occidental",
-      "geo_coverage": "Solo prensa occidental (sin voz local)",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
       "analysis_model": "political",
       "is_longform": false,
       "published_at": "2026-12-27T09:13:58+00:00",
       "source_count": 2,
       "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-      "headline_es": "Protestas a favor de Netanyahu en Israel terminan en choques con la policía",
-      "plain_tldr": "trata sobre enfrentamientos entre manifestantes pro-Netanyahu y la policía antidisturbios en Tel Aviv.",
-      "summary_neutral": "Cientos de manifestantes a favor de Benjamin Netanyahu rompieron barricadas e ingresaron a la principal autopista de Tel Aviv. La policía antidisturbios respondió con granadas aturdidoras para dispersar los disturbios, que dejaron múltiples heridos.",
-      "framing_comparison": "Los reportes de la BBC y Reuters coinciden en el uso de barricadas, fuego y granadas aturdidoras por parte de las fuerzas de seguridad para contener la protesta en la principal vía de Tel Aviv.",
+      "headline_es": "Heridos y enfrentamientos entre manifestantes pro-Netanyahu y la policía israelí",
+      "plain_tldr": "hubo choques violentos y uso de granidades aturdidoras en una protesta en Tel Aviv.",
+      "summary_neutral": "Decenas de personas resultaron heridas tras los enfrentamientos entre manifestantes pro-Netanyahu y la policía antidisturbios en Tel Aviv, donde se rompieron barricadas y se encendieron fuegos.",
+      "framing_comparison": "BBC News destaca el uso de granidades aturdidoras y la irrupción en la principal autopista, mientras que Reuters se centra en los incendios provocados durante los disturbios.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -233,1257 +1279,19 @@
       ]
     },
     {
-      "id": "st-c7768a215b",
-      "topic": "gobiernos",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-26T16:07:46+00:00",
-      "source_count": 5,
-      "lead_image": "https://static.eldiario.es/clip/b021f87e-306c-42c0-9e94-6e16da057ba1_16-9-discover-aspect-ratio_default_0.jpg",
-      "headline_es": "EEUU refuerza presencia militar cerca de Cuba y restringe rutas aéreas",
-      "plain_tldr": "trata sobre el despliegue militar estadounidense en el Caribe y el cambio en las rutas de vuelos comerciales.",
-      "summary_neutral": "El Ejército de Estados Unidos incrementó sus ejercicios navales y anfibios cerca de la Bahía de Guantánamo y desplegó al menos 22 aeronaves de reabastecimiento. En paralelo, la Administración Federal de Aviación estableció rutas obligatorias para vuelos internacionales y diplomáticos comentaron sobre la fragilidad del régimen cubano.",
-      "framing_comparison": "Los medios sudamericanos y globales destacan los movimientos tácticos y logísticos concretos en Florida y el Caribe, mientras que las declaraciones diplomáticas apuntan a la presión política sobre la isla.",
-      "bias_breakdown": {
-        "left": 60,
-        "center": 40,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 3,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "estatal_publico",
-          "count": 2,
-          "pct": 40
-        },
-        {
-          "type": "conglomerado_corporativo",
-          "count": 2,
-          "pct": 40
-        },
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 20
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "eldiarioar",
-          "source_name": "elDiarioAR",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_left",
-          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
-          "pr_risk": "bajo",
-          "original_title": "EEUU aumenta su presencia militar en las proximidades de Cuba y redobla la amenaza de un ataque militar a la isla",
-          "snippet": "El Ejército de Estados Unidos “está realizando una serie de ejercicios de entrenamiento marítimo y anfibio en el Caribe, en las inmediaciones de la Base Naval de Estados Unidos en la Bahía de Guantánamo, Cuba”, informó el Comando Sur estadounidense (SOUTHCOM). El buque de guerra Hershel “Woody” Williams, de la Armada de Estados Unidos, fue visto en los últim",
-          "body_excerpt": "",
-          "image_url": "https://static.eldiario.es/clip/b021f87e-306c-42c0-9e94-6e16da057ba1_16-9-discover-aspect-ratio_default_0.jpg",
-          "url": "https://www.eldiarioar.com/mundo/presencia-militar-estadounidense-proximidades-cuba-alimenta-amenaza-ataque-militar_1_13760121.html",
-          "published_at": "2026-12-26T16:07:46+00:00"
-        },
-        {
-          "source_id": "bbc-world",
-          "source_name": "BBC News (World)",
-          "lang": "en",
-          "region": "europa",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
-          "pr_risk": "bajo",
-          "original_title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-          "snippet": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-          "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T08:33:11+00:00"
-        },
-        {
-          "source_id": "ambito",
-          "source_name": "Ámbito Financiero",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_left",
-          "bias_source": "Referencia editorial Argentina (Económico / Centro-izquierda)",
-          "factuality": "mixed_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Grupo Indalo",
-          "pr_risk": "bajo",
-          "original_title": "Tensión en Cuba: EEUU restringe vuelos en Miami y refuerza presencia militar en la zona",
-          "snippet": "La Administración Federal de Aviación (FAA) estableció trayectos marítimos obligatorios para los arribos internacionales. Al menos 22 aeronaves de reabastecimiento fueron trasladadas hacia instalaciones del estado, mientras Donald Trump dejó abierta la posibilidad de una ofensiva.",
-          "body_excerpt": "",
-          "image_url": "https://media.ambito.com/p/d3704bb3f8f681dcf48f87bc988074ac/adjuntos/239/imagenes/043/857/0043857421/vuelos-eeuu.jpg",
-          "url": "https://www.ambito.com/mundo/tension-cuba-eeuu-restringe-vuelos-miami-y-refuerza-presencia-militar-la-zona-n6359966",
-          "published_at": "2026-12-27T13:21:00+00:00"
-        },
-        {
-          "source_id": "perfil",
-          "source_name": "Perfil",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "center",
-          "bias_source": "Referencia editorial Argentina (Centro / Pluralismo crítico)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Editorial Perfil S.A.",
-          "pr_risk": "bajo",
-          "original_title": "Estados Unidos modificó rutas de vuelos comerciales internacionales por su despliegue de amenazas a Cuba",
-          "snippet": "La FAA estableció corredores obligatorios sobre el mar por \"operaciones especiales\". La medida se renueva diariamente y coincide con un inusual despliegue militar en Florida. Leer más",
-          "body_excerpt": "",
-          "image_url": "https://media.perfil.com/prod/images/gm_preview/d9188a5bc111-aeropuerto-miami-1197417.jpg",
-          "url": "https://www.perfil.com/internacional/estados-unidos-modifico-rutas-de-vuelos-comerciales-internacionales-por-su-despliegue-de-amenazas-a-cuba-aHXsS9A7AeW7",
-          "published_at": "2026-12-27T16:08:47+00:00"
-        },
-        {
-          "source_id": "aljazeera",
-          "source_name": "Al Jazeera English",
-          "lang": "en",
-          "region": "asia_occidental",
-          "tier": 2,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "lean_left",
-          "bias_source": "AllSides / MBFC (Lean Left; perspectiva Sur Global / Medio Oriente)",
-          "factuality": "mixed_high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "Al Jazeera Media Network (financiado por Qatar)",
-          "pr_risk": "bajo",
-          "original_title": "Tracking the US warship spotted off Cuba",
-          "snippet": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
-          "published_at": "2026-12-27T14:02:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-6ad349790b",
+      "id": "st-cd772a50c7",
       "topic": "gobiernos",
       "region": "africa",
-      "geo_coverage": "Contraste local + prensa occidental",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T15:37:15+00:00",
-      "source_count": 2,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-      "headline_es": "Estampida en Camerún deja más de 20 muertos antes de un concierto",
-      "plain_tldr": "trata sobre una avalancha humana en el ingreso a un estadio en Yaundé que causó más de 20 muertes.",
-      "summary_neutral": "Una avalancha humana en los accesos al Estadio Militar Ngoa-Ekelle en Yaundé, Camerún, dejó al menos 21 muertos y 31 heridos antes de un concierto del rapero Tiakola. Las autoridades gubernamentales confirmaron el hecho e iniciaron una investigación oficial.",
-      "framing_comparison": "Los reportes de la BBC y Al Jazeera coinciden en la cifra de víctimas fatales y el contexto del operativo policial y de asistencia desplegado por el gobierno camerunés tras la tragedia.",
-      "bias_breakdown": {
-        "left": 50,
-        "center": 50,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "estatal_publico",
-          "count": 2,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Media-Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "bbc-world",
-          "source_name": "BBC News (World)",
-          "lang": "en",
-          "region": "europa",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
-          "pr_risk": "bajo",
-          "original_title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-          "snippet": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-          "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T15:37:15+00:00"
-        },
-        {
-          "source_id": "aljazeera",
-          "source_name": "Al Jazeera English",
-          "lang": "en",
-          "region": "asia_occidental",
-          "tier": 2,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "lean_left",
-          "bias_source": "AllSides / MBFC (Lean Left; perspectiva Sur Global / Medio Oriente)",
-          "factuality": "mixed_high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "Al Jazeera Media Network (financiado por Qatar)",
-          "pr_risk": "bajo",
-          "original_title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-          "snippet": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.",
-          "body_excerpt": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast. A crowd crush has killed at least 21 people and left 31 injured ahead of French rapper Tiakola’s concert in Cameroon ’s capital, Yaounde, the president’s office said in a statement on Sunday. The crush happened on Saturday evening as thousands of fans attempted to enter the Ngoa-Ekelle Military Stadium. Authorities have launched an investigation into the incident and taken emergency measures to assist victims. Speaking at an overnight news conference, Minister of Territorial Administration Paul Atanga Nji confirmed that the crush occurred at the stadium entrance but did not provide an official casualty figure at the time. Witnesses told the Reuters news agency that spectators struggled to get through narrow entrances. One said people grew impatient as tickets were checked individually, prompting those further back to push towards the gates. An event worker told the AFP news agency that staff had tried to get spectators to queue and that attendance appeared to exceed the 15,000 people organisers had expected. An 18-year-old concertgoer described seeing young women faint and struggle to breathe. Distraught parents searched for their children outside the stadium, while families gathered at the hospital morgue to identify their relatives, AFP reported. Tiakola, 27, was born in France to Congolese parents and is touring Africa to promote his latest album, WpointM. His December 20 concert in Abidjan, Ivory Coast’s largest city, was cut short after disturbances among spec",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3128ecd31d-1798383852.jpg?resize=1920%2C1440",
-          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-          "published_at": "2026-12-27T15:21:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-f57734abb1",
-      "topic": "gobiernos",
-      "region": "africa",
-      "geo_coverage": "Solo prensa occidental (sin voz local)",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T08:37:15+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Casos de ébola en el Congo superan los 14.000 según datos oficiales",
-      "plain_tldr": "trata sobre la actualización de estadísticas sanitarias que ubican los contagios de ébola por encima de 14.000.",
-      "summary_neutral": "Los registros oficiales del gobierno publicados por agencias internacionales indican que los casos confirmados de ébola en el Congo superaron la marca de los 14.000.",
-      "framing_comparison": "La cobertura se limita al reporte institucional de los datos provistos por las autoridades sanitarias del país africano.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "reuters-gn",
-          "source_name": "Reuters (Global)",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
-          "factuality": "very_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Thomson Reuters Corporation",
-          "pr_risk": "bajo",
-          "original_title": "Congo Ebola cases top 14,000, government data show - Reuters",
-          "snippet": "Congo Ebola cases top 14,000, government data show Reuters",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
-          "published_at": "2026-12-27T08:37:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-a7bb56d1ab",
-      "topic": "gobiernos",
-      "region": "asia_occidental",
-      "geo_coverage": "Contraste local + prensa occidental",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-26T23:57:38+00:00",
-      "source_count": 2,
-      "lead_image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25629faa82-1797612191.jpg?resize=1920%2C1440",
-      "headline_es": "Irak pone a sus fuerzas de seguridad en máxima alerta tras amenazas de milicias",
-      "plain_tldr": "trata sobre la tensión en Irak luego de que un grupo armado vinculado a Irán amenazara a la embajada de Estados Unidos y al primer ministro.",
-      "summary_neutral": "Irak puso a sus fuerzas de seguridad en el nivel más alto de alerta tras una amenaza del grupo armado Kataib Hezbollah. La tensión se disparó luego de que la milicia acusara al gobierno de arrestar veteranos y amenazara a la embajada estadounidense y a negocios vinculados al primer ministro.",
-      "framing_comparison": "Reuters reporta la alerta de seguridad con foco global, mientras que Al Jazeera detalla las tensiones políticas internas y el rol del primer ministro frente al grupo armado.",
-      "bias_breakdown": {
-        "left": 50,
-        "center": 50,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 50
-        },
-        {
-          "type": "estatal_publico",
-          "count": 1,
-          "pct": 50
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "reuters-gn",
-          "source_name": "Reuters (Global)",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
-          "factuality": "very_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Thomson Reuters Corporation",
-          "pr_risk": "bajo",
-          "original_title": "Iraq puts security forces on highest alert after militia threat - Reuters",
-          "snippet": "Iraq puts security forces on highest alert after militia threat Reuters",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-          "published_at": "2026-12-26T23:57:38+00:00"
-        },
-        {
-          "source_id": "aljazeera",
-          "source_name": "Al Jazeera English",
-          "lang": "en",
-          "region": "asia_occidental",
-          "tier": 2,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "lean_left",
-          "bias_source": "AllSides / MBFC (Lean Left; perspectiva Sur Global / Medio Oriente)",
-          "factuality": "mixed_high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "Al Jazeera Media Network (financiado por Qatar)",
-          "pr_risk": "bajo",
-          "original_title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-          "snippet": "Arrests and Kataib Hezbollah threats leave Iraq's PM walking a tightrope between disarmament and conflict.",
-          "body_excerpt": "Arrests of Kataib Hezbollah figures and threats targeting the US embassy and Prime Minister Ali al-Zaidi’s alleged businesses test Iraq’s fragile disarmament push. Iraq placed its armed forces on maximum combat readiness on Sunday after the Iran-backed armed group Kataib Hezbollah threatened the United States embassy in Baghdad and businesses it linked to Prime Minister Ali al-Zaidi. The warning came after the group accused the government of arresting veterans who fought against the US-led occupation that began in 2003 and the ISIL (ISIS) armed group some 10 years ago. It also gave depositors at an Iraqi bank and staff at firms it claimed belong to al-Zaidi three days to pull their funds and quit their jobs, respectively. The government responded by deploying security units across the capital, with the Ministry of Defence pledging it “will not allow any party to impose its will with weapons”. While Kataib Hezbollah’s 6pm deadline for people to avoid the area near the US embassy passed without incident, observers said the standoff captures al-Zaidi’s perilous balancing act since taking office in May and pledging to disarm factions and tackle corruption. “It is certainly like someone walking a circus tightrope,” analyst Mahjoob Zweiri told Al Jazeera. “These measures will be viewed as being carried out for the United States, whereas the Iraqi government frames them as measures for state sovereignty – and this conflict, this war of words, will persist.” The friction centres on al-Zaidi’s plan for a state arms monopoly by June 30, 2027. Earlier this month, the prime minister di",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25629faa82-1797612191.jpg?resize=1920%2C1440",
-          "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-          "published_at": "2026-12-27T13:07:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-66759a151a",
-      "topic": "gobiernos",
-      "region": "asia_occidental",
-      "geo_coverage": "Contraste local + prensa occidental",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T12:01:12+00:00",
-      "source_count": 3,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
-      "headline_es": "Ataques con misiles y drones en Arabia Saudita y Yemen dejan víctimas fatales",
-      "plain_tldr": "trata sobre el impacto de ataques atribuidos a los hutíes que causaron muertes en Riad y Yemen, además de daños en una planta eléctrica.",
-      "summary_neutral": "Dos mujeres murieron en Riad por escombros de un misil interceptado de los hutíes, siendo las primeras muertes en la capital saudí desde octubre. En paralelo, un ataque con drones en una escuela en Taiz, Yemen, dejó siete muertos y 60 heridos, mientras que otro impacto afectó una estación de energía en Jeddah.",
-      "framing_comparison": "Los medios occidentales y regionales destacan distintos frentes del conflicto, priorizando las muertes en Arabia Saudita o los ataques en territorio yemení según corresponda.",
-      "bias_breakdown": {
-        "left": 33,
-        "center": 67,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "estatal_publico",
-          "count": 1,
-          "pct": 33
-        },
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 33
-        },
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 33
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "bbc-world",
-          "source_name": "BBC News (World)",
-          "lang": "en",
-          "region": "europa",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
-          "pr_risk": "bajo",
-          "original_title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-          "snippet": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-          "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T12:01:12+00:00"
-        },
-        {
-          "source_id": "reuters-gn",
-          "source_name": "Reuters (Global)",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
-          "factuality": "very_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Thomson Reuters Corporation",
-          "pr_risk": "bajo",
-          "original_title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
-          "snippet": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
-          "published_at": "2026-12-26T15:16:36+00:00"
-        },
-        {
-          "source_id": "middleeasteye",
-          "source_name": "Middle East Eye",
-          "lang": "en",
-          "region": "asia_occidental",
-          "tier": 2,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "lean_left",
-          "bias_source": "MBFC (Left-Center; cobertura en profundidad sobre Medio Oriente y Norte de África)",
-          "factuality": "mixed_high",
-          "ownership_type": "independiente",
-          "owner_detail": "M.E.E. Ltd. (Londres)",
-          "pr_risk": "bajo",
-          "original_title": "Houthis hit power station in Jeddah, Saudi Arabia",
-          "snippet": "Houthis hit power station in Jeddah, Saudi Arabia A Houthi missile has hit a transformer at a power station in Saudi Arabia, according to the spokesman for the Saudi-led coalition forces, Major General Turki al-Maliki. Al-Maliki said the missile hit a power station in Jeddah, which is one of the country's largest cities. The coalition said two missiles were ",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia",
-          "published_at": "2026-12-27T15:12:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-a9b9ad22f6",
-      "topic": "gobiernos",
-      "region": "asia_oriental",
-      "geo_coverage": "Solo prensa occidental (sin voz local)",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-26T16:14:23+00:00",
-      "source_count": 2,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg",
-      "headline_es": "Crecen las tensiones en Bangladesh ante el anunciado regreso de la ex primera ministra Hasina",
-      "plain_tldr": "trata sobre el rechazo del gobierno al plan de retorno de la derrocada ex primera ministra y los incidentes en la zona fronteriza.",
-      "summary_neutral": "Se registra creciente tensión y protestas en una zona fronteriza de Bangladesh ante el planeado regreso de la ex primera ministra Sheikh Hasina. Mientras sus seguidores levantan barricadas y la policía refuerza la seguridad, el gobierno descartó de plano su retorno.",
-      "framing_comparison": "BBC News enfoca el reporte en las protestas locales y el despliegue policial en la frontera, y Reuters resalta la postura oficial del gobierno al desestimar el anuncio de la exmandataria.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "estatal_publico",
-          "count": 1,
-          "pct": 50
-        },
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 50
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "bbc-world",
-          "source_name": "BBC News (World)",
-          "lang": "en",
-          "region": "europa",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
-          "pr_risk": "bajo",
-          "original_title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "snippet": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-          "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T16:14:23+00:00"
-        },
-        {
-          "source_id": "reuters-gn",
-          "source_name": "Reuters (Global)",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
-          "factuality": "very_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Thomson Reuters Corporation",
-          "pr_risk": "bajo",
-          "original_title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it - Reuters",
-          "snippet": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it Reuters",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5",
-          "published_at": "2026-12-26T15:02:27+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-6f23fb1cb4",
-      "topic": "gobiernos",
-      "region": "america_sur",
-      "geo_coverage": "Contraste local + prensa occidental",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T13:34:38+00:00",
-      "source_count": 3,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
-      "headline_es": "Fenómenos climáticos asociados a El Niño provocan muertes y destrozos en Sudamérica",
-      "plain_tldr": "trata sobre las consecuencias fatales de olas de calor y fuertes inundaciones vinculadas a El Niño en Bolivia, Paraguay, Brasil y Ecuador.",
-      "summary_neutral": "Una ola de calor vinculada al fenómeno de El Niño dejó 13 muertos en dos regiones de Bolivia, donde las temperaturas alcanzaron los 40 grados, mientras que en La Paz las lluvias causaron la muerte de otras nueve personas. En paralelo, familias de Paraguay, Brasil y Ecuador debieron ser evacuadas por inundaciones severas.",
-      "framing_comparison": "Los medios combinan reportes oficiales de Bolivia sobre víctimas por calor y lluvias con una perspectiva regional sobre el impacto de las inundaciones en países vecinos.",
-      "bias_breakdown": {
-        "left": 33,
-        "center": 67,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "estatal_publico",
-          "count": 3,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "bbc-world",
-          "source_name": "BBC News (World)",
-          "lang": "en",
-          "region": "europa",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
-          "pr_risk": "bajo",
-          "original_title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-          "snippet": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-          "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T13:34:38+00:00"
-        },
-        {
-          "source_id": "bbcmundo",
-          "source_name": "BBC Mundo",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "Servicio internacional en español de la BBC (Center / High)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
-          "pr_risk": "bajo",
-          "original_title": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
-          "snippet": "Varios países sudamericanos están sufriendo las consecuencias mortales de fenómenos meteorológicos vinculados a El Niño, entre ellos Bolivia.",
-          "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ae5/live/4cca36d0-01f6-11f2-aefa-21b6bf996b48.jpg",
-          "url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T14:12:31+00:00"
-        },
-        {
-          "source_id": "aljazeera",
-          "source_name": "Al Jazeera English",
-          "lang": "en",
-          "region": "asia_occidental",
-          "tier": 2,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "lean_left",
-          "bias_source": "AllSides / MBFC (Lean Left; perspectiva Sur Global / Medio Oriente)",
-          "factuality": "mixed_high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "Al Jazeera Media Network (financiado por Qatar)",
-          "pr_risk": "bajo",
-          "original_title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-          "snippet": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-          "published_at": "2026-12-27T15:23:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-d056edfcab",
-      "topic": "argentina",
-      "region": "america_sur",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-27T15:38:11+00:00",
-      "source_count": 3,
-      "lead_image": "https://resizer.glanacion.com/resizer/v2/M6AF33WV2JADPE2EELHPA5ZTEI.jpeg?auth=931fea419be9c4b11194e6a24344ab9d713afff88f3367a222bb761cca05a7db&smart=true&width=1280&height=854",
-      "headline_es": "Karina Milei viajó a Corrientes para evaluar el impacto de las inundaciones en el Litoral",
-      "plain_tldr": "trata sobre la visita de la funcionaria nacional a Corrientes, donde hay miles de evacuados y se prometió financiamiento para obras.",
-      "summary_neutral": "La secretaria general de la Presidencia, Karina Milei, viajó a Corrientes acompañada por una comitiva de ministros para sobrevolar las zonas afectadas por las inundaciones y reunirse con el gobernador Juan Pablo Valdés. Las autoridades confirmaron que hay unos 2.000 evacuados y que la Nación financiará defensas en Paso de la Patria, Itatí y Capital.",
-      "framing_comparison": "La Nación y El Cronista priorizan la magnitud de los daños y la cifra de evacuados en la región del Litoral, en tanto Perfil destaca el anuncio de financiamiento nacional acordado con el gobernador.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 33,
-        "right": 67,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 1,
-          "right": 1
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 3,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "lanacion",
-          "source_name": "La Nación",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_right",
-          "bias_source": "Referencia editorial Argentina (Centro-derecha liberal-conservadora)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "S.A. La Nación (familia Saguier / accionistas privados)",
-          "pr_risk": "bajo",
-          "original_title": "Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua",
-          "snippet": "En Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; la funcionaria llegó a la zona con una comitiva de ministros",
-          "body_excerpt": "",
-          "image_url": "https://resizer.glanacion.com/resizer/v2/M6AF33WV2JADPE2EELHPA5ZTEI.jpeg?auth=931fea419be9c4b11194e6a24344ab9d713afff88f3367a222bb761cca05a7db&smart=true&width=1280&height=854",
-          "url": "https://www.lanacion.com.ar/sociedad/karina-milei-visito-corrientes-se-complica-la-situacion-en-las-provincias-del-litoral-con-las-nid27122026/",
-          "published_at": "2026-12-27T15:38:11+00:00"
-        },
-        {
-          "source_id": "cronista",
-          "source_name": "El Cronista",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "right",
-          "bias_source": "Referencia editorial Argentina (Derecha económica / pro-mercado)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Grupo América",
-          "pr_risk": "medio",
-          "original_title": "Karina Milei viajó a Corrientes por las inundaciones y el gobernador confirmó que ya hay 2.000 evacuados",
-          "snippet": "La secretaria general de la Presidencia llegó acompañada por Diego Santilli, Alejandra Monteoliva y Carlos Presti. Durante su visita, sobrevoló las ciudades afectadas y se reunió con el gobernador Juan Pablo Valdés.",
-          "body_excerpt": "",
-          "image_url": "https://www.cronista.com/resizer/v2/O4U3RL7J25FONABLNOT3P353WM.png?auth=14f35feeee24d045b086442a601052e0b46806065cd3c3e0b030c7f27bd841fd&smart=true&width=1431&height=1099",
-          "url": "https://www.cronista.com/economia-politica/karina-milei-viajo-a-corrientes-por-las-inundaciones-y-el-gobernador-confirmo-que-ya-hay-2000-evacuados/",
-          "published_at": "2026-12-27T15:31:12+00:00"
-        },
-        {
-          "source_id": "perfil",
-          "source_name": "Perfil",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "center",
-          "bias_source": "Referencia editorial Argentina (Centro / Pluralismo crítico)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Editorial Perfil S.A.",
-          "pr_risk": "bajo",
-          "original_title": "Karina Milei llegó a Corrientes y el gobernador anunció que Nación financiará defensas en Paso de la Patria, Itatí y Capital",
-          "snippet": "Juan Pablo Valdés recibió a la comitiva nacional encabezada por la hermana del presidente, Alejandra Monteoliva y el mandatario de Chaco, Leandro Zdero, para evaluar el impacto de las inundaciones por El Niño. Leer más",
-          "body_excerpt": "",
-          "image_url": "https://media.perfil.com/prod/images/gm_preview/e1d69c58cab8-valdes.webp",
-          "url": "https://www.perfil.com/nea/karina-milei-llego-a-corrientes-y-el-gobernador-anuncio-que-nacion-financiara-defensas-en-paso-de-la-patria-itati-y-capital-ant1F6z1ezWP",
-          "published_at": "2026-12-27T14:29:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-6a1d894bcd",
-      "topic": "arquitectura",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T03:02:06+00:00",
+      "published_at": "2026-12-27T14:18:56+00:00",
       "source_count": 1,
-      "lead_image": "https://static.eldiario.es/clip/52e7119f-4d73-4345-ada6-a44960b7a10d_16-9-discover-aspect-ratio_default_0.jpg",
-      "headline_es": "“Urbanismo autoritario”: cómo los gobernantes usan la arquitectura para consolidar su poder",
-      "plain_tldr": "el investigador Branimir Staletović documenta cómo los gobiernos iliberales proyectaron grandes obras",
-      "summary_neutral": "El investigador Branimir Staletović documenta cómo los gobiernos iliberales proyectaron grandes obras ciudadanas para legitimar su dominio frente a las carencias democráticas. Análisis - Una revolución sin líderes se extiende por Serbia: por qué el mundo debería prestar atención ",
-      "framing_comparison": "Por ahora reportado por elDiarioAR. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 100,
-        "center": 0,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
-      "articles": [
-        {
-          "source_id": "eldiarioar",
-          "source_name": "elDiarioAR",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_left",
-          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
-          "pr_risk": "bajo",
-          "original_title": "“Urbanismo autoritario”: cómo los gobernantes usan la arquitectura para consolidar su poder",
-          "snippet": "El investigador Branimir Staletović documenta cómo los gobiernos iliberales proyectaron grandes obras ciudadanas para legitimar su dominio frente a las carencias democráticas. Análisis - Una revolución sin líderes se extiende por Serbia: por qué el mundo debería prestar atención Branimir Staletović (Skopie, 1987), investigador y analista en el Centre of Sout",
-          "body_excerpt": "",
-          "image_url": "https://static.eldiario.es/clip/52e7119f-4d73-4345-ada6-a44960b7a10d_16-9-discover-aspect-ratio_default_0.jpg",
-          "url": "https://www.eldiarioar.com/mundo/urbanismo-autoritario-gobernantes-arquitectura-consolidar_128_13760244.html",
-          "published_at": "2026-12-27T03:02:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-956404d9a9",
-      "topic": "diseno",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T13:13:33+00:00",
-      "source_count": 1,
-      "lead_image": "https://www.cronista.com/resizer/v2/QZVLUA6JBRHFBADTUG67R2IDEI.png?auth=c18d4f7c50dfe0b25448f6bfc8cb5f439ed89467323309c880f835ae44925805&smart=true&width=1920&height=1080",
-      "headline_es": "Idea, función, impacto y emoción: la fórmula del diseño que deja huella",
-      "plain_tldr": "idea, función, impacto y emoción: la fórmula del diseño que deja huella",
-      "summary_neutral": "Cobertura registrada en 1 fuente(s). Abrí el comparador para revisar titulares y propiedad editorial.",
-      "framing_comparison": "Por ahora reportado por El Cronista. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 0,
-        "right": 100,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "cronista",
-          "source_name": "El Cronista",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "right",
-          "bias_source": "Referencia editorial Argentina (Derecha económica / pro-mercado)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Grupo América",
-          "pr_risk": "medio",
-          "original_title": "Idea, función, impacto y emoción: la fórmula del diseño que deja huella",
-          "snippet": "",
-          "body_excerpt": "",
-          "image_url": "https://www.cronista.com/resizer/v2/QZVLUA6JBRHFBADTUG67R2IDEI.png?auth=c18d4f7c50dfe0b25448f6bfc8cb5f439ed89467323309c880f835ae44925805&smart=true&width=1920&height=1080",
-          "url": "https://www.cronista.com/columnistas/idea-funcion-impacto-y-emocion-la-formula-del-diseno-que-deja-huella/",
-          "published_at": "2026-12-27T13:13:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-2dd9c3b06b",
-      "topic": "ia",
-      "region": "america_sur",
-      "geo_coverage": "Contraste local + prensa occidental",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T03:02:05+00:00",
-      "source_count": 2,
-      "lead_image": "https://static.eldiario.es/clip/b4f61d83-743e-4fb4-9daa-d478f345cacd_16-9-discover-aspect-ratio_default_0.jpg",
-      "headline_es": "La primera gran evaluación externa de Anthropic desvela que sus modelos de IA sabotean y mienten a sus creadores más de lo que pensaban",
-      "plain_tldr": "la auditoría afirma que es plausible que los modelos más avanzados de Anthropic \"ya fueran capaces de",
-      "summary_neutral": "La auditoría afirma que es plausible que los modelos más avanzados de Anthropic \"ya fueran capaces de sabotear de forma significativa la supervisión interna\" y que los agentes de IA encargados de supervisar los modelos dieran respuestas \"deshonestas\" para obtener puntuaciones más",
-      "framing_comparison": "Cubierto en paralelo por elDiarioAR, Simon Willison's Weblog. Contrastá los titulares originales para ver qué destaca cada redacción.",
-      "bias_breakdown": {
-        "left": 50,
-        "center": 50,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 2,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "eldiarioar",
-          "source_name": "elDiarioAR",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_left",
-          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
-          "pr_risk": "bajo",
-          "original_title": "La primera gran evaluación externa de Anthropic desvela que sus modelos de IA sabotean y mienten a sus creadores más de lo que pensaban",
-          "snippet": "La auditoría afirma que es plausible que los modelos más avanzados de Anthropic \"ya fueran capaces de sabotear de forma significativa la supervisión interna\" y que los agentes de IA encargados de supervisar los modelos dieran respuestas \"deshonestas\" para obtener puntuaciones más altas. Los agentes de IA de Anthropic mintieron, hicieron trampas y ocultaron p",
-          "body_excerpt": "",
-          "image_url": "https://static.eldiario.es/clip/b4f61d83-743e-4fb4-9daa-d478f345cacd_16-9-discover-aspect-ratio_default_0.jpg",
-          "url": "https://www.eldiarioar.com/tecnologia/primera-gran-evaluacion-externa-anthropic-desvela-modelos-ia-sabotean-mienten-creadores-pensaban_1_13758633.html",
-          "published_at": "2026-12-27T03:02:05+00:00"
-        },
-        {
-          "source_id": "simon-willison",
-          "source_name": "Simon Willison's Weblog",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "ia",
-          "bias": "center",
-          "bias_source": "Newsletter/blog técnico independiente de altísima señal sobre LLMs e ingeniería IA",
-          "factuality": "very_high",
-          "ownership_type": "independiente",
-          "owner_detail": "Autor independiente (sin patrocinadores)",
-          "pr_risk": "bajo",
-          "original_title": "Quoting Sholto Douglas, Anthropic",
-          "snippet": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, an",
-          "body_excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" This is a quotation collected by Simon Willison, posted on 26th December 2026 .",
-          "image_url": "",
-          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-          "published_at": "2026-12-26T05:10:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-d642f66b13",
-      "topic": "ia",
-      "region": "asia_oriental",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T16:22:43.048568+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
-      "plain_tldr": "china's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
-      "summary_neutral": "Cobertura registrada en 1 fuente(s). Abrí el comparador para revisar titulares y propiedad editorial.",
-      "framing_comparison": "Por ahora reportado por Nikkei Asia. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "nikkei-asia",
-          "source_name": "Nikkei Asia",
-          "lang": "en",
-          "region": "asia_oriental",
-          "tier": 1,
-          "longform": false,
-          "topic": "ia",
-          "bias": "center",
-          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
-          "factuality": "very_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Nikkei Inc. (Japón)",
-          "pr_risk": "bajo",
-          "original_title": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
-          "snippet": "",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
-          "published_at": "2026-12-27T16:22:43.048568+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-22cd19e815",
-      "topic": "tecnologia",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T10:05:56+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "plain_tldr": "my comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News",
-      "summary_neutral": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a developmen",
-      "framing_comparison": "Por ahora reportado por Simon Willison's Weblog. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
-      "articles": [
-        {
-          "source_id": "simon-willison",
-          "source_name": "Simon Willison's Weblog",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "tecnologia",
-          "bias": "center",
-          "bias_source": "Newsletter/blog técnico independiente de altísima señal sobre LLMs e ingeniería IA",
-          "factuality": "very_high",
-          "ownership_type": "independiente",
-          "owner_detail": "Autor independiente (sin patrocinadores)",
-          "pr_risk": "bajo",
-          "original_title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-          "snippet": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advant",
-          "body_excerpt": "Comment My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. This is a beat by Simon Willison, posted on 27th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-          "image_url": "",
-          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-          "published_at": "2026-12-27T10:05:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-a1b4d48538",
-      "topic": "argentina",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": true,
-      "published_at": "2026-12-27T03:02:05+00:00",
-      "source_count": 2,
-      "lead_image": "https://static.eldiario.es/clip/5e90dca8-593a-400e-b760-ef19c0f6c88a_16-9-discover-aspect-ratio_default_0.jpg",
-      "headline_es": "Aprobación y críticas al nuevo régimen de inversiones Súper RIGI en Argentina",
-      "plain_tldr": "la aprobación del Súper RIGI y las críticas por los beneficios fiscales y la falta de requisitos de empleo.",
-      "summary_neutral": "La Cámara de Diputados convirtió en ley el Súper RIGI, que otorga ventajas fiscales a inversiones superiores a los mil millones de dólares. Desde el ámbito político y periodístico se cuestiona que la normativa no exige mínimos de empleo y contempla pocas sanciones ante incumplimientos.",
-      "framing_comparison": "ElDiarioAR enfatiza el impacto negativo de los beneficios fiscales y la falta de contraprestaciones laborales, mientras que Cenital aborda el contexto político y económico general de la gestión de Milei.",
-      "bias_breakdown": {
-        "left": 50,
-        "center": 50,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 2,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "eldiarioar",
-          "source_name": "elDiarioAR",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_left",
-          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
-          "pr_risk": "bajo",
-          "original_title": "Súper RIGI: treinta años de privilegios que vamos a pagar nosotros",
-          "snippet": "El nuevo régimen ofrece ventajas inéditas a inversiones de al menos mil millones de dólares. A cambio no fija un mínimo de empleos y apenas castiga a quien incumpla con la energía y el agua. El martes 22 de diciembre, mientras miles de usuarios del AMBA seguían sin luz, la Cámara de Diputados convirtió en ley el Súper RIGI (ley 27.847). Sus grandes candidato",
-          "body_excerpt": "",
-          "image_url": "https://static.eldiario.es/clip/5e90dca8-593a-400e-b760-ef19c0f6c88a_16-9-discover-aspect-ratio_default_0.jpg",
-          "url": "https://www.eldiarioar.com/opinion/super-rigi-treinta-anos-privilegios-pagar_129_13758709.html",
-          "published_at": "2026-12-27T03:02:05+00:00"
-        },
-        {
-          "source_id": "cenital",
-          "source_name": "Cenital",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": true,
-          "topic": "argentina",
-          "bias": "center",
-          "bias_source": "Referencia editorial Argentina (Centro / Análisis político-económico)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Cenital (independiente por membresías)",
-          "pr_risk": "bajo",
-          "original_title": "Milei en deuda y el eterno resplandor de que lo peor ya pasó",
-          "snippet": "El presidente cierra el año más roto, pero competitivo. Javier vs. Patricia, a quién perjudica Villarruel, mensajes para el PJ. La película de la confianza, según la Di Tella. ¿Mentir no tiene costo?",
-          "body_excerpt": "Usá este botón para cambiar entre claro, oscuro y automático. Abrí el menú y tocá el ícono del sol junto al buscador para cambiar de tema. Tocá este botón para cambiar entre claro, oscuro y automático.",
-          "image_url": "https://cenital.com/wp-content/uploads/2026/12/Cenital_Rediseno2026_Portada-Notas_Sistema2_44.jpg",
-          "url": "https://cenital.com/milei-en-deuda-y-el-eterno-resplandor-de-que-lo-peor-ya-paso/",
-          "published_at": "2026-12-27T11:05:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-12c4d2d71a",
-      "topic": "argentina",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T03:02:04+00:00",
-      "source_count": 1,
-      "lead_image": "https://static.eldiario.es/clip/6f262f3c-8d81-4b80-8131-960dfda8ee8f_16-9-discover-aspect-ratio_default_0.jpg",
-      "headline_es": "Cuestionan la venta de más de 300.000 hectáreas en la cordillera mendocina",
-      "plain_tldr": "la venta de la estancia El Sosneado en Mendoza y el impacto sobre comunidades y recursos naturales.",
-      "summary_neutral": "Una operación inmobiliaria involucró más de 300.000 hectáreas de alta montaña en la estancia El Sosneado, en Mendoza. La zona incluye glaciares, recursos petroleros, mineros y familias campesinas e indígenas, generando cuestionamientos sobre la transparencia de la venta.",
-      "framing_comparison": "El artículo de elDiarioAR focaliza en la falta de transparencia de la operación y el riesgo para los bienes comunes y los pobladores locales.",
+      "lead_image": "https://cdn.dailymaverick.co.za/i/dpxxEHa2kF6YC4nq70zNk24-O38=/1600x0/smart/filters:strip_exif()/file/authors/1153674030220189598.jpg",
+      "headline_es": "Ciudad del Cabo debate su estrategia de seguridad hídrica y ecológica",
+      "plain_tldr": "analiza por qué la ciudad necesita cuidar sus sistemas naturales y no solo depender de obras.",
+      "summary_neutral": "La estrategia de resiliencia hídrica post-'Día Cero' de Ciudad del Cabo depende excesivamente de la expansión de la oferta y la infraestructura de ingeniería, descuidando los sistemas ecológicos.",
+      "framing_comparison": "Daily Maverick adopta una perspectiva local y crítica desde Sudáfrica, enfatizando la necesidad de un enfoque ecológico en lugar de soluciones puramente ingenieriles.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -1510,149 +1318,25 @@
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "eldiarioar",
-          "source_name": "elDiarioAR",
-          "lang": "es",
-          "region": "america_sur",
+          "source_id": "dailymaverick",
+          "source_name": "Daily Maverick",
+          "lang": "en",
+          "region": "africa",
           "tier": 1,
           "longform": false,
-          "topic": "argentina",
+          "topic": "gobiernos",
           "bias": "lean_left",
-          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
+          "bias_source": "MBFC (Left-Center / High Factuality — periodismo investigativo sudafricano)",
           "factuality": "high",
           "ownership_type": "independiente",
-          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "owner_detail": "Daily Maverick (independiente por membresías, Sudáfrica)",
           "pr_risk": "bajo",
-          "original_title": "Privatización y extranjerización de la cordillera mendocina: una venta poco transparente de la estancia El Sosneado",
-          "snippet": "En una controvertida operación inmobiliaria, más de 300.000 hectáreas de alta montaña —que albergan glaciares, nacientes de ríos, áreas petroleras, mineras y 89 familias campesinas e indígenas— cambiaron de manos. El caso expone la desidia estatal, el desguace institucional y la amenaza sobre los bienes comunes de Mendoza. En Mendoza, sectores privados y ext",
+          "original_title": "Cape Town counts every drop, but must think ecologically about water security",
+          "snippet": "Cape Town’s post-Day Zero water resilience strategy relies too heavily on supply expansion and engineering infrastructure while neglecting the ecological systems that sustain water security.",
           "body_excerpt": "",
-          "image_url": "https://static.eldiario.es/clip/6f262f3c-8d81-4b80-8131-960dfda8ee8f_16-9-discover-aspect-ratio_default_0.jpg",
-          "url": "https://www.eldiarioar.com/opinion/privatizacion-extranjerizacion-cordillera-mendocina-venta-transparente-estancia-sosneado_129_13757473.html",
-          "published_at": "2026-12-27T03:02:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-5d43b0b003",
-      "topic": "gobiernos",
-      "region": "asia_oriental",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T16:22:43.049171+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "La OTAN evalúa con Japón un pacto de adquisiciones conjuntas de defensa",
-      "plain_tldr": "las conversaciones entre la OTAN y Japón para avanzar en un acuerdo de compra conjunta de equipamiento militar.",
-      "summary_neutral": "La OTAN mantiene contactos con Japón con el objetivo de establecer un pacto orientado a la adquisición conjunta de equipamiento para la defensa.",
-      "framing_comparison": "Nikkei Asia aborda el acercamiento en materia de seguridad desde una perspectiva regional y de cooperación bilateral.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "nikkei-asia",
-          "source_name": "Nikkei Asia",
-          "lang": "en",
-          "region": "asia_oriental",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
-          "factuality": "very_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Nikkei Inc. (Japón)",
-          "pr_risk": "bajo",
-          "original_title": "NATO sounds out Japan on joint procurement pact for defense equipment",
-          "snippet": "",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment",
-          "published_at": "2026-12-27T16:22:43.049171+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-22d8c901ad",
-      "topic": "gobiernos",
-      "region": "asia_oriental",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T16:22:43.049272+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Destacan la criptografía avanzada para consolidar alianzas de EE. UU. en Asia",
-      "plain_tldr": "la importancia de contar con sistemas criptográficos sólidos para fortalecer la seguridad y las alianzas en la región.",
-      "summary_neutral": "El desarrollo de una criptografía más fuerte se posiciona como un factor central para afianzar las alianzas estratégicas de Estados Unidos en el continente asiático.",
-      "framing_comparison": "El análisis de Nikkei Asia enfatiza la dimensión tecnológica y de seguridad geopolítica en las relaciones internacionales.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "nikkei-asia",
-          "source_name": "Nikkei Asia",
-          "lang": "en",
-          "region": "asia_oriental",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
-          "factuality": "very_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Nikkei Inc. (Japón)",
-          "pr_risk": "bajo",
-          "original_title": "Stronger cryptography is key to building US alliances in Asia and beyond",
-          "snippet": "",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond",
-          "published_at": "2026-12-27T16:22:43.049272+00:00"
+          "image_url": "https://cdn.dailymaverick.co.za/i/dpxxEHa2kF6YC4nq70zNk24-O38=/1600x0/smart/filters:strip_exif()/file/authors/1153674030220189598.jpg",
+          "url": "https://www.dailymaverick.co.za/opinionista/2026-12-27-cape-town-counts-every-drop-but-must-think-ecologically-about-water-security/",
+          "published_at": "2026-12-27T14:18:56+00:00"
         }
       ]
     },
@@ -1663,13 +1347,13 @@
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-27T16:22:43.048915+00:00",
+      "published_at": "2026-12-27T16:27:39.318567+00:00",
       "source_count": 1,
       "lead_image": "",
-      "headline_es": "Japón discute la necesidad de un debate sobre inmigración en lugar del cierre",
-      "plain_tldr": "el debate pendiente en Japón sobre la política migratoria y la necesidad de evitar el cierre de fronteras.",
-      "summary_neutral": "Analistas y sectores de opinión señalan que Japón debe abrir un debate profundo sobre su política de inmigración en lugar de restringir el ingreso de extranjeros.",
-      "framing_comparison": "Nikkei Asia plantea la discusión desde un enfoque interno sobre los desafíos demográficos y laborales del país nipón.",
+      "headline_es": "Japón necesita abrir un debate sobre inmigración en lugar de cerrar sus puertas",
+      "plain_tldr": "sostiene que el país asiático debe discutir su política migratoria actual.",
+      "summary_neutral": "El análisis plantea que Japón debe encarar un debate profundo sobre la inmigración en lugar de mantener políticas restrictivas.",
+      "framing_comparison": "Nikkei Asia presenta una postura editorial enfocada en los dilemas demográficos internos y la necesidad de revisar los criterios de apertura del país.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1714,169 +1398,24 @@
           "body_excerpt": "",
           "image_url": "",
           "url": "https://asia.nikkei.com/spotlight/comment/japan-must-have-immigration-debate-not-close-its-doors",
-          "published_at": "2026-12-27T16:22:43.048915+00:00"
+          "published_at": "2026-12-27T16:27:39.318567+00:00"
         }
       ]
     },
     {
-      "id": "st-774dce82a5",
-      "topic": "gobiernos",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-26T16:48:08+00:00",
-      "source_count": 1,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-      "headline_es": "Finlandia acusa a Rusia por una nueva violación de su espacio aéreo",
-      "plain_tldr": "el Ministerio de Defensa finlandés investiga una presunta violación territorial a pocos días de derribar un misil.",
-      "summary_neutral": "Finlandia denunció una nueva presunta violación de su espacio aéreo. El ministro de Defensa indicó que el hecho se toma con seriedad y ya se puso en marcha una investigación oficial.",
-      "framing_comparison": "La cobertura se limita a reportar la denuncia oficial y el inicio de la investigación por parte de las autoridades finlandesas, sin incluir declaraciones de la contraparte rusa.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "estatal_publico",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "bbc-world",
-          "source_name": "BBC News (World)",
-          "lang": "en",
-          "region": "europa",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
-          "pr_risk": "bajo",
-          "original_title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "snippet": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-          "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T16:48:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-3582ffb2c2",
-      "topic": "gobiernos",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-26T13:05:14+00:00",
-      "source_count": 2,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
-      "headline_es": "Zelenski advierte sobre posibles ataques masivos rusos y confirma uso de misil ucraniano",
-      "plain_tldr": "Ucrania usó un misil balístico propio contra una fábrica rusa y advierte sobre nuevos bombardeos.",
-      "summary_neutral": "Volodímir Zelenski confirmó el primer uso del misil balístico ucraniano FP-7 contra una fábrica en territorio ruso. Además, advirtió sobre posibles ataques masivos de Rusia tras una jornada con víctimas en Kiev, Zaporiyia y Odesa.",
-      "framing_comparison": "BBC News enfoca en los daños sufridos en ciudades ucranianas y la advertencia de nuevos bombardeos, mientras que DW Español destaca la confirmación oficial del ataque ucraniano con misiles propios en territorio ruso.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "estatal_publico",
-          "count": 2,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "bbc-world",
-          "source_name": "BBC News (World)",
-          "lang": "en",
-          "region": "europa",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
-          "pr_risk": "bajo",
-          "original_title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-          "snippet": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-          "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T13:05:14+00:00"
-        },
-        {
-          "source_id": "dw-es",
-          "source_name": "DW Español",
-          "lang": "es",
-          "region": "europa",
-          "tier": 2,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "MBFC (Least Biased / High Factuality)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "Deutsche Welle (Alemania)",
-          "pr_risk": "bajo",
-          "original_title": "Ucrania confirma uso de misil FP-7 en ataque a fábrica rusa",
-          "snippet": "Se trata del primer uso del misil balístico ucraniano contra un objetivo en territorio ruso. \"Esta era la meta fijada para 2026: lograr la aplicación práctica de la balística ucraniana”, dijo Zelenski.",
-          "body_excerpt": "Se trata del primer uso del misil balístico ucraniano contra un objetivo en territorio ruso. \"Esta era la meta fijada para 2026: lograr la aplicación práctica de la balística ucraniana”, dijo Zelenski. El presidente de Ucrania , Volodimir Zelenski , confirmó este domingo (27.12.2026) que las fuerzas Armadas de su país utilizaron el misil balístico FP-7 contra una fábrica de componentes críticos para sistemas militares rusos en la región de Bryansk, al suroeste de la Federación de Rusia. El proyectil, de fabricación local, ya había sido utilizado contra posiciones rusas en territorio ocupado ucraniano. \"En la operación de hoy se ha utilizado una combinación de misiles FP-5, Neptune, Sapsán y FP-7 que ha garantizado el resultado\", indicó en su cuenta de Telegram el mandatario ucraniano, al aludir al ataque contra la fábrica Elektrodetal, donde se producen \"componentes críticos para los misiles Iskander y Kinzhal\". Rusia usa esos sistemas, según Zelenski, para \"aterrorizar\" las ciudades y pueblos ucranianos. \"Por primera vez, los combatientes ucranianos han logrado destruir un objetivo en territorio ruso gracias exclusivamente a las capacidades balísticas de Ucrania\", destacó el jefe de Estado. \"Este era el objetivo fijado para 2026: lograr la aplicación práctica de la balística ucraniana, y así ha sido\", agregó. El país depende en gran medida de los suministros occidentales, por lo que esto implica un gran avance para su defensa. Según el diario The Kyiv Independent , se trata de la segunda ocasión en que trasciende que Ucrania utiliza el misil balístico FP-7 contra un objeti",
-          "image_url": "https://static.dw.com/image/80279921_6.jpg",
-          "url": "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-fábrica-rusa/a-80301086?maca=spa-rss-sp-all-1122-xml-mrss",
-          "published_at": "2026-12-27T14:37:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-a0516d4e72",
-      "topic": "gobiernos",
-      "region": "africa",
+      "id": "st-32d3c4c60b",
+      "topic": "argentina",
+      "region": "america_sur",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-26T06:00:00+00:00",
+      "published_at": "2026-12-27T03:02:03+00:00",
       "source_count": 1,
-      "lead_image": "https://cdn.dailymaverick.co.za/i/UfMYKwZQn8gMVxTNLTd_oTij62g=/800x0/smart/filters:strip_exif()/file/dailymaverick/wp-content/uploads/2023/04/MC-Pensioners-Estelle_4.jpg",
-      "headline_es": "Nuevas leyes en Sudáfrica buscan endurecer la rendición de cuentas en el servicio público",
-      "plain_tldr": "promulgan leyes para profesionalizar el Estado y quitar poder administrativo a los ministros.",
-      "summary_neutral": "El presidente Cyril Ramaphosa promulgó la Ley de la Comisión de Servicio Público, completando tres normativas orientadas a profesionalizar la administración estatal. Las medidas trasladan poderes de los ministros y amplían los controles a los municipios.",
-      "framing_comparison": "El artículo sudafricano analiza el paquete de reformas estructurales destacando tanto el avance en la supervisión como el desafío pendiente en su efectiva aplicación.",
+      "lead_image": "https://static.eldiario.es/clip/37934398-5bd2-4ab6-86bc-1ff63117bd4a_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "Presupuesto 2027: prioridades estatales, subas en Defensa y recortes",
+      "plain_tldr": "analiza cómo se reparten los fondos del presupuesto nacional para 2027, mostrando qué áreas aumentan y cuáles sufren recortes.",
+      "summary_neutral": "El proyecto de presupuesto 2027 contempla un incremento en la inversión en Defensa y un salto presupuestario para la SIDE. En paralelo, se prevé la contracción de subsidios, de la asistencia alimentaria y del financiamiento de obra pública provincial, además de modificaciones introducidas para asegurar apoyos legislativos.",
+      "framing_comparison": "El medio se focaliza en detallar el contraste entre las áreas beneficiadas y los sectores relegados por la administración central.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -1903,42 +1442,166 @@
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "dailymaverick",
-          "source_name": "Daily Maverick",
-          "lang": "en",
-          "region": "africa",
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
           "tier": 1,
           "longform": false,
-          "topic": "gobiernos",
+          "topic": "argentina",
           "bias": "lean_left",
-          "bias_source": "MBFC (Left-Center / High Factuality — periodismo investigativo sudafricano)",
+          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
           "factuality": "high",
           "ownership_type": "independiente",
-          "owner_detail": "Daily Maverick (independiente por membresías, Sudáfrica)",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
           "pr_risk": "bajo",
-          "original_title": "THE CONVERSATION: Three new laws put SA’s public service to the accountability test",
-          "snippet": "President Cyril Ramaphosa’s signing of the Public Service Commission Act completes a trio of laws aimed at professionalising South Africa’s public service. By shifting administrative powers away from ministers and extending oversight to municipalities, the reforms raise the bar on accountability – but the real test lies in enforcement.",
+          "original_title": "El Estado que quiere Milei: las prioridades y los relegados del presupuesto 2027",
+          "snippet": "La SIDE consolida su salto presupuestario y la inversión en Defensa crecería un 31,5% en términos reales. La contracción de los subsidios, la asistencia alimentaria y el financiamiento de la obra pública en las provincias. Las partidas que la Casa Rosada debió ampliar para garantizarse los votos en el Congreso. En el año en que Javier Milei buscará que los a",
           "body_excerpt": "",
-          "image_url": "https://cdn.dailymaverick.co.za/i/UfMYKwZQn8gMVxTNLTd_oTij62g=/800x0/smart/filters:strip_exif()/file/dailymaverick/wp-content/uploads/2023/04/MC-Pensioners-Estelle_4.jpg",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-26-three-new-laws-put-sas-public-service-to-the-accountability-test/",
-          "published_at": "2026-12-26T06:00:00+00:00"
+          "image_url": "https://static.eldiario.es/clip/37934398-5bd2-4ab6-86bc-1ff63117bd4a_16-9-discover-aspect-ratio_default_0.jpg",
+          "url": "https://www.eldiarioar.com/politica/quiere-milei-prioridades-relegados-presupuesto-2027_1_13756902.html",
+          "published_at": "2026-12-27T03:02:03+00:00"
         }
       ]
     },
     {
-      "id": "st-1434a814c8",
-      "topic": "gobiernos",
-      "region": "africa",
-      "geo_coverage": "Solo prensa occidental (sin voz local)",
+      "id": "st-f61cf7b04f",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-26T15:19:58+00:00",
+      "published_at": "2026-12-27T03:02:02+00:00",
       "source_count": 1,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-      "headline_es": "Boko Haram mata a 56 soldados de Chad cerca de la frontera con Níger",
-      "plain_tldr": "un ataque yihadista en la región del lago Chad deja decenas de militares muertos.",
-      "summary_neutral": "Cincuenta y seis soldados de Chad murieron en un ataque perpetrado por Boko Haram en la región del lago Chad. El hecho se enmarca en un contexto de repunte de la violencia yihadista en la región.",
-      "framing_comparison": "El reporte internacional se centra en el parte oficial del ejército sobre las bajas sufridas y el fenómeno general de la violencia yihadista en África Occidental.",
+      "lead_image": "https://static.eldiario.es/clip/1f095abb-4d9f-4902-a8cd-add3d7a1fd55_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "Kicillof mantiene postura moderada ante el establishment y el RIGI",
+      "plain_tldr": "reasa las definiciones económicas de Axel Kicillof frente al empresariado y el escenario político de cara a 2027.",
+      "summary_neutral": "Axel Kicillof mantuvo un discurso moderado ante el establishment en un contexto de bajo crecimiento proyectado para 2027. Mientras tanto, sectores empresarios debaten posiciones frente a las medidas nacionales y los proyectos de inversión.",
+      "framing_comparison": "La cobertura contrasta la moderación discursiva de Kicillof con las posturas de otros referentes políticos y la evaluación del sector industrial y financiero.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "lean_left",
+          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "original_title": "Kicillof promete no tocar retenciones ni RIGI, data centers festejan el Super RIGI mientras la inversión espera",
+          "snippet": "Ante un 2027 de bajo crecimiento, el establishment vota a Milei, pero escucha a un Kicillof con un discurso moderado, en contraste con Máximo Kirchner, aunque aliado a China. En EE UU se ilusionan con los centros de datos, incluido el yerno de Trump. Sugerencias de la UIA a Caputo y dudas por la privatización de trenes. Por entusiasmo o descarte, el establis",
+          "body_excerpt": "",
+          "image_url": "https://static.eldiario.es/clip/1f095abb-4d9f-4902-a8cd-add3d7a1fd55_16-9-discover-aspect-ratio_default_0.jpg",
+          "url": "https://www.eldiarioar.com/economia/kicillof-promete-no-tocar-retenciones-rigi-data-centers-festejan-super-rigi-inversion-espera_1_13757530.html",
+          "published_at": "2026-12-27T03:02:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-df4e949d9f",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-27T16:17:32+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.cronista.com/resizer/v2/GHZPOMX22VAZ5CNS23GLKXLBNQ.jpg?auth=6011d32e443c3402cd8d329505d7aaf70476feaf113474dcb2e4b9bf5cdab734&smart=true&width=1571&height=883",
+      "headline_es": "Los acuerdos estratégicos entre Argentina y Estados Unidos",
+      "plain_tldr": "examina los convenios firmados con Washington en áreas clave y su impacto en la relación con China.",
+      "summary_neutral": "Durante 2026 se consolidaron diversos acuerdos entre Argentina y Estados Unidos que abarcan sectores como defensa, energía nuclear, inteligencia artificial y minerales, con implicancias en la legislación local y en la política exterior.",
+      "framing_comparison": "El medio enfoca la atención en la letra chica de los pactos bilaterales y su condicionamiento sobre futuras administraciones.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 0,
+        "right": 100,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": true,
+      "blindspot_side": "right",
+      "blindspot_reason": "Falta una perspectiva oficial o de sectores afines al Gobierno que justifique los acuerdos como parte de una estrategia de inserción internacional beneficiosa.",
+      "articles": [
+        {
+          "source_id": "cronista",
+          "source_name": "El Cronista",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 2,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "right",
+          "bias_source": "Referencia editorial Argentina (Derecha económica / pro-mercado)",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Grupo América",
+          "pr_risk": "medio",
+          "original_title": "La “letra chica” de los pactos de Milei con EE.UU. para vetar a China y blindar su influencia más allá de 2027",
+          "snippet": "Del ARTI y los minerales a la defensa, la energía nuclear y la IA, la alianza con Washington se consolidó en 2026 a través de diversos documentos y acuerdos que se entrelazan con cambios en la legislación argentina. Cómo podría pesar sobre el próximo Gobierno. Infografía interactiva con detalles y sectores que abarcan",
+          "body_excerpt": "",
+          "image_url": "https://www.cronista.com/resizer/v2/GHZPOMX22VAZ5CNS23GLKXLBNQ.jpg?auth=6011d32e443c3402cd8d329505d7aaf70476feaf113474dcb2e4b9bf5cdab734&smart=true&width=1571&height=883",
+          "url": "https://www.cronista.com/economia-politica/la-letra-chica-de-los-pactos-de-milei-con-eeuu-para-vetar-a-china-y-blindar-su-influencia-mas-alla-de-2027/",
+          "published_at": "2026-12-27T16:17:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-05c76175af",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-27T16:18:40+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.infobae.com/resizer/v2/ESOSKJKUHBBK7PFIWMHVG2VT44.jpeg?auth=4943bc860356f1c383db13b890eb1ec6202b6d63658c6482753bd381a6355779&smart=true&width=5323&height=3549",
+      "headline_es": "Investigación recupera la historia fotográfica de hospitales psiquiátricos",
+      "plain_tldr": "muestra el trabajo de una investigadora sobre archivos fotográficos históricos de internaciones psiquiátricas en el país.",
+      "summary_neutral": "Una investigación de diez años basada en el patrimonio fotográfico de los hospitales Moyano y Borda rescató historias de mujeres internadas a principios del siglo pasado. El trabajo analiza el rol de la psiquiatría y las condiciones de tutela legal de la época.",
+      "framing_comparison": "El artículo aborda un enfoque histórico y cultural sobre la exclusión institucional y la conformación de la disciplina médica en la Argentina.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1953,37 +1616,37 @@
       },
       "ownership_breakdown": [
         {
-          "type": "estatal_publico",
+          "type": "conglomerado_corporativo",
           "count": 1,
           "pct": 100
         }
       ],
-      "factuality_summary": "Alta",
+      "factuality_summary": "Media-Alta",
       "disciplinary_lenses": null,
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "bbc-world",
-          "source_name": "BBC News (World)",
-          "lang": "en",
-          "region": "europa",
-          "tier": 1,
+          "source_id": "infobae",
+          "source_name": "Infobae",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 2,
           "longform": false,
-          "topic": "gobiernos",
+          "topic": "argentina",
           "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
-          "pr_risk": "bajo",
-          "original_title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "snippet": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-          "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T15:19:58+00:00"
+          "bias_source": "Referencia editorial Argentina (Centro / Centro-derecha pragmático)",
+          "factuality": "mixed_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "THX Medios S.A. (Daniel Hadad)",
+          "pr_risk": "medio",
+          "original_title": "Fotografías ocultas en hospitales psiquiátricos, un paradigma racista y el rescate de historias borradas por la historia argentina",
+          "snippet": "La investigadora Mercedes Pérez Bergliaffa encontró en los archivos visuales del Hospital Moyano y el Borda algo más que imágenes médicas. Detrás de cada foto hay una mujer internada sin voz, y el retrato de cómo nacieron la Psiquiatría y la Neurología en el país",
+          "body_excerpt": "Hace un siglo, una mujer podía terminar internada en un hospital neuropsiquiátrico por decisión de su marido o de la policía, sin potestad sobre su vida ni sus bienes. Esa situación concentra el universo que la investigadora Mercedes Pérez Bergliaffa reconstruyó durante 10 años a partir del patrimonio fotográfico del Hospital Nacional de Alienadas, actual Hospital Moyano, y del Hospicio de las Mercedes, hoy Hospital José T. Borda, para recuperar las historias de las internadas y examinar la formación de la Psiquiatría y la Neurología en Argentina. El trabajo Historia del patrimonio fotográfico del Hospicio de las Mercedes y del Hospital Nacional de Alienadas , que será publicado a comienzos de 2027 por el sello Arte x Arte, recibió la Beca Trabucco de Investigación en Artes Visuales de la Academia Nacional de Bellas Artes en 2023. Pérez Bergliaffa es investigadora del Museo Histórico Nacional y profesora de la Universidad Nacional de las Artes y de la Universidad Nacional de La Plata. Su recorrido sobre archivos, instituciones científicas y prácticas de observación comenzó entre 2017 y 2018, mediante una beca del Consejo Federal de Cultura. En esa etapa estudió los archivos antropológicos del Museo de La Plata, con especial atención a las fotografías de indígenas que habían sido llevados a vivir allí durante la dirección de Pascasio Moreno . Entre ellos había caciques como Modesto Inacayal , que vivieron y murieron en el museo. Sus restos y los de integrantes de su familia pasaron a formar parte de colecciones organizadas entre fines del siglo XIX y las primeras décadas del",
+          "image_url": "https://www.infobae.com/resizer/v2/ESOSKJKUHBBK7PFIWMHVG2VT44.jpeg?auth=4943bc860356f1c383db13b890eb1ec6202b6d63658c6482753bd381a6355779&smart=true&width=5323&height=3549",
+          "url": "https://www.infobae.com/cultura/2026/12/27/fotografias-ocultas-en-hospitales-psiquiatricos-un-paradigma-racista-y-el-rescate-de-historias-borradas-por-la-historia-argentina/",
+          "published_at": "2026-12-27T16:18:40+00:00"
         }
       ]
     }
@@ -2053,9 +1716,9 @@
       "owner_detail": "EMAP Publishing (Reino Unido)",
       "factuality": "very_high",
       "pr_risk": "bajo",
-      "status": "empty",
+      "status": "error",
       "articles_fetched": 0,
-      "error": ""
+      "error": "403 Client Error: Forbidden for url: https://www.architectural-review.com/feed"
     },
     {
       "id": "failed-arch",
@@ -2243,9 +1906,9 @@
       "owner_detail": "Editorial Gràffica (España)",
       "factuality": "high",
       "pr_risk": "bajo",
-      "status": "error",
-      "articles_fetched": 0,
-      "error": "HTTPSConnectionPool(host='graffica.info', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(h"
+      "status": "ok",
+      "articles_fetched": 7,
+      "error": ""
     },
     {
       "id": "mit-tr-ai",
