@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-27T16:11:26.802654+00:00",
+  "generated_at": "2026-12-27T16:19:49.145397+00:00",
   "edition_date_ar": "2026-12-27",
-  "edition_time_ar": "13:11 ART",
+  "edition_time_ar": "13:19 ART",
   "edition_label": "Edición Matutina",
   "llm_mode": "deterministic_fallback",
-  "longform_story_id": "st-dceff49e69",
+  "longform_story_id": "st-d056edfcab",
   "stats": {
     "total_stories": 24,
-    "multi_source_stories": 11,
-    "blindspot_stories": 12,
-    "sources_active": 31,
+    "multi_source_stories": 12,
+    "blindspot_stories": 11,
+    "sources_active": 32,
     "sources_total": 52,
-    "total_articles_scanned": 305
+    "total_articles_scanned": 308
   },
   "stories": [
     {
@@ -25,7 +25,7 @@
       "source_count": 4,
       "lead_image": "https://resizer.glanacion.com/resizer/v2/M6AF33WV2JADPE2EELHPA5ZTEI.jpeg?auth=931fea419be9c4b11194e6a24344ab9d713afff88f3367a222bb761cca05a7db&smart=true&width=1280&height=854",
       "headline_es": "Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua",
-      "plain_tldr": "en Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fuero",
+      "plain_tldr": "en Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se",
       "summary_neutral": "En Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; la funcionaria llegó a la zona con una comitiva de ministros",
       "framing_comparison": "Cubierto en paralelo por La Nación, El Cronista, Ámbito Financiero, Perfil. Contrastá los titulares originales para ver qué destaca cada redacción.",
       "bias_breakdown": {
@@ -109,12 +109,12 @@
           "ownership_type": "conglomerado_corporativo",
           "owner_detail": "Grupo Indalo",
           "pr_risk": "bajo",
-          "original_title": "Las inundaciones castigan al Litoral: crecida récord del río Paraná y más de 10.000 evacuados",
-          "snippet": "Las lluvias y el aumento del caudal de los principales ríos agravaron la situación en varias provincias. El avance del agua obligó a miles de familias a abandonar sus viviendas y el Gobierno nacional dispuso nuevos fondos para asistir a los distritos afectados.",
+          "original_title": "Inundaciones por el Niño: Karina Milei y Diego Santilli viajan al Litoral para evaluar las consecuencias",
+          "snippet": "Una comitiva del Gobierno integrada, además, de Alejandra Monteoliva y Carlos Presti, se reunirá con autoridades provinciales y sobrevolará las localidades afectadas.",
           "body_excerpt": "",
-          "image_url": "https://media.ambito.com/p/2983c3b5ea6e8ebfce1823b5ec0e9f31/adjuntos/239/imagenes/043/710/0043710776/inundaciones-parana.jpeg",
-          "url": "https://www.ambito.com/informacion-general/las-inundaciones-castigan-al-litoral-crecida-record-del-rio-parana-y-mas-10000-evacuados-n6359955",
-          "published_at": "2026-12-27T12:27:00+00:00"
+          "image_url": "https://media.ambito.com/p/b1b6de9c7e5ac053f8a3f31cfa7325e0/adjuntos/239/imagenes/043/857/0043857336/1200x675/smart/karina-milei-y-diego-santilli.png",
+          "url": "https://www.ambito.com/politica/karina-milei-y-diego-santilli-viajan-al-litoral-evaluar-las-consecuencias-el-nino-n6359930",
+          "published_at": "2026-12-27T00:02:00+00:00"
         },
         {
           "source_id": "perfil",
@@ -140,6 +140,89 @@
       ]
     },
     {
+      "id": "st-8086c642dd",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-27T16:08:47+00:00",
+      "source_count": 2,
+      "lead_image": "https://media.perfil.com/prod/images/gm_preview/d9188a5bc111-aeropuerto-miami-1197417.jpg",
+      "headline_es": "Estados Unidos modificó rutas de vuelos comerciales internacionales por su despliegue de amenazas a Cuba",
+      "plain_tldr": "la FAA estableció corredores obligatorios sobre el mar por \"operaciones especiales\"",
+      "summary_neutral": "La FAA estableció corredores obligatorios sobre el mar por \"operaciones especiales\". La medida se renueva diariamente y coincide con un inusual despliegue militar en Florida. Leer más",
+      "framing_comparison": "Cubierto en paralelo por Perfil, Clarín. Contrastá los titulares originales para ver qué destaca cada redacción.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 50,
+        "right": 50,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 1,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 2,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Media-Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "perfil",
+          "source_name": "Perfil",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 2,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "center",
+          "bias_source": "Referencia editorial Argentina (Centro / Pluralismo crítico)",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Editorial Perfil S.A.",
+          "pr_risk": "bajo",
+          "original_title": "Estados Unidos modificó rutas de vuelos comerciales internacionales por su despliegue de amenazas a Cuba",
+          "snippet": "La FAA estableció corredores obligatorios sobre el mar por \"operaciones especiales\". La medida se renueva diariamente y coincide con un inusual despliegue militar en Florida. Leer más",
+          "body_excerpt": "La FAA estableció corredores obligatorios sobre el mar por \"operaciones especiales\". La medida se renueva diariamente y coincide con un inusual despliegue militar en Florida. La Administración Federal de Aviación de Estados Unidos (FAA, por sus siglas en inglés) dispuso nuevas restricciones para los vuelos internacionales que llegan al área de Miami y estableció rutas obligatorias sobre el mar, bajo el argumento de que existen \"operaciones especiales\". La medida, que establece una zona de advertencia aérea en el estrecho de Florida, se viene renovando mediante avisos sucesivos, y volvió a ser actualizada este domingo 27 de diciembre, en medio de la escalada de tensión entre Washington y La Habana . La disposición alcanza al Aeropuerto Internacional de Miami, la base aérea de reserva de Homestead, el aeropuerto ejecutivo Kendall-Tamiami y otros aeródromos del sur de Florida. Según el aviso ATCSCC Advisory 024, publicado por el centro de control aéreo de la FAA, el esquema establece que las aeronaves internacionales utilicen determinados puntos de navegación sobre el agua antes de ingresar al espacio aéreo de destino. El texto oficial de los avisos publicados el viernes, sábado y domingo es el mismo: “ Espacio aéreo W-174C activo entre 5.000 pies y el nivel de vuel o 350”. El espacio aéreo W-174C es una zona de advertencia del espacio aéreo militar estadounidense situada en aguas internacionales del estrecho de Florida, frente a Cayo Hueso (Key West), cuyo límite meridional se encuentra aproximadamente a 97 km al norte de La Habana. Trump comparó el escenario en Cuba con Irán",
+          "image_url": "https://media.perfil.com/prod/images/gm_preview/d9188a5bc111-aeropuerto-miami-1197417.jpg",
+          "url": "https://www.perfil.com/internacional/estados-unidos-modifico-rutas-de-vuelos-comerciales-internacionales-por-su-despliegue-de-amenazas-a-cuba-aHXsS9A7AeW7",
+          "published_at": "2026-12-27T16:08:47+00:00"
+        },
+        {
+          "source_id": "clarin",
+          "source_name": "Clarín",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 2,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "lean_right",
+          "bias_source": "Referencia editorial Argentina (Centro / Centro-derecha masivo)",
+          "factuality": "mixed_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Grupo Clarín S.A.",
+          "pr_risk": "medio",
+          "original_title": "El mensaje de Silvio Rodríguez que se viralizó ante una posible invasión de Estados Unidos a Cuba: “Mucha gente prefiere morir antes que rendirse”",
+          "snippet": "El músico cubano describió el deterioro económico y social de la isla y reconoció que nunca había visto a su país en una situación tan crítica. “Quieren exterminarnos como pueblo”, advirtió ante las amenazas de Washington.",
+          "body_excerpt": "",
+          "image_url": "https://www.clarin.com/img/2023/06/07/-i04PP24E_1200x630__1.jpg",
+          "url": "https://www.clarin.com/mundo/mensaje-silvio-rodriguez-viralizo-posible-invasion-estados-unidos-cuba-mucha-gente-prefiere-morir-rendirse_0_hsCXb6H3EC.html",
+          "published_at": "2026-12-27T16:02:28+00:00"
+        }
+      ]
+    },
+    {
       "id": "st-6ad349790b",
       "topic": "gobiernos",
       "region": "europa",
@@ -150,7 +233,7 @@
       "source_count": 2,
       "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
       "headline_es": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "plain_tldr": "people started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesse",
+      "plain_tldr": "people started pushing at the entrance of the venue, resulting in some falling and being trampled on",
       "summary_neutral": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
       "framing_comparison": "Cubierto en paralelo por BBC News (World), Al Jazeera English. Contrastá los titulares originales para ver qué destaca cada redacción.",
       "bias_breakdown": {
@@ -223,29 +306,29 @@
       ]
     },
     {
-      "id": "st-7f7076db1d",
+      "id": "st-da3708c19d",
       "topic": "argentina",
       "region": "america_sur",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-27T11:33:00+00:00",
+      "published_at": "2026-12-27T11:00:00+00:00",
       "source_count": 2,
-      "lead_image": "https://media.ambito.com/p/209e8689ec08df75f9aad4cd5d53db40/adjuntos/239/imagenes/043/857/0043857405/1200x675/smart/choque-general-paz.jpg",
-      "headline_es": "Accidente fatal en la General Paz: murió un joven tras chocar en la bajada de Libertador",
-      "plain_tldr": "el conductor tenía 25 años y chocó a la altura de Núñez",
-      "summary_neutral": "El conductor tenía 25 años y chocó a la altura de Núñez. Un acompañante sufrió heridas graves y fue trasladado al Hospital Tornú.",
-      "framing_comparison": "Cubierto en paralelo por Ámbito Financiero, Perfil. Contrastá los titulares originales para ver qué destaca cada redacción.",
+      "lead_image": "https://www.cronista.com/resizer/v2/FE4WE7AGHZHM5OZX22KNKBMRBU.jpeg?auth=33bb0ac9178583d781eba7457146921489f043a123cc92ec87b204de78959982&smart=true&width=4160&height=2264",
+      "headline_es": "La narrativa del tablero 2027: Milei ensaya su relato, el PJ busca candidato y Bullrich guarda una carta",
+      "plain_tldr": "la Casa Rosada ya prueba el mensaje con el que buscará ganar en primera vuelta, y el peronismo le responde",
+      "summary_neutral": "La Casa Rosada ya prueba el mensaje con el que buscará ganar en primera vuelta, y el peronismo le responde con el bolsillo, pero trabado en la discusión del candidato. En el medio, la jefa de los senadores violetas juega su propia carta y deja en claro que no se queda atrás",
+      "framing_comparison": "Cubierto en paralelo por El Cronista, Ámbito Financiero. Contrastá los titulares originales para ver qué destaca cada redacción.",
       "bias_breakdown": {
         "left": 50,
-        "center": 50,
-        "right": 0,
+        "center": 0,
+        "right": 50,
         "counts": {
           "left": 0,
           "lean_left": 1,
-          "center": 1,
+          "center": 0,
           "lean_right": 0,
-          "right": 0
+          "right": 1
         }
       },
       "ownership_breakdown": [
@@ -262,6 +345,27 @@
       "blindspot_reason": "",
       "articles": [
         {
+          "source_id": "cronista",
+          "source_name": "El Cronista",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 2,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "right",
+          "bias_source": "Referencia editorial Argentina (Derecha económica / pro-mercado)",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Grupo América",
+          "pr_risk": "medio",
+          "original_title": "La narrativa del tablero 2027: Milei ensaya su relato, el PJ busca candidato y Bullrich guarda una carta",
+          "snippet": "La Casa Rosada ya prueba el mensaje con el que buscará ganar en primera vuelta, y el peronismo le responde con el bolsillo, pero trabado en la discusión del candidato. En el medio, la jefa de los senadores violetas juega su propia carta y deja en claro que no se queda atrás",
+          "body_excerpt": "",
+          "image_url": "https://www.cronista.com/resizer/v2/FE4WE7AGHZHM5OZX22KNKBMRBU.jpeg?auth=33bb0ac9178583d781eba7457146921489f043a123cc92ec87b204de78959982&smart=true&width=4160&height=2264",
+          "url": "https://www.cronista.com/economia-politica/la-narrativa-del-tablero-2027-milei-ensaya-su-relato-el-pj-busca-candidato-y-bullrich-guarda-una-carta/",
+          "published_at": "2026-12-27T11:00:00+00:00"
+        },
+        {
           "source_id": "ambito",
           "source_name": "Ámbito Financiero",
           "lang": "es",
@@ -275,33 +379,12 @@
           "ownership_type": "conglomerado_corporativo",
           "owner_detail": "Grupo Indalo",
           "pr_risk": "bajo",
-          "original_title": "Accidente fatal en la General Paz: murió un joven tras chocar en la bajada de Libertador",
-          "snippet": "El conductor tenía 25 años y chocó a la altura de Núñez. Un acompañante sufrió heridas graves y fue trasladado al Hospital Tornú.",
-          "body_excerpt": "El conductor tenía 25 años y chocó a la altura de Núñez. Un acompañante sufrió heridas graves y fue trasladado al Hospital Tornú. Un conductor de 25 años murió este sábado por la mañana tras perder el control de su Volkswagen Bora y protagonizar un violento accidente en la avenida General Paz, a la altura del barrio porteño de Núñez. El joven logró salir del vehículo por sus propios medios, pero falleció poco después. Un acompañante resultó gravemente herido. El contenido al que quiere acceder es exclusivo para suscriptores. El siniestro ocurrió cerca de las 6, en sentido hacia el Riachuelo, a la altura de la bajada de la avenida del Libertador. Según las primeras reconstrucciones, el automóvil circulaba por el carril rápido cuando, por motivos que todavía se investigan, atravesó varios carriles e impactó contra la estructura que divide la salida de la autopista . Tras el primer choque, el Volkswagen Bora dio varios trompos y volvió a golpear contra los laterales de la bajada. La violencia del impacto provocó que el vehículo quedara prácticamente destrozado. A pesar de la magnitud del accidente, el conductor consiguió descender del automóvil por sus propios medios. Sin embargo, murió poco después . El joven tenía 25 años, según los datos difundidos sobre el siniestro. En el interior del vehículo también viajaba un hombre de aproximadamente 30 años, que se encontraba en la parte trasera. Como consecuencia de los impactos, sufrió heridas graves y fue trasladado de urgencia al Hospital Tornú para recibir atención médica. En la zona del accidente quedaron marcas de frenado sobr",
-          "image_url": "https://media.ambito.com/p/209e8689ec08df75f9aad4cd5d53db40/adjuntos/239/imagenes/043/857/0043857405/1200x675/smart/choque-general-paz.jpg",
-          "url": "https://www.ambito.com/informacion-general/accidente-fatal-la-general-paz-murio-un-joven-chocar-la-bajada-libertador-n6359947",
-          "published_at": "2026-12-27T11:33:00+00:00"
-        },
-        {
-          "source_id": "perfil",
-          "source_name": "Perfil",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "center",
-          "bias_source": "Referencia editorial Argentina (Centro / Pluralismo crítico)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Editorial Perfil S.A.",
-          "pr_risk": "bajo",
-          "original_title": "Un joven murió y otro resultó herido tras un choque y vuelco en la General Paz",
-          "snippet": "El Volkswagen Bora impactó contra un guardarraíl en la zona de la bajada de Libertador, en Núñez. El acompañante fue trasladado al Hospital Tornú. Leer más",
-          "body_excerpt": "El Volkswagen Bora impactó contra un guardarraíl en la zona de la bajada de Libertador, en Núñez. El acompañante fue trasladado al Hospital Tornú. Un joven de 25 años murió y otro de 30 resultó herido este domingo a la madrugada luego de que el auto en el que viajaban chocara contra un guardarraíl y volcara sobre la avenida General Paz , a la altura de la bajada de avenida del Libertador, en el barrio porteño de Núñez. El accidente ocurrió cerca de las 6, en sentido hacia el Riachuelo. Por motivos que todavía se investigan, el Volkswagen Bora perdió el control, atravesó varios carriles e impactó contra las estructuras de contención que dividen la avenida de la salida hacia Libertador. Tras los primeros golpes, el vehículo dio varios trompos y terminó con importantes destrozos. La Plata: motociclista perdió la vida tras chocar contra una camioneta estacionada y luego contra un auto A raíz del impacto, el conductor, de 25 años, logró salir del auto por sus propios medios , pero murió poco después como consecuencia de las graves heridas . En tanto, el otro ocupante, de aproximadamente 30 años, sufrió politraumatismos y fue asistido por personal del SAME, que lo trasladó al Hospital Tornú. En el lugar trabajaron ambulancias terrestres y unidades aéreas del SAME, agentes de la Policía de la Ciudad, Bomberos y personal de Policía Científica. Sobre el asfalto quedaron las marcas de frenada del vehículo y restos que daban cuenta de la violencia del choque. Los investigadores buscan establecer qué provocó que el conductor perdiera el control del Volkswagen Bora. Entre las hipótesis ",
-          "image_url": "https://media.perfil.com/prod/images/gm_preview/1a57c1608d15-autopista2.webp",
-          "url": "https://www.perfil.com/sociedad/un-joven-murio-y-otro-resulto-herido-tras-un-choque-y-vuelco-en-la-general-paz-aHXQh8C3Zhlv",
-          "published_at": "2026-12-27T13:43:10+00:00"
+          "original_title": "Victoria Villarruel, Patricia Bullrich y Mauricio Macri: los cabos sueltos de Javier Milei para 2027",
+          "snippet": "La vicepresidenta reaparece este lunes en una entrevista luego de dos años, la senadora le sube el precio a su apoyo a LLA y el jefe del PRO estira los tiempos. Tres incógnitas que condicionan el sueño oficialista de ganar en primera vuelta.",
+          "body_excerpt": "La vicepresidenta reaparece este lunes en una entrevista luego de dos años, la senadora le sube el precio a su apoyo a LLA y el jefe del PRO estira los tiempos. Tres incógnitas que condicionan el sueño oficialista de ganar en primera vuelta. Javier Milei cierra el año con la campaña por la reelección en 2027 como principal objetivo declarado y varias incógnitas políticas que definirán si podrá convertirse en el primer presidente no peronista en gobernar dos mandatos consecutivos. Ya sin PASO que ordene la oferta dentro de su propia tropa, La Libertad Avanza se enfrenta a tres cabos sueltos: Victoria Villarruel , Patricia Bullrich y Mauricio Macri . El contenido al que quiere acceder es exclusivo para suscriptores. Para evitar el balotaje y ganar en primera vuelta, Milei necesita superar el 45% de los votos , o llegar al 40% con diez puntos de ventaja sobre el segundo. Con ese umbral, cada desprendimiento en el electorado propio puede costarle la presidencia . En ese contexto, la Casa Rosada tiene tres amenazas políticas no resueltas a diez meses de las elecciones 2027 . Villarruel da cada vez más señales de que podría competir por afuera de La Libertad Avanza, Bullrich negocia desde adentro y Macri dosifica un apoyo que nunca terminó de romperse ni de consolidarse. El abordaje que los hermanos Milei le den a cada uno de estos frentes definirá el grado de cohesión con el que el oficialismo llegue a octubre. Este lunes a las 18:00, la vicepresidenta volverá al centro de la escena con una entrevista en el streaming de Crónica, con Facundo Pedrini y Ernesto Hadida. Será su prim",
+          "image_url": "https://media.ambito.com/p/c34f719444a9dcfa79946556ec72496e/adjuntos/239/imagenes/043/857/0043857631/1200x675/1634x752:1654x772/bullrich-macri-milei-villarruel.jpg",
+          "url": "https://www.ambito.com/politica/victoria-villarruel-patricia-bullrich-y-mauricio-macri-los-cabos-sueltos-javier-milei-2027-n6359981",
+          "published_at": "2026-12-27T15:46:00+00:00"
         }
       ]
     },
@@ -316,7 +399,7 @@
       "source_count": 2,
       "lead_image": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
       "headline_es": "Cohouse BoGard / Groep 3",
-      "plain_tldr": "cohouse BoGard brings a contemporary way of living to the outskirts of the city: small-scale cohousing where p",
+      "plain_tldr": "cohouse BoGard brings a contemporary way of living to the outskirts of the city: small-scale cohousing where",
       "summary_neutral": "Cohouse BoGard brings a contemporary way of living to the outskirts of the city: small-scale cohousing where privacy and a sense of community reinforce one another, with the open nature reserve of the Wulgenbroeken right on the doorstep.",
       "framing_comparison": "Cubierto en paralelo por ArchDaily, ArchDaily en Español. Contrastá los titulares originales para ver qué destaca cada redacción.",
       "bias_breakdown": {
@@ -404,7 +487,7 @@
       "source_count": 2,
       "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
       "headline_es": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "plain_tldr": "riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highw",
+      "plain_tldr": "riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main",
       "summary_neutral": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "framing_comparison": "Cubierto en paralelo por BBC News (World), Reuters (Global). Contrastá los titulares originales para ver qué destaca cada redacción.",
       "bias_breakdown": {
@@ -580,7 +663,7 @@
       "source_count": 2,
       "lead_image": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93d8/newsletter/01_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604487",
       "headline_es": "Côté Bougie Flagship Store / Benhamou Studio",
-      "plain_tldr": "designed by Benhamou Studio, under the direction of interior architect and creative director Youssef Benhamou,",
+      "plain_tldr": "designed by Benhamou Studio, under the direction of interior architect and creative director Youssef",
       "summary_neutral": "Designed by Benhamou Studio, under the direction of interior architect and creative director Youssef Benhamou, the Côté Bougie flagship store in Casablanca is a 107 m² space where architecture, materiality and light are made to work together. The candle house, born in Marrakech, ",
       "framing_comparison": "Cubierto en paralelo por ArchDaily, ArchDaily en Español. Contrastá los titulares originales para ver qué destaca cada redacción.",
       "bias_breakdown": {
@@ -668,7 +751,7 @@
       "source_count": 2,
       "lead_image": "https://images.adsttc.com/media/images/6b16/d463/1c13/4b00/01b8/8496/newsletter/HFW1.jpg?1796658376",
       "headline_es": "Floating Forms House / MUAZ RAHMAN ARCHITECTS",
-      "plain_tldr": "appearing to hover above the landscape, floating forms and overlapping planes give this residence its distinct",
+      "plain_tldr": "appearing to hover above the landscape, floating forms and overlapping planes give this residence its",
       "summary_neutral": "Appearing to hover above the landscape, floating forms and overlapping planes give this residence its distinctive architectural character. Set within a half-acre site in Kochi , this 12,000 sq ft home explores weight, balance and spatial openness. Its defining suspended wall exte",
       "framing_comparison": "Cubierto en paralelo por ArchDaily, ArchDaily en Español. Contrastá los titulares originales para ver qué destaca cada redacción.",
       "bias_breakdown": {
@@ -1016,7 +1099,7 @@
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-27T16:10:57.071436+00:00",
+      "published_at": "2026-12-27T16:19:07.521148+00:00",
       "source_count": 1,
       "lead_image": "",
       "headline_es": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
@@ -1072,7 +1155,7 @@
           "body_excerpt": "",
           "image_url": "",
           "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers",
-          "published_at": "2026-12-27T16:10:57.071436+00:00"
+          "published_at": "2026-12-27T16:19:07.521148+00:00"
         }
       ]
     },
@@ -1083,9 +1166,9 @@
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-27T16:10:57.070885+00:00",
+      "published_at": "2026-12-27T16:19:07.520807+00:00",
       "source_count": 1,
-      "lead_image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F6%2F6%2F3%2F13633669-1-eng-GB%2Fafa6d56c2c33-thai1.png?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+      "lead_image": "",
       "headline_es": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
       "plain_tldr": "in Focus: Thai-Cambodian border, a year after latest ceasefire",
       "summary_neutral": "Cobertura registrada en 1 fuente(s). Abrí el comparador para revisar titulares y propiedad editorial.",
@@ -1137,9 +1220,76 @@
           "original_title": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
           "snippet": "",
           "body_excerpt": "",
-          "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F6%2F6%2F3%2F13633669-1-eng-GB%2Fafa6d56c2c33-thai1.png?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+          "image_url": "",
           "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire",
-          "published_at": "2026-12-27T16:10:57.070885+00:00"
+          "published_at": "2026-12-27T16:19:07.520807+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-d642f66b13",
+      "topic": "ia",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T16:19:07.520439+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
+      "plain_tldr": "china's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
+      "summary_neutral": "Cobertura registrada en 1 fuente(s). Abrí el comparador para revisar titulares y propiedad editorial.",
+      "framing_comparison": "Por ahora reportado por Nikkei Asia. Conviene verificar si otros medios suman cobertura.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "nikkei-asia",
+          "source_name": "Nikkei Asia",
+          "lang": "en",
+          "region": "asia_oriental",
+          "tier": 1,
+          "longform": false,
+          "topic": "ia",
+          "bias": "center",
+          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Nikkei Inc. (Japón)",
+          "pr_risk": "bajo",
+          "original_title": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
+          "snippet": "",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+          "published_at": "2026-12-27T16:19:07.520439+00:00"
         }
       ]
     },
@@ -1211,68 +1361,6 @@
       ]
     },
     {
-      "id": "st-dceff49e69",
-      "topic": "argentina",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": true,
-      "published_at": "2026-12-27T12:30:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://cenital.com/wp-content/uploads/2026/12/Cenital_Rediseno2026_Portada-Notas_Kohan_Web_42-1.jpg",
-      "headline_es": "Árbitros: de William Boo a Javier Castrilli",
-      "plain_tldr": "imparten justicia de manera ecuánime, o deberían",
-      "summary_neutral": "Imparten justicia de manera ecuánime, o deberían. Enemigos de todos, son los que, al fin de cuentas, tienen el manejo del tiempo.",
-      "framing_comparison": "Por ahora reportado por Cenital. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "cenital",
-          "source_name": "Cenital",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": true,
-          "topic": "argentina",
-          "bias": "center",
-          "bias_source": "Referencia editorial Argentina (Centro / Análisis político-económico)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Cenital (independiente por membresías)",
-          "pr_risk": "bajo",
-          "original_title": "Árbitros: de William Boo a Javier Castrilli",
-          "snippet": "Imparten justicia de manera ecuánime, o deberían. Enemigos de todos, son los que, al fin de cuentas, tienen el manejo del tiempo.",
-          "body_excerpt": "Usá este botón para cambiar entre claro, oscuro y automático. Abrí el menú y tocá el ícono del sol junto al buscador para cambiar de tema. Tocá este botón para cambiar entre claro, oscuro y automático. Imparten justicia de manera ecuánime, o deberían. Enemigos de todos, son los que, al fin de cuentas, tienen el manejo del tiempo. Tenía nombre extranjero y apellido de abucheo: se llamaba William Boo. Era uno de los árbitros de Titanes en el ring. Cumplió una función primordial en mi formación de infancia, y presiento que en la de muchos otros también. Porque asumía, siendo referí, una condición singular: era malo. Malo no por su ineficacia, no por su impericia, no porque no supiese el reglamento o errase en su aplicación; era malo ni más ni menos que porque estaba de parte de los malos . En ese mundo, el de Titanes en el ring, perfectamente dividido entre buenos y malos, estaba del lado de los malos. Los ayudaba en el ring de manera por demás ostensible, sobre todo haciéndose el distraído cuando ellos cometían alguna infracción inadmisible (y pocas cosas exaltan tanto a los niños espectadores como el hecho de que un personaje en escena no advierta algo que ellos, desde afuera, pueden ver con claridad). Era malo: William Boo era malo. Los chicos lo sabían y por eso lo abucheaban; al ver que no se inmutaba, que le era indistinto o hasta grato, confirmaban su parecer. Pero William Boo no era uno de los luchadores de Titanes en el ring, era uno de los árbitros. Y se supone que de los árbitros había que esperar una estricta imparcialidad, que tenían que ser neutrales para imparti",
-          "image_url": "https://cenital.com/wp-content/uploads/2026/12/Cenital_Rediseno2026_Portada-Notas_Kohan_Web_42-1.jpg",
-          "url": "https://cenital.com/arbitros-de-william-boo-a-javier-castrilli/",
-          "published_at": "2026-12-27T12:30:00+00:00"
-        }
-      ]
-    },
-    {
       "id": "st-06627cfe54",
       "topic": "ia",
       "region": "america_norte",
@@ -1283,7 +1371,7 @@
       "source_count": 1,
       "lead_image": "",
       "headline_es": "Publishing Git repos with a static site generator",
-      "plain_tldr": "publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public",
+      "plain_tldr": "publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their",
       "summary_neutral": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static fil",
       "framing_comparison": "Por ahora reportado por Simon Willison's Weblog. Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
@@ -1336,73 +1424,6 @@
           "image_url": "",
           "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
           "published_at": "2026-12-27T12:25:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-5371bb141c",
-      "topic": "ia",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T11:54:04+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Endings and Beginnings",
-      "plain_tldr": "endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and wha",
-      "summary_neutral": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices a",
-      "framing_comparison": "Por ahora reportado por Simon Willison's Weblog. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
-      "articles": [
-        {
-          "source_id": "simon-willison",
-          "source_name": "Simon Willison's Weblog",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "ia",
-          "bias": "center",
-          "bias_source": "Newsletter/blog técnico independiente de altísima señal sobre LLMs e ingeniería IA",
-          "factuality": "very_high",
-          "ownership_type": "independiente",
-          "owner_detail": "Autor independiente (sin patrocinadores)",
-          "pr_risk": "bajo",
-          "original_title": "Endings and Beginnings",
-          "snippet": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many ",
-          "body_excerpt": "Endings and Beginnings . Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first. Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place. And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it. This is a link post by Simon Willison, posted on 27th December 2026",
-          "image_url": "",
-          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-          "published_at": "2026-12-27T11:54:04+00:00"
         }
       ]
     },
@@ -1551,7 +1572,7 @@
       "source_count": 1,
       "lead_image": "https://graffica.ams3.digitaloceanspaces.com/2026/12/U4PyKCAw-artifices-cafe-barsel-brandsummit-coleccion-768x512.webp",
       "headline_es": "Brandsummit diseña el packaging de Artífices, los cafés de tres chefs Michelin",
-      "plain_tldr": "brandsummit firma Artífices para Café Barsel: tres envases inspirados en la cocina de José Manuel Miguel, Espe",
+      "plain_tldr": "brandsummit firma Artífices para Café Barsel: tres envases inspirados en la cocina de José Manuel Miguel",
       "summary_neutral": "Brandsummit firma Artífices para Café Barsel: tres envases inspirados en la cocina de José Manuel Miguel, Esperança Cano y Kiko Moya.",
       "framing_comparison": "Por ahora reportado por Gràffica. Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
@@ -1685,7 +1706,7 @@
       "source_count": 1,
       "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/weetap-bank-card-filament-multigenerational-families-sq-1024x1024.jpg",
       "headline_es": "Weetap bank card clips together to make spending a shared experience",
-      "plain_tldr": "scottish design studio Filament has created a split bank card that only works when both parts are connected, e",
+      "plain_tldr": "scottish design studio Filament has created a split bank card that only works when both parts are connected",
       "summary_neutral": "Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money together. The post Weetap bank card clips together to make spending a shared experience appeared first on De",
       "framing_comparison": "Por ahora reportado por Dezeen (Design). Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
@@ -1819,7 +1840,7 @@
       "source_count": 1,
       "lead_image": "https://media.wired.com/photos/6b1c0177482bc7fa53c74707/master/pass/120826-ETW-Smoking%20Raccon.jpg",
       "headline_es": "Social Media Is Experiencing Its Big Tobacco Moment",
-      "plain_tldr": "five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the f",
+      "plain_tldr": "five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the",
       "summary_neutral": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
       "framing_comparison": "Por ahora reportado por WIRED. Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
@@ -2784,9 +2805,9 @@
       "owner_detail": "Grupo Octubre (SUTERH)",
       "factuality": "mixed",
       "pr_risk": "bajo",
-      "status": "error",
-      "articles_fetched": 0,
-      "error": "404 Client Error: Not Found for url: https://www.pagina12.com.ar/rss/portada/"
+      "status": "ok",
+      "articles_fetched": 3,
+      "error": ""
     }
   ]
 }
