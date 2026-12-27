@@ -1,7 +1,7 @@
 {
-  "schema_version": "1.0",
-  "updated_at": "2026-12-27T12:45:00-03:00",
-  "description": "Preferencias personales de curaduría para good morning Nico!. El motor Python y Gemini leen este archivo automáticamente en cada edición para descartar ruido y afinar el criterio.",
+  "schema_version": "2.0",
+  "updated_at": "2026-12-27T13:50:00-03:00",
+  "description": "Rúbrica editorial y preferencias personales de curaduría para good morning Nico!. El motor Python y Gemini leen este archivo automáticamente en cada edición.",
   "blocked_keywords": [
     "horóscopo",
     "farándula",
@@ -11,18 +11,106 @@
     "apuestas deportivas",
     "celebrity gossip",
     "best deals",
-    "black friday deals"
+    "black friday deals",
+    "accidente fatal",
+    "choque en",
+    "policiales"
   ],
   "deprioritized_patterns": [
-    "Notas puramente promocionales de electrodomésticos o gadgets de consumo sin valor de diseño o arquitectura",
-    "Listados SEO genéricos del estilo 'los 10 mejores...' sin tesis editorial",
-    "Polémicas menores de redes sociales sin impacto institucional, urbano o tecnológico"
+    "Publi-notas de mansiones de lujo, decoración aspiracional o real estate sin interés tectónico ni urbano",
+    "Campañas publicitarias comerciales o packaging de marca sin tesis visual ni valor editorial",
+    "Rondas de inversión de startups de IA, noticias bursátiles de Big Tech o listados SEO tipo 'los 10 mejores...'",
+    "Reviews de celulares, videojuegos, electrodomésticos o gadgets de consumo masivo",
+    "Accidentes de tránsito, crímenes comunes, desastres locales aislados sin peso político y farándula"
   ],
   "preferred_angles": [
-    "Arquitectura crítica, urbanismo, vivienda, espacio público y obra contemporánea con rigor",
-    "Diseño gráfico, industrial, editorial y sistemas visuales",
-    "Inteligencia artificial aplicada, regulación, infraestructura y debate cultural sin humo",
-    "Geopolítica comparada con voces locales de América del Sur, Asia Oriental, Asia Occidental y África"
+    "Arquitectura: urbanismo, vivienda, espacio público, concursos y premios abiertos, ensayos/teoría contemporánea, detalle constructivo, bienales y nuevas técnicas constructivas",
+    "Diseño: diseño industrial, tipografía, libros, sistemas visuales, UX y webs interactivas, fotografía, exhibiciones y muestras en Ciudad de Buenos Aires, ensayos",
+    "IA: flujos de trabajo reales, modelos nuevos con capacidades y benchmarks serios, impacto cultural, regulación, geopolítica de la IA y ensayos críticos sobre IA y sociedad",
+    "Filosofía: filosofía contemporánea, cultura, estética, ciudad y ensayos de ideas; capitalismo, trabajo y crítica social global; historia de la filosofía y relecturas actuales de clásicos",
+    "Gobiernos: geopolítica, reordenamiento de poder, comercio global y alianzas (contraste Occidente vs. voces locales), crisis políticas, elecciones relevantes, conflictos armados con contexto y economía internacional",
+    "Argentina / BA: política nacional, economía real y CABA/urbanismo como base + prioridad fuerte en universidad pública, ciencia, cultura y exhibiciones, medios, desinformación pública y debates culturales argentinos"
   ],
+  "subtopic_rubric": {
+    "arquitectura": {
+      "prioritize": [
+        "Urbanismo y espacio público",
+        "Vivienda",
+        "Concursos y premios abiertos",
+        "Ensayos y teoría contemporánea",
+        "Detalle y técnicas constructivas nuevas",
+        "Bienales"
+      ],
+      "exclude": [
+        "Mansiones de lujo puramente promocionales",
+        "Interiorismo comercial banal",
+        "Real estate sin tesis urbana ni tectónica"
+      ]
+    },
+    "diseno": {
+      "prioritize": [
+        "Diseño industrial",
+        "Tipografía y libros",
+        "Sistemas visuales",
+        "UX y webs interactivas",
+        "Fotografía",
+        "Exhibiciones y muestras (especialmente en Ciudad de Buenos Aires)",
+        "Ensayos de diseño"
+      ],
+      "exclude": [
+        "Packaging comercial genérico o prensa de agencias de publicidad sin propuesta formal",
+        "Gadgets de consumo o ofertas"
+      ]
+    },
+    "ia": {
+      "prioritize": [
+        "Flujos de trabajo concretos",
+        "Modelos nuevos, capacidades reales y benchmarks serios",
+        "Impacto cultural",
+        "Regulación",
+        "Geopolítica de la IA",
+        "Ensayos críticos y pensamiento profundo sobre IA y sociedad"
+      ],
+      "exclude": [
+        "Rondas de financiamiento de startups sin avance técnico verificable",
+        "Humo bursátil o promesas vacías"
+      ]
+    },
+    "filosofia": {
+      "prioritize": [
+        "Filosofía contemporánea, cultura, estética, ciudad y ensayos de ideas",
+        "Capitalismo, trabajo y crítica social global",
+        "Historia de la filosofía y relecturas actuales de autores clásicos"
+      ],
+      "exclude": [
+        "Autoayuda, productividad superficial o citas descontextualizadas"
+      ]
+    },
+    "gobiernos": {
+      "prioritize": [
+        "Geopolítica, reordenamiento de poder, comercio global y alianzas (Occidente vs. voces locales)",
+        "Crisis políticas",
+        "Elecciones relevantes",
+        "Conflictos armados con contexto",
+        "Economía internacional"
+      ],
+      "exclude": [
+        "Accidentes, tragedias o crímenes comunes sin impacto político ni estructural"
+      ]
+    },
+    "argentina": {
+      "prioritize": [
+        "Universidad pública y ciencia",
+        "Cultura y exhibiciones (especialmente CABA)",
+        "Medios, desinformación pública y debates culturales argentinos",
+        "Política nacional e institucional",
+        "Economía real",
+        "CABA y urbanismo"
+      ],
+      "exclude": [
+        "Policiales comunes, accidentes de tránsito, farándula e internas menores sin efecto real"
+      ]
+    }
+  },
   "dismissed_examples": []
 }

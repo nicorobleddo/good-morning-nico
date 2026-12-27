@@ -145,13 +145,13 @@ def semantic_cluster_articles(
     if not api_key or not articles:
         return None
 
-    # Muestreo balanceado: hasta 28 artículos por cada uno de los 6 temas (evita que cables rápidos de gobiernos desplacen arquitectura/diseño/IA)
+    # Muestreo balanceado: hasta 28 artículos por cada uno de los 6 temas (evita que cables rápidos de gobiernos desplacen arquitectura/diseño/IA/filosofía)
     by_topic: dict[str, list[tuple[int, dict[str, Any]]]] = {}
     for idx, art in enumerate(articles):
         by_topic.setdefault(art["topic"], []).append((idx, art))
 
     selected_pairs: list[tuple[int, dict[str, Any]]] = []
-    for topic_id in ("arquitectura", "diseno", "ia", "tecnologia", "gobiernos", "argentina"):
+    for topic_id in ("arquitectura", "diseno", "ia", "filosofia", "gobiernos", "argentina"):
         bucket = sorted(
             by_topic.get(topic_id, []),
             key=lambda pair: (-(pair[1].get("tier", 2)), pair[1].get("published_at", "")),
@@ -173,21 +173,24 @@ def semantic_cluster_articles(
     ]
 
     deprioritized = preferences.get("deprioritized_patterns") or []
+    subtopic_rubric = preferences.get("subtopic_rubric") or {}
     dismissed = (preferences.get("dismissed_examples") or [])[-25:]
 
     prompt = (
-        "Sos el editor jefe de 'good morning Nico!', una app de noticias curadas para un lector de Arquitectura, Diseño, IA, Tecnología, Gobiernos y Argentina/BA.\n"
+        "Sos el editor jefe de 'good morning Nico!', un diario personal de alto rigor para un estudiante de Arquitectura, editor y estratega cultural en Buenos Aires.\n"
         "Tu tarea es seleccionar y agrupar los artículos más sustanciales del lote recibido en EXACTAMENTE "
         f"{max_clusters} historias.\n\n"
         "REGLAS ESTRICTAS (OBLIGATORIAS):\n"
-        "1. CUPO TEMÁTICO EXACTO: devolvé 4 historias de arquitectura, 4 de diseno, 4 de ia, 4 de tecnologia, 4 de gobiernos y 4 de argentina (4 x 6 = 24). Nunca superes 5 historias de un mismo tema.\n"
-        "2. Agrupá en un mismo cluster artículos que cubran el MISMO hecho aunque estén en idiomas distintos (inglés + español) o en regiones distintas.\n"
-        "3. Priorizá historias con múltiples fuentes, medios de tier 1 y contraste entre voces locales (América del Sur, Asia Oriental, Asia Occidental, África) y prensa occidental.\n"
-        "4. Incluí historias de las 6 regiones (america_sur, america_norte, europa, asia_oriental, asia_occidental, africa) cuando haya notas disponibles.\n"
-        "5. DESCARTÁ por completo: farándula, deportes menores, horóscopo, notas SEO tipo 'los mejores gadgets', chismes y ruido banal.\n"
-        f"6. Respetá estos patrones a evitar del usuario: {json.dumps(deprioritized, ensure_ascii=False)}\n"
-        f"7. Ejemplos concretos que el usuario marcó como 'No me interesa': {json.dumps(dismissed, ensure_ascii=False)}\n\n"
-        'Devolvé JSON estricto con este formato: {"clusters": [{"topic": "arquitectura|diseno|ia|tecnologia|gobiernos|argentina", "region": "america_sur|america_norte|europa|asia_oriental|asia_occidental|africa", "article_indices": [0, 14]}]}\n\n'
+        "1. CUPO TEMÁTICO EXACTO: devolvé 4 historias de arquitectura, 4 de diseno, 4 de ia, 4 de filosofia, 4 de gobiernos y 4 de argentina (4 x 6 = 24). Nunca superes 5 historias de un mismo tema.\n"
+        "2. RÚBRICA DE SUBTEMAS POR TEMÁTICA (seguila con rigor estricto; priorizá 'prioritize' y descartá 'exclude'):\n"
+        f"{json.dumps(subtopic_rubric, ensure_ascii=False)}\n"
+        "3. Agrupá en un mismo cluster artículos que cubran el MISMO hecho aunque estén en idiomas distintos (inglés, español o japonés) o en regiones distintas.\n"
+        "4. Priorizá historias con múltiples fuentes, medios de tier 1 (Divisare, Arquitectura Viva, Metalocus, AXIS, Casa BRUTUS, Gooood, VM SPACE, Design Indaba, magCulture, Ethic, El País Ideas, Revista Anfibia, Aeon, El Orden Mundial, The Conversation, Bustler) y contraste entre voces locales y prensa occidental.\n"
+        "5. Incluí historias de las 6 regiones (america_sur, america_norte, europa, asia_oriental, asia_occidental, africa) cuando haya notas disponibles.\n"
+        "6. Asigná a cada cluster un campo 'subtopic' corto (1 a 3 palabras en español, ej. 'Concursos', 'Urbanismo', 'Tipografía', 'Exhibiciones CABA', 'Flujos de trabajo', 'Crítica social', 'Geopolítica', 'Universidad y ciencia').\n"
+        f"7. Descartá estos patrones: {json.dumps(deprioritized, ensure_ascii=False)}\n"
+        f"8. Ejemplos que el usuario marcó como 'No me interesa': {json.dumps(dismissed, ensure_ascii=False)}\n\n"
+        'Devolvé JSON estricto con este formato: {"clusters": [{"topic": "arquitectura|diseno|ia|filosofia|gobiernos|argentina", "subtopic": "Etiqueta corta 1-3 palabras", "region": "america_sur|america_norte|europa|asia_oriental|asia_occidental|africa", "article_indices": [0, 14]}]}\n\n'
         f"ARTÍCULOS:\n{json.dumps(compact_pool, ensure_ascii=False)}"
     )
 
@@ -212,6 +215,7 @@ def _build_batch_prompt(batch: list[dict[str, Any]]) -> str:
         compact_input.append({
             "id": story["id"],
             "topic": story["topic"],
+            "subtopic": story.get("subtopic", ""),
             "region": story.get("region", "europa"),
             "model": story["analysis_model"],
             "is_blindspot": story["is_blindspot"],
@@ -239,7 +243,8 @@ def _build_batch_prompt(batch: list[dict[str, Any]]) -> str:
         '  "stories": [\n'
         "    {\n"
         '      "id": "igual al recibido",\n'
-        '      "headline_es": "Titular descriptivo y claro en español rioplatense (máx 105 caracteres)",\n'
+        '      "subtopic": "Etiqueta corta de 1 a 3 palabras en español (ej. Concursos, Urbanismo, Detalle, Tipografía, Exhibiciones, Flujos de trabajo, Crítica social, Historia de las ideas, Geopolítica, Universidad y ciencia)",\n'
+        '      "headline_es": "Titular descriptivo y claro en español rioplatense (máx 105 caracteres; traducir siempre si viene en inglés o japonés)",\n'
         '      "plain_tldr": "Frase ultra simple y directa que complete la idea \'Trata sobre ...\' (SIN escribir las palabras \'Trata sobre\', empezando en minúscula, máx 115 caracteres, explicando en criollo qué pasó para que el lector decida en 2 segundos si le importa).",\n'
         '      "summary_neutral": "Síntesis factual de 2 a 3 oraciones con lo confirmado entre fuentes.",\n'
         '      "framing_comparison": "1 a 2 oraciones contrastando qué enfatiza, cita u omite cada medio (incluyendo contraste geográfico si hay voces locales vs occidentales).",\n'
@@ -342,7 +347,7 @@ def enrich_stories(stories: list[dict[str, Any]]) -> tuple[list[dict[str, Any]],
                     if sid not in by_id:
                         continue
                     target = by_id[sid]
-                    for field in ("headline_es", "plain_tldr", "summary_neutral", "framing_comparison", "blindspot_reason"):
+                    for field in ("subtopic", "headline_es", "plain_tldr", "summary_neutral", "framing_comparison", "blindspot_reason"):
                         if item.get(field):
                             val = str(item[field]).strip()
                             target[field] = _clean_plain_tldr(val) if field == "plain_tldr" else val

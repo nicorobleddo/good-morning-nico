@@ -1,6 +1,6 @@
 {
   "app_name": "good morning Nico!",
-  "app_subtitle": "Tu edición personal de arquitectura, diseño, IA, tecnología, gobiernos y verificación AR/BA",
+  "app_subtitle": "Tu edición personal de arquitectura, diseño, IA, filosofía, gobiernos y verificación AR/BA",
   "language": "es-AR",
   "timezone": "America/Argentina/Buenos_Aires",
   "schedule_description": "Dos ediciones automáticas por día (07:30 y 18:30 hora AR) + disparo manual",
@@ -10,12 +10,21 @@
       "label": "Arquitectura",
       "short_label": "Arq",
       "model": "disciplinary",
-      "max_age_hours": 96,
-      "description": "Obra contemporánea, urbanismo, vivienda, políticas territoriales y crítica disciplinar.",
+      "max_age_hours": 144,
+      "description": "Urbanismo, vivienda, espacio público, concursos y premios abiertos, ensayos contemporáneos, detalle, bienales y nuevas técnicas constructivas.",
+      "subtopics": [
+        "Urbanismo y espacio público",
+        "Vivienda",
+        "Concursos y premios",
+        "Ensayos y teoría",
+        "Detalle y técnica constructiva",
+        "Bienales y exhibiciones"
+      ],
       "keywords": [
-        "architecture", "architect", "architectural", "urbanism", "housing", "museum", "pavilion",
-        "arquitectura", "arquitecto", "urbanismo", "vivienda", "ciudad", "patrimonio", "bienal",
-        "pritzker", "zoning", "masterplan", "timber", "concrete", "adaptive reuse", "public space"
+        "architecture", "architect", "architectural", "urbanism", "housing", "public space",
+        "competition", "open call", "award", "biennale", "detail", "tectonic", "timber", "concrete",
+        "essay", "theory", "arquitectura", "arquitecto", "urbanismo", "vivienda", "espacio público",
+        "concurso", "premio", "bienal", "detalle", "técnica constructiva", "patrimonio", "ciudad"
       ]
     },
     {
@@ -23,12 +32,22 @@
       "label": "Diseño",
       "short_label": "Diseño",
       "model": "disciplinary",
-      "max_age_hours": 96,
-      "description": "Diseño industrial, gráfico, tipografía, sistemas visuales y cultura material.",
+      "max_age_hours": 144,
+      "description": "Diseño industrial, tipografía, libros, sistemas visuales, UX y webs interactivas, fotografía, exhibiciones (incluyendo CABA) y ensayos.",
+      "subtopics": [
+        "Diseño industrial",
+        "Tipografía y libros",
+        "Sistemas visuales",
+        "UX y web interactiva",
+        "Fotografía",
+        "Exhibiciones y muestras",
+        "Ensayos de diseño"
+      ],
       "keywords": [
-        "design", "designer", "typography", "branding", "industrial design", "furniture",
-        "diseño", "tipografía", "identidad visual", "mobiliario", "gráfico", "packaging",
-        "exhibition", "interface", "ux", "editorial design", "poster", "museum design"
+        "design", "designer", "industrial design", "typography", "typeface", "book", "magazine",
+        "editorial", "visual system", "ux", "interactive", "web design", "photography", "exhibition",
+        "diseño", "diseño industrial", "tipografía", "libros", "sistemas visuales", "fotografía",
+        "exhibición", "muestra", "buenos aires", "ensayo", "mobiliario"
       ]
     },
     {
@@ -36,25 +55,43 @@
       "label": "Inteligencia Artificial",
       "short_label": "IA",
       "model": "disciplinary",
-      "max_age_hours": 72,
-      "description": "Modelos fundacionales, agentes, regulación, copyright, infraestructura e impacto laboral.",
+      "max_age_hours": 96,
+      "description": "Flujos de trabajo reales, modelos nuevos y benchmarks serios, impacto cultural, regulación, geopolítica de la IA y ensayos críticos sobre IA y sociedad.",
+      "subtopics": [
+        "Flujos de trabajo",
+        "Modelos y benchmarks",
+        "Impacto cultural",
+        "Regulación",
+        "Geopolítica de la IA",
+        "Ensayos críticos"
+      ],
       "keywords": [
-        "ai", "artificial intelligence", "llm", "openai", "anthropic", "gemini", "deepmind",
-        "claude", "gpt", "machine learning", "inteligencia artificial", "modelo", "agente",
-        "nvidia", "deepseek", "copyright", "training data", "ai act", "synthetic", "automation"
+        "ai", "artificial intelligence", "llm", "agent", "workflow", "benchmark", "eval",
+        "openai", "anthropic", "gemini", "deepmind", "claude", "deepseek", "huawei", "nvidia",
+        "regulation", "ai act", "copyright", "geopolitics", "inteligencia artificial", "modelo",
+        "flujo de trabajo", "regulación", "geopolítica", "sociedad", "cultura"
       ]
     },
     {
-      "id": "tecnologia",
-      "label": "Tecnología",
-      "short_label": "Tech",
+      "id": "filosofia",
+      "label": "Filosofía",
+      "short_label": "Filosofía",
       "model": "disciplinary",
-      "max_age_hours": 72,
-      "description": "Plataformas, hardware, semiconductores, privacidad, redes y economía digital.",
+      "max_age_hours": 240,
+      "description": "Filosofía contemporánea, cultura, estética, ciudad y ensayos de ideas; capitalismo, trabajo y crítica social global; historia de la filosofía y relecturas de clásicos.",
+      "subtopics": [
+        "Filosofía contemporánea",
+        "Estética y cultura",
+        "Capitalismo y trabajo",
+        "Crítica social global",
+        "Historia y clásicos",
+        "Ciudad e ideas"
+      ],
       "keywords": [
-        "tech", "technology", "apple", "google", "meta", "microsoft", "chip", "semiconductor",
-        "privacy", "antitrust", "cybersecurity", "tecnología", "hardware", "smartphone",
-        "robotics", "energy", "data center", "cloud", "open source", "regulation"
+        "philosophy", "philosopher", "essay", "aesthetics", "capitalism", "work", "labor",
+        "social critique", "critical theory", "ethics", "politics", "modernity", "culture", "ideas",
+        "filosofía", "filósofo", "ensayo", "estética", "capitalismo", "trabajo", "crítica social",
+        "historia de la filosofía", "pensamiento", "siglo xxi", "sociedad", "democracia", "cultura"
       ]
     },
     {
@@ -62,13 +99,20 @@
       "label": "Gobiernos",
       "short_label": "Gobiernos",
       "model": "political",
-      "max_age_hours": 48,
-      "description": "Geopolítica, políticas públicas, elecciones, economía internacional y organismos multilaterales.",
+      "max_age_hours": 72,
+      "description": "Geopolítica, comercio global y alianzas (Occidente vs. voces locales), crisis políticas, elecciones relevantes, conflictos armados y economía internacional.",
+      "subtopics": [
+        "Geopolítica y alianzas",
+        "Crisis políticas",
+        "Elecciones relevantes",
+        "Conflictos armados",
+        "Economía internacional"
+      ],
       "keywords": [
-        "government", "president", "parliament", "congress", "election", "policy", "sanctions",
-        "treaty", "gobierno", "elecciones", "congreso", "estado", "geopolítica", "diplomacy",
-        "economy", "central bank", "tariffs", "un", "european union", "china", "united states",
-        "ukraine", "middle east", "climate policy"
+        "geopolitics", "government", "election", "crisis", "conflict", "war", "diplomacy",
+        "trade", "sanctions", "alliance", "central bank", "global economy", "tariffs", "treaty",
+        "geopolítica", "gobierno", "elecciones", "crisis política", "conflicto", "economía internacional",
+        "alianzas", "comercio global", "diplomacia", "otan", "china", "estados unidos", "medio oriente"
       ]
     },
     {
@@ -76,12 +120,20 @@
       "label": "Argentina / BA",
       "short_label": "AR / BA",
       "model": "political",
-      "max_age_hours": 48,
-      "description": "Coyuntura nacional, Ciudad de Buenos Aires, Provincia de Buenos Aires, economía y política local.",
+      "max_age_hours": 72,
+      "description": "Política nacional, economía real y CABA/urbanismo como base + foco fuerte en universidad pública, ciencia, cultura, exhibiciones, medios y debates culturales argentinos.",
+      "subtopics": [
+        "Universidad y ciencia",
+        "Cultura y exhibiciones",
+        "Medios y debates culturales",
+        "Política nacional",
+        "Economía real",
+        "CABA y urbanismo"
+      ],
       "keywords": [
-        "argentina", "buenos aires", "caba", "amba", "milei", "congreso", "senado", "diputados",
-        "inflación", "dólar", "bcra", "kicillof", "macri", "subte", "pba", "gobierno nacional",
-        "corte suprema", "presupuesto", "universidad", "unsam", "uba"
+        "argentina", "buenos aires", "caba", "amba", "universidad", "unsam", "uba", "conicet",
+        "ciencia", "cultura", "muestra", "exhibición", "malba", "proa", "medios", "desinformación",
+        "debate cultural", "milei", "congreso", "presupuesto", "economía", "inflación", "código urbanístico"
       ]
     }
   ],

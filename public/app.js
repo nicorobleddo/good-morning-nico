@@ -148,6 +148,11 @@
     return found ? found.description : "";
   }
 
+  function formatTopicKicker(story) {
+    const base = getTopicLabel(story.topic);
+    return story.subtopic ? `${base} · ${story.subtopic}` : base;
+  }
+
   function getRegionLabel(regionId) {
     return REGION_LABELS[regionId] || regionId || "";
   }
@@ -269,7 +274,7 @@
           { id: "arquitectura", label: "Arquitectura", model: "disciplinary" },
           { id: "diseno", label: "Diseño", model: "disciplinary" },
           { id: "ia", label: "Inteligencia Artificial", model: "disciplinary" },
-          { id: "tecnologia", label: "Tecnología", model: "disciplinary" },
+          { id: "filosofia", label: "Filosofía", model: "disciplinary" },
           { id: "gobiernos", label: "Gobiernos", model: "political" },
           { id: "argentina", label: "Argentina / BA", model: "political" },
         ],
@@ -303,7 +308,7 @@
     const btn = document.getElementById("btn-theme-toggle");
     if (btn) btn.textContent = normalized === "night" ? "Día" : "Noche";
     const meta = document.getElementById("meta-theme-color");
-    if (meta) meta.setAttribute("content", normalized === "night" ? "#141413" : "#FAF8F4");
+    if (meta) meta.setAttribute("content", normalized === "night" ? "#141413" : "#FCFBFA");
   }
 
   /* ---------------- Cabecera ---------------- */
@@ -358,7 +363,7 @@
         ${renderPhotoHTML(story, "media-16x10")}
         <div class="story-meta-line">
           <div>
-            <span class="kicker-topic">${escapeHTML(getTopicLabel(story.topic))}</span>
+            <span class="kicker-topic">${escapeHTML(formatTopicKicker(story))}</span>
             <span class="meta-sep">·</span>
             <span>${story.source_count} ${story.source_count === 1 ? "fuente" : "fuentes"}${escapeHTML(regionStr)}</span>
           </div>
@@ -382,7 +387,7 @@
       <article class="rail-item" data-open-id="${escapeHTML(story.id)}">
         <div class="rail-copy">
           <div class="rail-meta">
-            <span class="${story.is_blindspot ? "kicker-blindspot" : "kicker-topic"}">${escapeHTML(getTopicLabel(story.topic))}</span>
+            <span class="${story.is_blindspot ? "kicker-blindspot" : "kicker-topic"}">${escapeHTML(formatTopicKicker(story))}</span>
             <span class="meta-sep">·</span>
             <span>${story.source_count} ${story.source_count === 1 ? "fuente" : "fuentes"}${escapeHTML(regionStr)}</span>
           </div>
@@ -405,7 +410,7 @@
         ${renderPhotoHTML(story, "media-4x3")}
         <div class="story-meta-line">
           <div>
-            <span class="${story.is_blindspot ? "kicker-blindspot" : "kicker-topic"}">${escapeHTML(getTopicLabel(story.topic))}${story.is_blindspot ? " · Punto ciego" : ""}</span>
+            <span class="${story.is_blindspot ? "kicker-blindspot" : "kicker-topic"}">${escapeHTML(formatTopicKicker(story))}${story.is_blindspot ? " · Punto ciego" : ""}</span>
             <span class="meta-sep">·</span>
             <span>${story.source_count} ${story.source_count === 1 ? "fuente" : "fuentes"}${escapeHTML(regionStr)}</span>
           </div>
@@ -436,7 +441,7 @@
             <div>
               <div class="story-meta-line" style="margin-top:0;">
                 <div>
-                  <span class="kicker-topic">${escapeHTML(getTopicLabel(story.topic))}</span>
+                  <span class="kicker-topic">${escapeHTML(formatTopicKicker(story))}</span>
                   <span class="meta-sep">·</span>
                   <span>${escapeHTML(getRegionLabel(story.region))} · ${escapeHTML(story.articles?.[0]?.source_name || "")}</span>
                 </div>
@@ -535,6 +540,7 @@
       stories = stories.filter((s) => {
         const hay = [
           s.headline_es,
+          s.subtopic,
           s.plain_tldr,
           s.summary_neutral,
           s.framing_comparison,
@@ -637,7 +643,7 @@
           <div>
             <div class="story-meta-line" style="margin-top:0">
               <div>
-                <span class="kicker-topic">${escapeHTML(getTopicLabel(first.topic))}</span>
+                <span class="kicker-topic">${escapeHTML(formatTopicKicker(first))}</span>
                 <span class="meta-sep">·</span>
                 <span>${first.source_count} ${first.source_count === 1 ? "fuente" : "fuentes"} · ${escapeHTML(getRegionLabel(first.region))}</span>
               </div>
@@ -756,7 +762,7 @@
     const body = document.getElementById("drawer-body");
 
     if (tagEl) {
-      tagEl.textContent = `${getTopicLabel(story.topic)} · ${getRegionLabel(story.region)} · ${story.source_count} ${story.source_count === 1 ? "fuente" : "fuentes"}`;
+      tagEl.textContent = `${formatTopicKicker(story)} · ${getRegionLabel(story.region)} · ${story.source_count} ${story.source_count === 1 ? "fuente" : "fuentes"}`;
     }
     if (saveBtn) saveBtn.textContent = state.savedIds.includes(story.id) ? "Guardada" : "Guardar";
 

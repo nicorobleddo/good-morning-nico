@@ -309,6 +309,7 @@ def build_story_object(
     topic_id: str,
     analysis_model: str,
     region: str,
+    subtopic: str = "",
 ) -> dict[str, Any]:
     clean_articles = []
     for a in sorted(cluster, key=lambda x: (x.get("tier", 2), -len(x.get("image_url") or ""))):
@@ -391,6 +392,7 @@ def build_story_object(
     return {
         "id": story_id,
         "topic": topic_id,
+        "subtopic": subtopic,
         "region": region,
         "geo_coverage": geo_coverage,
         "analysis_model": analysis_model,
@@ -449,8 +451,9 @@ def main() -> None:
                 continue
             tid = cl.get("topic") if cl.get("topic") in topics_by_id else cluster_arts[0]["topic"]
             reg = cl.get("region") or cluster_arts[0]["region"]
+            sub = str(cl.get("subtopic") or "").strip()
             model = topics_by_id[tid]["model"]
-            stories.append(build_story_object(cluster_arts, tid, model, reg))
+            stories.append(build_story_object(cluster_arts, tid, model, reg, subtopic=sub))
         print(f"[build_edition] Clustering semántico multilingüe: {len(stories)} historias")
 
     if not stories:

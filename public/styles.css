@@ -14,20 +14,20 @@
   --text-base: 0.95rem;
   --text-sm: 0.8125rem;
 
-  /* Paleta Día (Marfil galería + Tinta profunda + Banda cálida + Acento cobalto) */
-  --bg: #FAF8F4;
+  /* Paleta Día (Blanco hueso limpio + Tinta profunda + Banda piedra suave + Acento cobalto) */
+  --bg: #FCFBFA;
   --surface: #FFFFFF;
-  --band-warm: #F0EDE3;
+  --band-warm: #F5F4F0;
   --band-dark: #161614;
-  --band-dark-ink: #FAF8F4;
-  --band-dark-muted: #B8B3A8;
-  --band-dark-rule: rgba(250, 248, 244, 0.14);
+  --band-dark-ink: #FCFBFA;
+  --band-dark-muted: #B8B5AE;
+  --band-dark-rule: rgba(252, 251, 250, 0.14);
 
-  --ink: #151513;
-  --ink-secondary: #43413B;
-  --ink-muted: #6C6960;
-  --rule: #E4DFD4;
-  --rule-strong: #151513;
+  --ink: #141413;
+  --ink-secondary: #3E3E3B;
+  --ink-muted: #686762;
+  --rule: #E8E7E3;
+  --rule-strong: #141413;
 
   --accent: #2247CC;
   --accent-sun: #E9B436;
