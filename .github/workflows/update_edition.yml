@@ -45,7 +45,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FACTCHECK_API_KEY: ${{ secrets.FACTCHECK_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-flash-lite-latest' }}
         run: python pipeline/build_edition.py
 
       - name: Guardar snapshot de la edición en el repositorio

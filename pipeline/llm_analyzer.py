@@ -19,14 +19,12 @@ from typing import Any
 import requests
 
 DEFAULT_MODELS = [
-    "gemini-3.5-flash-lite",
-    "gemini-3.5-flash",
+    "gemini-flash-lite-latest",
     "gemini-flash-latest",
-    "gemini-2.5-flash",
+    "gemini-3.5-flash-lite",
 ]
 GENLANG_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 GENLANG_MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/models"
-VERTEX_EXPRESS_URL = "https://aiplatform.googleapis.com/v1/publishers/google/models/{model}:generateContent"
 
 _DISCOVERED_MODELS_CACHE: list[str] | None = None
 
@@ -76,7 +74,7 @@ def _discover_flash_models(api_key: str) -> list[str]:
 
 
 def _call_gemini(prompt: str, api_key: str, model: str) -> str | None:
-    endpoints = [GENLANG_URL, VERTEX_EXPRESS_URL]
+    url = GENLANG_URL.format(model=model)
     headers = {
         "Content-Type": "application/json",
         "x-goog-api-key": api_key,
@@ -88,28 +86,36 @@ def _call_gemini(prompt: str, api_key: str, model: str) -> str | None:
             "responseMimeType": "application/json",
         },
     }
-    last_err = ""
-    for base in endpoints:
-        url = base.format(model=model)
+    resp = requests.post(url, headers=headers, json=payload, timeout=55)
+    if resp.status_code == 429:
+        time.sleep(12)
         resp = requests.post(url, headers=headers, json=payload, timeout=55)
-        if resp.status_code == 429:
-            time.sleep(12)
-            resp = requests.post(url, headers=headers, json=payload, timeout=55)
-        if resp.status_code == 200:
-            data = resp.json()
-            candidates = data.get("candidates") or []
-            if not candidates:
-                last_err = f"sin candidates en {url}"
-                continue
-            parts = candidates[0].get("content", {}).get("parts") or []
-            if not parts:
-                last_err = f"sin parts en {url}"
-                continue
-            text = parts[0].get("text")
-            return _strip_json_fences(text) if text else None
-        last_err = f"HTTP {resp.status_code} en {base.split('/')[2]}: {resp.text[:240]}"
-    print(f"[llm_analyzer] {model} fallo: {last_err}")
+    if resp.status_code == 200:
+        data = resp.json()
+        candidates = data.get("candidates") or []
+        if not candidates:
+            print(f"[llm_analyzer] {model}: sin candidates")
+            return None
+        parts = candidates[0].get("content", {}).get("parts") or []
+        if not parts:
+            print(f"[llm_analyzer] {model}: sin parts")
+            return None
+        text = parts[0].get("text")
+        return _strip_json_fences(text) if text else None
+    print(f"[llm_analyzer] {model} fallo: HTTP {resp.status_code}: {resp.text[:220]}")
     return None
+
+
+def _clean_plain_tldr(text: str) -> str:
+    cleaned = text.strip()
+    lower = cleaned.lower()
+    for prefix in ("trata sobre:", "trata sobre ", "se trata sobre:", "se trata sobre ", "se trata de ", "esto trata sobre "):
+        if lower.startswith(prefix):
+            cleaned = cleaned[len(prefix):].strip()
+            break
+    if cleaned and cleaned[0].isupper() and not cleaned[:3].isupper():
+        cleaned = cleaned[0].lower() + cleaned[1:]
+    return cleaned
 
 
 def _get_models(api_key: str = "") -> list[str]:
@@ -139,12 +145,19 @@ def semantic_cluster_articles(
     if not api_key or not articles:
         return None
 
-    # Seleccionar hasta 150 artículos priorizando Capa 1 y diversidad regional/temática
-    ranked = sorted(
-        enumerate(articles),
-        key=lambda pair: (-(pair[1].get("tier", 2)), pair[1].get("published_at", "")),
-        reverse=True,
-    )[:150]
+    # Muestreo balanceado: hasta 28 artículos por cada uno de los 6 temas (evita que cables rápidos de gobiernos desplacen arquitectura/diseño/IA)
+    by_topic: dict[str, list[tuple[int, dict[str, Any]]]] = {}
+    for idx, art in enumerate(articles):
+        by_topic.setdefault(art["topic"], []).append((idx, art))
+
+    selected_pairs: list[tuple[int, dict[str, Any]]] = []
+    for topic_id in ("arquitectura", "diseno", "ia", "tecnologia", "gobiernos", "argentina"):
+        bucket = sorted(
+            by_topic.get(topic_id, []),
+            key=lambda pair: (-(pair[1].get("tier", 2)), pair[1].get("published_at", "")),
+            reverse=True,
+        )[:28]
+        selected_pairs.extend(bucket)
 
     compact_pool = [
         {
@@ -156,7 +169,7 @@ def semantic_cluster_articles(
             "lang": a["lang"],
             "title": a["original_title"][:140],
         }
-        for idx, a in ranked
+        for idx, a in selected_pairs
     ]
 
     deprioritized = preferences.get("deprioritized_patterns") or []
@@ -164,15 +177,16 @@ def semantic_cluster_articles(
 
     prompt = (
         "Sos el editor jefe de 'good morning Nico!', una app de noticias curadas para un lector de Arquitectura, Diseño, IA, Tecnología, Gobiernos y Argentina/BA.\n"
-        "Tu tarea es seleccionar y agrupar los artículos más sustanciales del lote recibido en un máximo de "
+        "Tu tarea es seleccionar y agrupar los artículos más sustanciales del lote recibido en EXACTAMENTE "
         f"{max_clusters} historias.\n\n"
-        "REGLAS ESTRICTAS:\n"
-        "1. Agrupá en un mismo cluster artículos que cubran el MISMO hecho aunque estén en idiomas distintos (inglés + español) o en regiones distintas.\n"
-        "2. Priorizá historias con múltiples fuentes, medios de tier 1 y contraste entre voces locales (América del Sur, Asia Oriental, Asia Occidental, África) y prensa occidental.\n"
-        "3. Asegurá representación equilibrada de los 6 temas (arquitectura, diseno, ia, tecnologia, gobiernos, argentina) y de las 6 regiones (america_sur, america_norte, europa, asia_oriental, asia_occidental, africa) cuando existan notas relevantes.\n"
-        "4. DESCARTÁ por completo: farándula, deportes menores, horóscopo, notas SEO tipo 'los mejores gadgets', chismes y ruido banal.\n"
-        f"5. Respetá estos patrones a evitar del usuario: {json.dumps(deprioritized, ensure_ascii=False)}\n"
-        f"6. Ejemplos concretos que el usuario marcó como 'No me interesa': {json.dumps(dismissed, ensure_ascii=False)}\n\n"
+        "REGLAS ESTRICTAS (OBLIGATORIAS):\n"
+        "1. CUPO TEMÁTICO EXACTO: devolvé 4 historias de arquitectura, 4 de diseno, 4 de ia, 4 de tecnologia, 4 de gobiernos y 4 de argentina (4 x 6 = 24). Nunca superes 5 historias de un mismo tema.\n"
+        "2. Agrupá en un mismo cluster artículos que cubran el MISMO hecho aunque estén en idiomas distintos (inglés + español) o en regiones distintas.\n"
+        "3. Priorizá historias con múltiples fuentes, medios de tier 1 y contraste entre voces locales (América del Sur, Asia Oriental, Asia Occidental, África) y prensa occidental.\n"
+        "4. Incluí historias de las 6 regiones (america_sur, america_norte, europa, asia_oriental, asia_occidental, africa) cuando haya notas disponibles.\n"
+        "5. DESCARTÁ por completo: farándula, deportes menores, horóscopo, notas SEO tipo 'los mejores gadgets', chismes y ruido banal.\n"
+        f"6. Respetá estos patrones a evitar del usuario: {json.dumps(deprioritized, ensure_ascii=False)}\n"
+        f"7. Ejemplos concretos que el usuario marcó como 'No me interesa': {json.dumps(dismissed, ensure_ascii=False)}\n\n"
         'Devolvé JSON estricto con este formato: {"clusters": [{"topic": "arquitectura|diseno|ia|tecnologia|gobiernos|argentina", "region": "america_sur|america_norte|europa|asia_oriental|asia_occidental|africa", "article_indices": [0, 14]}]}\n\n'
         f"ARTÍCULOS:\n{json.dumps(compact_pool, ensure_ascii=False)}"
     )
@@ -330,7 +344,8 @@ def enrich_stories(stories: list[dict[str, Any]]) -> tuple[list[dict[str, Any]],
                     target = by_id[sid]
                     for field in ("headline_es", "plain_tldr", "summary_neutral", "framing_comparison", "blindspot_reason"):
                         if item.get(field):
-                            target[field] = str(item[field]).strip()
+                            val = str(item[field]).strip()
+                            target[field] = _clean_plain_tldr(val) if field == "plain_tldr" else val
                     lenses = item.get("disciplinary_lenses")
                     if target["analysis_model"] == "disciplinary" and isinstance(lenses, dict) and lenses.get("pr_vs_critique"):
                         target["disciplinary_lenses"] = {
