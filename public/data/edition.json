@@ -1,33 +1,102 @@
 {
-  "generated_at": "2026-12-27T16:28:41.040343+00:00",
+  "generated_at": "2026-12-27T16:50:50.476906+00:00",
   "edition_date_ar": "2026-12-27",
-  "edition_time_ar": "13:28 ART",
+  "edition_time_ar": "13:50 ART",
   "edition_label": "Edición Matutina",
   "llm_mode": "gemini:gemini-flash-lite-latest",
-  "longform_story_id": "st-3fd879ed3f",
+  "longform_story_id": "st-62160eccbb",
   "stats": {
     "total_stories": 24,
-    "multi_source_stories": 3,
-    "blindspot_stories": 7,
-    "sources_active": 32,
-    "sources_total": 52,
-    "total_articles_scanned": 308
+    "multi_source_stories": 0,
+    "blindspot_stories": 9,
+    "sources_active": 51,
+    "sources_total": 71,
+    "total_articles_scanned": 428
   },
   "stories": [
     {
-      "id": "st-3fd879ed3f",
+      "id": "st-f07a1cc2d7",
       "topic": "arquitectura",
+      "subtopic": "Estudio francés",
       "region": "europa",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-23T21:00:00+00:00",
+      "published_at": "2026-12-22T21:15:04+00:00",
       "source_count": 1,
-      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/rammed-earth-house-tuckey-design-studio-architecture-residential-riba-house-of-the-year_dezeen_2364_sq-1024x1024.jpg",
-      "headline_es": "Casa de tierra apisonada gana el premio RIBA House of the Year 2026",
-      "plain_tldr": "una residencia rural británica construida con tierra del mismo terreno fue galardonada por el Real Instituto de Arquitectos Británicos.",
-      "summary_neutral": "Una residencia rural británica diseñada por el estudio londinense Tuckey Design Studio fue nombrada Casa del Año 2026 por el Real Instituto de Arquitectos Británicos (RIBA). La construcción destaca por estar edificada con tierra extraída del mismo terreno donde se emplaza.",
-      "framing_comparison": "El medio se centra en destacar las cualidades artesanales del diseño y la elección material del estudio londinense premiado.",
+      "lead_image": "https://www.metalocus.es/sites/default/files/styles/maximo_500x500/public/2026-12/metalocus_Anthracite-Architecture_bio_02.jpg?h=0d3f6721&itok=sHbf-Apw",
+      "headline_es": "Trayectoria del estudio francés Anthracite Architecture",
+      "plain_tldr": "reasa la trayectoria del estudio fundado en Rennes por Marie-Caroline y Nicolas Thébault",
+      "summary_neutral": "Anthracite Architecture es un estudio de arquitectura establecido en 2005 en Rennes, Francia, por los arquitectos Marie-Caroline Thébault y Nicolas Thébault. Egresados de la École Nationale Supérieure d’Architecture de Bretagne, desarrollan proyectos que van desde viviendas hasta equipamientos educativos, culturales y de oficinas.",
+      "framing_comparison": "El medio independiente europeo ofrece una reseña institucional enfocada en los antecedentes académicos y el espectro de obras del estudio francés, omitiendo cualquier crítica estética o análisis técnico profundo.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "El artículo funciona como una presentación biográfica y descriptiva directa del estudio sin contraposición crítica."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Falta una mirada crítica independiente o un análisis contextual sobre la obra construida del estudio más allá de la gacetilla biográfica institucional.",
+      "articles": [
+        {
+          "source_id": "metalocus",
+          "source_name": "Metalocus",
+          "lang": "en",
+          "region": "europa",
+          "tier": 1,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Revista internacional de arquitectura, arte, concursos, bienales y crítica urbana",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Metalocus (Madrid, independiente)",
+          "pr_risk": "bajo",
+          "original_title": "Anthracite Architecture",
+          "snippet": "Anthracite Architecture Image editor Tue, 22/12/2026 - 22:26 Anthracite Architecture is an architecture firm founded in 2005 by architects Marie-Caroline Thébault (1979) and Nicolas Thébault (1979), based in Rennes, Brittany, France. Both studied at the École Nationale Supérieure d’Architecture de Bretagne (ENSAB), graduating a year before establishing their",
+          "body_excerpt": "Anthracite Architecture es un estudio de arquitectura fundado en 2005 por los arquitectos Marie-Caroline Thébault (1979) y Nicolas Thébault (1979), con sede en Rennes, Bretaña, Francia. Ambos se formaron en la École Nationale Supérieure d’Architecture de Bretagne (ENSAB), donde se titularon un año antes de fundar su propio estudio. Desde sus inicios, el estudio desarrolla su actividad en los ámbitos de la arquitectura, el urbanismo y el diseño de interiores, abordando proyectos de diferentes escalas y programas, desde viviendas individuales y colectivas hasta equipamientos educativos, culturales, edificios de oficinas e infraestructuras de transporte. La elección del nombre Anthracite responde a la voluntad de sus fundadores de identificar su trabajo con las cualidades de solidez, permanencia y atemporalidad asociadas a este material, así como de reivindicar la dimensión colectiva de la arquitectura por encima de la autoría individual. Entre sus proyectos destacan el centro cultural de Baud, la rehabilitación y ampliación del instituto Bréquigny, el conjunto de viviendas colectivas Mouvement Perpétuel y las estaciones de metro Beaulieu-Université y Cesson-ViaSilva, en el área metropolitana de Rennes, así como el conjunto de dieciocho viviendas Démé’terre, en Chavagne, construido mediante un sistema estructural de tierra cruda y madera. Su trabajo ha sido reconocido en diversas ediciones del Prix Architecture Bretagne (2012, 2016, 2018 y 2020), con el premio internacional Europe 40 Under 40, el Grand Prix National de l’Ingénierie (2020), el Grand Prix Rénovation Durable de l",
+          "image_url": "https://www.metalocus.es/sites/default/files/styles/maximo_500x500/public/2026-12/metalocus_Anthracite-Architecture_bio_02.jpg?h=0d3f6721&itok=sHbf-Apw",
+          "url": "https://www.metalocus.es/es/autor/anthracite-architecture",
+          "published_at": "2026-12-22T21:15:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-abdf96f39c",
+      "topic": "arquitectura",
+      "subtopic": "Vivienda",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T11:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/crooks-kitchen-thiss-studio-extension-east-london-sq_dezeen_2364_col_1-1024x1024.jpg",
+      "headline_es": "Extension en Londres con fachada de ladrillos de vidrio",
+      "plain_tldr": "muestra cómo una reforma en una casa victoriana en Londres incorporó ladrillos de vidrio para filtrar luz natural",
+      "summary_neutral": "El estudio londinense THISS Studio amplió una casa adosada victoriana en el este de Londres para incorporar un espacio de cocina y comedor. La intervención se destaca por el uso de una fachada de ladrillos de vidrio destinada a filtrar la luz diurna.",
+      "framing_comparison": "La cobertura se concentra en detallar la solución arquitectónica y el perfil de los comitentes, destacando el diseño material sin profundizar en debates urbanísticos más amplios.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -52,7 +121,7 @@
         "pr_vs_critique": "Cobertura informativa",
         "hype_vs_evidence": "Equilibrado",
         "primary_source": "Cita fuente primaria",
-        "lens_note": "La nota reporta un premio institucional verificado sin caer en exageraciones comerciales."
+        "lens_note": "Se limita a informar los datos constructivos y de diseño del proyecto provistos por el estudio."
       },
       "is_blindspot": false,
       "blindspot_side": null,
@@ -72,205 +141,30 @@
           "ownership_type": "conglomerado_corporativo",
           "owner_detail": "JP/Politikens Hus (Dinamarca)",
           "pr_risk": "medio",
-          "original_title": "\"Exceptionally crafted\" rammed-earth house wins RIBA House of the Year 2026",
-          "snippet": "A rural British residence designed by London practice Tuckey Design Studio and built from earth dug from its site has been named House of the Year by the Royal Institute of British Architects. The post \"Exceptionally crafted\" rammed-earth house wins RIBA House of the Year 2026 appeared first on Dezeen .",
+          "original_title": "Glass bricks filter daylight into London house extension by THISS Studio",
+          "snippet": "London firm THISS Studio has extended a Victorian terrace house in east London, creating a playful kitchen and dining space with a glass-brick facade for a professional chef and his family. The post Glass bricks filter daylight into London house extension by THISS Studio appeared first on Dezeen .",
           "body_excerpt": "",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/rammed-earth-house-tuckey-design-studio-architecture-residential-riba-house-of-the-year_dezeen_2364_sq-1024x1024.jpg",
-          "url": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/",
-          "published_at": "2026-12-23T21:00:00+00:00"
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/crooks-kitchen-thiss-studio-extension-east-london-sq_dezeen_2364_col_1-1024x1024.jpg",
+          "url": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/",
+          "published_at": "2026-12-27T11:00:00+00:00"
         }
       ]
     },
     {
-      "id": "st-a5aab71468",
+      "id": "st-7b0d5317c2",
       "topic": "arquitectura",
-      "region": "america_sur",
-      "geo_coverage": "Contraste local + prensa occidental",
+      "subtopic": "Urbanismo",
+      "region": "asia_oriental",
+      "geo_coverage": "Solo prensa occidental (sin voz local)",
       "analysis_model": "disciplinary",
       "is_longform": false,
       "published_at": "2026-12-27T10:00:00+00:00",
-      "source_count": 2,
-      "lead_image": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
-      "headline_es": "Presentan el proyecto de vivienda colaborativa Cohouse BoGard",
-      "plain_tldr": "un conjunto residencial en la periferia que combina privacidad y comunidad junto a una reserva natural.",
-      "summary_neutral": "El estudio Groep 3 desarrolló Cohouse BoGard, un complejo de vivienda colaborativa a pequeña escala situado en la periferia urbana. El diseño busca equilibrar la privacidad y la vida en comunidad junto a la reserva natural de Wulgenbroeken.",
-      "framing_comparison": "Las versiones en inglés y español comparten el mismo enfoque promocional y descriptivo provisto por la firma de arquitectura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 2,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Refrito secundario",
-        "lens_note": "El artículo reproduce la gacetilla promocional del estudio sin contrapuntos analíticos."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "pr_only",
-      "blindspot_reason": "Se trata de un contenido con alto riesgo de relaciones públicas que carece de una mirada crítica o independiente sobre el proyecto.",
-      "articles": [
-        {
-          "source_id": "archdaily-en",
-          "source_name": "ArchDaily",
-          "lang": "en",
-          "region": "europa",
-          "tier": 3,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Catálogo global de obras con alta proporción de material provisto por estudios (PR)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
-          "pr_risk": "alto",
-          "original_title": "Cohouse BoGard / Groep 3",
-          "snippet": "Cohouse BoGard brings a contemporary way of living to the outskirts of the city: small-scale cohousing where privacy and a sense of community reinforce one another, with the open nature reserve of the Wulgenbroeken right on the doorstep.",
-          "body_excerpt": "",
-          "image_url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
-          "url": "https://www.archdaily.com/1189718/cohouse-bogard-groep-3",
-          "published_at": "2026-12-27T10:00:00+00:00"
-        },
-        {
-          "source_id": "archdaily-es",
-          "source_name": "ArchDaily en Español",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 3,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Difusión regional de arquitectura iberoamericana",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
-          "pr_risk": "alto",
-          "original_title": "Cohouse BoGard / Groep 3",
-          "snippet": "Cohouse BoGard aporta una forma de vida contemporánea a la periferia de la ciudad: un proyecto de cohousing a pequeña escala donde la privacidad y el sentido de comunidad se refuerzan mutuamente, con la reserva natural abierta de Wulgenbroeken justo al lado.",
-          "body_excerpt": "",
-          "image_url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
-          "url": "https://www.archdaily.cl/es/1190809/cohouse-bogard-groep-3",
-          "published_at": "2026-12-27T10:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-52a6b53539",
-      "topic": "arquitectura",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T07:30:00+00:00",
-      "source_count": 2,
-      "lead_image": "https://images.adsttc.com/media/images/6b1c/815a/af8e/cd01/8aa2/1d95/newsletter/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_11.jpg?1797030241",
-      "headline_es": "Analizan el rol de la arquitectura en la salud y el bienestar para 2026",
-      "plain_tldr": "cómo la definición ampliada de salud de la OMS impacta en el diseño de los espacios más allá de los hospitales.",
-      "summary_neutral": "Tomando como base la definición de la Organización Mundial de la Salud sobre el bienestar físico, mental y social, se analiza cómo la arquitectura debe contemplar el cuidado integral más allá de la atención médica tradicional y los espacios clínicos.",
-      "framing_comparison": "Ambas ediciones repiten los mismos argumentos conceptuales sobre la normativa de la OMS aplicada al diseño edilicio.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 2,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Refrito secundario",
-        "lens_note": "Funciona como un artículo conceptual de difusión institucional con sesgo promocional."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "pr_only",
-      "blindspot_reason": "El enfoque proviene enteramente de gacetillas teóricas sin incorporar voces críticas o casos de estudio reales.",
-      "articles": [
-        {
-          "source_id": "archdaily-en",
-          "source_name": "ArchDaily",
-          "lang": "en",
-          "region": "europa",
-          "tier": 3,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Catálogo global de obras con alta proporción de material provisto por estudios (PR)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
-          "pr_risk": "alto",
-          "original_title": "Health Beyond the Hospital: Architecture for Care and Well-Being in 2026",
-          "snippet": "By defining health as a state of physical, mental, and social well-being , rather than merely the absence of disease, the World Health Organization establishes an understanding of health that extends beyond the scope of medical care. This perspective also broadens our understanding of architecture's role in promoting health. Beyond ensuring healthy indoor en",
-          "body_excerpt": "",
-          "image_url": "https://images.adsttc.com/media/images/6b1c/815a/af8e/cd01/8aa2/1d95/newsletter/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_11.jpg?1797030241",
-          "url": "https://www.archdaily.com/1190196/health-beyond-the-hospital-architecture-for-care-and-well-being-in-2026",
-          "published_at": "2026-12-27T07:30:00+00:00"
-        },
-        {
-          "source_id": "archdaily-es",
-          "source_name": "ArchDaily en Español",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 3,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Difusión regional de arquitectura iberoamericana",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
-          "pr_risk": "alto",
-          "original_title": "Salud más allá del hospital: arquitectura para el cuidado y el bienestar en 2026",
-          "snippet": "Al definir la salud como un estado de bienestar físico, mental y social , y no simplemente como la ausencia de enfermedad, la Organización Mundial de la Salud establece una comprensión de la salud que se extiende más allá del ámbito de la atención médica. Esta perspectiva también amplía nuestra comprensión del papel de la arquitectura en la promoción de la s",
-          "body_excerpt": "",
-          "image_url": "https://images.adsttc.com/media/images/6b1c/815a/af8e/cd01/8aa2/1d95/newsletter/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_11.jpg?1797030241",
-          "url": "https://www.archdaily.cl/es/1190409/salud-mas-alla-del-hospital-arquitectura-para-el-cuidado-y-el-bienestar-en-2026",
-          "published_at": "2026-12-27T07:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-fe7747fc5e",
-      "topic": "arquitectura",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-24T11:00:00+00:00",
       "source_count": 1,
-      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/sun-rock-mvrdv-architecture-taiwan-solar-power-renewables-offices-workshop_dezeen_2364_sq-1024x1024.jpg",
-      "headline_es": "Inauguran en Taiwán un edificio cubierto con paneles solares de MVRDV",
-      "plain_tldr": "la oficina de arquitectura neerlandesa completó Sun Rock, un edificio autosuficiente revestido con más de dos mil paneles fotovoltaicos.",
-      "summary_neutral": "El estudio neerlandés MVRDV finalizó la construcción de Sun Rock en Taichung, Taiwán. Se trata de un edificio de oficinas y mantenimiento equipado con más de 2.000 paneles solares distribuidos en su fachada exterior.",
-      "framing_comparison": "El artículo destaca la innovación técnica y formal de la obra en una región asiática desde una perspectiva de diseño occidental.",
+      "lead_image": "https://static-2026.dezeen.com/uploads/2026/05/buro-ziyu-zhuang-prairie-ark-nomads-beacon-tower-china_dezeen_2364_col_18_square-411x411.jpg",
+      "headline_es": "Los diez edificios chinos más destacados de 2026",
+      "plain_tldr": "presenta una selección de diez proyectos arquitectónicos contemporáneos en China",
+      "summary_neutral": "La editora especializada Christina Yao seleccionó los diez mejores proyectos de arquitectura en China para el año 2026. El relevamiento destaca las obras más significativas construidas recientemente en el país asiático.",
+      "framing_comparison": "El medio europeo adopta una curaduría regional centrada en destacar tendencias globales de la arquitectura china contemporánea.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -293,9 +187,9 @@
       "factuality_summary": "Alta",
       "disciplinary_lenses": {
         "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Describe un proyecto terminado y concretado con datos técnicos precisos sobre su infraestructura."
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Funciona como un resumen editorial de selección de proyectos sin análisis crítico de impacto social."
       },
       "is_blindspot": false,
       "blindspot_side": null,
@@ -315,178 +209,181 @@
           "ownership_type": "conglomerado_corporativo",
           "owner_detail": "JP/Politikens Hus (Dinamarca)",
           "pr_risk": "medio",
-          "original_title": "MVRDV \"pushes the boundaries of what we see as normal\" with photovoltaic-covered building in Taiwan",
-          "snippet": "More than 2,000 solar panels are layered across the exterior of Sun Rock, a self-sustaining office and maintenance building that Dutch studio MVRDV has completed in Taichung, Taiwan. The post MVRDV \"pushes the boundaries of what we see as normal\" with photovoltaic-covered building in Taiwan appeared first on Dezeen .",
+          "original_title": "The top 10 Chinese buildings of 2026",
+          "snippet": "China editor Christina Yao selects the best Chinese architecture projects of 2026. The post The top 10 Chinese buildings of 2026 appeared first on Dezeen .",
           "body_excerpt": "",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/sun-rock-mvrdv-architecture-taiwan-solar-power-renewables-offices-workshop_dezeen_2364_sq-1024x1024.jpg",
-          "url": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/",
-          "published_at": "2026-12-24T11:00:00+00:00"
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/05/buro-ziyu-zhuang-prairie-ark-nomads-beacon-tower-china_dezeen_2364_col_18_square-411x411.jpg",
+          "url": "https://www.dezeen.com/2026/12/27/top-chinese-buildings-2026-review/",
+          "published_at": "2026-12-27T10:00:00+00:00"
         }
       ]
     },
     {
-      "id": "st-42b936cedd",
-      "topic": "diseno",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T08:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://graffica.ams3.digitaloceanspaces.com/2026/12/U4PyKCAw-artifices-cafe-barsel-brandsummit-coleccion-768x512.webp",
-      "headline_es": "Brandsummit diseña el packaging para la línea de cafés de tres chefs Michelin",
-      "plain_tldr": "la agencia creó los envases para la marca Artífices inspirándose en la cocina de reconocidos cocineros.",
-      "summary_neutral": "La agencia Brandsummit desarrolló el diseño de packaging para Artífices, la línea de cafés de Café Barsel. Los envases se inspiran en las propuestas culinarias de los chefs José Manuel Miguel, Esperança Cano y Kiko Moya.",
-      "framing_comparison": "El medio especializado local aborda el trabajo de diseño enfocado exclusivamente en la autoría de la agencia y la gastronomía.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Se limita a informar sobre un lanzamiento de diseño local basándose en el comunicado oficial."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Falta una evaluación crítica sobre el impacto comercial o la recepción del diseño en el mercado del café de alta gama.",
-      "articles": [
-        {
-          "source_id": "graffica",
-          "source_name": "Gràffica",
-          "lang": "es",
-          "region": "europa",
-          "tier": 2,
-          "longform": false,
-          "topic": "diseno",
-          "bias": "center",
-          "bias_source": "Diseño gráfico, identidad visual y profesión en español",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Editorial Gràffica (España)",
-          "pr_risk": "bajo",
-          "original_title": "Brandsummit diseña el packaging de Artífices, los cafés de tres chefs Michelin",
-          "snippet": "Brandsummit firma Artífices para Café Barsel: tres envases inspirados en la cocina de José Manuel Miguel, Esperança Cano y Kiko Moya.",
-          "body_excerpt": "",
-          "image_url": "https://graffica.ams3.digitaloceanspaces.com/2026/12/U4PyKCAw-artifices-cafe-barsel-brandsummit-coleccion-768x512.webp",
-          "url": "https://graffica.info/artifices-cafe-barsel-packaging-brandsummit/",
-          "published_at": "2026-12-27T08:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-eee2a1759a",
-      "topic": "diseno",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T07:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://graffica.ams3.digitaloceanspaces.com/2026/12/ZSjtBSUD-uefa-varsovia-2027-identidad-768x432.jpeg",
-      "headline_es": "Varsovia inspira la identidad visual de la Champions League femenina 2027",
-      "plain_tldr": "la UEFA presentó el diseño de la final basado en la arquitectura de la capital polaca.",
-      "summary_neutral": "La UEFA dio a conocer la nueva identidad visual para la final de la Champions League femenina 2027. El diseño está inspirado en la arquitectura de Varsovia y fue realizado por la agencia Vasava.",
-      "framing_comparison": "El medio español se limita a reproducir el anuncio oficial de la UEFA sobre el diseño de la marca sin cuestionamientos.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "El artículo funciona como canal de difusión de la gacetilla oficial de la UEFA."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "La cobertura se limita a reproducir la gacetilla institucional sin incorporar miradas críticas sobre el impacto o costos de la campaña.",
-      "articles": [
-        {
-          "source_id": "graffica",
-          "source_name": "Gràffica",
-          "lang": "es",
-          "region": "europa",
-          "tier": 2,
-          "longform": false,
-          "topic": "diseno",
-          "bias": "center",
-          "bias_source": "Diseño gráfico, identidad visual y profesión en español",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Editorial Gràffica (España)",
-          "pr_risk": "bajo",
-          "original_title": "Varsovia inspira la nueva identidad de la final de la Champions League femenina 2027",
-          "snippet": "La UEFA presenta la marca de la final de Varsovia 2027, inspirada en la arquitectura de la capital polaca. La identidad general de la competición es obra de Vasava.",
-          "body_excerpt": "",
-          "image_url": "https://graffica.ams3.digitaloceanspaces.com/2026/12/ZSjtBSUD-uefa-varsovia-2027-identidad-768x432.jpeg",
-          "url": "https://graffica.info/identidad-final-champions-league-femenina-varsovia-2027/",
-          "published_at": "2026-12-27T07:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-b5e96e6eb6",
-      "topic": "diseno",
+      "id": "st-52db75c2aa",
+      "topic": "arquitectura",
+      "subtopic": "Concursos",
       "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-25T11:00:00+00:00",
+      "published_at": "2026-12-23T00:00:00+00:00",
       "source_count": 1,
-      "lead_image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91652163-lego-wall-art-trend.jpg",
-      "headline_es": "El balance de la línea Lego Art y sus cambios en el diseño",
-      "plain_tldr": "cómo la marca de bloques evolucionó sus sets artísticos desde los primeros mosaicos planos.",
-      "summary_neutral": "Lego lanzó su línea Art en agosto de 2020 con grillas planas de piezas pequeñas que imitaban imágenes conocidas. Los primeros sets recibieron observaciones por su aspecto plano y su formato repetitivo.",
-      "framing_comparison": "El medio estadounidense analiza de forma crítica la evolución estética de un producto comercial de gran escala.",
+      "lead_image": "https://archinect.gumlet.io/uploads/vu/vu1tlzrnw3p7f0mq.jpg?fit=crop&auto=compress%2Cformat&w=800",
+      "headline_es": "Ganadores de los premios Brick in Architecture 2026",
+      "plain_tldr": "anuncia los 45 proyectos galardonados por el uso innovador del ladrillo en la construcción",
+      "summary_neutral": "Se dieron a conocer los ganadores de los Brick in Architecture Awards 2026, que distinguieron a 45 proyectos a nivel internacional. Entre los galardonados con la máxima categoría figuran obras en Estados Unidos como Bloc24 en Filadelfia y la sala de la Orquesta Sinfónica de San Luis.",
+      "framing_comparison": "El reporte se limita a enumerar los ganadores institucionales y los estudios involucrados, sin evaluar las implicancias estéticas o constructivas de las obras premiadas.",
       "bias_breakdown": {
-        "left": 100,
-        "center": 0,
+        "left": 0,
+        "center": 100,
         "right": 0,
         "counts": {
           "left": 0,
-          "lean_left": 1,
-          "center": 0,
+          "lean_left": 0,
+          "center": 1,
           "lean_right": 0,
           "right": 0
         }
       },
       "ownership_breakdown": [
         {
-          "type": "conglomerado_corporativo",
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Reproduce el listado oficial de premios otorgados por la entidad organizadora."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Carece de una evaluación crítica independiente sobre los criterios del jurado o el impacto real de los materiales premiados.",
+      "articles": [
+        {
+          "source_id": "bustler-competitions",
+          "source_name": "Bustler (Concursos)",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Directorio internacional de concursos abiertos, premios y bienales de arquitectura",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Archinect / Bustler (EE. UU.)",
+          "pr_risk": "bajo",
+          "original_title": "News: Meet the 2026 Brick in Architecture Award winners",
+          "snippet": "This year's Brick in Architecture Awards winners are in, recognizing 45 projects that put the age-old building material to work in some inventive ways. The latest honors include nine Best in Class winners, alongside Gold, Silver, Bronze, and one Craftsmanship Award, with winning projects spanning the United States, Bangladesh, Canada, China, Colombia, Mexico",
+          "body_excerpt": "This year's Brick in Architecture Awards winners are in, recognizing 45 projects that put the age-old building material to work in some inventive ways. The latest honors include nine Best in Class winners, alongside Gold, Silver, Bronze, and one Craftsmanship Award, with winning projects spanning the United States, Bangladesh, Canada, China, Colombia, Mexico, and South Korea. Best in Class: Bloc24 in Philadelphia, PA (cover image) Mason: McNulty Masonry Architects: Moto Designshop Best in Class: St. Louis Symphony Orchestra in St Louis, MO Mason: John J. Smith Masonry Co. Architects: Snøhetta EDUCATION - COLLEGES & UNIVERSITIES Best in Class: Graduate Junction in Cambridge, MA Mason: Salvucci Masonry Company, Inc Architects: KieranTimberlake Best in Class: Graduate Junction in Cambridge, MA Mason: Salvucci Masonry Company, Inc Architects: KieranTimberlake EDUCATION – K-12 Best in Class: Josiah Quincy Upper School in Boston, MA Mason: Fred Salvucci Corporation Architects: HMFH Architects Best in Class: Josiah Quincy Upper School in Boston, MA Mason: Fred Salvucci Corporation Architects: HMFH Architects HISTORIC RENOVATION Best in Class: Historic Telephone Building in Clearwater, FL Mason: Specialized Services Group Architects: Ferrell Revedevelopment- Historic Preservation Consulting Architects Best in Class: Historic Telephone Building in Clearwater, FL Mason: Specialized Services Group Architects: Ferrell Revedevelopment- Historic Preservation Consulting Architects INTERNATIONAL Best in Class: Shu Brocade Culture Museum in Chengdu, China Mason: Chengdu Yongqing Constructio",
+          "image_url": "https://archinect.gumlet.io/uploads/vu/vu1tlzrnw3p7f0mq.jpg?fit=crop&auto=compress%2Cformat&w=800",
+          "url": "https://bustler.net/news/11258/meet-the-2026-brick-in-architecture-award-winners",
+          "published_at": "2026-12-23T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-c5a8fe84c6",
+      "topic": "diseno",
+      "subtopic": "Diseño industrial",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-25T01:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/Unknown-1.jpeg",
+      "headline_es": "Vehículo volador modular de la china Xpeng AeroHT",
+      "plain_tldr": "analiza el diseño del Land Aircraft Carrier que divide un módulo de vuelo y un vehículo terrestre de seis ruedas",
+      "summary_neutral": "La filial de movilidad Aohi (ex Xpeng AeroHT) desarrolló el Land Aircraft Carrier, un vehículo que separa un módulo de vuelo eléctrico y un vehículo terrestre de seis ruedas. Esta configuración modular busca sortear las dificultades técnicas de combinar los requerimientos opuestos de conducción terrestre y aeronáutica en una misma estructura.",
+      "framing_comparison": "El medio japonés especializado examina en detalle las decisiones de diseño industrial y los desafíos técnicos de la estructura modular, contrastándolo con el enfoque general de los vehículos voladores autónomos.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "editorial_especializada",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Ofrece un análisis técnico riguroso de las soluciones de ingeniería y diseño planteadas por el fabricante."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "axismag",
+          "source_name": "AXIS Web Magazine",
+          "lang": "ja",
+          "region": "asia_oriental",
+          "tier": 1,
+          "longform": false,
+          "topic": "diseno",
+          "bias": "center",
+          "bias_source": "Revista japonesa clave de diseño industrial, interfaces, exhibiciones y pensamiento proyectual",
+          "factuality": "very_high",
+          "ownership_type": "editorial_especializada",
+          "owner_detail": "AXIS Inc. (Tokio, Japón)",
+          "pr_risk": "bajo",
+          "original_title": "空飛ぶクルマへのもうひとつのアプローチ アリッジ「ランド・エアクラフト・キャリア」",
+          "snippet": "いわゆる「空飛ぶクルマ」は、次世代のトランスポーテーションとして以前から期待されてきた。しかし、産業として確立されるにはまだ時間を要し、実現は早くても数年先と見られている。そこで、中国の電気自動車メーカーのシャオペン（小 […]",
+          "body_excerpt": "いわゆる「空飛ぶクルマ」は、次世代のトランスポーテーションとして以前から期待されてきた。しかし、産業として確立されるにはまだ時間を要し、実現は早くても数年先と見られている。そこで、中国の電気自動車メーカーのシャオペン（小鵬汽車）系列のアリッジ（匯天、旧シャオペン・エアロHT）は、段階的なアプローチをとることで、普及のための地固めをしていく道を選んだ。 その最初のステップとなる「 ランド・エアクラフト・キャリア 」は「陸の空母」を意味し、あえて、飛行モジュールと、母艦にあたる陸上モジュールを分けたモジュラー構造を採用した。しかし、そもそも、クルマと航空機の装備は相反するところがある。 例えば、操縦性やコーナリング性能、快適性を追求したクルマのタイヤやサスペンションと、離着陸のみに最適化された航空機のそれとでは設計思想が異なる。また、飛行に必要な翼やローターは、走行時には必要のないものだ。そのため、実用化が進められている空飛ぶクルマのプロジェクトの多くは、実態としてクルマのような走行機能をもたずに、人が乗れるドローンとなっている。 そうであれば、無理に空陸両用の乗り物をめざす必要はないのではないか。飛行モジュールには空を飛ぶための、陸上モジュールには道を走るための、それぞれに最適化されたデザインを選び、両者を統合的に運用するためのインフラを整備する。そうしたアプローチも考えられる。ランド・エアクラフト・キャリアは、6輪車の荷室に2人乗りの折りたたみ式電動航空機を積むことで、それを現実化した。たとえるなら、レジャーボートの所有者が自宅から水辺まではトレーラーで運搬し、航海後に再びトレーラーで帰宅するようなイメージだ。 しかしトレーラーとは異なり、両モジュールの統合的な設計によって、陸上を移動する際にも、一般的なワンボックスカーの感覚で運転できる点に大きな違いがある。また、陸上モジュールのサイズは全長約5.5m、幅と高さが約2mで、日本車で言えばトヨタのハイエース スーパーロング（5.38m × 1.88m × 2.29m）に近く、アメリカの一般的な駐車枠に収まるサイズになっている。 この6輪車は4人乗りで、オフロード走行も考慮した全輪駆動を採用し、回転半径を最小化するための後輪操舵機構を備える。直線と平面を基調とする外観のデザインテーマは「サイバーメカ（賽博機甲）」であり、月面探査車をイメージしたものという。また、発電用エンジンを積むレンジエクステンダー方式により、1,000kmを超える航続距離が確保されている。そして、飛行モジュールの飛行を最大6回まかなえる充電ステーションの役割を果たす。 一方の飛行モジュールの展開時のサイズは、長さ6.83m、幅6.34m、高さ1.92mだが、収納時には2.93m、1.78m、1.31mまで縮む。6本のアーム、プロペラ、着陸用の脚部までが畳まれ、平面の占有面積がおよそ8分の1になることで、陸上モジュールへの搭載を可能にした。分離と結合は自動で行われ、着陸後は陸上モジュールが自動運転で位置合わせをして合体する。操縦は、片手で握る1本のスティックで行うが、自動離着陸や経路の自動設定機能も備えている。 ただし、飛行モジュールの性能は控えめで、中国民用航空局の審査要件では、航続距離が最大30km。超過禁止速度は72kmで最大飛行時間は20分とされている。飛行条件は昼間の目視飛行に限られ、商用の旅客輸送は対象外となっており、航空局側の慎重な姿勢がうかがえる。 それでも、ひとり分の訓練費用を含めて200万元（約4,800万円）以下という予定価格は、この種の製品としては破格であり、すでに受注は7,000台を超えたという。離島間の移動、観光、緊急対応を検討対象としてガルーダ・インドネシア航空が導入を検討していたり、アラブ首長国",
+          "image_url": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/Unknown-1.jpeg",
+          "url": "https://www.axismag.jp/posts/2026/12/735330.html",
+          "published_at": "2026-12-25T01:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-3c88a31eda",
+      "topic": "diseno",
+      "subtopic": "Sistemas visuales",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866725_lead_400_146436_.jpg",
+      "headline_es": "Eye-Catching Product Designs Spotted in 2026",
+      "plain_tldr": "there's no category here, beyond: What objects most caught our eye in 2026? Here's several dozen designs from",
+      "summary_neutral": "There's no category here, beyond: What objects most caught our eye in 2026? Here's several dozen designs from around the globe (and from across time). Striking Chinese industrial design: Aulumu's M10 powerbank. A modern design update for mooring bollards, by industrial designer A",
+      "framing_comparison": "Por ahora reportado por Core77. Conviene verificar si otros medios suman cobertura.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
           "count": 1,
           "pct": 100
         }
@@ -495,117 +392,187 @@
       "disciplinary_lenses": {
         "pr_vs_critique": "Crítica independiente",
         "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Refrito secundario",
-        "lens_note": "Aporta una evaluación estética propia sobre el diseño comercial de los sets."
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
       },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
       "articles": [
         {
-          "source_id": "fastco-design",
-          "source_name": "Fast Company Co.Design",
+          "source_id": "core77",
+          "source_name": "Core77",
           "lang": "en",
           "region": "america_norte",
-          "tier": 2,
+          "tier": 1,
           "longform": false,
           "topic": "diseno",
-          "bias": "lean_left",
-          "bias_source": "Enfoque de negocios e innovación corporativa en diseño",
+          "bias": "center",
+          "bias_source": "Diseño industrial, fabricación, ergonomía y procesos",
           "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Mansueto Ventures (EE. UU.)",
-          "pr_risk": "medio",
-          "original_title": "This was the year Lego got art right",
-          "snippet": "Lego launched its Art line back in August 2020. The sets were all flat grids of tiny round pieces that turned famous pictures into pixels, from Andy Warhol’s Marilyn Monroe to The Beatles. They were never very exciting. They looked flat. And they were boring to make. Take The Sith , a $120 kit that clearly shows the snoozefest this paint-by-numbers building ",
-          "body_excerpt": "",
-          "image_url": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91652163-lego-wall-art-trend.jpg",
-          "url": "https://www.fastcompany.com/91652163/this-was-the-year-lego-got-art-right?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-          "published_at": "2026-12-25T11:00:00+00:00"
+          "ownership_type": "independiente",
+          "owner_detail": "Core77 Inc. (EE. UU.)",
+          "pr_risk": "bajo",
+          "original_title": "Eye-Catching Product Designs Spotted in 2026",
+          "snippet": "There's no category here, beyond: What objects most caught our eye in 2026? Here's several dozen designs from around the globe (and from across time). Striking Chinese industrial design: Aulumu's M10 powerbank. A modern design update for mooring bollards, by industrial designer Adam Miklosi. John Meng's found-object cigar ashtray. Japanese design firm DeFF's",
+          "body_excerpt": "There's no category here, beyond: What objects most caught our eye in 2026? Here's several dozen designs from around the globe (and from across time). Test it out; it only takes a single click to unsubscribe BMD is a multidisciplinary brand and design studio. At BMD, we are here to move organizations forwar... Astro Studios of California launched in 1994, and since then our multidisciplinary teams have design... Aruliden is a global design agency born in 2006. We are a collection of people who care deeply about... Using design as a tool to reduce structural inequity. We work with teams and leaders to make the equ... DesignThink is a full service product development group focused on defining, developing and deliveri... FLUID (former LUNAR Europe) is an award-winning creative design and innovation agency located in Mun... Hardware product design is a high risk business - unless you have a design partner who has done it s... By creating a Core77 account you confirm that you accept the Terms of Use Please enter your email and we will send an email to reset your password. Test it out; it only takes a single click to unsubscribe",
+          "image_url": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866725_lead_400_146436_.jpg",
+          "url": "https://www.core77.com/posts/146436/Eye-Catching-Product-Designs-Spotted-in-2026",
+          "published_at": "2026-12-23T15:00:00+00:00"
         }
       ]
     },
     {
-      "id": "st-00f96ad0bb",
+      "id": "st-0efd370804",
       "topic": "diseno",
-      "region": "america_norte",
+      "subtopic": "UX y webs",
+      "region": "europa",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-24T11:00:00+00:00",
+      "published_at": "2026-12-22T13:00:00+00:00",
       "source_count": 1,
-      "lead_image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91647564-eoy-design-films-and-shows.jpg",
-      "headline_es": "Un repaso por los documentales de diseño y arquitectura",
-      "plain_tldr": "el cine documental abordó la arquitectura y los procesos constructivos durante el año.",
-      "summary_neutral": "Durante el año se estrenaron diversas producciones audiovisuales centradas en la arquitectura y el mundo construido. Estos filmes exploraron biografías, materiales y métodos vinculados a la disciplina.",
-      "framing_comparison": "El artículo agrupa y sintetiza los lanzamientos documentales más destacados del sector con un enfoque analítico.",
+      "lead_image": "https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+      "headline_es": "Designing AI Recommendations Users Can Own",
+      "plain_tldr": "aI recommendations work best when the interface gives people what they need to make informed decisions and",
+      "summary_neutral": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impa",
+      "framing_comparison": "Por ahora reportado por Smashing Magazine (UX / Web). Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
-        "left": 100,
-        "center": 0,
+        "left": 0,
+        "center": 100,
         "right": 0,
         "counts": {
           "left": 0,
-          "lean_left": 1,
-          "center": 0,
+          "lean_left": 0,
+          "center": 1,
           "lean_right": 0,
           "right": 0
         }
       },
       "ownership_breakdown": [
         {
-          "type": "conglomerado_corporativo",
+          "type": "independiente",
           "count": 1,
           "pct": 100
         }
       ],
-      "factuality_summary": "Alta",
+      "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Refrito secundario",
-        "lens_note": "Presenta un balance periodístico sobre las producciones culturales del sector."
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
+      "articles": [
+        {
+          "source_id": "smashing-ux",
+          "source_name": "Smashing Magazine (UX / Web)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 1,
+          "longform": false,
+          "topic": "diseno",
+          "bias": "center",
+          "bias_source": "Referencia técnica en UX, sistemas visuales, tipografía web e interfaces interactivas",
+          "factuality": "very_high",
+          "ownership_type": "independiente",
+          "owner_detail": "Smashing Media AG (Alemania)",
+          "pr_risk": "bajo",
+          "original_title": "Designing AI Recommendations Users Can Own",
+          "snippet": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
+          "body_excerpt": "Victor Yocco, PhD, is a UX Researcher with a focus on AI and the author of Designing Agentic AI Experiences (CRC Press, 2026), Design for the Mind (Manning, … More about Victor ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks.",
+          "image_url": "https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+          "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "published_at": "2026-12-22T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-188d6b6768",
+      "topic": "diseno",
+      "subtopic": "Fotografía",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-22T04:26:27+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/11/52edb18257b83a26a3632340808aea2b-582x720.jpg",
+      "headline_es": "ジェノヴァの「入口」をたどる写真集『Ingressi di Genova』。 建物のエントランスから都市を見る",
+      "plain_tldr": "pALAZZO SPINOLA CLAVARINO ©PHOTO NICCOLO BIDDAU イタリアの写真家ニッコロ・ビッダウ（Niccolò Biddau）による写真集『Ingressi di Genova",
+      "summary_neutral": "PALAZZO SPINOLA CLAVARINO ©PHOTO NICCOLO BIDDAU イタリアの写真家ニッコロ・ビッダウ（Niccolò Biddau）による写真集『Ingressi di Genova (ジェ […]",
+      "framing_comparison": "Por ahora reportado por AXIS Web Magazine. Conviene verificar si otros medios suman cobertura.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "editorial_especializada",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
       },
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "fastco-design",
-          "source_name": "Fast Company Co.Design",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 2,
+          "source_id": "axismag",
+          "source_name": "AXIS Web Magazine",
+          "lang": "ja",
+          "region": "asia_oriental",
+          "tier": 1,
           "longform": false,
           "topic": "diseno",
-          "bias": "lean_left",
-          "bias_source": "Enfoque de negocios e innovación corporativa en diseño",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Mansueto Ventures (EE. UU.)",
-          "pr_risk": "medio",
-          "original_title": "2026 was a great year for design documentaries",
-          "snippet": "The built world was a rich topic for documentaries in 2026, with a wide-ranging set of films looking at architecture and the people and forces behind it. From biographical films to genre-specific retrospectives to explorations of materials and methods, these seven documentaries tell the nuanced stories behind buildings and the people who make them. From Insi",
-          "body_excerpt": "",
-          "image_url": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91647564-eoy-design-films-and-shows.jpg",
-          "url": "https://www.fastcompany.com/91647564/2026-best-design-documentaries-film-television?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
-          "published_at": "2026-12-24T11:00:00+00:00"
+          "bias": "center",
+          "bias_source": "Revista japonesa clave de diseño industrial, interfaces, exhibiciones y pensamiento proyectual",
+          "factuality": "very_high",
+          "ownership_type": "editorial_especializada",
+          "owner_detail": "AXIS Inc. (Tokio, Japón)",
+          "pr_risk": "bajo",
+          "original_title": "ジェノヴァの「入口」をたどる写真集『Ingressi di Genova』。 建物のエントランスから都市を見る",
+          "snippet": "PALAZZO SPINOLA CLAVARINO ©PHOTO NICCOLO BIDDAU イタリアの写真家ニッコロ・ビッダウ（Niccolò Biddau）による写真集『Ingressi di Genova (ジェ […]",
+          "body_excerpt": "イタリアの写真家ニッコロ・ビッダウ（ Niccolò Biddau ）による写真集『Ingressi di Genova (ジェノヴァの入り口)』がPHOTO PUBLISHERから刊行された。歴史的建築から現代建築まで、イタリアの中世から栄えた海運都市、ジェノヴァに点在する68の玄関やエントランス空間を撮影し、5世紀にわたって受け継がれてきた都市の建築文化を178点のカラー写真で紹介する。 全336ページ、判型は28.5×35cm。イタリア語と英語によるテキスト ISBN-13:978-8895655086 ビッダウが捉えたのは、街路からは見えにくい、建物の内部へと人を導く空間だ。エントランスホール、前室、通路、階段室などには、建築、装飾、素材、光が重なり合い、その時代ごとの美意識や生活文化が表れている。写真集では、そうした空間を単なる建築記録としてではなく、光と影、形態、質感の関係から読み解き、ジェノヴァの「隠れた都市像」を浮かび上がらせる。 収録される空間は、16〜17世紀の貴族邸宅から20世紀の建築まで多岐にわたる。古いパラッツォでは大理石やスタッコによる連続的な空間構成が見られる一方、時代が進むにつれてテラゾー、陶器、鉄、ガラス、コンクリートなどの素材が加わり、装飾から幾何学、色彩、光へと表現も変化していく。 エントランスは建物全体を表現している。それはしばしば隠れた場所にあるが、広場や公共空間へとつながる場であり、建築と都市が出会う接点でもある。 PALAZZO DECO ALBARO NBI_4799 ©PHOTO_NICCOLO BIDDAU ビッダウは、自然光を主要な表現手段とし、建築のヴォリュームや素材の表情を引き出している。階段や手すり、ステンドグラス、床、壁面装飾などを細部まで観察しながら、記録にとどまらず、空間に潜む構造や時間、記憶を写真として再構成。本作について、「建築を単に写すのではなく、光、影、色彩を通してその本質を捉えることを試みた」と述べている。 都市の表層からは見えにくい建築の細部をたどりながら、ジェノヴァの歴史、記憶、デザイン文化を読み解く一冊となっている。 Webマガジン「AXIS」の編集チーム。 デザイン専門メディアらしい情報から、日々の業務で溢れ出しそうなことまで、メンバーの有り余るエネルギーをもってお伝えします。",
+          "image_url": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/11/52edb18257b83a26a3632340808aea2b-582x720.jpg",
+          "url": "https://www.axismag.jp/posts/2026/12/732530.html",
+          "published_at": "2026-12-22T04:26:27+00:00"
         }
       ]
     },
     {
       "id": "st-d642f66b13",
       "topic": "ia",
+      "subtopic": "Modelos nuevos",
       "region": "asia_oriental",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-27T16:27:39.318245+00:00",
+      "published_at": "2026-12-27T16:49:45.111179+00:00",
       "source_count": 1,
       "lead_image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F2%2F3%2F7%2F13677322-1-eng-GB%2Fa242f40c0320-photo_SXM2026121800001752.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-      "headline_es": "Empresas chinas de inteligencia artificial adoptan chips de Huawei",
-      "plain_tldr": "deepSeek y Moonshot AI buscan reducir su dependencia tecnológica de Nvidia.",
-      "summary_neutral": "Las firmas chinas de inteligencia artificial DeepSeek y Moonshot AI comenzaron a utilizar procesadores de Huawei. La medida apunta a disminuir la dependencia de la tecnología fabricada por la estadounidense Nvidia.",
-      "framing_comparison": "El medio económico regional destaca los movimientos estratégicos del mercado asiático frente a las restricciones globales.",
+      "headline_es": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
+      "plain_tldr": "china's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
+      "summary_neutral": "Cobertura registrada en 1 fuente(s). Abrí el comparador para revisar titulares y propiedad editorial.",
+      "framing_comparison": "Por ahora reportado por Nikkei Asia. Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -627,10 +594,10 @@
       ],
       "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
+        "pr_vs_critique": "Crítica independiente",
         "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Informa sobre un hecho concreto del mercado tecnológico sin aditivos promocionales."
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
       },
       "is_blindspot": false,
       "blindspot_side": null,
@@ -655,91 +622,229 @@
           "body_excerpt": "",
           "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F2%2F3%2F7%2F13677322-1-eng-GB%2Fa242f40c0320-photo_SXM2026121800001752.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
           "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
-          "published_at": "2026-12-27T16:27:39.318245+00:00"
+          "published_at": "2026-12-27T16:49:45.111179+00:00"
         }
       ]
     },
     {
-      "id": "st-5d6f613980",
+      "id": "st-06627cfe54",
       "topic": "ia",
+      "subtopic": "Flujos de trabajo",
       "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-26T10:30:00+00:00",
+      "published_at": "2026-12-27T12:25:25+00:00",
       "source_count": 1,
-      "lead_image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-      "headline_es": "Google libera herramientas de IA para todos los usuarios",
-      "plain_tldr": "las funciones personalizadas de Gemini pasan a estar disponibles sin costo de suscripción.",
-      "summary_neutral": "Google implementó cambios para que sus herramientas de inteligencia artificial Gemini pasen a funcionar como habilidades gratuitas. De este modo, los usuarios pueden utilizarlas sin necesidad de abonar un plan pago.",
-      "framing_comparison": "El medio tecnológico estadounidense detalla las nuevas condiciones de acceso a las funciones de software de la plataforma.",
+      "lead_image": "",
+      "headline_es": "Publishing Git repos with a static site generator",
+      "plain_tldr": "publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their",
+      "summary_neutral": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static fil",
+      "framing_comparison": "Por ahora reportado por Simon Willison's Weblog. Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
-        "left": 100,
-        "center": 0,
+        "left": 0,
+        "center": 100,
         "right": 0,
         "counts": {
           "left": 0,
-          "lean_left": 1,
-          "center": 0,
+          "lean_left": 0,
+          "center": 1,
           "lean_right": 0,
           "right": 0
         }
       },
       "ownership_breakdown": [
         {
-          "type": "conglomerado_corporativo",
+          "type": "independiente",
           "count": 1,
           "pct": 100
         }
       ],
-      "factuality_summary": "Alta",
+      "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Describe una novedad de producto de una gran empresa tecnológica."
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
       },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
       "articles": [
         {
-          "source_id": "wired",
-          "source_name": "WIRED",
+          "source_id": "simon-willison",
+          "source_name": "Simon Willison's Weblog",
           "lang": "en",
           "region": "america_norte",
-          "tier": 2,
+          "tier": 1,
           "longform": false,
           "topic": "ia",
-          "bias": "lean_left",
-          "bias_source": "Tecnología, poder y política digital",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Condé Nast (Advance Publications)",
+          "bias": "center",
+          "bias_source": "Blog técnico independiente de altísima señal sobre LLMs, flujos de trabajo y benchmarks reales",
+          "factuality": "very_high",
+          "ownership_type": "independiente",
+          "owner_detail": "Autor independiente (sin patrocinadores)",
           "pr_risk": "bajo",
-          "original_title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-          "snippet": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-          "body_excerpt": "",
-          "image_url": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-          "published_at": "2026-12-26T10:30:00+00:00"
+          "original_title": "Publishing Git repos with a static site generator",
+          "snippet": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+          "body_excerpt": "Publishing Git repos with a static site generator ( via ) Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. This is a link post by Simon Willison, posted on 27th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+          "image_url": "",
+          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+          "published_at": "2026-12-27T12:25:25+00:00"
         }
       ]
     },
     {
-      "id": "st-7674b5142e",
+      "id": "st-62160eccbb",
       "topic": "ia",
+      "subtopic": "Impacto cultural",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-24T10:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+      "headline_es": "La inteligencia artificial y el impacto del cambio tecnológico acelerado",
+      "plain_tldr": "la aceleración tecnológica genera desconcierto y desconexión en las personas frente al ritmo de los cambios.",
+      "summary_neutral": "Un análisis sobre cómo la irrupción de herramientas como el software Claude de Anthropic genera un impacto profundo en las dinámicas humanas y profesionales. El caso refleja un marcado asombro ante la velocidad con la que la inteligencia artificial asume tareas complejas.",
+      "framing_comparison": "MIT Technology Review enfoca el impacto desde la experiencia cotidiana y académica ante la velocidad del desarrollo tecnológico.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "sin_fines_de_lucro",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "El artículo analiza un caso testimonial para reflexionar sobre el impacto cultural de la tecnología."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Falta una perspectiva institucional o corporativa que detalle los beneficios productivos de estas herramientas.",
+      "articles": [
+        {
+          "source_id": "mit-tr-ai",
+          "source_name": "MIT Technology Review",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": true,
+          "topic": "ia",
+          "bias": "center",
+          "bias_source": "Periodismo científico-tecnológico riguroso sobre IA, regulación y sociedad (MBFC Very High)",
+          "factuality": "very_high",
+          "ownership_type": "sin_fines_de_lucro",
+          "owner_detail": "Massachusetts Institute of Technology (MIT)",
+          "pr_risk": "bajo",
+          "original_title": "AI is giving people an extreme case of future shock",
+          "snippet": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+          "body_excerpt": "",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "published_at": "2026-12-24T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-0843ebdb95",
+      "topic": "ia",
+      "subtopic": "Crítica social",
       "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-24T18:00:00+00:00",
+      "published_at": "2026-12-24T14:01:00+00:00",
       "source_count": 1,
-      "lead_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
-      "headline_es": "El dispositivo IA Rabbit R1 recibe la actualización de software OS3",
-      "plain_tldr": "lanza una actualización de software llamada OS3 para intentar mejorar el rendimiento del dispositivo R1.",
-      "summary_neutral": "La empresa Rabbit actualizó su dispositivo de inteligencia artificial R1 con una nueva versión de software denominada OS3, presentada como un sistema operativo agéntico. Esta actualización llega tras haber sido lanzada previamente en septiembre para macOS, Windows y Linux.",
-      "framing_comparison": "El medio norteamericano se centra en la actualización del dispositivo y la respuesta comercial previa al hardware, sin contrastar con otras perspectivas geográficas.",
+      "lead_image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/hairads-pink-dither.png",
+      "headline_es": "Nuevas perspectivas sobre el fenómeno de internet y su degradación actual",
+      "plain_tldr": "la transformación de internet profundiza escenarios adversos y complejos en la red.",
+      "summary_neutral": "El medio aborda la profundización de la degradación del contenido digital y el impacto de los entornos automatizados en la web. Se plantea un escenario crítico respecto a la calidad de la información disponible en línea.",
+      "framing_comparison": "404 Media adopta un tono crítico y de advertencia sobre la calidad del ecosistema digital actual.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Se presenta una lectura crítica sobre el estado del ecosistema digital sin balances corporativos."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Se omite cualquier contraste técnico o contención por parte de las plataformas tecnológicas afectadas.",
+      "articles": [
+        {
+          "source_id": "404media",
+          "source_name": "404 Media",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "ia",
+          "bias": "lean_left",
+          "bias_source": "Periodismo investigativo independiente sobre IA, impacto cultural, copyright y vigilancia",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Propiedad de periodistas fundadores",
+          "pr_risk": "bajo",
+          "original_title": "The Dead Internet Is Worse Than We Could Have Ever Imagined",
+          "snippet": "New dead internet just dropped.",
+          "body_excerpt": "",
+          "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/hairads-pink-dither.png",
+          "url": "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/",
+          "published_at": "2026-12-24T14:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-2093af1132",
+      "topic": "filosofia",
+      "subtopic": "Crítica social",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-27T04:30:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://imagenes.elpais.com/resizer/v2/TQS2RP4U75E4NA6GDPLHGRLTVE.jpg?auth=3e9edf158c6c8664b456ea0b70beaeb727244d3ca71260e9e6e2ac6685bce247",
+      "headline_es": "Los pensadores que marcaron el debate intelectual global",
+      "plain_tldr": "figuras clave del pensamiento contemporáneo que definieron la agenda de ideas del último año.",
+      "summary_neutral": "El artículo repasa las figuras intelectuales más influyentes, incluyendo a economistas como Daron Acemoglu, Mariana Mazzucato e Isabella Weber, la ensayista Naomi Klein y la abogada Kimberlé Crenshaw. Sus aportes marcaron el rumbo de la discusión pública y teórica reciente.",
+      "framing_comparison": "El País destaca un listado de referentes internacionales del pensamiento crítico y económico desde una óptica cultural europea.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -761,387 +866,257 @@
       ],
       "factuality_summary": "Alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Equilibrado",
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
         "primary_source": "Cita fuente primaria",
-        "lens_note": "El artículo reporta sobre el lanzamiento oficial de la actualización basándose en la información provista por la compañía."
+        "lens_note": "El medio realiza una selección fundamentada de pensadores basándose en su relevancia pública."
       },
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "the-verge-ai",
-          "source_name": "The Verge (AI)",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 2,
-          "longform": false,
-          "topic": "ia",
+          "source_id": "elpais-ideas",
+          "source_name": "El País (Ideas)",
+          "lang": "es",
+          "region": "europa",
+          "tier": 1,
+          "longform": true,
+          "topic": "filosofia",
           "bias": "lean_left",
-          "bias_source": "Seguimiento ágil de grandes tecnológicas y consumo",
+          "bias_source": "Suplemento semanal de ensayos filosóficos, debates contemporáneos y teoría social",
           "factuality": "high",
           "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Vox Media",
-          "pr_risk": "medio",
-          "original_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-          "snippet": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+          "owner_detail": "Grupo PRISA (España)",
+          "pr_risk": "bajo",
+          "original_title": "Seis pensadores que marcaron el año 2026",
+          "snippet": "Tres economistas —el Nobel turco Daron Acemoglu; la italoestadounidense Mariana Mazzucato y la alemana Isabella Weber —, una gran ensayista — la canadiense Naomi Klein — y una abogada estadounidense, negra y visionaria —Kimberlé Crenshaw —, son los intelectuales que marcaron el año que se va. En esta ocasión, además, nos permitimos sumar a la lista, de maner",
           "body_excerpt": "",
-          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-          "published_at": "2026-12-24T18:00:00+00:00"
+          "image_url": "https://imagenes.elpais.com/resizer/v2/TQS2RP4U75E4NA6GDPLHGRLTVE.jpg?auth=3e9edf158c6c8664b456ea0b70beaeb727244d3ca71260e9e6e2ac6685bce247",
+          "url": "https://elpais.com/ideas/2026-12-27/seis-pensadores-que-marcaron-el-ano-2026.html",
+          "published_at": "2026-12-27T04:30:00+00:00"
         }
       ]
     },
     {
-      "id": "st-794d3fa6e5",
-      "topic": "ia",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
+      "id": "st-31f645df98",
+      "topic": "filosofia",
+      "subtopic": "Crítica social",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
       "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T15:30:29+00:00",
+      "is_longform": true,
+      "published_at": "2026-12-24T15:58:39+00:00",
       "source_count": 1,
-      "lead_image": "https://i.blogs.es/4f70de/tahlia-doyle-r13rjx_v42a-unsplash/1024_2000.jpeg",
-      "headline_es": "China impulsa la producción masiva de diamantes sintéticos y compite con la industria tradicional",
-      "plain_tldr": "fabrica diamantes sintéticos en masa y desplaza al mercado tradicional de piedras naturales.",
-      "summary_neutral": "China incrementó la producción masiva de diamantes sintéticos baratos, afectando al sector tradicional de la escasez y el lujo. Según Reuters, los consumidores locales prefieren las piedras sintéticas por sobre las naturales, lo que impacta al grupo De Beers con sede en Luxemburgo.",
-      "framing_comparison": "El medio europeo contrasta la producción asiática con el impacto económico directo sobre el gigante tradicional europeo.",
+      "lead_image": "https://www.revistaanfibia.com/wp-content/uploads/2026/12/Mileientrevista2.jpg",
+      "headline_es": "Reflexiones sobre el consumo masivo de contenidos y la fatiga digital",
+      "plain_tldr": "el impacto del consumo constante de contenidos digitales en la sensibilidad de las personas.",
+      "summary_neutral": "El texto plantea una interrogante crítica sobre la saturación informativa y el valor real de los intercambios culturales en la actualidad. Se cuestiona si la voracidad digital cotidiana erosiona la capacidad de discernimiento de las audiencias.",
+      "framing_comparison": "Revista Anfibia propone un análisis reflexivo y ensayístico sobre los efectos del flujo constante de información en el público.",
       "bias_breakdown": {
-        "left": 0,
-        "center": 100,
+        "left": 100,
+        "center": 0,
         "right": 0,
         "counts": {
           "left": 0,
-          "lean_left": 0,
-          "center": 1,
+          "lean_left": 1,
+          "center": 0,
           "lean_right": 0,
           "right": 0
         }
       },
       "ownership_breakdown": [
         {
-          "type": "conglomerado_corporativo",
+          "type": "estatal_publico",
           "count": 1,
           "pct": 100
         }
       ],
-      "factuality_summary": "Media-Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Analiza una tendencia de mercado global contrastando datos de producción y reacciones de agencias internacionales."
-      },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "xataka",
-          "source_name": "Xataka",
-          "lang": "es",
-          "region": "europa",
-          "tier": 3,
-          "longform": false,
-          "topic": "ia",
-          "bias": "center",
-          "bias_source": "Divulgación tecnológica y consumo en español",
-          "factuality": "mixed_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Webedia (Francia / España)",
-          "pr_risk": "medio",
-          "original_title": "El diamante era escaso hasta que China aprendió a fabricarlo en masa",
-          "snippet": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora sustentada en el lujo y la escasez: los diamantes. Y además es que golpea a esta industria por los dos extremos: por un lado está fabricando grandes cantidades de piedras sintéticas baratas y por otro, ",
-          "body_excerpt": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora sustentada en el lujo y la escasez: los diamantes. Y además es que golpea a esta industria por los dos extremos: por un lado está fabricando grandes cantidades de piedras sintéticas baratas y por otro, sus consumidores prefieren estos diamantes sintéticos a los naturales, explica Reuters . El bofetón se oye al otro lado del planeta, en Luxemburgo concretamente, sede del mítico grupo De Beers . Sí, esos que acuñaron el lema de \"un diamante es para siempre\". Un diamante es para siempre, su precio no . Según Paul Zimnisky, especialista en la industria del diamante, los diamantes hechos en laboratorio se venden en la actualidad con un descuento del 90% al 95% respecto a las piedras naturales. Hace una década, la diferencia era de un 10%. Evidentemente, la diferencia de precio es abismal, que no de propiedades. Un diamante de laboratorio no es una imitación ni es circonita: sus propiedades químicas y físicas son prácticamente las del diamante natural. De hecho, en EEUU las guías de la Comisión Federal de Comercio instan a detallar de forma visible que la piedra no es natural. Allá por 2020 China empezó a producir en masa estas piedras de laboratorio y para 2025, ya copaba aproximadamente el 63% de la capacidad mundial de producción de bruto sintético, según el Informe de Desarrollo de la Industria del Diamante Cultivado en Laboratorio 2025 . El epicentro está en Zhengzhou. Y si en 2025 producían 25,2 millones de quilates fr",
-          "image_url": "https://i.blogs.es/4f70de/tahlia-doyle-r13rjx_v42a-unsplash/1024_2000.jpeg",
-          "url": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
-          "published_at": "2026-12-27T15:30:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-8774f4628d",
-      "topic": "tecnologia",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T08:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://i.blogs.es/070262/whatsapp-entre-orbitas-digitales-1-/1024_2000.jpeg",
-      "headline_es": "WhatsApp incorpora cifrado poscuántica híbrido en sus chats",
-      "plain_tldr": "actualiza la seguridad de los mensajes para protegerlos de futuros ataques de ordenadores cuánticos.",
-      "summary_neutral": "Meta comenzó a desplegar una protección poscuántica híbrida en el cifrado de extremo a extremo de WhatsApp. La medida busca prevenir que las comunicaciones actuales sean almacenadas para ser descifradas en el futuro por eventuales ordenadores cuánticos.",
-      "framing_comparison": "El artículo europeo detalla la medida técnica adoptada por la compañía frente a las advertencias de la NSA sobre ciberseguridad.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Media-Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Explica un cambio técnico anunciado oficialmente por la empresa y respaldado por directrices de ciberseguridad."
-      },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "xataka",
-          "source_name": "Xataka",
-          "lang": "es",
-          "region": "europa",
-          "tier": 3,
-          "longform": false,
-          "topic": "tecnologia",
-          "bias": "center",
-          "bias_source": "Divulgación tecnológica y consumo en español",
-          "factuality": "mixed_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Webedia (Francia / España)",
-          "pr_risk": "medio",
-          "original_title": "Ya es oficial: WhatsApp está cambiando el cifrado de tus chats para blindarlos contra el ordenador cuántico",
-          "snippet": "En plena oleada de ciberataques y tras la advertencia de la NSA para migrar absolutamente todo hacia la criptografía poscuántica, Meta ha hecho los deberes con WhatsApp y ha anunciado que está desplegando la protección poscuántica híbrida en el cifrado de extremo a extremo de la app de mensajería por excelencia. De momento, ha empezado por los mensajes indiv",
-          "body_excerpt": "En plena oleada de ciberataques y tras la advertencia de la NSA para migrar absolutamente todo hacia la criptografía poscuántica, Meta ha hecho los deberes con WhatsApp y ha anunciado que está desplegando la protección poscuántica híbrida en el cifrado de extremo a extremo de la app de mensajería por excelencia. De momento, ha empezado por los mensajes individuales en móvil y web. Por qué importa . Porque aunque a día de hoy aún no hay un ordenador cuántico capaz de atacar el cifrado actual, lo que sí que puede pasar en la actualidad es que alguien almacene esas comunicaciones cifradas para, años después, intentar descifrarlas. Para que esa información siga siendo secreta y privada, Meta se adelanta y acelera un trabajo que ya había iniciado, en línea con la recomendación de la agencia estadounidense especializada en criptografía y espionaje electrónico, para prevenir y resistir la potencia de cálculo de los futuros ordenadores cuánticos. Cómo funciona . La solución descrita por Meta es híbrida: combina la criptografía clásica con la poscuántica, de modo que para romper la protección no basta con forzar una, hay que superar ambas. Para esa protección con criptografía poscuántica no necesitas un móvil cuántico porque funciona en dispositivos convencionales y se basa en problemas matemáticos para los que no se conoce un ataque cuántico eficiente. Vamos, que hoy no se sabe cómo resolverlos en un tiempo razonable. El estándar de referencia para establecer las claves es ML-KEM ( FIPS 203 ), aunque Meta no ha detallado cómo lo está implementando en el cifrado de extremo a extremo",
-          "image_url": "https://i.blogs.es/070262/whatsapp-entre-orbitas-digitales-1-/1024_2000.jpeg",
-          "url": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
-          "published_at": "2026-12-27T08:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-5fb2d15e0f",
-      "topic": "tecnologia",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T12:30:28+00:00",
-      "source_count": 1,
-      "lead_image": "https://i.blogs.es/dcd6d5/ios-en-android-1-/1024_2000.jpeg",
-      "headline_es": "Herramientas de programación con IA facilitan experimentos para arrancar iOS en hardware Android",
-      "plain_tldr": "usan inteligencia artificial para lograr que el sistema iOS funcione en dispositivos Android.",
-      "summary_neutral": "La escena independiente logró avanzar en la ejecución de iOS sobre hardware Android, una tarea históricamente compleja debido a la arquitectura cerrada del sistema de Apple. El uso de herramientas de programación asistidas por inteligencia artificial aceleró estos experimentos.",
-      "framing_comparison": "El medio de cobertura tecnológica analiza un avance técnico independiente impulsado por nuevas herramientas de desarrollo.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Media-Alta",
+      "factuality_summary": "Alta",
       "disciplinary_lenses": {
         "pr_vs_critique": "Crítica independiente",
         "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Refrito secundario",
-        "lens_note": "Examina un fenómeno técnico actual sin depender de un comunicado institucional directo."
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Se prioriza la reflexión ensayística sobre la inmediatez de la agenda informativa tradicional."
       },
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "xataka",
-          "source_name": "Xataka",
+          "source_id": "revista-anfibia",
+          "source_name": "Revista Anfibia",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": true,
+          "topic": "filosofia",
+          "bias": "lean_left",
+          "bias_source": "Ensayos y crónicas de pensamiento contemporáneo, cultura y política desde UNSAM (Argentina)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "Universidad Nacional de San Martín (UNSAM)",
+          "pr_risk": "bajo",
+          "original_title": "Panic reality show",
+          "snippet": "Me pregunto qué tipo de reflexión amerita la entrevista de ayer, o si sólo es dieta exclusiva de la voracidad digital que nos aqueja y nos agota. De esa infinita sed mal saciada con el agua podrida de “contenidos” capaces de arruinar nuestra sensibilidad para distinguir lo que vale la pena de lo que no. ... Leer más La entrada Panic reality show se publicó p",
+          "body_excerpt": "",
+          "image_url": "https://www.revistaanfibia.com/wp-content/uploads/2026/12/Mileientrevista2.jpg",
+          "url": "https://www.revistaanfibia.com/entrevista-milei-rosemblat-panic-reality-show/",
+          "published_at": "2026-12-24T15:58:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-711fbf13bb",
+      "topic": "filosofia",
+      "subtopic": "Cultura y estética",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-24T11:01:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=auto",
+      "headline_es": "Vínculos familiares y mudanzas en entornos naturales distantes",
+      "plain_tldr": "el vínculo entre hermanos que transitan la adolescencia frente a nuevos paisajes y realidades.",
+      "summary_neutral": "A través de un registro audiovisual, la pieza explora la relación entre una joven que entra en la adolescencia y su hermano menor. Ambos reflexionan sobre su conexión cambiante y su entorno más allá de los espacios desérticos.",
+      "framing_comparison": "Aeon presenta un relato audiovisual enfocado en la intimidad familiar y la transición a la adolescencia.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "sin_fines_de_lucro",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "El contenido se limita a exhibir una pieza de creación documental sin declaraciones externas."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "No se incluyen aspectos analíticos o contextuales más allá de la propuesta estrictamente visual y narrativa.",
+      "articles": [
+        {
+          "source_id": "aeon",
+          "source_name": "Aeon",
+          "lang": "en",
+          "region": "europa",
+          "tier": 1,
+          "longform": true,
+          "topic": "filosofia",
+          "bias": "center",
+          "bias_source": "Ensayos globales de filosofía contemporánea, historia de las ideas, estética y sociedad",
+          "factuality": "very_high",
+          "ownership_type": "sin_fines_de_lucro",
+          "owner_detail": "Aeon Media Group (organización cultural sin fines de lucro)",
+          "pr_risk": "bajo",
+          "original_title": "Gatorville",
+          "snippet": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
+          "body_excerpt": "",
+          "image_url": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=auto",
+          "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
+          "published_at": "2026-12-24T11:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-15c77dd70d",
+      "topic": "filosofia",
+      "subtopic": "Sostenibilidad",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-23T18:22:28+00:00",
+      "source_count": 1,
+      "lead_image": "https://images.theconversation.com/files/775103/original/file-20261130-62-o8vv83.png?ixlib=rb-4.1.1&rect=0%2C235%2C1418%2C945&q=45&auto=format&w=1050&h=700&fit=crop",
+      "headline_es": "Materiales para que la IA crezca con salud",
+      "plain_tldr": "la sostenibilidad de la inteligencia artificial depende de mejoras en semiconductores, materiales y reciclaje.",
+      "summary_neutral": "La sostenibilidad de la inteligencia artificial dependerá de avances en semiconductores, materiales térmicos, recuperación del calor residual y reciclaje. El objetivo principal es minimizar el impacto ambiental sin frenar el progreso tecnológico.",
+      "framing_comparison": "El artículo aborda la sustentabilidad tecnológica desde una perspectiva técnica y preventiva, omitiendo debates sobre regulaciones estatales o costos económicos.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "sin_fines_de_lucro",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Mixto",
+        "lens_note": "El enfoque prioriza los desafíos técnicos de la industria sin profundizar en cuestionamientos estructurales."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Falta una perspectiva crítica sobre la viabilidad económica a escala y el costo energético real de la infraestructura actual.",
+      "articles": [
+        {
+          "source_id": "the-conversation-es",
+          "source_name": "The Conversation (ES)",
           "lang": "es",
           "region": "europa",
-          "tier": 3,
-          "longform": false,
-          "topic": "tecnologia",
+          "tier": 1,
+          "longform": true,
+          "topic": "filosofia",
           "bias": "center",
-          "bias_source": "Divulgación tecnológica y consumo en español",
-          "factuality": "mixed_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Webedia (Francia / España)",
-          "pr_risk": "medio",
-          "original_title": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha ayudado a cambiar eso",
-          "snippet": "Conseguir que iOS funcione en un móvil Android ha sido desde siempre una frontera imposible de cruzar para la escena independiente . Aunque ambos sistemas operativos comparten la misma arquitectura de chips, ARM , la naturaleza cerrada de iOS (no solo el sistema, sino también los controladores y el bootloader) ha impedido cualquier intento. Pero eso está cam",
-          "body_excerpt": "Conseguir que iOS funcione en un móvil Android ha sido desde siempre una frontera imposible de cruzar para la escena independiente . Aunque ambos sistemas operativos comparten la misma arquitectura de chips, ARM , la naturaleza cerrada de iOS (no solo el sistema, sino también los controladores y el bootloader) ha impedido cualquier intento. Pero eso está cambiando, y a la velocidad de la luz. En los últimos meses, el empujón que las herramientas de programación asistidas por IA ha acelerado experimentos que hasta hace poco parecerían inviables. Y sí, no hablamos de meter iOS dentro de una app para Android ni iniciar sus aplicaciones en el SO de Google , sino de lo más radical: arrancar el kernel de iOS directamente sobre hardware que fue diseñado para Android . El autor de esta hazaña es «OOSexGang», que mantiene el proyecto «HackiOS». ¿Y cómo funciona? Pues básicamente, trata al smartphone como si fuera un ordenador para sustituir su secuencia de inicio a bajo nivel . No hablamos de emulación o máquinas virtuales, sino de modificar el bootloader del dispositivo y lanzar el sistema operativo como si se hubiese hecho para él. A partir de ahí, los detalles técnicos nos hacen entenderlo mejor: HackiOS despliega una implementación UEFI propia basada en OpenCore y OpenDuet que carga en la memoria RAM una versión adaptada del kernel XNU de código abierto de Apple . Este kernel se complementa con el device tree (estructura de datos que describe el hardware exacto, entre otras cosas) y reemplazos para IOKit y otros componentes cerrados de los de Cupertino. Un aspecto a mencionar es",
-          "image_url": "https://i.blogs.es/dcd6d5/ios-en-android-1-/1024_2000.jpeg",
-          "url": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
-          "published_at": "2026-12-27T12:30:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-9e685d99fc",
-      "topic": "tecnologia",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T16:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "headline_es": "TechCrunch publica selecciones de startups del Startup Battlefield",
-      "plain_tldr": "difunde el listado de las startups seleccionadas para su competencia anual de proyectos.",
-      "summary_neutral": "El medio norteamericano TechCrunch difundió el listado completo de las startups seleccionadas en las categorías de consumo, tecnología educativa e impacto social para su competencia Startup Battlefield 200.",
-      "framing_comparison": "El enfoque se limita a replicar la selección oficial de la propia competencia sin ofrecer una mirada crítica externa sobre las empresas elegidas.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "financiero_privado",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Funciona estrictamente como un listado promocional generado por el propio organizador del evento."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "pr_only",
-      "blindspot_reason": "Falta la perspectiva crítica independiente sobre el proceso de selección y el impacto real de las startups elegidas.",
-      "articles": [
-        {
-          "source_id": "techcrunch",
-          "source_name": "TechCrunch",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 3,
-          "longform": false,
-          "topic": "tecnologia",
-          "bias": "center",
-          "bias_source": "Ecosistema startups y capital de riesgo (mayor riesgo de hype)",
-          "factuality": "high",
-          "ownership_type": "financiero_privado",
-          "owner_detail": "Regent LP (capital privado)",
-          "pr_risk": "alto",
-          "original_title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-          "snippet": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "bias_source": "Ensayos de investigadores universitarios sobre filosofía, historia, ciencia, IA y sociedad",
+          "factuality": "very_high",
+          "ownership_type": "sin_fines_de_lucro",
+          "owner_detail": "The Conversation (red universitaria sin fines de lucro)",
+          "pr_risk": "bajo",
+          "original_title": "Materiales para que la IA crezca con salud",
+          "snippet": "La sostenibilidad de la IA dependerá de avances en semiconductores, materiales térmicos, recuperación del calor residual y reciclaje. El objetivo es minimizar el impacto ambiental sin frenar el progreso tecnológico.",
           "body_excerpt": "",
-          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-          "published_at": "2026-12-27T16:00:00+00:00"
+          "image_url": "https://images.theconversation.com/files/775103/original/file-20261130-62-o8vv83.png?ixlib=rb-4.1.1&rect=0%2C235%2C1418%2C945&q=45&auto=format&w=1050&h=700&fit=crop",
+          "url": "https://theconversation.com/materiales-para-que-la-ia-crezca-con-salud-293633",
+          "published_at": "2026-12-23T18:22:28+00:00"
         }
       ]
     },
     {
-      "id": "st-81ef941b2d",
-      "topic": "tecnologia",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T15:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "headline_es": "Las principales startups de biotecnología y salud del Disrupt Startup Battlefield",
-      "plain_tldr": "presenta la lista de las empresas emergentes seleccionadas en el concurso de TechCrunch.",
-      "summary_neutral": "TechCrunch publicó la lista de las startups seleccionadas en su concurso Startup Battlefield, que incluye a decenas de empresas de biotecnología, farmacéutica, salud y bienestar.",
-      "framing_comparison": "El medio se limita a enumerar los proyectos seleccionados sin aportar un análisis crítico ni cuestionar las proyecciones comerciales de las empresas participantes.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "financiero_privado",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Mixto",
-        "lens_note": "El artículo funciona esencialmente como una recopilación promocional de las empresas destacadas por el evento."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "pr_only",
-      "blindspot_reason": "La cobertura omite voces críticas o análisis independientes sobre la viabilidad financiera real de las startups promocionadas.",
-      "articles": [
-        {
-          "source_id": "techcrunch",
-          "source_name": "TechCrunch",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 3,
-          "longform": false,
-          "topic": "tecnologia",
-          "bias": "center",
-          "bias_source": "Ecosistema startups y capital de riesgo (mayor riesgo de hype)",
-          "factuality": "high",
-          "ownership_type": "financiero_privado",
-          "owner_detail": "Regent LP (capital privado)",
-          "pr_risk": "alto",
-          "original_title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-          "snippet": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-          "body_excerpt": "",
-          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-          "published_at": "2026-12-27T15:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-5d43b0b003",
+      "id": "st-22d8c901ad",
       "topic": "gobiernos",
+      "subtopic": "Geopolítica",
       "region": "asia_oriental",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-27T16:27:39.318813+00:00",
+      "published_at": "2026-12-27T16:49:45.111797+00:00",
       "source_count": 1,
       "lead_image": "",
-      "headline_es": "La OTAN consulta a Japón sobre un pacto de compras conjuntas de defensa",
-      "plain_tldr": "explora posibles acuerdos militares entre la alianza atlántica y Tokio.",
-      "summary_neutral": "La OTAN consultó a Japón sobre la posibilidad de establecer un pacto de compras conjuntas para equipos de defensa.",
-      "framing_comparison": "Nikkei Asia aborda la iniciativa desde una perspectiva regional asiática, enfocándose en la relación estratégica entre Japón y las potencias occidentales.",
+      "headline_es": "Criptografía fuerte para alianzas de EE. UU. en Asia",
+      "plain_tldr": "la criptografía robusta es clave para consolidar alianzas estratégicas estadounidenses en Asia y otras regiones.",
+      "summary_neutral": "La seguridad criptográfica sólida se posiciona como un elemento central para construir y fortalecer alianzas internacionales de Estados Unidos en el continente asiático.",
+      "framing_comparison": "El medio destaca la dimensión tecnológica de la seguridad regional y los vínculos diplomáticos, sin detallar acuerdos específicos.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1181,29 +1156,30 @@
           "ownership_type": "conglomerado_corporativo",
           "owner_detail": "Nikkei Inc. (Japón)",
           "pr_risk": "bajo",
-          "original_title": "NATO sounds out Japan on joint procurement pact for defense equipment",
+          "original_title": "Stronger cryptography is key to building US alliances in Asia and beyond",
           "snippet": "",
           "body_excerpt": "",
           "image_url": "",
-          "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment",
-          "published_at": "2026-12-27T16:27:39.318813+00:00"
+          "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond",
+          "published_at": "2026-12-27T16:49:45.111797+00:00"
         }
       ]
     },
     {
-      "id": "st-0685c2ac20",
+      "id": "st-582c5230ef",
       "topic": "gobiernos",
+      "subtopic": "Crisis políticas",
       "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-27T09:13:58+00:00",
-      "source_count": 2,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-      "headline_es": "Heridos y enfrentamientos entre manifestantes pro-Netanyahu y la policía israelí",
-      "plain_tldr": "hubo choques violentos y uso de granidades aturdidoras en una protesta en Tel Aviv.",
-      "summary_neutral": "Decenas de personas resultaron heridas tras los enfrentamientos entre manifestantes pro-Netanyahu y la policía antidisturbios en Tel Aviv, donde se rompieron barricadas y se encendieron fuegos.",
-      "framing_comparison": "BBC News destaca el uso de granidades aturdidoras y la irrupción en la principal autopista, mientras que Reuters se centra en los incendios provocados durante los disturbios.",
+      "published_at": "2026-12-27T12:55:27+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "Manifestantes a favor de Netanyahu se enfrentan a la policía",
+      "plain_tldr": "manifestantes partidarios de Netanyahu se enfrentaron a la policía israelí y provocaron incendios.",
+      "summary_neutral": "Protestas de simpatizantes de Benjamin Netanyahu derivaron en enfrentamientos con la policía israelí, incluyendo la realización de fogatas y focos ígneos en la vía pública.",
+      "framing_comparison": "La cobertura se centra en los incidentes callejeros y la represión o contención policial, registrando los hechos de violencia directa.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1211,21 +1187,16 @@
         "counts": {
           "left": 0,
           "lean_left": 0,
-          "center": 2,
+          "center": 1,
           "lean_right": 0,
           "right": 0
         }
       },
       "ownership_breakdown": [
         {
-          "type": "estatal_publico",
-          "count": 1,
-          "pct": 50
-        },
-        {
           "type": "conglomerado_corporativo",
           "count": 1,
-          "pct": 50
+          "pct": 100
         }
       ],
       "factuality_summary": "Muy alta",
@@ -1234,27 +1205,6 @@
       "blindspot_side": null,
       "blindspot_reason": "",
       "articles": [
-        {
-          "source_id": "bbc-world",
-          "source_name": "BBC News (World)",
-          "lang": "en",
-          "region": "europa",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
-          "pr_risk": "bajo",
-          "original_title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-          "snippet": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-          "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T09:13:58+00:00"
-        },
         {
           "source_id": "reuters-gn",
           "source_name": "Reuters (Global)",
@@ -1279,34 +1229,35 @@
       ]
     },
     {
-      "id": "st-cd772a50c7",
+      "id": "st-1d99a7be96",
       "topic": "gobiernos",
-      "region": "africa",
-      "geo_coverage": "Voces locales de la región",
+      "subtopic": "Conflictos armados",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-27T14:18:56+00:00",
+      "published_at": "2026-12-27T16:28:24+00:00",
       "source_count": 1,
-      "lead_image": "https://cdn.dailymaverick.co.za/i/dpxxEHa2kF6YC4nq70zNk24-O38=/1600x0/smart/filters:strip_exif()/file/authors/1153674030220189598.jpg",
-      "headline_es": "Ciudad del Cabo debate su estrategia de seguridad hídrica y ecológica",
-      "plain_tldr": "analiza por qué la ciudad necesita cuidar sus sistemas naturales y no solo depender de obras.",
-      "summary_neutral": "La estrategia de resiliencia hídrica post-'Día Cero' de Ciudad del Cabo depende excesivamente de la expansión de la oferta y la infraestructura de ingeniería, descuidando los sistemas ecológicos.",
-      "framing_comparison": "Daily Maverick adopta una perspectiva local y crítica desde Sudáfrica, enfatizando la necesidad de un enfoque ecológico en lugar de soluciones puramente ingenieriles.",
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+      "headline_es": "Realizan funeral de comandante de Hezbolá abatido por Israel",
+      "plain_tldr": "se lleva a cabo el funeral del comandante de Hezbolá muerto en un ataque israelí.",
+      "summary_neutral": "Se desarrolla el funeral de un comandante de Hezbolá que resultó muerto en un ataque perpetrado por Israel. El hecho marca el ataque israelí más significativo desde que asumió el nuevo liderazgo político.",
+      "framing_comparison": "El medio británico enfatiza el contexto político regional y la escala del ataque dentro de la escalada bélica actual.",
       "bias_breakdown": {
-        "left": 100,
-        "center": 0,
+        "left": 0,
+        "center": 100,
         "right": 0,
         "counts": {
           "left": 0,
-          "lean_left": 1,
-          "center": 0,
+          "lean_left": 0,
+          "center": 1,
           "lean_right": 0,
           "right": 0
         }
       },
       "ownership_breakdown": [
         {
-          "type": "independiente",
+          "type": "estatal_publico",
           "count": 1,
           "pct": 100
         }
@@ -1318,42 +1269,43 @@
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "dailymaverick",
-          "source_name": "Daily Maverick",
+          "source_id": "bbc-world",
+          "source_name": "BBC News (World)",
           "lang": "en",
-          "region": "africa",
+          "region": "europa",
           "tier": 1,
           "longform": false,
           "topic": "gobiernos",
-          "bias": "lean_left",
-          "bias_source": "MBFC (Left-Center / High Factuality — periodismo investigativo sudafricano)",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
           "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Daily Maverick (independiente por membresías, Sudáfrica)",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
           "pr_risk": "bajo",
-          "original_title": "Cape Town counts every drop, but must think ecologically about water security",
-          "snippet": "Cape Town’s post-Day Zero water resilience strategy relies too heavily on supply expansion and engineering infrastructure while neglecting the ecological systems that sustain water security.",
+          "original_title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+          "snippet": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
           "body_excerpt": "",
-          "image_url": "https://cdn.dailymaverick.co.za/i/dpxxEHa2kF6YC4nq70zNk24-O38=/1600x0/smart/filters:strip_exif()/file/authors/1153674030220189598.jpg",
-          "url": "https://www.dailymaverick.co.za/opinionista/2026-12-27-cape-town-counts-every-drop-but-must-think-ecologically-about-water-security/",
-          "published_at": "2026-12-27T14:18:56+00:00"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T16:28:24+00:00"
         }
       ]
     },
     {
-      "id": "st-5a1c7b2d0d",
+      "id": "st-72acec9941",
       "topic": "gobiernos",
+      "subtopic": "Economía internacional",
       "region": "asia_oriental",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-27T16:27:39.318567+00:00",
+      "published_at": "2026-12-27T16:49:45.111665+00:00",
       "source_count": 1,
       "lead_image": "",
-      "headline_es": "Japón necesita abrir un debate sobre inmigración en lugar de cerrar sus puertas",
-      "plain_tldr": "sostiene que el país asiático debe discutir su política migratoria actual.",
-      "summary_neutral": "El análisis plantea que Japón debe encarar un debate profundo sobre la inmigración en lugar de mantener políticas restrictivas.",
-      "framing_comparison": "Nikkei Asia presenta una postura editorial enfocada en los dilemas demográficos internos y la necesidad de revisar los criterios de apertura del país.",
+      "headline_es": "Compradores extranjeros adquieren empresas japonesas a ritmo récord",
+      "plain_tldr": "inversores extranjeros compran compañías en Japón a un ritmo sin precedentes durante 2026.",
+      "summary_neutral": "Durante 2026, los compradores extranjeros aceleraron la adquisición de empresas japonesas, alcanzando un volumen que marca un récord histórico en el mercado corporativo del país.",
+      "framing_comparison": "El reporte económico destaca el dinamismo de la inversión transfronteriza y el interés corporativo externo en el mercado japonés.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1393,29 +1345,93 @@
           "ownership_type": "conglomerado_corporativo",
           "owner_detail": "Nikkei Inc. (Japón)",
           "pr_risk": "bajo",
-          "original_title": "Japan must have immigration debate, not close its doors",
+          "original_title": "Foreign buyers snap up Japan companies at record pace in 2026",
           "snippet": "",
           "body_excerpt": "",
           "image_url": "",
-          "url": "https://asia.nikkei.com/spotlight/comment/japan-must-have-immigration-debate-not-close-its-doors",
-          "published_at": "2026-12-27T16:27:39.318567+00:00"
+          "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026",
+          "published_at": "2026-12-27T16:49:45.111665+00:00"
         }
       ]
     },
     {
-      "id": "st-32d3c4c60b",
+      "id": "st-070c3d0d54",
       "topic": "argentina",
+      "subtopic": "Política nacional",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": true,
+      "published_at": "2026-12-27T11:05:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://cenital.com/wp-content/uploads/2026/12/Cenital_Rediseno2026_Portada-Notas_Sistema2_44.jpg",
+      "headline_es": "La gestión de Milei ante las expectativas económicas y la deuda",
+      "plain_tldr": "analiza la situación económica actual bajo la administración de Javier Milei y la percepción social sobre el rumbo.",
+      "summary_neutral": "El artículo aborda la situación financiera y económica de la gestión de Javier Milei, centrando la mirada en la expectativa de que lo peor ya pasó frente a los desafíos pendientes.",
+      "framing_comparison": "Cenital enfoca su análisis en las cuentas públicas y la percepción de la deuda, priorizando una lectura política sobre las expectativas económicas.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "cenital",
+          "source_name": "Cenital",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": true,
+          "topic": "argentina",
+          "bias": "center",
+          "bias_source": "Referencia editorial Argentina (Centro / Análisis político-económico)",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Cenital (independiente por membresías)",
+          "pr_risk": "bajo",
+          "original_title": "Milei en deuda y el eterno resplandor de que lo peor ya pasó",
+          "snippet": "El presidente cierra el año más roto, pero competitivo. Javier vs. Patricia, a quién perjudica Villarruel, mensajes para el PJ. La película de la confianza, según la Di Tella. ¿Mentir no tiene costo?",
+          "body_excerpt": "Usá este botón para cambiar entre claro, oscuro y automático. Abrí el menú y tocá el ícono del sol junto al buscador para cambiar de tema. Tocá este botón para cambiar entre claro, oscuro y automático.",
+          "image_url": "https://cenital.com/wp-content/uploads/2026/12/Cenital_Rediseno2026_Portada-Notas_Sistema2_44.jpg",
+          "url": "https://cenital.com/milei-en-deuda-y-el-eterno-resplandor-de-que-lo-peor-ya-paso/",
+          "published_at": "2026-12-27T11:05:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-261ac7634e",
+      "topic": "argentina",
+      "subtopic": "Urbanismo",
       "region": "america_sur",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-27T03:02:03+00:00",
+      "published_at": "2026-12-27T03:02:06+00:00",
       "source_count": 1,
-      "lead_image": "https://static.eldiario.es/clip/37934398-5bd2-4ab6-86bc-1ff63117bd4a_16-9-discover-aspect-ratio_default_0.jpg",
-      "headline_es": "Presupuesto 2027: prioridades estatales, subas en Defensa y recortes",
-      "plain_tldr": "analiza cómo se reparten los fondos del presupuesto nacional para 2027, mostrando qué áreas aumentan y cuáles sufren recortes.",
-      "summary_neutral": "El proyecto de presupuesto 2027 contempla un incremento en la inversión en Defensa y un salto presupuestario para la SIDE. En paralelo, se prevé la contracción de subsidios, de la asistencia alimentaria y del financiamiento de obra pública provincial, además de modificaciones introducidas para asegurar apoyos legislativos.",
-      "framing_comparison": "El medio se focaliza en detallar el contraste entre las áreas beneficiadas y los sectores relegados por la administración central.",
+      "lead_image": "https://static.eldiario.es/clip/52e7119f-4d73-4345-ada6-a44960b7a10d_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "Cómo los gobiernos usan la arquitectura para consolidar poder",
+      "plain_tldr": "examina cómo las grandes obras públicas son utilizadas por administraciones iliberales para legitimar su dominio.",
+      "summary_neutral": "El investigador Branimir Staletović documenta cómo los gobiernos iliberales proyectan grandes obras urbanas para legitimar su dominio frente a las carencias democráticas.",
+      "framing_comparison": "elDiarioAR profundiza en la relación entre el urbanismo y el autoritarismo a través de la investigación de Staletović, vinculando la arquitectura con la legitimación política.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -1455,18 +1471,82 @@
           "ownership_type": "independiente",
           "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
           "pr_risk": "bajo",
-          "original_title": "El Estado que quiere Milei: las prioridades y los relegados del presupuesto 2027",
-          "snippet": "La SIDE consolida su salto presupuestario y la inversión en Defensa crecería un 31,5% en términos reales. La contracción de los subsidios, la asistencia alimentaria y el financiamiento de la obra pública en las provincias. Las partidas que la Casa Rosada debió ampliar para garantizarse los votos en el Congreso. En el año en que Javier Milei buscará que los a",
+          "original_title": "“Urbanismo autoritario”: cómo los gobernantes usan la arquitectura para consolidar su poder",
+          "snippet": "El investigador Branimir Staletović documenta cómo los gobiernos iliberales proyectaron grandes obras ciudadanas para legitimar su dominio frente a las carencias democráticas. Análisis - Una revolución sin líderes se extiende por Serbia: por qué el mundo debería prestar atención Branimir Staletović (Skopie, 1987), investigador y analista en el Centre of Sout",
           "body_excerpt": "",
-          "image_url": "https://static.eldiario.es/clip/37934398-5bd2-4ab6-86bc-1ff63117bd4a_16-9-discover-aspect-ratio_default_0.jpg",
-          "url": "https://www.eldiarioar.com/politica/quiere-milei-prioridades-relegados-presupuesto-2027_1_13756902.html",
-          "published_at": "2026-12-27T03:02:03+00:00"
+          "image_url": "https://static.eldiario.es/clip/52e7119f-4d73-4345-ada6-a44960b7a10d_16-9-discover-aspect-ratio_default_0.jpg",
+          "url": "https://www.eldiarioar.com/mundo/urbanismo-autoritario-gobernantes-arquitectura-consolidar_128_13760244.html",
+          "published_at": "2026-12-27T03:02:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-075ca62c4c",
+      "topic": "argentina",
+      "subtopic": "Universidad y ciencia",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-26T00:48:29+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "Violento asalto a un investigador del Conicet",
+      "plain_tldr": "informa sobre un ataque contra un integrante del Conicet que realizaba denuncias sobre el sector científico.",
+      "summary_neutral": "Se reporta un violento y sospechoso asalto sufrido por un investigador del Conicet que previamente había denunciado políticas hacia el sector científico.",
+      "framing_comparison": "El medio destaca el hecho policial y lo vincula directamente con la actividad de denuncia pública que realizaba la víctima en el ámbito de la ciencia.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "editorial_especializada",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "cultura-uni-ar",
+          "source_name": "Universidad, Ciencia y Cultura AR/BA",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "center",
+          "bias_source": "Cobertura cruzada de universidad pública, ciencia, exhibiciones y cultura en Argentina y CABA",
+          "factuality": "high",
+          "ownership_type": "editorial_especializada",
+          "owner_detail": "Agregación verificada de medios argentinos",
+          "pr_risk": "bajo",
+          "original_title": "Violento y sospechoso asalto a un investigador del Conicet que denuncia el cientificidio - Página|12",
+          "snippet": "Violento y sospechoso asalto a un investigador del Conicet que denuncia el cientificidio Página|12",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRVhZeUk2N0VlTkE4a1JlTHFfRFFDdTdIX0NmTEtFb0J6RGRPNW5SamtobW81M1JJZVl5YTlwTlBMak41YmxwMzNHS05RbWZUUDZIOXNLRUlSamUxc3czRDhyTUgwalZEU3pBNFNFSFBtNlFVUmxfaEpFcU9wcUlGMjFoLVNHcExXcWVkWnNEWVVZRm5FczNHN2R1bGF2UlU2Z2FpSkliZ05DeThZM0Q0b1hQUi1mYTljMGVXU2hWak9GaXNzb0dv?oc=5",
+          "published_at": "2026-12-26T00:48:29+00:00"
         }
       ]
     },
     {
       "id": "st-f61cf7b04f",
       "topic": "argentina",
+      "subtopic": "Economía real",
       "region": "america_sur",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
@@ -1474,10 +1554,10 @@
       "published_at": "2026-12-27T03:02:02+00:00",
       "source_count": 1,
       "lead_image": "https://static.eldiario.es/clip/1f095abb-4d9f-4902-a8cd-add3d7a1fd55_16-9-discover-aspect-ratio_default_0.jpg",
-      "headline_es": "Kicillof mantiene postura moderada ante el establishment y el RIGI",
-      "plain_tldr": "reasa las definiciones económicas de Axel Kicillof frente al empresariado y el escenario político de cara a 2027.",
-      "summary_neutral": "Axel Kicillof mantuvo un discurso moderado ante el establishment en un contexto de bajo crecimiento proyectado para 2027. Mientras tanto, sectores empresarios debaten posiciones frente a las medidas nacionales y los proyectos de inversión.",
-      "framing_comparison": "La cobertura contrasta la moderación discursiva de Kicillof con las posturas de otros referentes políticos y la evaluación del sector industrial y financiero.",
+      "headline_es": "Kicillof mantiene retenciones y RIGI mientras la inversión espera",
+      "plain_tldr": "repasa las posturas económicas del gobernador bonaerense y las expectativas del establishment para los próximos años.",
+      "summary_neutral": "Axel Kicillof prometió no tocar las retenciones ni el RIGI ante un escenario de bajo crecimiento proyectado hacia 2027, mientras el sector empresario evalúa sus opciones y demanda definiciones.",
+      "framing_comparison": "elDiarioAR contrasta la moderación discursiva de Kicillof frente a otros sectores del peronismo y detalla las reacciones del establishment económico y los proyectos de data centers.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -1525,133 +1605,236 @@
           "published_at": "2026-12-27T03:02:02+00:00"
         }
       ]
-    },
-    {
-      "id": "st-df4e949d9f",
-      "topic": "argentina",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T16:17:32+00:00",
-      "source_count": 1,
-      "lead_image": "https://www.cronista.com/resizer/v2/GHZPOMX22VAZ5CNS23GLKXLBNQ.jpg?auth=6011d32e443c3402cd8d329505d7aaf70476feaf113474dcb2e4b9bf5cdab734&smart=true&width=1571&height=883",
-      "headline_es": "Los acuerdos estratégicos entre Argentina y Estados Unidos",
-      "plain_tldr": "examina los convenios firmados con Washington en áreas clave y su impacto en la relación con China.",
-      "summary_neutral": "Durante 2026 se consolidaron diversos acuerdos entre Argentina y Estados Unidos que abarcan sectores como defensa, energía nuclear, inteligencia artificial y minerales, con implicancias en la legislación local y en la política exterior.",
-      "framing_comparison": "El medio enfoca la atención en la letra chica de los pactos bilaterales y su condicionamiento sobre futuras administraciones.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 0,
-        "right": 100,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": true,
-      "blindspot_side": "right",
-      "blindspot_reason": "Falta una perspectiva oficial o de sectores afines al Gobierno que justifique los acuerdos como parte de una estrategia de inserción internacional beneficiosa.",
-      "articles": [
-        {
-          "source_id": "cronista",
-          "source_name": "El Cronista",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "right",
-          "bias_source": "Referencia editorial Argentina (Derecha económica / pro-mercado)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Grupo América",
-          "pr_risk": "medio",
-          "original_title": "La “letra chica” de los pactos de Milei con EE.UU. para vetar a China y blindar su influencia más allá de 2027",
-          "snippet": "Del ARTI y los minerales a la defensa, la energía nuclear y la IA, la alianza con Washington se consolidó en 2026 a través de diversos documentos y acuerdos que se entrelazan con cambios en la legislación argentina. Cómo podría pesar sobre el próximo Gobierno. Infografía interactiva con detalles y sectores que abarcan",
-          "body_excerpt": "",
-          "image_url": "https://www.cronista.com/resizer/v2/GHZPOMX22VAZ5CNS23GLKXLBNQ.jpg?auth=6011d32e443c3402cd8d329505d7aaf70476feaf113474dcb2e4b9bf5cdab734&smart=true&width=1571&height=883",
-          "url": "https://www.cronista.com/economia-politica/la-letra-chica-de-los-pactos-de-milei-con-eeuu-para-vetar-a-china-y-blindar-su-influencia-mas-alla-de-2027/",
-          "published_at": "2026-12-27T16:17:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-05c76175af",
-      "topic": "argentina",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T16:18:40+00:00",
-      "source_count": 1,
-      "lead_image": "https://www.infobae.com/resizer/v2/ESOSKJKUHBBK7PFIWMHVG2VT44.jpeg?auth=4943bc860356f1c383db13b890eb1ec6202b6d63658c6482753bd381a6355779&smart=true&width=5323&height=3549",
-      "headline_es": "Investigación recupera la historia fotográfica de hospitales psiquiátricos",
-      "plain_tldr": "muestra el trabajo de una investigadora sobre archivos fotográficos históricos de internaciones psiquiátricas en el país.",
-      "summary_neutral": "Una investigación de diez años basada en el patrimonio fotográfico de los hospitales Moyano y Borda rescató historias de mujeres internadas a principios del siglo pasado. El trabajo analiza el rol de la psiquiatría y las condiciones de tutela legal de la época.",
-      "framing_comparison": "El artículo aborda un enfoque histórico y cultural sobre la exclusión institucional y la conformación de la disciplina médica en la Argentina.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Media-Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "infobae",
-          "source_name": "Infobae",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "center",
-          "bias_source": "Referencia editorial Argentina (Centro / Centro-derecha pragmático)",
-          "factuality": "mixed_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "THX Medios S.A. (Daniel Hadad)",
-          "pr_risk": "medio",
-          "original_title": "Fotografías ocultas en hospitales psiquiátricos, un paradigma racista y el rescate de historias borradas por la historia argentina",
-          "snippet": "La investigadora Mercedes Pérez Bergliaffa encontró en los archivos visuales del Hospital Moyano y el Borda algo más que imágenes médicas. Detrás de cada foto hay una mujer internada sin voz, y el retrato de cómo nacieron la Psiquiatría y la Neurología en el país",
-          "body_excerpt": "Hace un siglo, una mujer podía terminar internada en un hospital neuropsiquiátrico por decisión de su marido o de la policía, sin potestad sobre su vida ni sus bienes. Esa situación concentra el universo que la investigadora Mercedes Pérez Bergliaffa reconstruyó durante 10 años a partir del patrimonio fotográfico del Hospital Nacional de Alienadas, actual Hospital Moyano, y del Hospicio de las Mercedes, hoy Hospital José T. Borda, para recuperar las historias de las internadas y examinar la formación de la Psiquiatría y la Neurología en Argentina. El trabajo Historia del patrimonio fotográfico del Hospicio de las Mercedes y del Hospital Nacional de Alienadas , que será publicado a comienzos de 2027 por el sello Arte x Arte, recibió la Beca Trabucco de Investigación en Artes Visuales de la Academia Nacional de Bellas Artes en 2023. Pérez Bergliaffa es investigadora del Museo Histórico Nacional y profesora de la Universidad Nacional de las Artes y de la Universidad Nacional de La Plata. Su recorrido sobre archivos, instituciones científicas y prácticas de observación comenzó entre 2017 y 2018, mediante una beca del Consejo Federal de Cultura. En esa etapa estudió los archivos antropológicos del Museo de La Plata, con especial atención a las fotografías de indígenas que habían sido llevados a vivir allí durante la dirección de Pascasio Moreno . Entre ellos había caciques como Modesto Inacayal , que vivieron y murieron en el museo. Sus restos y los de integrantes de su familia pasaron a formar parte de colecciones organizadas entre fines del siglo XIX y las primeras décadas del",
-          "image_url": "https://www.infobae.com/resizer/v2/ESOSKJKUHBBK7PFIWMHVG2VT44.jpeg?auth=4943bc860356f1c383db13b890eb1ec6202b6d63658c6482753bd381a6355779&smart=true&width=5323&height=3549",
-          "url": "https://www.infobae.com/cultura/2026/12/27/fotografias-ocultas-en-hospitales-psiquiatricos-un-paradigma-racista-y-el-rescate-de-historias-borradas-por-la-historia-argentina/",
-          "published_at": "2026-12-27T16:18:40+00:00"
-        }
-      ]
     }
   ],
   "source_health": [
+    {
+      "id": "divisare",
+      "name": "Divisare",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "arquitectura"
+      ],
+      "bias": "center",
+      "ownership_type": "editorial_especializada",
+      "owner_detail": "Divisare Srl (Roma, Italia)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "error",
+      "articles_fetched": 0,
+      "error": "404 Client Error: Not Found for url: https://divisare.com/rss"
+    },
+    {
+      "id": "arquitectura-viva",
+      "name": "Arquitectura Viva",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "arquitectura"
+      ],
+      "bias": "center",
+      "ownership_type": "editorial_especializada",
+      "owner_detail": "Arquitectura Viva S.L. (Madrid)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "error",
+      "articles_fetched": 0,
+      "error": "404 Client Error: Not Found for url: https://arquitecturaviva.com/rss"
+    },
+    {
+      "id": "metalocus",
+      "name": "Metalocus",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "arquitectura",
+        "diseno"
+      ],
+      "bias": "center",
+      "ownership_type": "independiente",
+      "owner_detail": "Metalocus (Madrid, independiente)",
+      "factuality": "high",
+      "pr_risk": "bajo",
+      "status": "ok",
+      "articles_fetched": 3,
+      "error": ""
+    },
+    {
+      "id": "gooood",
+      "name": "Gooood",
+      "region": "asia_oriental",
+      "tier": 1,
+      "topics": [
+        "arquitectura",
+        "diseno"
+      ],
+      "bias": "center",
+      "ownership_type": "editorial_especializada",
+      "owner_detail": "Gooood (Beijing, China)",
+      "factuality": "high",
+      "pr_risk": "medio",
+      "status": "error",
+      "articles_fetched": 0,
+      "error": "404 Client Error: Not Found for url: https://www.gooood.cn/feed"
+    },
+    {
+      "id": "vmspace-gn",
+      "name": "VM SPACE (Korea)",
+      "region": "asia_oriental",
+      "tier": 1,
+      "topics": [
+        "arquitectura"
+      ],
+      "bias": "center",
+      "ownership_type": "editorial_especializada",
+      "owner_detail": "SPACE Magazine (Seúl, Corea del Sur)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "ok",
+      "articles_fetched": 3,
+      "error": ""
+    },
+    {
+      "id": "casabrutus",
+      "name": "Casa BRUTUS",
+      "region": "asia_oriental",
+      "tier": 1,
+      "topics": [
+        "arquitectura",
+        "diseno"
+      ],
+      "bias": "center",
+      "ownership_type": "editorial_especializada",
+      "owner_detail": "Magazine House (Tokio, Japón)",
+      "factuality": "high",
+      "pr_risk": "medio",
+      "status": "ok",
+      "articles_fetched": 10,
+      "error": ""
+    },
+    {
+      "id": "bustler-competitions",
+      "name": "Bustler (Concursos)",
+      "region": "america_norte",
+      "tier": 1,
+      "topics": [
+        "arquitectura"
+      ],
+      "bias": "center",
+      "ownership_type": "independiente",
+      "owner_detail": "Archinect / Bustler (EE. UU.)",
+      "factuality": "high",
+      "pr_risk": "bajo",
+      "status": "ok",
+      "articles_fetched": 2,
+      "error": ""
+    },
+    {
+      "id": "arch-review",
+      "name": "The Architectural Review",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "arquitectura"
+      ],
+      "bias": "lean_left",
+      "ownership_type": "editorial_especializada",
+      "owner_detail": "EMAP Publishing (Reino Unido)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "empty",
+      "articles_fetched": 0,
+      "error": ""
+    },
+    {
+      "id": "failed-arch",
+      "name": "Failed Architecture",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "arquitectura",
+        "filosofia"
+      ],
+      "bias": "lean_left",
+      "ownership_type": "independiente",
+      "owner_detail": "Colectivo editorial independiente (Ámsterdam)",
+      "factuality": "high",
+      "pr_risk": "bajo",
+      "status": "empty",
+      "articles_fetched": 0,
+      "error": ""
+    },
+    {
+      "id": "domus",
+      "name": "Domus",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "arquitectura",
+        "diseno"
+      ],
+      "bias": "center",
+      "ownership_type": "editorial_especializada",
+      "owner_detail": "Editoriale Domus (Italia)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "empty",
+      "articles_fetched": 0,
+      "error": ""
+    },
+    {
+      "id": "archinect",
+      "name": "Archinect News",
+      "region": "america_norte",
+      "tier": 2,
+      "topics": [
+        "arquitectura"
+      ],
+      "bias": "center",
+      "ownership_type": "independiente",
+      "owner_detail": "Archinect (independiente, EE. UU.)",
+      "factuality": "high",
+      "pr_risk": "medio",
+      "status": "ok",
+      "articles_fetched": 12,
+      "error": ""
+    },
+    {
+      "id": "dezeen-arch",
+      "name": "Dezeen (Architecture)",
+      "region": "europa",
+      "tier": 2,
+      "topics": [
+        "arquitectura"
+      ],
+      "bias": "center",
+      "ownership_type": "conglomerado_corporativo",
+      "owner_detail": "JP/Politikens Hus (Dinamarca)",
+      "factuality": "high",
+      "pr_risk": "medio",
+      "status": "ok",
+      "articles_fetched": 14,
+      "error": ""
+    },
+    {
+      "id": "designboom",
+      "name": "Designboom",
+      "region": "europa",
+      "tier": 2,
+      "topics": [
+        "arquitectura",
+        "diseno"
+      ],
+      "bias": "center",
+      "ownership_type": "conglomerado_corporativo",
+      "owner_detail": "DAAily / NZZ Mediengruppe",
+      "factuality": "high",
+      "pr_risk": "medio",
+      "status": "ok",
+      "articles_fetched": 10,
+      "error": ""
+    },
     {
       "id": "archdaily-en",
       "name": "ArchDaily",
@@ -1687,85 +1870,18 @@
       "error": ""
     },
     {
-      "id": "dezeen-arch",
-      "name": "Dezeen (Architecture)",
-      "region": "europa",
-      "tier": 2,
-      "topics": [
-        "arquitectura"
-      ],
-      "bias": "center",
-      "ownership_type": "conglomerado_corporativo",
-      "owner_detail": "JP/Politikens Hus (Dinamarca)",
-      "factuality": "high",
-      "pr_risk": "medio",
-      "status": "ok",
-      "articles_fetched": 11,
-      "error": ""
-    },
-    {
-      "id": "arch-review",
-      "name": "The Architectural Review",
-      "region": "europa",
-      "tier": 1,
-      "topics": [
-        "arquitectura"
-      ],
-      "bias": "lean_left",
-      "ownership_type": "editorial_especializada",
-      "owner_detail": "EMAP Publishing (Reino Unido)",
-      "factuality": "very_high",
-      "pr_risk": "bajo",
-      "status": "error",
-      "articles_fetched": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.architectural-review.com/feed"
-    },
-    {
-      "id": "failed-arch",
-      "name": "Failed Architecture",
-      "region": "europa",
-      "tier": 1,
-      "topics": [
-        "arquitectura"
-      ],
-      "bias": "lean_left",
-      "ownership_type": "independiente",
-      "owner_detail": "Colectivo editorial independiente (Ámsterdam)",
-      "factuality": "high",
-      "pr_risk": "bajo",
-      "status": "empty",
-      "articles_fetched": 0,
-      "error": ""
-    },
-    {
-      "id": "places-journal",
-      "name": "Places Journal",
-      "region": "america_norte",
-      "tier": 1,
-      "topics": [
-        "arquitectura"
-      ],
-      "bias": "center",
-      "ownership_type": "sin_fines_de_lucro",
-      "owner_detail": "Places Journal (organización académica sin fines de lucro)",
-      "factuality": "very_high",
-      "pr_risk": "bajo",
-      "status": "error",
-      "articles_fetched": 0,
-      "error": "403 Client Error: Forbidden for url: https://placesjournal.org/feed/"
-    },
-    {
-      "id": "domus",
-      "name": "Domus",
-      "region": "europa",
+      "id": "moderna-ba-gn",
+      "name": "Moderna Buenos Aires / Muestras CABA",
+      "region": "america_sur",
       "tier": 1,
       "topics": [
         "arquitectura",
-        "diseno"
+        "diseno",
+        "argentina"
       ],
       "bias": "center",
-      "ownership_type": "editorial_especializada",
-      "owner_detail": "Editoriale Domus (Italia)",
+      "ownership_type": "sin_fines_de_lucro",
+      "owner_detail": "CPAU / instituciones culturales de CABA",
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "empty",
@@ -1773,55 +1889,74 @@
       "error": ""
     },
     {
-      "id": "archinect",
-      "name": "Archinect News",
-      "region": "america_norte",
-      "tier": 2,
+      "id": "design-indaba",
+      "name": "Design Indaba",
+      "region": "africa",
+      "tier": 1,
       "topics": [
+        "diseno",
         "arquitectura"
       ],
       "bias": "center",
-      "ownership_type": "independiente",
-      "owner_detail": "Archinect (independiente, EE. UU.)",
+      "ownership_type": "editorial_especializada",
+      "owner_detail": "Interactive Africa / Design Indaba (Ciudad del Cabo)",
       "factuality": "high",
-      "pr_risk": "medio",
+      "pr_risk": "bajo",
+      "status": "empty",
+      "articles_fetched": 0,
+      "error": ""
+    },
+    {
+      "id": "magculture",
+      "name": "magCulture Journal",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "diseno"
+      ],
+      "bias": "center",
+      "ownership_type": "independiente",
+      "owner_detail": "magCulture (Londres, independiente)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "empty",
+      "articles_fetched": 0,
+      "error": ""
+    },
+    {
+      "id": "axismag",
+      "name": "AXIS Web Magazine",
+      "region": "asia_oriental",
+      "tier": 1,
+      "topics": [
+        "diseno",
+        "arquitectura"
+      ],
+      "bias": "center",
+      "ownership_type": "editorial_especializada",
+      "owner_detail": "AXIS Inc. (Tokio, Japón)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
       "status": "ok",
       "articles_fetched": 6,
       "error": ""
     },
     {
-      "id": "citylab",
-      "name": "Bloomberg CityLab",
+      "id": "design-milk",
+      "name": "Design Milk",
       "region": "america_norte",
-      "tier": 1,
-      "topics": [
-        "arquitectura",
-        "gobiernos"
-      ],
-      "bias": "lean_left",
-      "ownership_type": "financiero_privado",
-      "owner_detail": "Bloomberg L.P.",
-      "factuality": "high",
-      "pr_risk": "bajo",
-      "status": "error",
-      "articles_fetched": 0,
-      "error": "404 Client Error: Not Found for url: https://www.bloomberg.com/feeds/citylab/news.rss"
-    },
-    {
-      "id": "dezeen-design",
-      "name": "Dezeen (Design)",
-      "region": "europa",
       "tier": 2,
       "topics": [
-        "diseno"
+        "diseno",
+        "arquitectura"
       ],
       "bias": "center",
-      "ownership_type": "conglomerado_corporativo",
-      "owner_detail": "JP/Politikens Hus (Dinamarca)",
+      "ownership_type": "editorial_especializada",
+      "owner_detail": "Design Milk / SANDOW (EE. UU.)",
       "factuality": "high",
       "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 1,
+      "articles_fetched": 9,
       "error": ""
     },
     {
@@ -1854,8 +1989,8 @@
       "owner_detail": "Core77 Inc. (EE. UU.)",
       "factuality": "high",
       "pr_risk": "bajo",
-      "status": "empty",
-      "articles_fetched": 0,
+      "status": "ok",
+      "articles_fetched": 4,
       "error": ""
     },
     {
@@ -1864,50 +1999,50 @@
       "region": "america_norte",
       "tier": 1,
       "topics": [
-        "diseno"
+        "diseno",
+        "filosofia"
       ],
       "bias": "center",
       "ownership_type": "independiente",
       "owner_detail": "Design Observer (editorial independiente)",
       "factuality": "very_high",
       "pr_risk": "bajo",
-      "status": "empty",
-      "articles_fetched": 0,
-      "error": ""
-    },
-    {
-      "id": "fastco-design",
-      "name": "Fast Company Co.Design",
-      "region": "america_norte",
-      "tier": 2,
-      "topics": [
-        "diseno",
-        "tecnologia"
-      ],
-      "bias": "lean_left",
-      "ownership_type": "conglomerado_corporativo",
-      "owner_detail": "Mansueto Ventures (EE. UU.)",
-      "factuality": "high",
-      "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 2,
+      "articles_fetched": 1,
       "error": ""
     },
     {
-      "id": "graffica",
-      "name": "Gràffica",
+      "id": "dezeen-design",
+      "name": "Dezeen (Design)",
       "region": "europa",
       "tier": 2,
       "topics": [
         "diseno"
       ],
       "bias": "center",
-      "ownership_type": "independiente",
-      "owner_detail": "Editorial Gràffica (España)",
+      "ownership_type": "conglomerado_corporativo",
+      "owner_detail": "JP/Politikens Hus (Dinamarca)",
       "factuality": "high",
+      "pr_risk": "medio",
+      "status": "ok",
+      "articles_fetched": 5,
+      "error": ""
+    },
+    {
+      "id": "smashing-ux",
+      "name": "Smashing Magazine (UX / Web)",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "diseno"
+      ],
+      "bias": "center",
+      "ownership_type": "independiente",
+      "owner_detail": "Smashing Media AG (Alemania)",
+      "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 7,
+      "articles_fetched": 1,
       "error": ""
     },
     {
@@ -1916,16 +2051,49 @@
       "region": "america_norte",
       "tier": 1,
       "topics": [
-        "ia",
-        "tecnologia"
+        "ia"
       ],
       "bias": "center",
       "ownership_type": "sin_fines_de_lucro",
       "owner_detail": "Massachusetts Institute of Technology (MIT)",
       "factuality": "very_high",
       "pr_risk": "bajo",
-      "status": "empty",
+      "status": "ok",
+      "articles_fetched": 3,
+      "error": ""
+    },
+    {
+      "id": "mit-tr-es",
+      "name": "MIT Technology Review en Español",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "ia"
+      ],
+      "bias": "center",
+      "ownership_type": "editorial_especializada",
+      "owner_detail": "Opinno / MIT Technology Review",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "error",
       "articles_fetched": 0,
+      "error": "404 Client Error: Not Found for url: https://www.technologyreview.es/rss.xml"
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison's Weblog",
+      "region": "america_norte",
+      "tier": 1,
+      "topics": [
+        "ia"
+      ],
+      "bias": "center",
+      "ownership_type": "independiente",
+      "owner_detail": "Autor independiente (sin patrocinadores)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "ok",
+      "articles_fetched": 9,
       "error": ""
     },
     {
@@ -1934,8 +2102,7 @@
       "region": "america_norte",
       "tier": 1,
       "topics": [
-        "ia",
-        "tecnologia"
+        "ia"
       ],
       "bias": "center",
       "ownership_type": "conglomerado_corporativo",
@@ -1947,31 +2114,12 @@
       "error": ""
     },
     {
-      "id": "simon-willison",
-      "name": "Simon Willison's Weblog",
-      "region": "america_norte",
-      "tier": 1,
-      "topics": [
-        "ia",
-        "tecnologia"
-      ],
-      "bias": "center",
-      "ownership_type": "independiente",
-      "owner_detail": "Autor independiente (sin patrocinadores)",
-      "factuality": "very_high",
-      "pr_risk": "bajo",
-      "status": "ok",
-      "articles_fetched": 8,
-      "error": ""
-    },
-    {
       "id": "404media",
       "name": "404 Media",
       "region": "america_norte",
       "tier": 1,
       "topics": [
-        "ia",
-        "tecnologia"
+        "ia"
       ],
       "bias": "lean_left",
       "ownership_type": "independiente",
@@ -1979,7 +2127,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 2,
+      "articles_fetched": 4,
       "error": ""
     },
     {
@@ -1989,7 +2137,6 @@
       "tier": 1,
       "topics": [
         "ia",
-        "tecnologia",
         "gobiernos"
       ],
       "bias": "center",
@@ -2002,13 +2149,29 @@
       "error": ""
     },
     {
+      "id": "xataka-ar-ia",
+      "name": "Xataka Argentina (Robótica e IA)",
+      "region": "america_sur",
+      "tier": 2,
+      "topics": [
+        "ia"
+      ],
+      "bias": "center",
+      "ownership_type": "conglomerado_corporativo",
+      "owner_detail": "Webedia",
+      "factuality": "mixed_high",
+      "pr_risk": "medio",
+      "status": "error",
+      "articles_fetched": 0,
+      "error": "404 Client Error: Not Found for url: https://www.xataka.com.ar/tag/feed"
+    },
+    {
       "id": "the-verge-ai",
       "name": "The Verge (AI)",
       "region": "america_norte",
       "tier": 2,
       "topics": [
-        "ia",
-        "tecnologia"
+        "ia"
       ],
       "bias": "lean_left",
       "ownership_type": "conglomerado_corporativo",
@@ -2016,7 +2179,7 @@
       "factuality": "high",
       "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 2,
+      "articles_fetched": 5,
       "error": ""
     },
     {
@@ -2025,8 +2188,7 @@
       "region": "america_norte",
       "tier": 2,
       "topics": [
-        "ia",
-        "tecnologia"
+        "ia"
       ],
       "bias": "lean_left",
       "ownership_type": "conglomerado_corporativo",
@@ -2038,39 +2200,217 @@
       "error": ""
     },
     {
-      "id": "techcrunch",
-      "name": "TechCrunch",
-      "region": "america_norte",
-      "tier": 3,
+      "id": "aeon",
+      "name": "Aeon",
+      "region": "europa",
+      "tier": 1,
       "topics": [
-        "ia",
-        "tecnologia"
+        "filosofia"
       ],
       "bias": "center",
-      "ownership_type": "financiero_privado",
-      "owner_detail": "Regent LP (capital privado)",
-      "factuality": "high",
-      "pr_risk": "alto",
+      "ownership_type": "sin_fines_de_lucro",
+      "owner_detail": "Aeon Media Group (organización cultural sin fines de lucro)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 11,
+      "articles_fetched": 7,
       "error": ""
     },
     {
-      "id": "xataka",
-      "name": "Xataka",
+      "id": "psyche",
+      "name": "Psyche",
       "region": "europa",
-      "tier": 3,
+      "tier": 1,
       "topics": [
-        "ia",
-        "tecnologia"
+        "filosofia"
       ],
       "bias": "center",
-      "ownership_type": "conglomerado_corporativo",
-      "owner_detail": "Webedia (Francia / España)",
-      "factuality": "mixed_high",
-      "pr_risk": "medio",
+      "ownership_type": "sin_fines_de_lucro",
+      "owner_detail": "Aeon Media Group",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 14,
+      "articles_fetched": 9,
+      "error": ""
+    },
+    {
+      "id": "ethic",
+      "name": "Ethic",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "filosofia",
+        "gobiernos"
+      ],
+      "bias": "center",
+      "ownership_type": "independiente",
+      "owner_detail": "Ethic (Madrid, independiente)",
+      "factuality": "high",
+      "pr_risk": "bajo",
+      "status": "ok",
+      "articles_fetched": 9,
+      "error": ""
+    },
+    {
+      "id": "elpais-ideas",
+      "name": "El País (Ideas)",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "filosofia",
+        "gobiernos"
+      ],
+      "bias": "lean_left",
+      "ownership_type": "conglomerado_corporativo",
+      "owner_detail": "Grupo PRISA (España)",
+      "factuality": "high",
+      "pr_risk": "bajo",
+      "status": "ok",
+      "articles_fetched": 9,
+      "error": ""
+    },
+    {
+      "id": "revista-anfibia",
+      "name": "Revista Anfibia",
+      "region": "america_sur",
+      "tier": 1,
+      "topics": [
+        "filosofia",
+        "argentina"
+      ],
+      "bias": "lean_left",
+      "ownership_type": "estatal_publico",
+      "owner_detail": "Universidad Nacional de San Martín (UNSAM)",
+      "factuality": "high",
+      "pr_risk": "bajo",
+      "status": "ok",
+      "articles_fetched": 5,
+      "error": ""
+    },
+    {
+      "id": "the-conversation-es",
+      "name": "The Conversation (ES)",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "filosofia",
+        "ia",
+        "gobiernos"
+      ],
+      "bias": "center",
+      "ownership_type": "sin_fines_de_lucro",
+      "owner_detail": "The Conversation (red universitaria sin fines de lucro)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "ok",
+      "articles_fetched": 13,
+      "error": ""
+    },
+    {
+      "id": "boston-review",
+      "name": "Boston Review",
+      "region": "america_norte",
+      "tier": 1,
+      "topics": [
+        "filosofia",
+        "gobiernos"
+      ],
+      "bias": "lean_left",
+      "ownership_type": "sin_fines_de_lucro",
+      "owner_detail": "Boston Critic Inc. (sin fines de lucro)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "empty",
+      "articles_fetched": 0,
+      "error": ""
+    },
+    {
+      "id": "eurozine",
+      "name": "Eurozine",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "filosofia",
+        "gobiernos"
+      ],
+      "bias": "center",
+      "ownership_type": "sin_fines_de_lucro",
+      "owner_detail": "Eurozine (Viena, red sin fines de lucro)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "ok",
+      "articles_fetched": 2,
+      "error": ""
+    },
+    {
+      "id": "daily-nous",
+      "name": "Daily Nous",
+      "region": "america_norte",
+      "tier": 1,
+      "topics": [
+        "filosofia"
+      ],
+      "bias": "center",
+      "ownership_type": "independiente",
+      "owner_detail": "Daily Nous (edición académica independiente)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "ok",
+      "articles_fetched": 10,
+      "error": ""
+    },
+    {
+      "id": "larb",
+      "name": "Los Angeles Review of Books",
+      "region": "america_norte",
+      "tier": 1,
+      "topics": [
+        "filosofia",
+        "diseno"
+      ],
+      "bias": "lean_left",
+      "ownership_type": "sin_fines_de_lucro",
+      "owner_detail": "Los Angeles Review of Books (sin fines de lucro)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "error",
+      "articles_fetched": 0,
+      "error": "404 Client Error: Not Found for url: https://lareviewofbooks.org/feed/"
+    },
+    {
+      "id": "eflux",
+      "name": "e-flux",
+      "region": "america_norte",
+      "tier": 1,
+      "topics": [
+        "filosofia",
+        "diseno",
+        "arquitectura"
+      ],
+      "bias": "lean_left",
+      "ownership_type": "independiente",
+      "owner_detail": "e-flux (Nueva York)",
+      "factuality": "high",
+      "pr_risk": "bajo",
+      "status": "error",
+      "articles_fetched": 0,
+      "error": "404 Client Error: Not Found for url: https://www.e-flux.com/announcements/feed/rss"
+    },
+    {
+      "id": "elordenmundial",
+      "name": "El Orden Mundial (EOM)",
+      "region": "europa",
+      "tier": 1,
+      "topics": [
+        "gobiernos"
+      ],
+      "bias": "center",
+      "ownership_type": "independiente",
+      "owner_detail": "El Orden Mundial (medio independiente por suscripciones)",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "empty",
+      "articles_fetched": 0,
       "error": ""
     },
     {
@@ -2087,7 +2427,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 9,
+      "articles_fetched": 12,
       "error": ""
     },
     {
@@ -2096,16 +2436,15 @@
       "region": "america_norte",
       "tier": 1,
       "topics": [
-        "gobiernos",
-        "tecnologia"
+        "gobiernos"
       ],
       "bias": "lean_left",
       "ownership_type": "sin_fines_de_lucro",
       "owner_detail": "ProPublica (redacción investigativa sin fines de lucro)",
       "factuality": "very_high",
       "pr_risk": "bajo",
-      "status": "empty",
-      "articles_fetched": 0,
+      "status": "ok",
+      "articles_fetched": 1,
       "error": ""
     },
     {
@@ -2161,23 +2500,6 @@
       "error": ""
     },
     {
-      "id": "guardian-world",
-      "name": "The Guardian (World)",
-      "region": "europa",
-      "tier": 2,
-      "topics": [
-        "gobiernos"
-      ],
-      "bias": "lean_left",
-      "ownership_type": "sin_fines_de_lucro",
-      "owner_detail": "Scott Trust Limited (fideicomiso independiente)",
-      "factuality": "high",
-      "pr_risk": "bajo",
-      "status": "error",
-      "articles_fetched": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss"
-    },
-    {
       "id": "economist",
       "name": "The Economist",
       "region": "europa",
@@ -2219,7 +2541,6 @@
       "tier": 1,
       "topics": [
         "gobiernos",
-        "tecnologia",
         "ia"
       ],
       "bias": "center",
@@ -2237,8 +2558,7 @@
       "region": "asia_oriental",
       "tier": 1,
       "topics": [
-        "gobiernos",
-        "tecnologia"
+        "gobiernos"
       ],
       "bias": "center",
       "ownership_type": "editorial_especializada",
@@ -2246,7 +2566,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 1,
+      "articles_fetched": 2,
       "error": ""
     },
     {
@@ -2256,16 +2576,15 @@
       "tier": 2,
       "topics": [
         "gobiernos",
-        "arquitectura",
-        "tecnologia"
+        "arquitectura"
       ],
       "bias": "center",
       "ownership_type": "estatal_publico",
       "owner_detail": "Shanghai United Media Group (estatal China)",
       "factuality": "mixed_high",
       "pr_risk": "bajo",
-      "status": "empty",
-      "articles_fetched": 0,
+      "status": "ok",
+      "articles_fetched": 2,
       "error": ""
     },
     {
@@ -2284,23 +2603,6 @@
       "status": "ok",
       "articles_fetched": 14,
       "error": ""
-    },
-    {
-      "id": "timesofisrael",
-      "name": "The Times of Israel",
-      "region": "asia_occidental",
-      "tier": 2,
-      "topics": [
-        "gobiernos"
-      ],
-      "bias": "lean_right",
-      "ownership_type": "independiente",
-      "owner_detail": "Times of Israel Ltd. (independiente, Jerusalén)",
-      "factuality": "high",
-      "pr_risk": "bajo",
-      "status": "error",
-      "articles_fetched": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.timesofisrael.com/feed/"
     },
     {
       "id": "middleeasteye",
@@ -2333,7 +2635,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 6,
+      "articles_fetched": 9,
       "error": ""
     },
     {
@@ -2343,33 +2645,17 @@
       "tier": 1,
       "topics": [
         "gobiernos",
-        "arquitectura"
+        "arquitectura",
+        "filosofia"
       ],
       "bias": "center",
       "ownership_type": "sin_fines_de_lucro",
       "owner_detail": "Royal African Society / red de periodistas africanos",
       "factuality": "high",
       "pr_risk": "bajo",
-      "status": "empty",
-      "articles_fetched": 0,
+      "status": "ok",
+      "articles_fetched": 2,
       "error": ""
-    },
-    {
-      "id": "mailguardian",
-      "name": "Mail & Guardian",
-      "region": "africa",
-      "tier": 2,
-      "topics": [
-        "gobiernos"
-      ],
-      "bias": "lean_left",
-      "ownership_type": "independiente",
-      "owner_detail": "M&G Media (Sudáfrica)",
-      "factuality": "high",
-      "pr_risk": "bajo",
-      "status": "error",
-      "articles_fetched": 0,
-      "error": "404 Client Error: Not Found for url: https://mg.co.za/feed/"
     },
     {
       "id": "bbcmundo",
@@ -2386,27 +2672,25 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 13,
+      "articles_fetched": 14,
       "error": ""
     },
     {
-      "id": "gatopardo",
-      "name": "Gatopardo",
+      "id": "cultura-uni-ar",
+      "name": "Universidad, Ciencia y Cultura AR/BA",
       "region": "america_sur",
       "tier": 1,
       "topics": [
-        "gobiernos",
-        "arquitectura",
-        "diseno"
+        "argentina"
       ],
       "bias": "center",
       "ownership_type": "editorial_especializada",
-      "owner_detail": "Gatopardo (Latinoamérica)",
+      "owner_detail": "Agregación verificada de medios argentinos",
       "factuality": "high",
       "pr_risk": "bajo",
-      "status": "error",
-      "articles_fetched": 0,
-      "error": "404 Client Error: Not Found for url: https://www.gatopardo.com/rss.xml"
+      "status": "ok",
+      "articles_fetched": 5,
+      "error": ""
     },
     {
       "id": "lanacion",
@@ -2475,7 +2759,7 @@
       "factuality": "mixed_high",
       "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 14,
+      "articles_fetched": 13,
       "error": ""
     },
     {
@@ -2526,7 +2810,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 12,
+      "articles_fetched": 14,
       "error": ""
     },
     {
@@ -2543,7 +2827,7 @@
       "factuality": "mixed_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 14,
+      "articles_fetched": 13,
       "error": ""
     },
     {
@@ -2560,7 +2844,7 @@
       "factuality": "mixed",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 3,
+      "articles_fetched": 4,
       "error": ""
     }
   ]
