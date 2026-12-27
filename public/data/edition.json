@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T16:06:06.220146+00:00",
+  "generated_at": "2026-12-27T16:11:26.802654+00:00",
   "edition_date_ar": "2026-12-27",
-  "edition_time_ar": "13:06 ART",
+  "edition_time_ar": "13:11 ART",
   "edition_label": "Edición Matutina",
-  "llm_mode": "deterministic_no_api_key",
+  "llm_mode": "deterministic_fallback",
   "longform_story_id": "st-dceff49e69",
   "stats": {
     "total_stories": 24,
@@ -136,94 +136,6 @@
           "image_url": "https://media.perfil.com/prod/images/gm_preview/e1d69c58cab8-valdes.webp",
           "url": "https://www.perfil.com/nea/karina-milei-llego-a-corrientes-y-el-gobernador-anuncio-que-nacion-financiara-defensas-en-paso-de-la-patria-itati-y-capital-ant1F6z1ezWP",
           "published_at": "2026-12-27T14:29:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-03035c0d70",
-      "topic": "gobiernos",
-      "region": "america_sur",
-      "geo_coverage": "Contraste local + prensa occidental",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T16:00:39+00:00",
-      "source_count": 2,
-      "lead_image": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png",
-      "headline_es": "Polonia cree que el dron ruso que violó su espacio aéreo el sábado era un Geran-5",
-      "plain_tldr": "polonia cree que el dron ruso que violó su espacio aéreo el sábado era un Geran-5",
-      "summary_neutral": "Cobertura registrada en 2 fuente(s). Abrí el comparador para revisar titulares y propiedad editorial.",
-      "framing_comparison": "Cubierto en paralelo por Infobae, DW Español. Contrastá los titulares originales para ver qué destaca cada redacción.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 50
-        },
-        {
-          "type": "estatal_publico",
-          "count": 1,
-          "pct": 50
-        }
-      ],
-      "factuality_summary": "Media-Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "infobae",
-          "source_name": "Infobae",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "Referencia editorial Argentina (Centro / Centro-derecha pragmático)",
-          "factuality": "mixed_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "THX Medios S.A. (Daniel Hadad)",
-          "pr_risk": "medio",
-          "original_title": "Polonia cree que el dron ruso que violó su espacio aéreo el sábado era un Geran-5",
-          "snippet": "",
-          "body_excerpt": "Berlín, 27 dic (EFE).- El dron ruso que violó el espacio aéreo de Polonia el sábado es, \"muy probablemente\", un sistema modelo Geran-5, señaló este domingo la Fiscalía del Distrito de Lublin, ubicada en el sureste polaco y responsable de la investigación del incidente. \"Es muy probable que se trate de un dron a reacción del tipo Geran-5\", anunció la Fiscalía de Distrito de Lublin en unas afirmaciones recogidas por la agencia polaca PAP. \"Nos centramos en el cráter de la explosión para recuperar los restos de esta aeronave, cuyos componentes fueron asegurados y sometidos a un examen preliminar. A partir de ello, es muy probable que se trate de un dron a reacción del tipo Geran-5\", planteó el portavoz del Ministerio Fiscal, Marcin Kozak. El Geran-5 es un tipo de dron a reacción ruso resultado del desarrollo este año de la industria armamentística de Rusia. Previamente, la Fiscalía del Distrito de Lublin descartó este domingo que el dron ruso que cayó en territorio polaco en la noche del sábado fuera un misil de crucero. \"De las conclusiones preliminares se desprende que el objeto es una aeronave no tripulada (dron); se ha descartado que se trate de un misil de crucero Kh-101\", publicó en X la Fiscalía del Distrito de Lublin, tras investigar la zona afectada de la localidad de Miętkie-Kolonia, cerca de la frontera entre Polonia y Ucrania. Los investigadores del Ministerio Fiscal también descartaron \"riesgos químicos, radiológicos y pirotécnicos\" en el área en la que cayó el objeto, una zona que abarca un cuadrado de 100 metros cuadrados. Kozak había señalado también que las in",
-          "image_url": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png",
-          "url": "https://www.infobae.com/america/agencias/2026/12/27/polonia-cree-que-el-dron-ruso-que-violo-su-espacio-aereo-el-sabado-era-un-geran-5/",
-          "published_at": "2026-12-27T16:00:39+00:00"
-        },
-        {
-          "source_id": "dw-es",
-          "source_name": "DW Español",
-          "lang": "es",
-          "region": "europa",
-          "tier": 2,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "MBFC (Least Biased / High Factuality)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "Deutsche Welle (Alemania)",
-          "pr_risk": "bajo",
-          "original_title": "Polonia afirma que un posible dron ruso se estrelló en su territorio",
-          "snippet": "El incidente se registró en una zona agrícola alejada de zonas residenciales, según informaron autoridades polacas.",
-          "body_excerpt": "El incidente se registró en una zona agrícola alejada de zonas residenciales, según informaron autoridades polacas. Un dron que se sospecha es de origen ruso se estrelló la noche de este sábado (26.12.2026) en un campo en el sureste de Polonia , informó en X el ministro polaco de Defensa, Wladyslaw Kosiniak-Kamysz. \"Todo indica que el vuelo fue interrumpido por el ejército ucraniano\", señaló Kosiniak-Kamysz. El aparato cayó en un terreno agrícola lejos de edificios residenciales, a unos 20 kilómetros de la frontera de Polonia con Ucrania . \"Lo más probable es que este dron fue inhabilitado por interceptores electrónicos y, como resultado, cambió su ruta de vuelo\", indicaron autoridades locales a la AFP. El incidente ocurrió un día después del vencimiento de una tregua navideña de 48 horas entre Rusia y Ucrania. Rusia reanudó sus ataques con misiles y drones contra Kiev una hora después del alto el fuego. Previamente el sábado, aviones caza polacos interceptaron un avión ruso de reconocimiento sobre aguas internacionales en el mar Báltico, a unos 140 kilómetros de la costa polaca. Las autoridades dijeron que el avión no tenía un transpondedor activo ni un plan de vuelo, pero que no violó el espacio aéreo polaco. Polonia, miembro de la OTAN, ha estado en alerta elevada por posibles violaciones de su espacio aéreo desde que Rusia invadió Ucrania en febrero de 2022.",
-          "image_url": "https://static.dw.com/image/73958107_6.jpg",
-          "url": "https://www.dw.com/es/polonia-afirma-que-un-posible-dron-ruso-se-estrelló-en-su-territorio/a-80299516?maca=spa-rss-sp-all-1122-xml-mrss",
-          "published_at": "2026-12-27T01:39:00+00:00"
         }
       ]
     },
@@ -922,6 +834,94 @@
       ]
     },
     {
+      "id": "st-a5b056030f",
+      "topic": "gobiernos",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-26T15:16:36+00:00",
+      "source_count": 2,
+      "lead_image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261226__E3FH764__v1__MidRes__LebanonIsraelConflictHezbollah.jpg",
+      "headline_es": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
+      "plain_tldr": "seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters",
+      "summary_neutral": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters",
+      "framing_comparison": "Cubierto en paralelo por Reuters (Global), Middle East Eye. Contrastá los titulares originales para ver qué destaca cada redacción.",
+      "bias_breakdown": {
+        "left": 50,
+        "center": 50,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 50
+        },
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 50
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "reuters-gn",
+          "source_name": "Reuters (Global)",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Thomson Reuters Corporation",
+          "pr_risk": "bajo",
+          "original_title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
+          "snippet": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
+          "published_at": "2026-12-26T15:16:36+00:00"
+        },
+        {
+          "source_id": "middleeasteye",
+          "source_name": "Middle East Eye",
+          "lang": "en",
+          "region": "asia_occidental",
+          "tier": 2,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "lean_left",
+          "bias_source": "MBFC (Left-Center; cobertura en profundidad sobre Medio Oriente y Norte de África)",
+          "factuality": "mixed_high",
+          "ownership_type": "independiente",
+          "owner_detail": "M.E.E. Ltd. (Londres)",
+          "pr_risk": "bajo",
+          "original_title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+          "snippet": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports Eleven people were killed and 21 were wounded in Yemen in what Houthi-run Al Masirah TV said on Sunday was a Saudi strike on a market in the country's Taiz governorate. Saudi Arabia did not immediately respond to a request for comment but has previously said the Saudi-led coalition fighting the Ir",
+          "body_excerpt": "Eleven people were killed and 21 were wounded in Yemen in what Houthi-run Al Masirah TV said on Sunday was a Saudi strike on a market in the country's Taiz governorate. Saudi Arabia did not immediately respond to a request for comment but has previously said the Saudi-led coalition fighting the Iran-aligned Houthis in Yemen takes all necessary measures to avoid civilian casualties. Al Masirah did not specify when the attack occurred. Copyright © 2014 - 2026 . Middle East Eye. All rights reserved. Only England and Wales jurisdiction apply in all legal matters.",
+          "image_url": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261226__E3FH764__v1__MidRes__LebanonIsraelConflictHezbollah.jpg",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
+          "published_at": "2026-12-27T16:09:40+00:00"
+        }
+      ]
+    },
+    {
       "id": "st-d323e7d3ea",
       "topic": "gobiernos",
       "region": "america_norte",
@@ -1016,7 +1016,7 @@
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-27T16:05:51.714166+00:00",
+      "published_at": "2026-12-27T16:10:57.071436+00:00",
       "source_count": 1,
       "lead_image": "",
       "headline_es": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
@@ -1072,7 +1072,7 @@
           "body_excerpt": "",
           "image_url": "",
           "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers",
-          "published_at": "2026-12-27T16:05:51.714166+00:00"
+          "published_at": "2026-12-27T16:10:57.071436+00:00"
         }
       ]
     },
@@ -1083,7 +1083,7 @@
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-27T16:05:51.713611+00:00",
+      "published_at": "2026-12-27T16:10:57.070885+00:00",
       "source_count": 1,
       "lead_image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F6%2F6%2F3%2F13633669-1-eng-GB%2Fafa6d56c2c33-thai1.png?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
       "headline_es": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
@@ -1139,7 +1139,7 @@
           "body_excerpt": "",
           "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F6%2F6%2F3%2F13633669-1-eng-GB%2Fafa6d56c2c33-thai1.png?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
           "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire",
-          "published_at": "2026-12-27T16:05:51.713611+00:00"
+          "published_at": "2026-12-27T16:10:57.070885+00:00"
         }
       ]
     },

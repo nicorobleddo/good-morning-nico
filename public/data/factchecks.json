@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:06:06.220116+00:00",
+  "generated_at": "2026-12-27T16:11:26.608391+00:00",
   "region": "Argentina / Buenos Aires",
   "methodology": "Ventana móvil de las 10 desinformaciones activas más recientes verificadas exclusivamente por organizaciones con metodología IFCN (Chequeado, AFP Factual, Reverso) vía Google Fact Check API (estándar ClaimReview).",
   "collection_mode": "verifier_rss_fallback",
