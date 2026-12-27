@@ -18,38 +18,62 @@ from typing import Any
 
 import requests
 
-DEFAULT_MODELS = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"]
-BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+DEFAULT_MODELS = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"]
+GENLANG_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+VERTEX_EXPRESS_URL = "https://aiplatform.googleapis.com/v1/publishers/google/models/{model}:generateContent"
+
+
+def _strip_json_fences(text: str) -> str:
+    cleaned = text.strip()
+    if cleaned.startswith("```"):
+        lines = cleaned.splitlines()
+        if lines and lines[0].startswith("```"):
+            lines = lines[1:]
+        if lines and lines[-1].strip() == "```":
+            lines = lines[:-1]
+        cleaned = "\n".join(lines).strip()
+    return cleaned
 
 
 def _call_gemini(prompt: str, api_key: str, model: str) -> str | None:
-    url = BASE_URL.format(model=model)
+    endpoints = (
+        [VERTEX_EXPRESS_URL, GENLANG_URL]
+        if api_key.startswith("AQ.")
+        else [GENLANG_URL, VERTEX_EXPRESS_URL]
+    )
     headers = {
         "Content-Type": "application/json",
         "x-goog-api-key": api_key,
     }
     payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
             "temperature": 0.2,
             "responseMimeType": "application/json",
         },
     }
-    resp = requests.post(url, headers=headers, json=payload, timeout=55)
-    if resp.status_code == 404:
-        return None
-    if resp.status_code == 429:
-        time.sleep(12)
+    last_err = ""
+    for base in endpoints:
+        url = base.format(model=model)
         resp = requests.post(url, headers=headers, json=payload, timeout=55)
-    resp.raise_for_status()
-    data = resp.json()
-    candidates = data.get("candidates") or []
-    if not candidates:
-        return None
-    parts = candidates[0].get("content", {}).get("parts") or []
-    if not parts:
-        return None
-    return parts[0].get("text")
+        if resp.status_code == 429:
+            time.sleep(12)
+            resp = requests.post(url, headers=headers, json=payload, timeout=55)
+        if resp.status_code == 200:
+            data = resp.json()
+            candidates = data.get("candidates") or []
+            if not candidates:
+                last_err = f"sin candidates en {url}"
+                continue
+            parts = candidates[0].get("content", {}).get("parts") or []
+            if not parts:
+                last_err = f"sin parts en {url}"
+                continue
+            text = parts[0].get("text")
+            return _strip_json_fences(text) if text else None
+        last_err = f"HTTP {resp.status_code} en {base.split('/')[2]}: {resp.text[:220]}"
+    print(f"[llm_analyzer] {model} fallo: {last_err}")
+    return None
 
 
 def _get_models() -> list[str]:
@@ -181,10 +205,12 @@ def _apply_deterministic_fallback(story: dict[str, Any]) -> None:
         story["headline_es"] = lead["original_title"]
     if not story.get("plain_tldr"):
         base = (story.get("summary_neutral") or lead.get("snippet") or lead["original_title"]).strip()
-        short = base.split(".")[0][:110].strip()
-        if short:
-            short = short[0].lower() + short[1:]
-        story["plain_tldr"] = short
+        sentence = base.split(".")[0].strip()
+        if len(sentence) > 110:
+            sentence = sentence[:110].rsplit(" ", 1)[0].rstrip(",;:")
+        if sentence:
+            sentence = sentence[0].lower() + sentence[1:]
+        story["plain_tldr"] = sentence
     if not story.get("summary_neutral"):
         snippet = lead.get("snippet") or ""
         story["summary_neutral"] = snippet[:280] if snippet else (

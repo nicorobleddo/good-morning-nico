@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_DIR = ROOT / "config"
 DATA_DIR = ROOT / "public" / "data"
 
-USER_AGENT = "Mozilla/5.0 (compatible; GoodMorningNico-Observer/2.0; +https://github.com)"
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 WESTERN_REGIONS = {"america_norte", "europa"}
 STOPWORDS = {
     "the", "and", "for", "with", "that", "from", "this", "into", "over", "after", "about",

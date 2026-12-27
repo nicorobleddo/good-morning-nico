@@ -883,7 +883,7 @@
     {
       "id": "pagina12",
       "name": "Página/12",
-      "rss_url": "https://www.pagina12.com.ar/rss/portada",
+      "rss_url": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/portada",
       "site_url": "https://www.pagina12.com.ar",
       "lang": "es",
       "region": "america_sur",
