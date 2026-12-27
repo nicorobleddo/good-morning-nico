@@ -18,9 +18,17 @@ from typing import Any
 
 import requests
 
-DEFAULT_MODELS = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"]
+DEFAULT_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash",
+    "gemini-flash-latest",
+    "gemini-2.5-flash",
+]
 GENLANG_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+GENLANG_MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/models"
 VERTEX_EXPRESS_URL = "https://aiplatform.googleapis.com/v1/publishers/google/models/{model}:generateContent"
+
+_DISCOVERED_MODELS_CACHE: list[str] | None = None
 
 
 def _strip_json_fences(text: str) -> str:
@@ -35,12 +43,40 @@ def _strip_json_fences(text: str) -> str:
     return cleaned
 
 
+def _discover_flash_models(api_key: str) -> list[str]:
+    global _DISCOVERED_MODELS_CACHE
+    if _DISCOVERED_MODELS_CACHE is not None:
+        return _DISCOVERED_MODELS_CACHE
+    try:
+        resp = requests.get(
+            GENLANG_MODELS_URL,
+            headers={"x-goog-api-key": api_key},
+            timeout=20,
+        )
+        if resp.status_code != 200:
+            _DISCOVERED_MODELS_CACHE = []
+            return []
+        models = resp.json().get("models") or []
+        found = []
+        for m in models:
+            methods = m.get("supportedGenerationMethods") or []
+            name = (m.get("name") or "").replace("models/", "")
+            if "generateContent" in methods and "gemini" in name and "flash" in name:
+                found.append(name)
+        # Priorizar versiones más nuevas primero
+        found.sort(reverse=True)
+        _DISCOVERED_MODELS_CACHE = found[:6]
+        if _DISCOVERED_MODELS_CACHE:
+            print(f"[llm_analyzer] Modelos Flash disponibles detectados: {_DISCOVERED_MODELS_CACHE}")
+        return _DISCOVERED_MODELS_CACHE
+    except Exception as exc:
+        print(f"[llm_analyzer] Error listando modelos: {exc}")
+        _DISCOVERED_MODELS_CACHE = []
+        return []
+
+
 def _call_gemini(prompt: str, api_key: str, model: str) -> str | None:
-    endpoints = (
-        [VERTEX_EXPRESS_URL, GENLANG_URL]
-        if api_key.startswith("AQ.")
-        else [GENLANG_URL, VERTEX_EXPRESS_URL]
-    )
+    endpoints = [GENLANG_URL, VERTEX_EXPRESS_URL]
     headers = {
         "Content-Type": "application/json",
         "x-goog-api-key": api_key,
@@ -71,14 +107,22 @@ def _call_gemini(prompt: str, api_key: str, model: str) -> str | None:
                 continue
             text = parts[0].get("text")
             return _strip_json_fences(text) if text else None
-        last_err = f"HTTP {resp.status_code} en {base.split('/')[2]}: {resp.text[:220]}"
+        last_err = f"HTTP {resp.status_code} en {base.split('/')[2]}: {resp.text[:240]}"
     print(f"[llm_analyzer] {model} fallo: {last_err}")
     return None
 
 
-def _get_models() -> list[str]:
+def _get_models(api_key: str = "") -> list[str]:
     preferred = os.environ.get("GEMINI_MODEL", "").strip()
-    return ([preferred] if preferred else []) + [m for m in DEFAULT_MODELS if m != preferred]
+    ordered: list[str] = []
+    for candidate in ([preferred] if preferred else []) + DEFAULT_MODELS:
+        if candidate and candidate not in ordered:
+            ordered.append(candidate)
+    if api_key:
+        for discovered in _discover_flash_models(api_key):
+            if discovered not in ordered:
+                ordered.append(discovered)
+    return ordered
 
 
 def semantic_cluster_articles(
@@ -133,7 +177,7 @@ def semantic_cluster_articles(
         f"ARTÍCULOS:\n{json.dumps(compact_pool, ensure_ascii=False)}"
     )
 
-    for model in _get_models():
+    for model in _get_models(api_key):
         try:
             raw = _call_gemini(prompt, api_key, model)
             if not raw:
@@ -251,7 +295,7 @@ def _apply_deterministic_fallback(story: dict[str, Any]) -> None:
 
 def enrich_stories(stories: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], str]:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    models_to_try = _get_models()
+    models_to_try = _get_models(api_key)
 
     if not api_key:
         for s in stories:
@@ -331,7 +375,7 @@ def enrich_factchecks(factcheck_payload: dict[str, Any]) -> dict[str, Any]:
         f"DATOS:\n{json.dumps(compact, ensure_ascii=False)}"
     )
 
-    for model in _get_models():
+    for model in _get_models(api_key):
         try:
             raw_text = _call_gemini(prompt, api_key, model)
             if not raw_text:
