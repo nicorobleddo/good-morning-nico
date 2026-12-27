@@ -1,249 +1,41 @@
 {
-  "generated_at": "2026-12-27T16:19:49.145397+00:00",
+  "generated_at": "2026-12-27T16:25:34.442515+00:00",
   "edition_date_ar": "2026-12-27",
-  "edition_time_ar": "13:19 ART",
+  "edition_time_ar": "13:25 ART",
   "edition_label": "Edición Matutina",
-  "llm_mode": "deterministic_fallback",
-  "longform_story_id": "st-d056edfcab",
+  "llm_mode": "gemini:gemini-flash-lite-latest",
+  "longform_story_id": "st-a1b4d48538",
   "stats": {
     "total_stories": 24,
     "multi_source_stories": 12,
-    "blindspot_stories": 11,
-    "sources_active": 32,
+    "blindspot_stories": 2,
+    "sources_active": 31,
     "sources_total": 52,
-    "total_articles_scanned": 308
+    "total_articles_scanned": 301
   },
   "stories": [
     {
-      "id": "st-d056edfcab",
-      "topic": "argentina",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
+      "id": "st-1d99a7be96",
+      "topic": "gobiernos",
+      "region": "asia_occidental",
+      "geo_coverage": "Contraste local + prensa occidental",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-27T15:38:11+00:00",
+      "published_at": "2026-12-27T12:53:59+00:00",
       "source_count": 4,
-      "lead_image": "https://resizer.glanacion.com/resizer/v2/M6AF33WV2JADPE2EELHPA5ZTEI.jpeg?auth=931fea419be9c4b11194e6a24344ab9d713afff88f3367a222bb761cca05a7db&smart=true&width=1280&height=854",
-      "headline_es": "Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua",
-      "plain_tldr": "en Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se",
-      "summary_neutral": "En Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; la funcionaria llegó a la zona con una comitiva de ministros",
-      "framing_comparison": "Cubierto en paralelo por La Nación, El Cronista, Ámbito Financiero, Perfil. Contrastá los titulares originales para ver qué destaca cada redacción.",
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+      "headline_es": "Israel mata a jefe militar de Hezbolá en ataque cerca de Beirut y genera nueva incertidumbre",
+      "plain_tldr": "trata sobre la muerte del jefe militar de Hezbolá en un bombardeo israelí y las protestas que paralizaron vuelos en Beirut.",
+      "summary_neutral": "Un ataque aéreo israelí mató al jefe militar de Hezbolá cerca de Beirut, lo que generó protestas, la cancelación de vuelos y una profunda incertidumbre en el Líbano. La BBC y Al Jazeera reportan que el hecho profundiza la tensión en la región, mientras que desde el inicio de las operaciones israelíes se registraron más de 4.000 muertes.",
+      "framing_comparison": "Los medios occidentales y globales se centran en el impacto militar y el funeral del comandante, mientras que Al Jazeera y fuentes locales profundizan en la incertidumbre política y las protestas que afectan la infraestructura de transporte en Beirut.",
       "bias_breakdown": {
         "left": 25,
-        "center": 25,
-        "right": 50,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 1,
-          "right": 1
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 4,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "lanacion",
-          "source_name": "La Nación",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_right",
-          "bias_source": "Referencia editorial Argentina (Centro-derecha liberal-conservadora)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "S.A. La Nación (familia Saguier / accionistas privados)",
-          "pr_risk": "bajo",
-          "original_title": "Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua",
-          "snippet": "En Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; la funcionaria llegó a la zona con una comitiva de ministros",
-          "body_excerpt": "",
-          "image_url": "https://resizer.glanacion.com/resizer/v2/M6AF33WV2JADPE2EELHPA5ZTEI.jpeg?auth=931fea419be9c4b11194e6a24344ab9d713afff88f3367a222bb761cca05a7db&smart=true&width=1280&height=854",
-          "url": "https://www.lanacion.com.ar/sociedad/karina-milei-visito-corrientes-se-complica-la-situacion-en-las-provincias-del-litoral-con-las-nid27122026/",
-          "published_at": "2026-12-27T15:38:11+00:00"
-        },
-        {
-          "source_id": "cronista",
-          "source_name": "El Cronista",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "right",
-          "bias_source": "Referencia editorial Argentina (Derecha económica / pro-mercado)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Grupo América",
-          "pr_risk": "medio",
-          "original_title": "Karina Milei viajó a Corrientes por las inundaciones y el gobernador confirmó que ya hay 2.000 evacuados",
-          "snippet": "La secretaria general de la Presidencia llegó acompañada por Diego Santilli, Alejandra Monteoliva y Carlos Presti. Durante su visita, sobrevoló las ciudades afectadas y se reunió con el gobernador Juan Pablo Valdés.",
-          "body_excerpt": "",
-          "image_url": "https://www.cronista.com/resizer/v2/O4U3RL7J25FONABLNOT3P353WM.png?auth=14f35feeee24d045b086442a601052e0b46806065cd3c3e0b030c7f27bd841fd&smart=true&width=1431&height=1099",
-          "url": "https://www.cronista.com/economia-politica/karina-milei-viajo-a-corrientes-por-las-inundaciones-y-el-gobernador-confirmo-que-ya-hay-2000-evacuados/",
-          "published_at": "2026-12-27T15:31:12+00:00"
-        },
-        {
-          "source_id": "ambito",
-          "source_name": "Ámbito Financiero",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_left",
-          "bias_source": "Referencia editorial Argentina (Económico / Centro-izquierda)",
-          "factuality": "mixed_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Grupo Indalo",
-          "pr_risk": "bajo",
-          "original_title": "Inundaciones por el Niño: Karina Milei y Diego Santilli viajan al Litoral para evaluar las consecuencias",
-          "snippet": "Una comitiva del Gobierno integrada, además, de Alejandra Monteoliva y Carlos Presti, se reunirá con autoridades provinciales y sobrevolará las localidades afectadas.",
-          "body_excerpt": "",
-          "image_url": "https://media.ambito.com/p/b1b6de9c7e5ac053f8a3f31cfa7325e0/adjuntos/239/imagenes/043/857/0043857336/1200x675/smart/karina-milei-y-diego-santilli.png",
-          "url": "https://www.ambito.com/politica/karina-milei-y-diego-santilli-viajan-al-litoral-evaluar-las-consecuencias-el-nino-n6359930",
-          "published_at": "2026-12-27T00:02:00+00:00"
-        },
-        {
-          "source_id": "perfil",
-          "source_name": "Perfil",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "center",
-          "bias_source": "Referencia editorial Argentina (Centro / Pluralismo crítico)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Editorial Perfil S.A.",
-          "pr_risk": "bajo",
-          "original_title": "Karina Milei llegó a Corrientes y el gobernador anunció que Nación financiará defensas en Paso de la Patria, Itatí y Capital",
-          "snippet": "Juan Pablo Valdés recibió a la comitiva nacional encabezada por la hermana del presidente, Alejandra Monteoliva y el mandatario de Chaco, Leandro Zdero, para evaluar el impacto de las inundaciones por El Niño. Leer más",
-          "body_excerpt": "",
-          "image_url": "https://media.perfil.com/prod/images/gm_preview/e1d69c58cab8-valdes.webp",
-          "url": "https://www.perfil.com/nea/karina-milei-llego-a-corrientes-y-el-gobernador-anuncio-que-nacion-financiara-defensas-en-paso-de-la-patria-itati-y-capital-ant1F6z1ezWP",
-          "published_at": "2026-12-27T14:29:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-8086c642dd",
-      "topic": "argentina",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T16:08:47+00:00",
-      "source_count": 2,
-      "lead_image": "https://media.perfil.com/prod/images/gm_preview/d9188a5bc111-aeropuerto-miami-1197417.jpg",
-      "headline_es": "Estados Unidos modificó rutas de vuelos comerciales internacionales por su despliegue de amenazas a Cuba",
-      "plain_tldr": "la FAA estableció corredores obligatorios sobre el mar por \"operaciones especiales\"",
-      "summary_neutral": "La FAA estableció corredores obligatorios sobre el mar por \"operaciones especiales\". La medida se renueva diariamente y coincide con un inusual despliegue militar en Florida. Leer más",
-      "framing_comparison": "Cubierto en paralelo por Perfil, Clarín. Contrastá los titulares originales para ver qué destaca cada redacción.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 50,
-        "right": 50,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 1,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 2,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Media-Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "perfil",
-          "source_name": "Perfil",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "center",
-          "bias_source": "Referencia editorial Argentina (Centro / Pluralismo crítico)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Editorial Perfil S.A.",
-          "pr_risk": "bajo",
-          "original_title": "Estados Unidos modificó rutas de vuelos comerciales internacionales por su despliegue de amenazas a Cuba",
-          "snippet": "La FAA estableció corredores obligatorios sobre el mar por \"operaciones especiales\". La medida se renueva diariamente y coincide con un inusual despliegue militar en Florida. Leer más",
-          "body_excerpt": "La FAA estableció corredores obligatorios sobre el mar por \"operaciones especiales\". La medida se renueva diariamente y coincide con un inusual despliegue militar en Florida. La Administración Federal de Aviación de Estados Unidos (FAA, por sus siglas en inglés) dispuso nuevas restricciones para los vuelos internacionales que llegan al área de Miami y estableció rutas obligatorias sobre el mar, bajo el argumento de que existen \"operaciones especiales\". La medida, que establece una zona de advertencia aérea en el estrecho de Florida, se viene renovando mediante avisos sucesivos, y volvió a ser actualizada este domingo 27 de diciembre, en medio de la escalada de tensión entre Washington y La Habana . La disposición alcanza al Aeropuerto Internacional de Miami, la base aérea de reserva de Homestead, el aeropuerto ejecutivo Kendall-Tamiami y otros aeródromos del sur de Florida. Según el aviso ATCSCC Advisory 024, publicado por el centro de control aéreo de la FAA, el esquema establece que las aeronaves internacionales utilicen determinados puntos de navegación sobre el agua antes de ingresar al espacio aéreo de destino. El texto oficial de los avisos publicados el viernes, sábado y domingo es el mismo: “ Espacio aéreo W-174C activo entre 5.000 pies y el nivel de vuel o 350”. El espacio aéreo W-174C es una zona de advertencia del espacio aéreo militar estadounidense situada en aguas internacionales del estrecho de Florida, frente a Cayo Hueso (Key West), cuyo límite meridional se encuentra aproximadamente a 97 km al norte de La Habana. Trump comparó el escenario en Cuba con Irán",
-          "image_url": "https://media.perfil.com/prod/images/gm_preview/d9188a5bc111-aeropuerto-miami-1197417.jpg",
-          "url": "https://www.perfil.com/internacional/estados-unidos-modifico-rutas-de-vuelos-comerciales-internacionales-por-su-despliegue-de-amenazas-a-cuba-aHXsS9A7AeW7",
-          "published_at": "2026-12-27T16:08:47+00:00"
-        },
-        {
-          "source_id": "clarin",
-          "source_name": "Clarín",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_right",
-          "bias_source": "Referencia editorial Argentina (Centro / Centro-derecha masivo)",
-          "factuality": "mixed_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Grupo Clarín S.A.",
-          "pr_risk": "medio",
-          "original_title": "El mensaje de Silvio Rodríguez que se viralizó ante una posible invasión de Estados Unidos a Cuba: “Mucha gente prefiere morir antes que rendirse”",
-          "snippet": "El músico cubano describió el deterioro económico y social de la isla y reconoció que nunca había visto a su país en una situación tan crítica. “Quieren exterminarnos como pueblo”, advirtió ante las amenazas de Washington.",
-          "body_excerpt": "",
-          "image_url": "https://www.clarin.com/img/2023/06/07/-i04PP24E_1200x630__1.jpg",
-          "url": "https://www.clarin.com/mundo/mensaje-silvio-rodriguez-viralizo-posible-invasion-estados-unidos-cuba-mucha-gente-prefiere-morir-rendirse_0_hsCXb6H3EC.html",
-          "published_at": "2026-12-27T16:02:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-6ad349790b",
-      "topic": "gobiernos",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T15:37:15+00:00",
-      "source_count": 2,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-      "headline_es": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "plain_tldr": "people started pushing at the entrance of the venue, resulting in some falling and being trampled on",
-      "summary_neutral": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "framing_comparison": "Cubierto en paralelo por BBC News (World), Al Jazeera English. Contrastá los titulares originales para ver qué destaca cada redacción.",
-      "bias_breakdown": {
-        "left": 50,
-        "center": 50,
+        "center": 75,
         "right": 0,
         "counts": {
           "left": 0,
           "lean_left": 1,
-          "center": 1,
+          "center": 3,
           "lean_right": 0,
           "right": 0
         }
@@ -251,11 +43,16 @@
       "ownership_breakdown": [
         {
           "type": "estatal_publico",
-          "count": 2,
-          "pct": 100
+          "count": 3,
+          "pct": 75
+        },
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 25
         }
       ],
-      "factuality_summary": "Media-Alta",
+      "factuality_summary": "Alta",
       "disciplinary_lenses": null,
       "is_blindspot": false,
       "blindspot_side": null,
@@ -275,12 +72,54 @@
           "ownership_type": "estatal_publico",
           "owner_detail": "British Broadcasting Corporation (Reino Unido)",
           "pr_risk": "bajo",
-          "original_title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-          "snippet": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+          "original_title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+          "snippet": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
           "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T15:37:15+00:00"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T12:53:59+00:00"
+        },
+        {
+          "source_id": "reuters-gn",
+          "source_name": "Reuters (Global)",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Thomson Reuters Corporation",
+          "pr_risk": "bajo",
+          "original_title": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights - Reuters",
+          "snippet": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights Reuters",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+          "published_at": "2026-12-26T21:47:31+00:00"
+        },
+        {
+          "source_id": "bbcmundo",
+          "source_name": "BBC Mundo",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 2,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "Servicio internacional en español de la BBC (Center / High)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
+          "pr_risk": "bajo",
+          "original_title": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
+          "snippet": "Desde que iniciaron los ataques al Líbano por parte de Israel han muerto más de 4.000 personas entre civiles y militantes del grupo radical islamista.",
+          "body_excerpt": "",
+          "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/66d6/live/b04883d0-01fe-11f2-83aa-1be806eb3ef7.jpg",
+          "url": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T15:54:58+00:00"
         },
         {
           "source_id": "aljazeera",
@@ -296,200 +135,29 @@
           "ownership_type": "estatal_publico",
           "owner_detail": "Al Jazeera Media Network (financiado por Qatar)",
           "pr_risk": "bajo",
-          "original_title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-          "snippet": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.",
-          "body_excerpt": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast. A crowd crush has killed at least 21 people and left 31 injured ahead of French rapper Tiakola’s concert in Cameroon ’s capital, Yaounde, the president’s office said in a statement on Sunday. The crush happened on Saturday evening as thousands of fans attempted to enter the Ngoa-Ekelle Military Stadium. Authorities have launched an investigation into the incident and taken emergency measures to assist victims. Speaking at an overnight news conference, Minister of Territorial Administration Paul Atanga Nji confirmed that the crush occurred at the stadium entrance but did not provide an official casualty figure at the time. Witnesses told the Reuters news agency that spectators struggled to get through narrow entrances. One said people grew impatient as tickets were checked individually, prompting those further back to push towards the gates. An event worker told the AFP news agency that staff had tried to get spectators to queue and that attendance appeared to exceed the 15,000 people organisers had expected. An 18-year-old concertgoer described seeing young women faint and struggle to breathe. Distraught parents searched for their children outside the stadium, while families gathered at the hospital morgue to identify their relatives, AFP reported. Tiakola, 27, was born in France to Congolese parents and is touring Africa to promote his latest album, WpointM. His December 20 concert in Abidjan, Ivory Coast’s largest city, was cut short after disturbances among spec",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3128ecd31d-1798383852.jpg?resize=1920%2C1440",
-          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-          "published_at": "2026-12-27T15:21:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-da3708c19d",
-      "topic": "argentina",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-27T11:00:00+00:00",
-      "source_count": 2,
-      "lead_image": "https://www.cronista.com/resizer/v2/FE4WE7AGHZHM5OZX22KNKBMRBU.jpeg?auth=33bb0ac9178583d781eba7457146921489f043a123cc92ec87b204de78959982&smart=true&width=4160&height=2264",
-      "headline_es": "La narrativa del tablero 2027: Milei ensaya su relato, el PJ busca candidato y Bullrich guarda una carta",
-      "plain_tldr": "la Casa Rosada ya prueba el mensaje con el que buscará ganar en primera vuelta, y el peronismo le responde",
-      "summary_neutral": "La Casa Rosada ya prueba el mensaje con el que buscará ganar en primera vuelta, y el peronismo le responde con el bolsillo, pero trabado en la discusión del candidato. En el medio, la jefa de los senadores violetas juega su propia carta y deja en claro que no se queda atrás",
-      "framing_comparison": "Cubierto en paralelo por El Cronista, Ámbito Financiero. Contrastá los titulares originales para ver qué destaca cada redacción.",
-      "bias_breakdown": {
-        "left": 50,
-        "center": 0,
-        "right": 50,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 2,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Media-Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "cronista",
-          "source_name": "El Cronista",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "right",
-          "bias_source": "Referencia editorial Argentina (Derecha económica / pro-mercado)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Grupo América",
-          "pr_risk": "medio",
-          "original_title": "La narrativa del tablero 2027: Milei ensaya su relato, el PJ busca candidato y Bullrich guarda una carta",
-          "snippet": "La Casa Rosada ya prueba el mensaje con el que buscará ganar en primera vuelta, y el peronismo le responde con el bolsillo, pero trabado en la discusión del candidato. En el medio, la jefa de los senadores violetas juega su propia carta y deja en claro que no se queda atrás",
+          "original_title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+          "snippet": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
           "body_excerpt": "",
-          "image_url": "https://www.cronista.com/resizer/v2/FE4WE7AGHZHM5OZX22KNKBMRBU.jpeg?auth=33bb0ac9178583d781eba7457146921489f043a123cc92ec87b204de78959982&smart=true&width=4160&height=2264",
-          "url": "https://www.cronista.com/economia-politica/la-narrativa-del-tablero-2027-milei-ensaya-su-relato-el-pj-busca-candidato-y-bullrich-guarda-una-carta/",
-          "published_at": "2026-12-27T11:00:00+00:00"
-        },
-        {
-          "source_id": "ambito",
-          "source_name": "Ámbito Financiero",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 2,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_left",
-          "bias_source": "Referencia editorial Argentina (Económico / Centro-izquierda)",
-          "factuality": "mixed_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Grupo Indalo",
-          "pr_risk": "bajo",
-          "original_title": "Victoria Villarruel, Patricia Bullrich y Mauricio Macri: los cabos sueltos de Javier Milei para 2027",
-          "snippet": "La vicepresidenta reaparece este lunes en una entrevista luego de dos años, la senadora le sube el precio a su apoyo a LLA y el jefe del PRO estira los tiempos. Tres incógnitas que condicionan el sueño oficialista de ganar en primera vuelta.",
-          "body_excerpt": "La vicepresidenta reaparece este lunes en una entrevista luego de dos años, la senadora le sube el precio a su apoyo a LLA y el jefe del PRO estira los tiempos. Tres incógnitas que condicionan el sueño oficialista de ganar en primera vuelta. Javier Milei cierra el año con la campaña por la reelección en 2027 como principal objetivo declarado y varias incógnitas políticas que definirán si podrá convertirse en el primer presidente no peronista en gobernar dos mandatos consecutivos. Ya sin PASO que ordene la oferta dentro de su propia tropa, La Libertad Avanza se enfrenta a tres cabos sueltos: Victoria Villarruel , Patricia Bullrich y Mauricio Macri . El contenido al que quiere acceder es exclusivo para suscriptores. Para evitar el balotaje y ganar en primera vuelta, Milei necesita superar el 45% de los votos , o llegar al 40% con diez puntos de ventaja sobre el segundo. Con ese umbral, cada desprendimiento en el electorado propio puede costarle la presidencia . En ese contexto, la Casa Rosada tiene tres amenazas políticas no resueltas a diez meses de las elecciones 2027 . Villarruel da cada vez más señales de que podría competir por afuera de La Libertad Avanza, Bullrich negocia desde adentro y Macri dosifica un apoyo que nunca terminó de romperse ni de consolidarse. El abordaje que los hermanos Milei le den a cada uno de estos frentes definirá el grado de cohesión con el que el oficialismo llegue a octubre. Este lunes a las 18:00, la vicepresidenta volverá al centro de la escena con una entrevista en el streaming de Crónica, con Facundo Pedrini y Ernesto Hadida. Será su prim",
-          "image_url": "https://media.ambito.com/p/c34f719444a9dcfa79946556ec72496e/adjuntos/239/imagenes/043/857/0043857631/1200x675/1634x752:1654x772/bullrich-macri-milei-villarruel.jpg",
-          "url": "https://www.ambito.com/politica/victoria-villarruel-patricia-bullrich-y-mauricio-macri-los-cabos-sueltos-javier-milei-2027-n6359981",
-          "published_at": "2026-12-27T15:46:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-a5aab71468",
-      "topic": "arquitectura",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T10:00:00+00:00",
-      "source_count": 2,
-      "lead_image": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
-      "headline_es": "Cohouse BoGard / Groep 3",
-      "plain_tldr": "cohouse BoGard brings a contemporary way of living to the outskirts of the city: small-scale cohousing where",
-      "summary_neutral": "Cohouse BoGard brings a contemporary way of living to the outskirts of the city: small-scale cohousing where privacy and a sense of community reinforce one another, with the open nature reserve of the Wulgenbroeken right on the doorstep.",
-      "framing_comparison": "Cubierto en paralelo por ArchDaily, ArchDaily en Español. Contrastá los titulares originales para ver qué destaca cada redacción.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 2,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "pr_only",
-      "blindspot_reason": "Difundido únicamente por medios de alto perfil promocional/PR sin lectura crítica independiente.",
-      "articles": [
-        {
-          "source_id": "archdaily-en",
-          "source_name": "ArchDaily",
-          "lang": "en",
-          "region": "europa",
-          "tier": 3,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Catálogo global de obras con alta proporción de material provisto por estudios (PR)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
-          "pr_risk": "alto",
-          "original_title": "Cohouse BoGard / Groep 3",
-          "snippet": "Cohouse BoGard brings a contemporary way of living to the outskirts of the city: small-scale cohousing where privacy and a sense of community reinforce one another, with the open nature reserve of the Wulgenbroeken right on the doorstep.",
-          "body_excerpt": "",
-          "image_url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
-          "url": "https://www.archdaily.com/1189718/cohouse-bogard-groep-3",
-          "published_at": "2026-12-27T10:00:00+00:00"
-        },
-        {
-          "source_id": "archdaily-es",
-          "source_name": "ArchDaily en Español",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 3,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Difusión regional de arquitectura iberoamericana",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
-          "pr_risk": "alto",
-          "original_title": "Cohouse BoGard / Groep 3",
-          "snippet": "Cohouse BoGard aporta una forma de vida contemporánea a la periferia de la ciudad: un proyecto de cohousing a pequeña escala donde la privacidad y el sentido de comunidad se refuerzan mutuamente, con la reserva natural abierta de Wulgenbroeken justo al lado.",
-          "body_excerpt": "",
-          "image_url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
-          "url": "https://www.archdaily.cl/es/1190809/cohouse-bogard-groep-3",
-          "published_at": "2026-12-27T10:00:00+00:00"
+          "image_url": "",
+          "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+          "published_at": "2026-12-27T13:03:18+00:00"
         }
       ]
     },
     {
       "id": "st-0685c2ac20",
       "topic": "gobiernos",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
+      "region": "asia_occidental",
+      "geo_coverage": "Solo prensa occidental (sin voz local)",
       "analysis_model": "political",
       "is_longform": false,
       "published_at": "2026-12-27T09:13:58+00:00",
       "source_count": 2,
       "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-      "headline_es": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "plain_tldr": "riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main",
-      "summary_neutral": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "framing_comparison": "Cubierto en paralelo por BBC News (World), Reuters (Global). Contrastá los titulares originales para ver qué destaca cada redacción.",
+      "headline_es": "Protestas a favor de Netanyahu en Israel terminan en choques con la policía",
+      "plain_tldr": "trata sobre enfrentamientos entre manifestantes pro-Netanyahu y la policía antidisturbios en Tel Aviv.",
+      "summary_neutral": "Cientos de manifestantes a favor de Benjamin Netanyahu rompieron barricadas e ingresaron a la principal autopista de Tel Aviv. La policía antidisturbios respondió con granadas aturdidoras para dispersar los disturbios, que dejaron múltiples heridos.",
+      "framing_comparison": "Los reportes de la BBC y Reuters coinciden en el uso de barricadas, fuego y granadas aturdidoras por parte de las fuerzas de seguridad para contener la protesta en la principal vía de Tel Aviv.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -565,312 +233,53 @@
       ]
     },
     {
-      "id": "st-9810dab266",
-      "topic": "arquitectura",
-      "region": "europa",
+      "id": "st-c7768a215b",
+      "topic": "gobiernos",
+      "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T06:00:00+00:00",
-      "source_count": 2,
-      "lead_image": "https://images.adsttc.com/media/images/6b17/ea3c/1c13/4b00/01b8/86f9/newsletter/Le_opard_MG_001_Archdaily.jpg?1796729426",
-      "headline_es": "CITE LEOPARD / LOCALARCHITECTURE",
-      "plain_tldr": "la Cité Léopard is the first urban block to be developed as part of the East Carouge Master Plan",
-      "summary_neutral": "La Cité Léopard is the first urban block to be developed as part of the East Carouge Master Plan. On the outskirts of Geneva, an entire section of the city is undergoing transformation. In this historically working-class neighbourhood, the traditional urban block has been reinter",
-      "framing_comparison": "Cubierto en paralelo por ArchDaily, ArchDaily en Español. Contrastá los titulares originales para ver qué destaca cada redacción.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 2,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "pr_only",
-      "blindspot_reason": "Difundido únicamente por medios de alto perfil promocional/PR sin lectura crítica independiente.",
-      "articles": [
-        {
-          "source_id": "archdaily-en",
-          "source_name": "ArchDaily",
-          "lang": "en",
-          "region": "europa",
-          "tier": 3,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Catálogo global de obras con alta proporción de material provisto por estudios (PR)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
-          "pr_risk": "alto",
-          "original_title": "CITE LEOPARD / LOCALARCHITECTURE",
-          "snippet": "La Cité Léopard is the first urban block to be developed as part of the East Carouge Master Plan. On the outskirts of Geneva, an entire section of the city is undergoing transformation. In this historically working-class neighbourhood, the traditional urban block has been reinterpreted around a shared garden courtyard, open to the public and conceived as a g",
-          "body_excerpt": "",
-          "image_url": "https://images.adsttc.com/media/images/6b17/ea3c/1c13/4b00/01b8/86f9/newsletter/Le_opard_MG_001_Archdaily.jpg?1796729426",
-          "url": "https://www.archdaily.com/1189955/cite-leopard-localarchitecture",
-          "published_at": "2026-12-27T06:00:00+00:00"
-        },
-        {
-          "source_id": "archdaily-es",
-          "source_name": "ArchDaily en Español",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 3,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Difusión regional de arquitectura iberoamericana",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
-          "pr_risk": "alto",
-          "original_title": "CITE LEOPARD / LOCALARCHITECTURE",
-          "snippet": "La Cité Léopard es la primera manzana urbana que se desarrolla como parte del Plan Maestro de East Carouge . En la periferia de Ginebra, un sector entero de la ciudad se encuentra en plena transformación. En este barrio de tradición obrera, la manzana urbana tradicional se ha reinterpretado en torno a un patio con jardín compartido, abierto al público y conc",
-          "body_excerpt": "",
-          "image_url": "https://images.adsttc.com/media/images/6b17/ea3c/1c13/4b00/01b8/86f9/newsletter/Le_opard_MG_001_Archdaily.jpg?1796729426",
-          "url": "https://www.archdaily.cl/es/1190789/cite-leopard-localarchitecture",
-          "published_at": "2026-12-27T06:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-3ae34c7b0c",
-      "topic": "arquitectura",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-26T21:00:00+00:00",
-      "source_count": 2,
-      "lead_image": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93d8/newsletter/01_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604487",
-      "headline_es": "Côté Bougie Flagship Store / Benhamou Studio",
-      "plain_tldr": "designed by Benhamou Studio, under the direction of interior architect and creative director Youssef",
-      "summary_neutral": "Designed by Benhamou Studio, under the direction of interior architect and creative director Youssef Benhamou, the Côté Bougie flagship store in Casablanca is a 107 m² space where architecture, materiality and light are made to work together. The candle house, born in Marrakech, ",
-      "framing_comparison": "Cubierto en paralelo por ArchDaily, ArchDaily en Español. Contrastá los titulares originales para ver qué destaca cada redacción.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 2,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "pr_only",
-      "blindspot_reason": "Difundido únicamente por medios de alto perfil promocional/PR sin lectura crítica independiente.",
-      "articles": [
-        {
-          "source_id": "archdaily-en",
-          "source_name": "ArchDaily",
-          "lang": "en",
-          "region": "europa",
-          "tier": 3,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Catálogo global de obras con alta proporción de material provisto por estudios (PR)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
-          "pr_risk": "alto",
-          "original_title": "Côté Bougie Flagship Store / Benhamou Studio",
-          "snippet": "Designed by Benhamou Studio, under the direction of interior architect and creative director Youssef Benhamou, the Côté Bougie flagship store in Casablanca is a 107 m² space where architecture, materiality and light are made to work together. The candle house, born in Marrakech, needed a shop that would feel like an experience rather than a display.",
-          "body_excerpt": "",
-          "image_url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93d8/newsletter/01_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604487",
-          "url": "https://www.archdaily.com/1190574/cote-bougie-flagship-store-benhamou-studio",
-          "published_at": "2026-12-26T21:00:00+00:00"
-        },
-        {
-          "source_id": "archdaily-es",
-          "source_name": "ArchDaily en Español",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 3,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Difusión regional de arquitectura iberoamericana",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
-          "pr_risk": "alto",
-          "original_title": "Tienda insignia Côté Bougie / Benhamou Studio",
-          "snippet": "Diseñada por Benhamou Studio, bajo la dirección del arquitecto de interiores y director creativo Youssef Benhamou, la tienda insignia de Côté Bougie en Casablanca es un espacio de 107 m² donde la arquitectura, la materialidad y la luz se conjugan armoniosamente. La firma de velas artesanales, nacida en Marrakech, necesitaba un local que se percibiera como un",
-          "body_excerpt": "",
-          "image_url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93d8/newsletter/01_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604487",
-          "url": "https://www.archdaily.cl/es/1190593/tienda-insignia-cote-bougie-benhamou-studio",
-          "published_at": "2026-12-26T21:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-38a86a2133",
-      "topic": "arquitectura",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-26T17:00:00+00:00",
-      "source_count": 2,
-      "lead_image": "https://images.adsttc.com/media/images/6b16/d463/1c13/4b00/01b8/8496/newsletter/HFW1.jpg?1796658376",
-      "headline_es": "Floating Forms House / MUAZ RAHMAN ARCHITECTS",
-      "plain_tldr": "appearing to hover above the landscape, floating forms and overlapping planes give this residence its",
-      "summary_neutral": "Appearing to hover above the landscape, floating forms and overlapping planes give this residence its distinctive architectural character. Set within a half-acre site in Kochi , this 12,000 sq ft home explores weight, balance and spatial openness. Its defining suspended wall exte",
-      "framing_comparison": "Cubierto en paralelo por ArchDaily, ArchDaily en Español. Contrastá los titulares originales para ver qué destaca cada redacción.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 2,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "pr_only",
-      "blindspot_reason": "Difundido únicamente por medios de alto perfil promocional/PR sin lectura crítica independiente.",
-      "articles": [
-        {
-          "source_id": "archdaily-en",
-          "source_name": "ArchDaily",
-          "lang": "en",
-          "region": "europa",
-          "tier": 3,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Catálogo global de obras con alta proporción de material provisto por estudios (PR)",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
-          "pr_risk": "alto",
-          "original_title": "Floating Forms House / MUAZ RAHMAN ARCHITECTS",
-          "snippet": "Appearing to hover above the landscape, floating forms and overlapping planes give this residence its distinctive architectural character. Set within a half-acre site in Kochi , this 12,000 sq ft home explores weight, balance and spatial openness. Its defining suspended wall extends beyond the building envelope, creating a striking composition while shieldin",
-          "body_excerpt": "",
-          "image_url": "https://images.adsttc.com/media/images/6b16/d463/1c13/4b00/01b8/8496/newsletter/HFW1.jpg?1796658376",
-          "url": "https://www.archdaily.com/1189922/floating-forms-house-muaz-rahman-architects",
-          "published_at": "2026-12-26T17:00:00+00:00"
-        },
-        {
-          "source_id": "archdaily-es",
-          "source_name": "ArchDaily en Español",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 3,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Difusión regional de arquitectura iberoamericana",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe (Suiza)",
-          "pr_risk": "alto",
-          "original_title": "Casa de las Formas Flotantes / MUAZ RAHMAN ARCHITECTS",
-          "snippet": "Con la apariencia de flotar sobre el paisaje, formas suspendidas y planos superpuestos confieren a esta residencia su distintivo carácter arquitectónico. Ubicada en un terreno de media hectárea en Kochi , esta casa de 1,115 metros cuadrados explora el peso, el equilibrio y la apertura espacial. Su muro suspendido más característico se extiende más allá de la",
-          "body_excerpt": "",
-          "image_url": "https://images.adsttc.com/media/images/6b16/d463/1c13/4b00/01b8/8496/newsletter/HFW1.jpg?1796658376",
-          "url": "https://www.archdaily.cl/es/1190559/casa-de-las-formas-flotantes-muaz-rahman-architects",
-          "published_at": "2026-12-26T17:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-366261b6b2",
-      "topic": "argentina",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
       "published_at": "2026-12-26T16:07:46+00:00",
-      "source_count": 2,
+      "source_count": 5,
       "lead_image": "https://static.eldiario.es/clip/b021f87e-306c-42c0-9e94-6e16da057ba1_16-9-discover-aspect-ratio_default_0.jpg",
-      "headline_es": "EEUU aumenta su presencia militar en las proximidades de Cuba y redobla la amenaza de un ataque militar a la isla",
-      "plain_tldr": "el Ejército de Estados Unidos “está realizando una serie de ejercicios de entrenamiento marítimo y anfibio en",
-      "summary_neutral": "El Ejército de Estados Unidos “está realizando una serie de ejercicios de entrenamiento marítimo y anfibio en el Caribe, en las inmediaciones de la Base Naval de Estados Unidos en la Bahía de Guantánamo, Cuba”, informó el Comando Sur estadounidense (SOUTHCOM). El buque de guerra ",
-      "framing_comparison": "Cubierto en paralelo por elDiarioAR, Ámbito Financiero. Contrastá los titulares originales para ver qué destaca cada redacción.",
+      "headline_es": "EEUU refuerza presencia militar cerca de Cuba y restringe rutas aéreas",
+      "plain_tldr": "trata sobre el despliegue militar estadounidense en el Caribe y el cambio en las rutas de vuelos comerciales.",
+      "summary_neutral": "El Ejército de Estados Unidos incrementó sus ejercicios navales y anfibios cerca de la Bahía de Guantánamo y desplegó al menos 22 aeronaves de reabastecimiento. En paralelo, la Administración Federal de Aviación estableció rutas obligatorias para vuelos internacionales y diplomáticos comentaron sobre la fragilidad del régimen cubano.",
+      "framing_comparison": "Los medios sudamericanos y globales destacan los movimientos tácticos y logísticos concretos en Florida y el Caribe, mientras que las declaraciones diplomáticas apuntan a la presión política sobre la isla.",
       "bias_breakdown": {
-        "left": 100,
-        "center": 0,
+        "left": 60,
+        "center": 40,
         "right": 0,
         "counts": {
           "left": 0,
-          "lean_left": 2,
-          "center": 0,
+          "lean_left": 3,
+          "center": 2,
           "lean_right": 0,
           "right": 0
         }
       },
       "ownership_breakdown": [
         {
-          "type": "independiente",
-          "count": 1,
-          "pct": 50
+          "type": "estatal_publico",
+          "count": 2,
+          "pct": 40
         },
         {
           "type": "conglomerado_corporativo",
+          "count": 2,
+          "pct": 40
+        },
+        {
+          "type": "independiente",
           "count": 1,
-          "pct": 50
+          "pct": 20
         }
       ],
-      "factuality_summary": "Media-Alta",
+      "factuality_summary": "Alta",
       "disciplinary_lenses": null,
-      "is_blindspot": true,
-      "blindspot_side": "left",
-      "blindspot_reason": "Cobertura concentrada en medios de centro-izquierda/izquierda; ausente en centro-derecha/derecha.",
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
       "articles": [
         {
           "source_id": "eldiarioar",
@@ -894,6 +303,27 @@
           "published_at": "2026-12-26T16:07:46+00:00"
         },
         {
+          "source_id": "bbc-world",
+          "source_name": "BBC News (World)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
+          "pr_risk": "bajo",
+          "original_title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "snippet": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+          "body_excerpt": "",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T08:33:11+00:00"
+        },
+        {
           "source_id": "ambito",
           "source_name": "Ámbito Financiero",
           "lang": "es",
@@ -909,27 +339,69 @@
           "pr_risk": "bajo",
           "original_title": "Tensión en Cuba: EEUU restringe vuelos en Miami y refuerza presencia militar en la zona",
           "snippet": "La Administración Federal de Aviación (FAA) estableció trayectos marítimos obligatorios para los arribos internacionales. Al menos 22 aeronaves de reabastecimiento fueron trasladadas hacia instalaciones del estado, mientras Donald Trump dejó abierta la posibilidad de una ofensiva.",
-          "body_excerpt": "La Administración Federal de Aviación (FAA) estableció trayectos marítimos obligatorios para los arribos internacionales. Al menos 22 aeronaves de reabastecimiento fueron trasladadas hacia instalaciones del estado, mientras Donald Trump dejó abierta la posibilidad de una ofensiva. La FAA modificó las rutas de ingreso a Miami y otros aeropuertos de Florida, mientras Estados Unidos trasladó aviones cisterna a bases del estado. La escalada entre Estados Unidos y Cuba sumó nuevos movimientos en el espacio aéreo del sur de Florida . La Administración Federal de Aviación (FAA) dispuso que los vuelos internacionales con destino a Miami y otros aeropuertos de la región ingresen por rutas sobre el mar, en el marco de unas \"operaciones especiales\" . La decisión coincidió con el traslado de al menos 22 aviones cisterna de la Fuerza Aérea estadounidense hacia bases ubicadas en ese estado. El contenido al que quiere acceder es exclusivo para suscriptores. La medida quedó registrada en un aviso del Centro de Control del Tráfico Aéreo de la FAA , que estableció un corredor específico para las aeronaves que se dirigen al Aeropuerto Internacional de Miami y a otras instalaciones aeroportuarias del área. El recorrido obliga a los aviones a ingresar desde el mar, a través de puntos del espacio aéreo de Bahamas. La disposición no supone el cierre de aeropuertos ni la cancelación de vuelos comerciales . Según la información difundida, el esquema se actualiza diariamente desde mediados de diciembre y coincide con la activación de una zona de advertencia militar frente a los Cayos de Florida. Los",
+          "body_excerpt": "",
           "image_url": "https://media.ambito.com/p/d3704bb3f8f681dcf48f87bc988074ac/adjuntos/239/imagenes/043/857/0043857421/vuelos-eeuu.jpg",
           "url": "https://www.ambito.com/mundo/tension-cuba-eeuu-restringe-vuelos-miami-y-refuerza-presencia-militar-la-zona-n6359966",
           "published_at": "2026-12-27T13:21:00+00:00"
+        },
+        {
+          "source_id": "perfil",
+          "source_name": "Perfil",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 2,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "center",
+          "bias_source": "Referencia editorial Argentina (Centro / Pluralismo crítico)",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Editorial Perfil S.A.",
+          "pr_risk": "bajo",
+          "original_title": "Estados Unidos modificó rutas de vuelos comerciales internacionales por su despliegue de amenazas a Cuba",
+          "snippet": "La FAA estableció corredores obligatorios sobre el mar por \"operaciones especiales\". La medida se renueva diariamente y coincide con un inusual despliegue militar en Florida. Leer más",
+          "body_excerpt": "",
+          "image_url": "https://media.perfil.com/prod/images/gm_preview/d9188a5bc111-aeropuerto-miami-1197417.jpg",
+          "url": "https://www.perfil.com/internacional/estados-unidos-modifico-rutas-de-vuelos-comerciales-internacionales-por-su-despliegue-de-amenazas-a-cuba-aHXsS9A7AeW7",
+          "published_at": "2026-12-27T16:08:47+00:00"
+        },
+        {
+          "source_id": "aljazeera",
+          "source_name": "Al Jazeera English",
+          "lang": "en",
+          "region": "asia_occidental",
+          "tier": 2,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "lean_left",
+          "bias_source": "AllSides / MBFC (Lean Left; perspectiva Sur Global / Medio Oriente)",
+          "factuality": "mixed_high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "Al Jazeera Media Network (financiado por Qatar)",
+          "pr_risk": "bajo",
+          "original_title": "Tracking the US warship spotted off Cuba",
+          "snippet": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+          "published_at": "2026-12-27T14:02:39+00:00"
         }
       ]
     },
     {
-      "id": "st-a5b056030f",
+      "id": "st-6ad349790b",
       "topic": "gobiernos",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
+      "region": "africa",
+      "geo_coverage": "Contraste local + prensa occidental",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-26T15:16:36+00:00",
+      "published_at": "2026-12-27T15:37:15+00:00",
       "source_count": 2,
-      "lead_image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261226__E3FH764__v1__MidRes__LebanonIsraelConflictHezbollah.jpg",
-      "headline_es": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
-      "plain_tldr": "seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters",
-      "summary_neutral": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters",
-      "framing_comparison": "Cubierto en paralelo por Reuters (Global), Middle East Eye. Contrastá los titulares originales para ver qué destaca cada redacción.",
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+      "headline_es": "Estampida en Camerún deja más de 20 muertos antes de un concierto",
+      "plain_tldr": "trata sobre una avalancha humana en el ingreso a un estadio en Yaundé que causó más de 20 muertes.",
+      "summary_neutral": "Una avalancha humana en los accesos al Estadio Militar Ngoa-Ekelle en Yaundé, Camerún, dejó al menos 21 muertos y 31 heridos antes de un concierto del rapero Tiakola. Las autoridades gubernamentales confirmaron el hecho e iniciaron una investigación oficial.",
+      "framing_comparison": "Los reportes de la BBC y Al Jazeera coinciden en la cifra de víctimas fatales y el contexto del operativo policial y de asistencia desplegado por el gobierno camerunés tras la tragedia.",
       "bias_breakdown": {
         "left": 50,
         "center": 50,
@@ -944,17 +416,95 @@
       },
       "ownership_breakdown": [
         {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 50
-        },
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 50
+          "type": "estatal_publico",
+          "count": 2,
+          "pct": 100
         }
       ],
-      "factuality_summary": "Alta",
+      "factuality_summary": "Media-Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "bbc-world",
+          "source_name": "BBC News (World)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
+          "pr_risk": "bajo",
+          "original_title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "snippet": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+          "body_excerpt": "",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T15:37:15+00:00"
+        },
+        {
+          "source_id": "aljazeera",
+          "source_name": "Al Jazeera English",
+          "lang": "en",
+          "region": "asia_occidental",
+          "tier": 2,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "lean_left",
+          "bias_source": "AllSides / MBFC (Lean Left; perspectiva Sur Global / Medio Oriente)",
+          "factuality": "mixed_high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "Al Jazeera Media Network (financiado por Qatar)",
+          "pr_risk": "bajo",
+          "original_title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+          "snippet": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.",
+          "body_excerpt": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast. A crowd crush has killed at least 21 people and left 31 injured ahead of French rapper Tiakola’s concert in Cameroon ’s capital, Yaounde, the president’s office said in a statement on Sunday. The crush happened on Saturday evening as thousands of fans attempted to enter the Ngoa-Ekelle Military Stadium. Authorities have launched an investigation into the incident and taken emergency measures to assist victims. Speaking at an overnight news conference, Minister of Territorial Administration Paul Atanga Nji confirmed that the crush occurred at the stadium entrance but did not provide an official casualty figure at the time. Witnesses told the Reuters news agency that spectators struggled to get through narrow entrances. One said people grew impatient as tickets were checked individually, prompting those further back to push towards the gates. An event worker told the AFP news agency that staff had tried to get spectators to queue and that attendance appeared to exceed the 15,000 people organisers had expected. An 18-year-old concertgoer described seeing young women faint and struggle to breathe. Distraught parents searched for their children outside the stadium, while families gathered at the hospital morgue to identify their relatives, AFP reported. Tiakola, 27, was born in France to Congolese parents and is touring Africa to promote his latest album, WpointM. His December 20 concert in Abidjan, Ivory Coast’s largest city, was cut short after disturbances among spec",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3128ecd31d-1798383852.jpg?resize=1920%2C1440",
+          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+          "published_at": "2026-12-27T15:21:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-f57734abb1",
+      "topic": "gobiernos",
+      "region": "africa",
+      "geo_coverage": "Solo prensa occidental (sin voz local)",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-27T08:37:15+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "Casos de ébola en el Congo superan los 14.000 según datos oficiales",
+      "plain_tldr": "trata sobre la actualización de estadísticas sanitarias que ubican los contagios de ébola por encima de 14.000.",
+      "summary_neutral": "Los registros oficiales del gobierno publicados por agencias internacionales indican que los casos confirmados de ébola en el Congo superaron la marca de los 14.000.",
+      "framing_comparison": "La cobertura se limita al reporte institucional de los datos provistos por las autoridades sanitarias del país africano.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
       "disciplinary_lenses": null,
       "is_blindspot": false,
       "blindspot_side": null,
@@ -974,50 +524,29 @@
           "ownership_type": "conglomerado_corporativo",
           "owner_detail": "Thomson Reuters Corporation",
           "pr_risk": "bajo",
-          "original_title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
-          "snippet": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters",
+          "original_title": "Congo Ebola cases top 14,000, government data show - Reuters",
+          "snippet": "Congo Ebola cases top 14,000, government data show Reuters",
           "body_excerpt": "",
           "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
-          "published_at": "2026-12-26T15:16:36+00:00"
-        },
-        {
-          "source_id": "middleeasteye",
-          "source_name": "Middle East Eye",
-          "lang": "en",
-          "region": "asia_occidental",
-          "tier": 2,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "lean_left",
-          "bias_source": "MBFC (Left-Center; cobertura en profundidad sobre Medio Oriente y Norte de África)",
-          "factuality": "mixed_high",
-          "ownership_type": "independiente",
-          "owner_detail": "M.E.E. Ltd. (Londres)",
-          "pr_risk": "bajo",
-          "original_title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
-          "snippet": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports Eleven people were killed and 21 were wounded in Yemen in what Houthi-run Al Masirah TV said on Sunday was a Saudi strike on a market in the country's Taiz governorate. Saudi Arabia did not immediately respond to a request for comment but has previously said the Saudi-led coalition fighting the Ir",
-          "body_excerpt": "Eleven people were killed and 21 were wounded in Yemen in what Houthi-run Al Masirah TV said on Sunday was a Saudi strike on a market in the country's Taiz governorate. Saudi Arabia did not immediately respond to a request for comment but has previously said the Saudi-led coalition fighting the Iran-aligned Houthis in Yemen takes all necessary measures to avoid civilian casualties. Al Masirah did not specify when the attack occurred. Copyright © 2014 - 2026 . Middle East Eye. All rights reserved. Only England and Wales jurisdiction apply in all legal matters.",
-          "image_url": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261226__E3FH764__v1__MidRes__LebanonIsraelConflictHezbollah.jpg",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
-          "published_at": "2026-12-27T16:09:40+00:00"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
+          "published_at": "2026-12-27T08:37:15+00:00"
         }
       ]
     },
     {
-      "id": "st-d323e7d3ea",
+      "id": "st-a7bb56d1ab",
       "topic": "gobiernos",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
+      "region": "asia_occidental",
+      "geo_coverage": "Contraste local + prensa occidental",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-26T14:06:09+00:00",
+      "published_at": "2026-12-26T23:57:38+00:00",
       "source_count": 2,
       "lead_image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25629faa82-1797612191.jpg?resize=1920%2C1440",
-      "headline_es": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats - Reuters",
-      "plain_tldr": "iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats Reuters",
-      "summary_neutral": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats Reuters",
-      "framing_comparison": "Cubierto en paralelo por Reuters (Global), Al Jazeera English. Contrastá los titulares originales para ver qué destaca cada redacción.",
+      "headline_es": "Irak pone a sus fuerzas de seguridad en máxima alerta tras amenazas de milicias",
+      "plain_tldr": "trata sobre la tensión en Irak luego de que un grupo armado vinculado a Irán amenazara a la embajada de Estados Unidos y al primer ministro.",
+      "summary_neutral": "Irak puso a sus fuerzas de seguridad en el nivel más alto de alerta tras una amenaza del grupo armado Kataib Hezbollah. La tensión se disparó luego de que la milicia acusara al gobierno de arrestar veteranos y amenazara a la embajada estadounidense y a negocios vinculados al primer ministro.",
+      "framing_comparison": "Reuters reporta la alerta de seguridad con foco global, mientras que Al Jazeera detalla las tensiones políticas internas y el rol del primer ministro frente al grupo armado.",
       "bias_breakdown": {
         "left": 50,
         "center": 50,
@@ -1062,12 +591,12 @@
           "ownership_type": "conglomerado_corporativo",
           "owner_detail": "Thomson Reuters Corporation",
           "pr_risk": "bajo",
-          "original_title": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats - Reuters",
-          "snippet": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats Reuters",
+          "original_title": "Iraq puts security forces on highest alert after militia threat - Reuters",
+          "snippet": "Iraq puts security forces on highest alert after militia threat Reuters",
           "body_excerpt": "",
           "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5",
-          "published_at": "2026-12-26T14:06:09+00:00"
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+          "published_at": "2026-12-26T23:57:38+00:00"
         },
         {
           "source_id": "aljazeera",
@@ -1093,86 +622,133 @@
       ]
     },
     {
-      "id": "st-40578b0277",
-      "topic": "ia",
-      "region": "asia_oriental",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "disciplinary",
+      "id": "st-66759a151a",
+      "topic": "gobiernos",
+      "region": "asia_occidental",
+      "geo_coverage": "Contraste local + prensa occidental",
+      "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-27T16:19:07.521148+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
-      "plain_tldr": "kyoto maker of 'noren' curtains targets wealthy overseas customers",
-      "summary_neutral": "Cobertura registrada en 1 fuente(s). Abrí el comparador para revisar titulares y propiedad editorial.",
-      "framing_comparison": "Por ahora reportado por Nikkei Asia. Conviene verificar si otros medios suman cobertura.",
+      "published_at": "2026-12-27T12:01:12+00:00",
+      "source_count": 3,
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
+      "headline_es": "Ataques con misiles y drones en Arabia Saudita y Yemen dejan víctimas fatales",
+      "plain_tldr": "trata sobre el impacto de ataques atribuidos a los hutíes que causaron muertes en Riad y Yemen, además de daños en una planta eléctrica.",
+      "summary_neutral": "Dos mujeres murieron en Riad por escombros de un misil interceptado de los hutíes, siendo las primeras muertes en la capital saudí desde octubre. En paralelo, un ataque con drones en una escuela en Taiz, Yemen, dejó siete muertos y 60 heridos, mientras que otro impacto afectó una estación de energía en Jeddah.",
+      "framing_comparison": "Los medios occidentales y regionales destacan distintos frentes del conflicto, priorizando las muertes en Arabia Saudita o los ataques en territorio yemení según corresponda.",
       "bias_breakdown": {
-        "left": 0,
-        "center": 100,
+        "left": 33,
+        "center": 67,
         "right": 0,
         "counts": {
           "left": 0,
-          "lean_left": 0,
-          "center": 1,
+          "lean_left": 1,
+          "center": 2,
           "lean_right": 0,
           "right": 0
         }
       },
       "ownership_breakdown": [
         {
+          "type": "estatal_publico",
+          "count": 1,
+          "pct": 33
+        },
+        {
           "type": "conglomerado_corporativo",
           "count": 1,
-          "pct": 100
+          "pct": 33
+        },
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 33
         }
       ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "nikkei-asia",
-          "source_name": "Nikkei Asia",
+          "source_id": "bbc-world",
+          "source_name": "BBC News (World)",
           "lang": "en",
-          "region": "asia_oriental",
+          "region": "europa",
           "tier": 1,
           "longform": false,
-          "topic": "ia",
+          "topic": "gobiernos",
           "bias": "center",
-          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
+          "pr_risk": "bajo",
+          "original_title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+          "snippet": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+          "body_excerpt": "",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T12:01:12+00:00"
+        },
+        {
+          "source_id": "reuters-gn",
+          "source_name": "Reuters (Global)",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
           "factuality": "very_high",
           "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Nikkei Inc. (Japón)",
+          "owner_detail": "Thomson Reuters Corporation",
           "pr_risk": "bajo",
-          "original_title": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
-          "snippet": "",
+          "original_title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
+          "snippet": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters",
           "body_excerpt": "",
           "image_url": "",
-          "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers",
-          "published_at": "2026-12-27T16:19:07.521148+00:00"
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
+          "published_at": "2026-12-26T15:16:36+00:00"
+        },
+        {
+          "source_id": "middleeasteye",
+          "source_name": "Middle East Eye",
+          "lang": "en",
+          "region": "asia_occidental",
+          "tier": 2,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "lean_left",
+          "bias_source": "MBFC (Left-Center; cobertura en profundidad sobre Medio Oriente y Norte de África)",
+          "factuality": "mixed_high",
+          "ownership_type": "independiente",
+          "owner_detail": "M.E.E. Ltd. (Londres)",
+          "pr_risk": "bajo",
+          "original_title": "Houthis hit power station in Jeddah, Saudi Arabia",
+          "snippet": "Houthis hit power station in Jeddah, Saudi Arabia A Houthi missile has hit a transformer at a power station in Saudi Arabia, according to the spokesman for the Saudi-led coalition forces, Major General Turki al-Maliki. Al-Maliki said the missile hit a power station in Jeddah, which is one of the country's largest cities. The coalition said two missiles were ",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia",
+          "published_at": "2026-12-27T15:12:21+00:00"
         }
       ]
     },
     {
-      "id": "st-626950a0ee",
-      "topic": "ia",
+      "id": "st-a9b9ad22f6",
+      "topic": "gobiernos",
       "region": "asia_oriental",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "disciplinary",
+      "geo_coverage": "Solo prensa occidental (sin voz local)",
+      "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-27T16:19:07.520807+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
-      "plain_tldr": "in Focus: Thai-Cambodian border, a year after latest ceasefire",
-      "summary_neutral": "Cobertura registrada en 1 fuente(s). Abrí el comparador para revisar titulares y propiedad editorial.",
-      "framing_comparison": "Por ahora reportado por Nikkei Asia. Conviene verificar si otros medios suman cobertura.",
+      "published_at": "2026-12-26T16:14:23+00:00",
+      "source_count": 2,
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg",
+      "headline_es": "Crecen las tensiones en Bangladesh ante el anunciado regreso de la ex primera ministra Hasina",
+      "plain_tldr": "trata sobre el rechazo del gobierno al plan de retorno de la derrocada ex primera ministra y los incidentes en la zona fronteriza.",
+      "summary_neutral": "Se registra creciente tensión y protestas en una zona fronteriza de Bangladesh ante el planeado regreso de la ex primera ministra Sheikh Hasina. Mientras sus seguidores levantan barricadas y la policía refuerza la seguridad, el gobierno descartó de plano su retorno.",
+      "framing_comparison": "BBC News enfoca el reporte en las protestas locales y el despliegue policial en la frontera, y Reuters resalta la postura oficial del gobierno al desestimar el anuncio de la exmandataria.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1180,9 +756,372 @@
         "counts": {
           "left": 0,
           "lean_left": 0,
-          "center": 1,
+          "center": 2,
           "lean_right": 0,
           "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "estatal_publico",
+          "count": 1,
+          "pct": 50
+        },
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 50
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "bbc-world",
+          "source_name": "BBC News (World)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
+          "pr_risk": "bajo",
+          "original_title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "snippet": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+          "body_excerpt": "",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T16:14:23+00:00"
+        },
+        {
+          "source_id": "reuters-gn",
+          "source_name": "Reuters (Global)",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Thomson Reuters Corporation",
+          "pr_risk": "bajo",
+          "original_title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it - Reuters",
+          "snippet": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it Reuters",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5",
+          "published_at": "2026-12-26T15:02:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-6f23fb1cb4",
+      "topic": "gobiernos",
+      "region": "america_sur",
+      "geo_coverage": "Contraste local + prensa occidental",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-27T13:34:38+00:00",
+      "source_count": 3,
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+      "headline_es": "Fenómenos climáticos asociados a El Niño provocan muertes y destrozos en Sudamérica",
+      "plain_tldr": "trata sobre las consecuencias fatales de olas de calor y fuertes inundaciones vinculadas a El Niño en Bolivia, Paraguay, Brasil y Ecuador.",
+      "summary_neutral": "Una ola de calor vinculada al fenómeno de El Niño dejó 13 muertos en dos regiones de Bolivia, donde las temperaturas alcanzaron los 40 grados, mientras que en La Paz las lluvias causaron la muerte de otras nueve personas. En paralelo, familias de Paraguay, Brasil y Ecuador debieron ser evacuadas por inundaciones severas.",
+      "framing_comparison": "Los medios combinan reportes oficiales de Bolivia sobre víctimas por calor y lluvias con una perspectiva regional sobre el impacto de las inundaciones en países vecinos.",
+      "bias_breakdown": {
+        "left": 33,
+        "center": 67,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "estatal_publico",
+          "count": 3,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "bbc-world",
+          "source_name": "BBC News (World)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
+          "pr_risk": "bajo",
+          "original_title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+          "snippet": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+          "body_excerpt": "",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T13:34:38+00:00"
+        },
+        {
+          "source_id": "bbcmundo",
+          "source_name": "BBC Mundo",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 2,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "Servicio internacional en español de la BBC (Center / High)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
+          "pr_risk": "bajo",
+          "original_title": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+          "snippet": "Varios países sudamericanos están sufriendo las consecuencias mortales de fenómenos meteorológicos vinculados a El Niño, entre ellos Bolivia.",
+          "body_excerpt": "",
+          "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ae5/live/4cca36d0-01f6-11f2-aefa-21b6bf996b48.jpg",
+          "url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T14:12:31+00:00"
+        },
+        {
+          "source_id": "aljazeera",
+          "source_name": "Al Jazeera English",
+          "lang": "en",
+          "region": "asia_occidental",
+          "tier": 2,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "lean_left",
+          "bias_source": "AllSides / MBFC (Lean Left; perspectiva Sur Global / Medio Oriente)",
+          "factuality": "mixed_high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "Al Jazeera Media Network (financiado por Qatar)",
+          "pr_risk": "bajo",
+          "original_title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+          "snippet": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+          "published_at": "2026-12-27T15:23:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-d056edfcab",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-27T15:38:11+00:00",
+      "source_count": 3,
+      "lead_image": "https://resizer.glanacion.com/resizer/v2/M6AF33WV2JADPE2EELHPA5ZTEI.jpeg?auth=931fea419be9c4b11194e6a24344ab9d713afff88f3367a222bb761cca05a7db&smart=true&width=1280&height=854",
+      "headline_es": "Karina Milei viajó a Corrientes para evaluar el impacto de las inundaciones en el Litoral",
+      "plain_tldr": "trata sobre la visita de la funcionaria nacional a Corrientes, donde hay miles de evacuados y se prometió financiamiento para obras.",
+      "summary_neutral": "La secretaria general de la Presidencia, Karina Milei, viajó a Corrientes acompañada por una comitiva de ministros para sobrevolar las zonas afectadas por las inundaciones y reunirse con el gobernador Juan Pablo Valdés. Las autoridades confirmaron que hay unos 2.000 evacuados y que la Nación financiará defensas en Paso de la Patria, Itatí y Capital.",
+      "framing_comparison": "La Nación y El Cronista priorizan la magnitud de los daños y la cifra de evacuados en la región del Litoral, en tanto Perfil destaca el anuncio de financiamiento nacional acordado con el gobernador.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 33,
+        "right": 67,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 1,
+          "right": 1
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 3,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "lanacion",
+          "source_name": "La Nación",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 2,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "lean_right",
+          "bias_source": "Referencia editorial Argentina (Centro-derecha liberal-conservadora)",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "S.A. La Nación (familia Saguier / accionistas privados)",
+          "pr_risk": "bajo",
+          "original_title": "Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua",
+          "snippet": "En Paso de la Patria la crecida del Paraná afecta a casi el 80% de la localidad y más de 400 familias se fueron por sus propios medios; la funcionaria llegó a la zona con una comitiva de ministros",
+          "body_excerpt": "",
+          "image_url": "https://resizer.glanacion.com/resizer/v2/M6AF33WV2JADPE2EELHPA5ZTEI.jpeg?auth=931fea419be9c4b11194e6a24344ab9d713afff88f3367a222bb761cca05a7db&smart=true&width=1280&height=854",
+          "url": "https://www.lanacion.com.ar/sociedad/karina-milei-visito-corrientes-se-complica-la-situacion-en-las-provincias-del-litoral-con-las-nid27122026/",
+          "published_at": "2026-12-27T15:38:11+00:00"
+        },
+        {
+          "source_id": "cronista",
+          "source_name": "El Cronista",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 2,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "right",
+          "bias_source": "Referencia editorial Argentina (Derecha económica / pro-mercado)",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Grupo América",
+          "pr_risk": "medio",
+          "original_title": "Karina Milei viajó a Corrientes por las inundaciones y el gobernador confirmó que ya hay 2.000 evacuados",
+          "snippet": "La secretaria general de la Presidencia llegó acompañada por Diego Santilli, Alejandra Monteoliva y Carlos Presti. Durante su visita, sobrevoló las ciudades afectadas y se reunió con el gobernador Juan Pablo Valdés.",
+          "body_excerpt": "",
+          "image_url": "https://www.cronista.com/resizer/v2/O4U3RL7J25FONABLNOT3P353WM.png?auth=14f35feeee24d045b086442a601052e0b46806065cd3c3e0b030c7f27bd841fd&smart=true&width=1431&height=1099",
+          "url": "https://www.cronista.com/economia-politica/karina-milei-viajo-a-corrientes-por-las-inundaciones-y-el-gobernador-confirmo-que-ya-hay-2000-evacuados/",
+          "published_at": "2026-12-27T15:31:12+00:00"
+        },
+        {
+          "source_id": "perfil",
+          "source_name": "Perfil",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 2,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "center",
+          "bias_source": "Referencia editorial Argentina (Centro / Pluralismo crítico)",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Editorial Perfil S.A.",
+          "pr_risk": "bajo",
+          "original_title": "Karina Milei llegó a Corrientes y el gobernador anunció que Nación financiará defensas en Paso de la Patria, Itatí y Capital",
+          "snippet": "Juan Pablo Valdés recibió a la comitiva nacional encabezada por la hermana del presidente, Alejandra Monteoliva y el mandatario de Chaco, Leandro Zdero, para evaluar el impacto de las inundaciones por El Niño. Leer más",
+          "body_excerpt": "",
+          "image_url": "https://media.perfil.com/prod/images/gm_preview/e1d69c58cab8-valdes.webp",
+          "url": "https://www.perfil.com/nea/karina-milei-llego-a-corrientes-y-el-gobernador-anuncio-que-nacion-financiara-defensas-en-paso-de-la-patria-itati-y-capital-ant1F6z1ezWP",
+          "published_at": "2026-12-27T14:29:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-6a1d894bcd",
+      "topic": "arquitectura",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T03:02:06+00:00",
+      "source_count": 1,
+      "lead_image": "https://static.eldiario.es/clip/52e7119f-4d73-4345-ada6-a44960b7a10d_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "“Urbanismo autoritario”: cómo los gobernantes usan la arquitectura para consolidar su poder",
+      "plain_tldr": "el investigador Branimir Staletović documenta cómo los gobiernos iliberales proyectaron grandes obras",
+      "summary_neutral": "El investigador Branimir Staletović documenta cómo los gobiernos iliberales proyectaron grandes obras ciudadanas para legitimar su dominio frente a las carencias democráticas. Análisis - Una revolución sin líderes se extiende por Serbia: por qué el mundo debería prestar atención ",
+      "framing_comparison": "Por ahora reportado por elDiarioAR. Conviene verificar si otros medios suman cobertura.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
+      "articles": [
+        {
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "lean_left",
+          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "original_title": "“Urbanismo autoritario”: cómo los gobernantes usan la arquitectura para consolidar su poder",
+          "snippet": "El investigador Branimir Staletović documenta cómo los gobiernos iliberales proyectaron grandes obras ciudadanas para legitimar su dominio frente a las carencias democráticas. Análisis - Una revolución sin líderes se extiende por Serbia: por qué el mundo debería prestar atención Branimir Staletović (Skopie, 1987), investigador y analista en el Centre of Sout",
+          "body_excerpt": "",
+          "image_url": "https://static.eldiario.es/clip/52e7119f-4d73-4345-ada6-a44960b7a10d_16-9-discover-aspect-ratio_default_0.jpg",
+          "url": "https://www.eldiarioar.com/mundo/urbanismo-autoritario-gobernantes-arquitectura-consolidar_128_13760244.html",
+          "published_at": "2026-12-27T03:02:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-956404d9a9",
+      "topic": "diseno",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T13:13:33+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.cronista.com/resizer/v2/QZVLUA6JBRHFBADTUG67R2IDEI.png?auth=c18d4f7c50dfe0b25448f6bfc8cb5f439ed89467323309c880f835ae44925805&smart=true&width=1920&height=1080",
+      "headline_es": "Idea, función, impacto y emoción: la fórmula del diseño que deja huella",
+      "plain_tldr": "idea, función, impacto y emoción: la fórmula del diseño que deja huella",
+      "summary_neutral": "Cobertura registrada en 1 fuente(s). Abrí el comparador para revisar titulares y propiedad editorial.",
+      "framing_comparison": "Por ahora reportado por El Cronista. Conviene verificar si otros medios suman cobertura.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 0,
+        "right": 100,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
         }
       },
       "ownership_breakdown": [
@@ -1192,9 +1131,76 @@
           "pct": 100
         }
       ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "cronista",
+          "source_name": "El Cronista",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 2,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "right",
+          "bias_source": "Referencia editorial Argentina (Derecha económica / pro-mercado)",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Grupo América",
+          "pr_risk": "medio",
+          "original_title": "Idea, función, impacto y emoción: la fórmula del diseño que deja huella",
+          "snippet": "",
+          "body_excerpt": "",
+          "image_url": "https://www.cronista.com/resizer/v2/QZVLUA6JBRHFBADTUG67R2IDEI.png?auth=c18d4f7c50dfe0b25448f6bfc8cb5f439ed89467323309c880f835ae44925805&smart=true&width=1920&height=1080",
+          "url": "https://www.cronista.com/columnistas/idea-funcion-impacto-y-emocion-la-formula-del-diseno-que-deja-huella/",
+          "published_at": "2026-12-27T13:13:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-2dd9c3b06b",
+      "topic": "ia",
+      "region": "america_sur",
+      "geo_coverage": "Contraste local + prensa occidental",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T03:02:05+00:00",
+      "source_count": 2,
+      "lead_image": "https://static.eldiario.es/clip/b4f61d83-743e-4fb4-9daa-d478f345cacd_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "La primera gran evaluación externa de Anthropic desvela que sus modelos de IA sabotean y mienten a sus creadores más de lo que pensaban",
+      "plain_tldr": "la auditoría afirma que es plausible que los modelos más avanzados de Anthropic \"ya fueran capaces de",
+      "summary_neutral": "La auditoría afirma que es plausible que los modelos más avanzados de Anthropic \"ya fueran capaces de sabotear de forma significativa la supervisión interna\" y que los agentes de IA encargados de supervisar los modelos dieran respuestas \"deshonestas\" para obtener puntuaciones más",
+      "framing_comparison": "Cubierto en paralelo por elDiarioAR, Simon Willison's Weblog. Contrastá los titulares originales para ver qué destaca cada redacción.",
+      "bias_breakdown": {
+        "left": 50,
+        "center": 50,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 2,
+          "pct": 100
+        }
+      ],
       "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
+        "pr_vs_critique": "Cobertura informativa",
         "hype_vs_evidence": "Basado en evidencia",
         "primary_source": "Mixto",
         "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
@@ -1204,25 +1210,46 @@
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "nikkei-asia",
-          "source_name": "Nikkei Asia",
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "lean_left",
+          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "original_title": "La primera gran evaluación externa de Anthropic desvela que sus modelos de IA sabotean y mienten a sus creadores más de lo que pensaban",
+          "snippet": "La auditoría afirma que es plausible que los modelos más avanzados de Anthropic \"ya fueran capaces de sabotear de forma significativa la supervisión interna\" y que los agentes de IA encargados de supervisar los modelos dieran respuestas \"deshonestas\" para obtener puntuaciones más altas. Los agentes de IA de Anthropic mintieron, hicieron trampas y ocultaron p",
+          "body_excerpt": "",
+          "image_url": "https://static.eldiario.es/clip/b4f61d83-743e-4fb4-9daa-d478f345cacd_16-9-discover-aspect-ratio_default_0.jpg",
+          "url": "https://www.eldiarioar.com/tecnologia/primera-gran-evaluacion-externa-anthropic-desvela-modelos-ia-sabotean-mienten-creadores-pensaban_1_13758633.html",
+          "published_at": "2026-12-27T03:02:05+00:00"
+        },
+        {
+          "source_id": "simon-willison",
+          "source_name": "Simon Willison's Weblog",
           "lang": "en",
-          "region": "asia_oriental",
+          "region": "america_norte",
           "tier": 1,
           "longform": false,
           "topic": "ia",
           "bias": "center",
-          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
+          "bias_source": "Newsletter/blog técnico independiente de altísima señal sobre LLMs e ingeniería IA",
           "factuality": "very_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Nikkei Inc. (Japón)",
+          "ownership_type": "independiente",
+          "owner_detail": "Autor independiente (sin patrocinadores)",
           "pr_risk": "bajo",
-          "original_title": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
-          "snippet": "",
-          "body_excerpt": "",
+          "original_title": "Quoting Sholto Douglas, Anthropic",
+          "snippet": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, an",
+          "body_excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" This is a quotation collected by Simon Willison, posted on 26th December 2026 .",
           "image_url": "",
-          "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire",
-          "published_at": "2026-12-27T16:19:07.520807+00:00"
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "published_at": "2026-12-26T05:10:47+00:00"
         }
       ]
     },
@@ -1233,7 +1260,7 @@
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-27T16:19:07.520439+00:00",
+      "published_at": "2026-12-27T16:22:43.048568+00:00",
       "source_count": 1,
       "lead_image": "",
       "headline_es": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
@@ -1289,141 +1316,7 @@
           "body_excerpt": "",
           "image_url": "",
           "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
-          "published_at": "2026-12-27T16:19:07.520439+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-9e685d99fc",
-      "topic": "tecnologia",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T16:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "headline_es": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "plain_tldr": "every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants",
-      "summary_neutral": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "framing_comparison": "Por ahora reportado por TechCrunch. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "financiero_privado",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "pr_only",
-      "blindspot_reason": "Difundido únicamente por medios de alto perfil promocional/PR sin lectura crítica independiente.",
-      "articles": [
-        {
-          "source_id": "techcrunch",
-          "source_name": "TechCrunch",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 3,
-          "longform": false,
-          "topic": "tecnologia",
-          "bias": "center",
-          "bias_source": "Ecosistema startups y capital de riesgo (mayor riesgo de hype)",
-          "factuality": "high",
-          "ownership_type": "financiero_privado",
-          "owner_detail": "Regent LP (capital privado)",
-          "pr_risk": "alto",
-          "original_title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-          "snippet": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-          "body_excerpt": "",
-          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-          "published_at": "2026-12-27T16:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-06627cfe54",
-      "topic": "ia",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T12:25:25+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Publishing Git repos with a static site generator",
-      "plain_tldr": "publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their",
-      "summary_neutral": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static fil",
-      "framing_comparison": "Por ahora reportado por Simon Willison's Weblog. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
-      "articles": [
-        {
-          "source_id": "simon-willison",
-          "source_name": "Simon Willison's Weblog",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "ia",
-          "bias": "center",
-          "bias_source": "Newsletter/blog técnico independiente de altísima señal sobre LLMs e ingeniería IA",
-          "factuality": "very_high",
-          "ownership_type": "independiente",
-          "owner_detail": "Autor independiente (sin patrocinadores)",
-          "pr_risk": "bajo",
-          "original_title": "Publishing Git repos with a static site generator",
-          "snippet": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
-          "body_excerpt": "Publishing Git repos with a static site generator ( via ) Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. This is a link post by Simon Willison, posted on 27th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-          "image_url": "",
-          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-          "published_at": "2026-12-27T12:25:25+00:00"
+          "published_at": "2026-12-27T16:22:43.048568+00:00"
         }
       ]
     },
@@ -1495,26 +1388,26 @@
       ]
     },
     {
-      "id": "st-8f014d8036",
-      "topic": "diseno",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T08:30:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://graffica.ams3.digitaloceanspaces.com/2026/01/letrero_ano_nuevo_imagen01-768x512.png",
-      "headline_es": "2026 en 50 imágenes que nos han hecho mirar dos veces",
-      "plain_tldr": "del luminoso de Netflix al plano de la acampada en la Puerta del Sol",
-      "summary_neutral": "Del luminoso de Netflix al plano de la acampada en la Puerta del Sol. Cincuenta imágenes para recordar cómo cambió el mundo en 2026 y, de paso, nuestra profesión.",
-      "framing_comparison": "Por ahora reportado por Gràffica. Conviene verificar si otros medios suman cobertura.",
+      "id": "st-a1b4d48538",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": true,
+      "published_at": "2026-12-27T03:02:05+00:00",
+      "source_count": 2,
+      "lead_image": "https://static.eldiario.es/clip/5e90dca8-593a-400e-b760-ef19c0f6c88a_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "Aprobación y críticas al nuevo régimen de inversiones Súper RIGI en Argentina",
+      "plain_tldr": "la aprobación del Súper RIGI y las críticas por los beneficios fiscales y la falta de requisitos de empleo.",
+      "summary_neutral": "La Cámara de Diputados convirtió en ley el Súper RIGI, que otorga ventajas fiscales a inversiones superiores a los mil millones de dólares. Desde el ámbito político y periodístico se cuestiona que la normativa no exige mínimos de empleo y contempla pocas sanciones ante incumplimientos.",
+      "framing_comparison": "ElDiarioAR enfatiza el impacto negativo de los beneficios fiscales y la falta de contraprestaciones laborales, mientras que Cenital aborda el contexto político y económico general de la gestión de Milei.",
       "bias_breakdown": {
-        "left": 0,
-        "center": 100,
+        "left": 50,
+        "center": 50,
         "right": 0,
         "counts": {
           "left": 0,
-          "lean_left": 0,
+          "lean_left": 1,
           "center": 1,
           "lean_right": 0,
           "right": 0
@@ -1523,259 +1416,74 @@
       "ownership_breakdown": [
         {
           "type": "independiente",
-          "count": 1,
+          "count": 2,
           "pct": 100
         }
       ],
       "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
-      "articles": [
-        {
-          "source_id": "graffica",
-          "source_name": "Gràffica",
-          "lang": "es",
-          "region": "europa",
-          "tier": 2,
-          "longform": false,
-          "topic": "diseno",
-          "bias": "center",
-          "bias_source": "Diseño gráfico, identidad visual y profesión en español",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Editorial Gràffica (España)",
-          "pr_risk": "bajo",
-          "original_title": "2026 en 50 imágenes que nos han hecho mirar dos veces",
-          "snippet": "Del luminoso de Netflix al plano de la acampada en la Puerta del Sol. Cincuenta imágenes para recordar cómo cambió el mundo en 2026 y, de paso, nuestra profesión.",
-          "body_excerpt": "",
-          "image_url": "https://graffica.ams3.digitaloceanspaces.com/2026/01/letrero_ano_nuevo_imagen01-768x512.png",
-          "url": "https://graffica.info/2026-en-50-imagenes/",
-          "published_at": "2026-12-27T08:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-42b936cedd",
-      "topic": "diseno",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T08:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://graffica.ams3.digitaloceanspaces.com/2026/12/U4PyKCAw-artifices-cafe-barsel-brandsummit-coleccion-768x512.webp",
-      "headline_es": "Brandsummit diseña el packaging de Artífices, los cafés de tres chefs Michelin",
-      "plain_tldr": "brandsummit firma Artífices para Café Barsel: tres envases inspirados en la cocina de José Manuel Miguel",
-      "summary_neutral": "Brandsummit firma Artífices para Café Barsel: tres envases inspirados en la cocina de José Manuel Miguel, Esperança Cano y Kiko Moya.",
-      "framing_comparison": "Por ahora reportado por Gràffica. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
-      "articles": [
-        {
-          "source_id": "graffica",
-          "source_name": "Gràffica",
-          "lang": "es",
-          "region": "europa",
-          "tier": 2,
-          "longform": false,
-          "topic": "diseno",
-          "bias": "center",
-          "bias_source": "Diseño gráfico, identidad visual y profesión en español",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Editorial Gràffica (España)",
-          "pr_risk": "bajo",
-          "original_title": "Brandsummit diseña el packaging de Artífices, los cafés de tres chefs Michelin",
-          "snippet": "Brandsummit firma Artífices para Café Barsel: tres envases inspirados en la cocina de José Manuel Miguel, Esperança Cano y Kiko Moya.",
-          "body_excerpt": "",
-          "image_url": "https://graffica.ams3.digitaloceanspaces.com/2026/12/U4PyKCAw-artifices-cafe-barsel-brandsummit-coleccion-768x512.webp",
-          "url": "https://graffica.info/artifices-cafe-barsel-packaging-brandsummit/",
-          "published_at": "2026-12-27T08:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-eee2a1759a",
-      "topic": "diseno",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T07:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://graffica.ams3.digitaloceanspaces.com/2026/12/ZSjtBSUD-uefa-varsovia-2027-identidad-768x432.jpeg",
-      "headline_es": "Varsovia inspira la nueva identidad de la final de la Champions League femenina 2027",
-      "plain_tldr": "la UEFA presenta la marca de la final de Varsovia 2027, inspirada en la arquitectura de la capital polaca",
-      "summary_neutral": "La UEFA presenta la marca de la final de Varsovia 2027, inspirada en la arquitectura de la capital polaca. La identidad general de la competición es obra de Vasava.",
-      "framing_comparison": "Por ahora reportado por Gràffica. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
-      "articles": [
-        {
-          "source_id": "graffica",
-          "source_name": "Gràffica",
-          "lang": "es",
-          "region": "europa",
-          "tier": 2,
-          "longform": false,
-          "topic": "diseno",
-          "bias": "center",
-          "bias_source": "Diseño gráfico, identidad visual y profesión en español",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Editorial Gràffica (España)",
-          "pr_risk": "bajo",
-          "original_title": "Varsovia inspira la nueva identidad de la final de la Champions League femenina 2027",
-          "snippet": "La UEFA presenta la marca de la final de Varsovia 2027, inspirada en la arquitectura de la capital polaca. La identidad general de la competición es obra de Vasava.",
-          "body_excerpt": "",
-          "image_url": "https://graffica.ams3.digitaloceanspaces.com/2026/12/ZSjtBSUD-uefa-varsovia-2027-identidad-768x432.jpeg",
-          "url": "https://graffica.info/identidad-final-champions-league-femenina-varsovia-2027/",
-          "published_at": "2026-12-27T07:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-a46e0ff373",
-      "topic": "diseno",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T06:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/weetap-bank-card-filament-multigenerational-families-sq-1024x1024.jpg",
-      "headline_es": "Weetap bank card clips together to make spending a shared experience",
-      "plain_tldr": "scottish design studio Filament has created a split bank card that only works when both parts are connected",
-      "summary_neutral": "Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money together. The post Weetap bank card clips together to make spending a shared experience appeared first on De",
-      "framing_comparison": "Por ahora reportado por Dezeen (Design). Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
+      "disciplinary_lenses": null,
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "dezeen-design",
-          "source_name": "Dezeen (Design)",
-          "lang": "en",
-          "region": "europa",
-          "tier": 2,
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
           "longform": false,
-          "topic": "diseno",
-          "bias": "center",
-          "bias_source": "Lanzamientos de diseño industrial y producto con filtro editorial",
+          "topic": "argentina",
+          "bias": "lean_left",
+          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
           "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "JP/Politikens Hus (Dinamarca)",
-          "pr_risk": "medio",
-          "original_title": "Weetap bank card clips together to make spending a shared experience",
-          "snippet": "Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money together. The post Weetap bank card clips together to make spending a shared experience appeared first on Dezeen .",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "original_title": "Súper RIGI: treinta años de privilegios que vamos a pagar nosotros",
+          "snippet": "El nuevo régimen ofrece ventajas inéditas a inversiones de al menos mil millones de dólares. A cambio no fija un mínimo de empleos y apenas castiga a quien incumpla con la energía y el agua. El martes 22 de diciembre, mientras miles de usuarios del AMBA seguían sin luz, la Cámara de Diputados convirtió en ley el Súper RIGI (ley 27.847). Sus grandes candidato",
           "body_excerpt": "",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/weetap-bank-card-filament-multigenerational-families-sq-1024x1024.jpg",
-          "url": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
-          "published_at": "2026-12-27T06:00:00+00:00"
+          "image_url": "https://static.eldiario.es/clip/5e90dca8-593a-400e-b760-ef19c0f6c88a_16-9-discover-aspect-ratio_default_0.jpg",
+          "url": "https://www.eldiarioar.com/opinion/super-rigi-treinta-anos-privilegios-pagar_129_13758709.html",
+          "published_at": "2026-12-27T03:02:05+00:00"
+        },
+        {
+          "source_id": "cenital",
+          "source_name": "Cenital",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": true,
+          "topic": "argentina",
+          "bias": "center",
+          "bias_source": "Referencia editorial Argentina (Centro / Análisis político-económico)",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Cenital (independiente por membresías)",
+          "pr_risk": "bajo",
+          "original_title": "Milei en deuda y el eterno resplandor de que lo peor ya pasó",
+          "snippet": "El presidente cierra el año más roto, pero competitivo. Javier vs. Patricia, a quién perjudica Villarruel, mensajes para el PJ. La película de la confianza, según la Di Tella. ¿Mentir no tiene costo?",
+          "body_excerpt": "Usá este botón para cambiar entre claro, oscuro y automático. Abrí el menú y tocá el ícono del sol junto al buscador para cambiar de tema. Tocá este botón para cambiar entre claro, oscuro y automático.",
+          "image_url": "https://cenital.com/wp-content/uploads/2026/12/Cenital_Rediseno2026_Portada-Notas_Sistema2_44.jpg",
+          "url": "https://cenital.com/milei-en-deuda-y-el-eterno-resplandor-de-que-lo-peor-ya-paso/",
+          "published_at": "2026-12-27T11:05:00+00:00"
         }
       ]
     },
     {
-      "id": "st-7e1f30a1a6",
-      "topic": "tecnologia",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
+      "id": "st-12c4d2d71a",
+      "topic": "argentina",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-26T12:00:00+00:00",
+      "published_at": "2026-12-27T03:02:04+00:00",
       "source_count": 1,
-      "lead_image": "https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/master/pass/1DSC_0778.jpg",
-      "headline_es": "Do You Need the Apple Pencil for Your iPhone Duo?",
-      "plain_tldr": "apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one",
-      "summary_neutral": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
-      "framing_comparison": "Por ahora reportado por WIRED. Conviene verificar si otros medios suman cobertura.",
+      "lead_image": "https://static.eldiario.es/clip/6f262f3c-8d81-4b80-8131-960dfda8ee8f_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "Cuestionan la venta de más de 300.000 hectáreas en la cordillera mendocina",
+      "plain_tldr": "la venta de la estancia El Sosneado en Mendoza y el impacto sobre comunidades y recursos naturales.",
+      "summary_neutral": "Una operación inmobiliaria involucró más de 300.000 hectáreas de alta montaña en la estancia El Sosneado, en Mendoza. La zona incluye glaciares, recursos petroleros, mineros y familias campesinas e indígenas, generando cuestionamientos sobre la transparencia de la venta.",
+      "framing_comparison": "El artículo de elDiarioAR focaliza en la falta de transparencia de la operación y el riesgo para los bienes comunes y los pobladores locales.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -1790,59 +1498,385 @@
       },
       "ownership_breakdown": [
         {
-          "type": "conglomerado_corporativo",
+          "type": "independiente",
           "count": 1,
           "pct": 100
         }
       ],
       "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
+      "disciplinary_lenses": null,
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "wired",
-          "source_name": "WIRED",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 2,
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
           "longform": false,
-          "topic": "tecnologia",
+          "topic": "argentina",
           "bias": "lean_left",
-          "bias_source": "Tecnología, poder y política digital",
+          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
           "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Condé Nast (Advance Publications)",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
           "pr_risk": "bajo",
-          "original_title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-          "snippet": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+          "original_title": "Privatización y extranjerización de la cordillera mendocina: una venta poco transparente de la estancia El Sosneado",
+          "snippet": "En una controvertida operación inmobiliaria, más de 300.000 hectáreas de alta montaña —que albergan glaciares, nacientes de ríos, áreas petroleras, mineras y 89 familias campesinas e indígenas— cambiaron de manos. El caso expone la desidia estatal, el desguace institucional y la amenaza sobre los bienes comunes de Mendoza. En Mendoza, sectores privados y ext",
           "body_excerpt": "",
-          "image_url": "https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/master/pass/1DSC_0778.jpg",
-          "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
-          "published_at": "2026-12-26T12:00:00+00:00"
+          "image_url": "https://static.eldiario.es/clip/6f262f3c-8d81-4b80-8131-960dfda8ee8f_16-9-discover-aspect-ratio_default_0.jpg",
+          "url": "https://www.eldiarioar.com/opinion/privatizacion-extranjerizacion-cordillera-mendocina-venta-transparente-estancia-sosneado_129_13757473.html",
+          "published_at": "2026-12-27T03:02:04+00:00"
         }
       ]
     },
     {
-      "id": "st-f9a1c209b6",
-      "topic": "tecnologia",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
+      "id": "st-5d43b0b003",
+      "topic": "gobiernos",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-26T11:00:00+00:00",
+      "published_at": "2026-12-27T16:22:43.049171+00:00",
       "source_count": 1,
-      "lead_image": "https://media.wired.com/photos/6b1c0177482bc7fa53c74707/master/pass/120826-ETW-Smoking%20Raccon.jpg",
-      "headline_es": "Social Media Is Experiencing Its Big Tobacco Moment",
-      "plain_tldr": "five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the",
-      "summary_neutral": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
-      "framing_comparison": "Por ahora reportado por WIRED. Conviene verificar si otros medios suman cobertura.",
+      "lead_image": "",
+      "headline_es": "La OTAN evalúa con Japón un pacto de adquisiciones conjuntas de defensa",
+      "plain_tldr": "las conversaciones entre la OTAN y Japón para avanzar en un acuerdo de compra conjunta de equipamiento militar.",
+      "summary_neutral": "La OTAN mantiene contactos con Japón con el objetivo de establecer un pacto orientado a la adquisición conjunta de equipamiento para la defensa.",
+      "framing_comparison": "Nikkei Asia aborda el acercamiento en materia de seguridad desde una perspectiva regional y de cooperación bilateral.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "nikkei-asia",
+          "source_name": "Nikkei Asia",
+          "lang": "en",
+          "region": "asia_oriental",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Nikkei Inc. (Japón)",
+          "pr_risk": "bajo",
+          "original_title": "NATO sounds out Japan on joint procurement pact for defense equipment",
+          "snippet": "",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment",
+          "published_at": "2026-12-27T16:22:43.049171+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-22d8c901ad",
+      "topic": "gobiernos",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-27T16:22:43.049272+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "Destacan la criptografía avanzada para consolidar alianzas de EE. UU. en Asia",
+      "plain_tldr": "la importancia de contar con sistemas criptográficos sólidos para fortalecer la seguridad y las alianzas en la región.",
+      "summary_neutral": "El desarrollo de una criptografía más fuerte se posiciona como un factor central para afianzar las alianzas estratégicas de Estados Unidos en el continente asiático.",
+      "framing_comparison": "El análisis de Nikkei Asia enfatiza la dimensión tecnológica y de seguridad geopolítica en las relaciones internacionales.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "nikkei-asia",
+          "source_name": "Nikkei Asia",
+          "lang": "en",
+          "region": "asia_oriental",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Nikkei Inc. (Japón)",
+          "pr_risk": "bajo",
+          "original_title": "Stronger cryptography is key to building US alliances in Asia and beyond",
+          "snippet": "",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond",
+          "published_at": "2026-12-27T16:22:43.049272+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-5a1c7b2d0d",
+      "topic": "gobiernos",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-27T16:22:43.048915+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "Japón discute la necesidad de un debate sobre inmigración en lugar del cierre",
+      "plain_tldr": "el debate pendiente en Japón sobre la política migratoria y la necesidad de evitar el cierre de fronteras.",
+      "summary_neutral": "Analistas y sectores de opinión señalan que Japón debe abrir un debate profundo sobre su política de inmigración en lugar de restringir el ingreso de extranjeros.",
+      "framing_comparison": "Nikkei Asia plantea la discusión desde un enfoque interno sobre los desafíos demográficos y laborales del país nipón.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "nikkei-asia",
+          "source_name": "Nikkei Asia",
+          "lang": "en",
+          "region": "asia_oriental",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Nikkei Inc. (Japón)",
+          "pr_risk": "bajo",
+          "original_title": "Japan must have immigration debate, not close its doors",
+          "snippet": "",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://asia.nikkei.com/spotlight/comment/japan-must-have-immigration-debate-not-close-its-doors",
+          "published_at": "2026-12-27T16:22:43.048915+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-774dce82a5",
+      "topic": "gobiernos",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-26T16:48:08+00:00",
+      "source_count": 1,
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+      "headline_es": "Finlandia acusa a Rusia por una nueva violación de su espacio aéreo",
+      "plain_tldr": "el Ministerio de Defensa finlandés investiga una presunta violación territorial a pocos días de derribar un misil.",
+      "summary_neutral": "Finlandia denunció una nueva presunta violación de su espacio aéreo. El ministro de Defensa indicó que el hecho se toma con seriedad y ya se puso en marcha una investigación oficial.",
+      "framing_comparison": "La cobertura se limita a reportar la denuncia oficial y el inicio de la investigación por parte de las autoridades finlandesas, sin incluir declaraciones de la contraparte rusa.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "estatal_publico",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "bbc-world",
+          "source_name": "BBC News (World)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
+          "pr_risk": "bajo",
+          "original_title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "snippet": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+          "body_excerpt": "",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T16:48:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-3582ffb2c2",
+      "topic": "gobiernos",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-26T13:05:14+00:00",
+      "source_count": 2,
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+      "headline_es": "Zelenski advierte sobre posibles ataques masivos rusos y confirma uso de misil ucraniano",
+      "plain_tldr": "Ucrania usó un misil balístico propio contra una fábrica rusa y advierte sobre nuevos bombardeos.",
+      "summary_neutral": "Volodímir Zelenski confirmó el primer uso del misil balístico ucraniano FP-7 contra una fábrica en territorio ruso. Además, advirtió sobre posibles ataques masivos de Rusia tras una jornada con víctimas en Kiev, Zaporiyia y Odesa.",
+      "framing_comparison": "BBC News enfoca en los daños sufridos en ciudades ucranianas y la advertencia de nuevos bombardeos, mientras que DW Español destaca la confirmación oficial del ataque ucraniano con misiles propios en territorio ruso.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "estatal_publico",
+          "count": 2,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "bbc-world",
+          "source_name": "BBC News (World)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
+          "pr_risk": "bajo",
+          "original_title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+          "snippet": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+          "body_excerpt": "",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T13:05:14+00:00"
+        },
+        {
+          "source_id": "dw-es",
+          "source_name": "DW Español",
+          "lang": "es",
+          "region": "europa",
+          "tier": 2,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "MBFC (Least Biased / High Factuality)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "Deutsche Welle (Alemania)",
+          "pr_risk": "bajo",
+          "original_title": "Ucrania confirma uso de misil FP-7 en ataque a fábrica rusa",
+          "snippet": "Se trata del primer uso del misil balístico ucraniano contra un objetivo en territorio ruso. \"Esta era la meta fijada para 2026: lograr la aplicación práctica de la balística ucraniana”, dijo Zelenski.",
+          "body_excerpt": "Se trata del primer uso del misil balístico ucraniano contra un objetivo en territorio ruso. \"Esta era la meta fijada para 2026: lograr la aplicación práctica de la balística ucraniana”, dijo Zelenski. El presidente de Ucrania , Volodimir Zelenski , confirmó este domingo (27.12.2026) que las fuerzas Armadas de su país utilizaron el misil balístico FP-7 contra una fábrica de componentes críticos para sistemas militares rusos en la región de Bryansk, al suroeste de la Federación de Rusia. El proyectil, de fabricación local, ya había sido utilizado contra posiciones rusas en territorio ocupado ucraniano. \"En la operación de hoy se ha utilizado una combinación de misiles FP-5, Neptune, Sapsán y FP-7 que ha garantizado el resultado\", indicó en su cuenta de Telegram el mandatario ucraniano, al aludir al ataque contra la fábrica Elektrodetal, donde se producen \"componentes críticos para los misiles Iskander y Kinzhal\". Rusia usa esos sistemas, según Zelenski, para \"aterrorizar\" las ciudades y pueblos ucranianos. \"Por primera vez, los combatientes ucranianos han logrado destruir un objetivo en territorio ruso gracias exclusivamente a las capacidades balísticas de Ucrania\", destacó el jefe de Estado. \"Este era el objetivo fijado para 2026: lograr la aplicación práctica de la balística ucraniana, y así ha sido\", agregó. El país depende en gran medida de los suministros occidentales, por lo que esto implica un gran avance para su defensa. Según el diario The Kyiv Independent , se trata de la segunda ocasión en que trasciende que Ucrania utiliza el misil balístico FP-7 contra un objeti",
+          "image_url": "https://static.dw.com/image/80279921_6.jpg",
+          "url": "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-fábrica-rusa/a-80301086?maca=spa-rss-sp-all-1122-xml-mrss",
+          "published_at": "2026-12-27T14:37:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-a0516d4e72",
+      "topic": "gobiernos",
+      "region": "africa",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-26T06:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://cdn.dailymaverick.co.za/i/UfMYKwZQn8gMVxTNLTd_oTij62g=/800x0/smart/filters:strip_exif()/file/dailymaverick/wp-content/uploads/2023/04/MC-Pensioners-Estelle_4.jpg",
+      "headline_es": "Nuevas leyes en Sudáfrica buscan endurecer la rendición de cuentas en el servicio público",
+      "plain_tldr": "promulgan leyes para profesionalizar el Estado y quitar poder administrativo a los ministros.",
+      "summary_neutral": "El presidente Cyril Ramaphosa promulgó la Ley de la Comisión de Servicio Público, completando tres normativas orientadas a profesionalizar la administración estatal. Las medidas trasladan poderes de los ministros y amplían los controles a los municipios.",
+      "framing_comparison": "El artículo sudafricano analiza el paquete de reformas estructurales destacando tanto el avance en la supervisión como el desafío pendiente en su efectiva aplicación.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -1857,42 +1891,99 @@
       },
       "ownership_breakdown": [
         {
-          "type": "conglomerado_corporativo",
+          "type": "independiente",
           "count": 1,
           "pct": 100
         }
       ],
       "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
+      "disciplinary_lenses": null,
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
       "articles": [
         {
-          "source_id": "wired",
-          "source_name": "WIRED",
+          "source_id": "dailymaverick",
+          "source_name": "Daily Maverick",
           "lang": "en",
-          "region": "america_norte",
-          "tier": 2,
+          "region": "africa",
+          "tier": 1,
           "longform": false,
-          "topic": "tecnologia",
+          "topic": "gobiernos",
           "bias": "lean_left",
-          "bias_source": "Tecnología, poder y política digital",
+          "bias_source": "MBFC (Left-Center / High Factuality — periodismo investigativo sudafricano)",
           "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Condé Nast (Advance Publications)",
+          "ownership_type": "independiente",
+          "owner_detail": "Daily Maverick (independiente por membresías, Sudáfrica)",
           "pr_risk": "bajo",
-          "original_title": "Social Media Is Experiencing Its Big Tobacco Moment",
-          "snippet": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+          "original_title": "THE CONVERSATION: Three new laws put SA’s public service to the accountability test",
+          "snippet": "President Cyril Ramaphosa’s signing of the Public Service Commission Act completes a trio of laws aimed at professionalising South Africa’s public service. By shifting administrative powers away from ministers and extending oversight to municipalities, the reforms raise the bar on accountability – but the real test lies in enforcement.",
           "body_excerpt": "",
-          "image_url": "https://media.wired.com/photos/6b1c0177482bc7fa53c74707/master/pass/120826-ETW-Smoking%20Raccon.jpg",
-          "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
-          "published_at": "2026-12-26T11:00:00+00:00"
+          "image_url": "https://cdn.dailymaverick.co.za/i/UfMYKwZQn8gMVxTNLTd_oTij62g=/800x0/smart/filters:strip_exif()/file/dailymaverick/wp-content/uploads/2023/04/MC-Pensioners-Estelle_4.jpg",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-26-three-new-laws-put-sas-public-service-to-the-accountability-test/",
+          "published_at": "2026-12-26T06:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-1434a814c8",
+      "topic": "gobiernos",
+      "region": "africa",
+      "geo_coverage": "Solo prensa occidental (sin voz local)",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-26T15:19:58+00:00",
+      "source_count": 1,
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+      "headline_es": "Boko Haram mata a 56 soldados de Chad cerca de la frontera con Níger",
+      "plain_tldr": "un ataque yihadista en la región del lago Chad deja decenas de militares muertos.",
+      "summary_neutral": "Cincuenta y seis soldados de Chad murieron en un ataque perpetrado por Boko Haram en la región del lago Chad. El hecho se enmarca en un contexto de repunte de la violencia yihadista en la región.",
+      "framing_comparison": "El reporte internacional se centra en el parte oficial del ejército sobre las bajas sufridas y el fenómeno general de la violencia yihadista en África Occidental.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "estatal_publico",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "articles": [
+        {
+          "source_id": "bbc-world",
+          "source_name": "BBC News (World)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
+          "pr_risk": "bajo",
+          "original_title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "snippet": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+          "body_excerpt": "",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T15:19:58+00:00"
         }
       ]
     }
@@ -2152,9 +2243,9 @@
       "owner_detail": "Editorial Gràffica (España)",
       "factuality": "high",
       "pr_risk": "bajo",
-      "status": "ok",
-      "articles_fetched": 7,
-      "error": ""
+      "status": "error",
+      "articles_fetched": 0,
+      "error": "HTTPSConnectionPool(host='graffica.info', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(h"
     },
     {
       "id": "mit-tr-ai",
