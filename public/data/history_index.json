@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T10:52:48.461620+00:00",
+  "updated_at": "2026-12-29T18:15:07.297610+00:00",
   "window_days": 30,
   "entries": [
     {
       "id": "st-22fc4c3b88",
       "date": "2026-12-29",
       "topic": "arquitectura",
-      "subtopic": "Vivienda",
-      "region": "europa",
+      "subtopic": "Vivienda social",
+      "region": "america_sur",
       "headline": "Vivienda social Chacarita Alta en Asunción",
-      "tldr": "el proyecto de vivienda social Chacarita Alta ubicado en Asunción.",
+      "tldr": "el proyecto de vivienda social Chacarita Alta emplazado en la capital de Paraguay.",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdUpDdGhFNWFSb0pLak9wdi1Vbk1SSzhOMzB4Z3Z3dno5WHpJTEVUR1ptMGh0YXpuWDhESzNTOV8xZ1pKdzBheG85Q1lfdEFRcnh1ZERkSUVUQUxxSVNHeHo1NjJfTDRGUkczcVA4ZWVtdTFya0VoeTJfUy1TSzlRR2gzdw?oc=5",
       "sources": [
         "Arquitectura Viva"
@@ -59,10 +59,10 @@
       "id": "st-6f7c070a33",
       "date": "2026-12-29",
       "topic": "diseno",
-      "subtopic": "Diseño Industrial",
+      "subtopic": "Movilidad urbana",
       "region": "asia_oriental",
-      "headline": "Premian en Londres a un vehículo de carga eléctrico para logística urbana",
-      "tldr": "el vehículo de carga 'Pedal 4' diseñado por la tecnológica Minimal para optimizar la logística en ciudades.",
+      "headline": "Pedal 4 de Minimal: la bicicleta de carga eléctrica de cuatro ruedas para la logística urbana",
+      "tldr": "el vehículo de carga Pedal 4 diseñado para optimizar el reparto de última milla en ciudades.",
       "url": "https://www.axismag.jp/posts/2026/12/734691.html",
       "sources": [
         "AXIS Web Magazine"
@@ -124,10 +124,10 @@
       "id": "st-0d2ea10102",
       "date": "2026-12-29",
       "topic": "ia",
-      "subtopic": "Regulación",
+      "subtopic": "Control de exportaciones",
       "region": "america_norte",
-      "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "tldr": "president Donald Trump says he won't sign an export control bill limiting China's access to advanced AI",
+      "headline": "Donald Trump permitirá la ley de control de exportaciones de chips de IA a pesar de criticarla",
+      "tldr": "la decisión del presidente de EE. UU. de permitir una ley de chips sin firmarla.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "sources": [
         "The Verge (AI)"
@@ -150,10 +150,10 @@
       "id": "st-06627cfe54",
       "date": "2026-12-29",
       "topic": "ia",
-      "subtopic": "Flujos de trabajo",
+      "subtopic": "Generadores estáticos",
       "region": "america_norte",
-      "headline": "Publishing Git repos with a static site generator",
-      "tldr": "publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their",
+      "headline": "Migración de repositorios Git a hosting estático mediante protocolos de Git",
+      "tldr": "la publicación de proyectos públicos utilizando generadores estáticos.",
       "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
       "sources": [
         "Simon Willison's Weblog"
@@ -163,10 +163,10 @@
       "id": "st-a75047487f",
       "date": "2026-12-29",
       "topic": "filosofia",
-      "subtopic": "Juventud y tecnología",
+      "subtopic": "Juventud e IA",
       "region": "europa",
-      "headline": "La socióloga Anne Muxel advierte sobre el pesimismo juvenil y el uso de la inteligencia artificial",
-      "tldr": "muchos jóvenes temen el fin del mundo y consultan a la inteligencia artificial para decidir su voto.",
+      "headline": "Anne Muxel advierte sobre el impacto de la inteligencia artificial y el pesimismo juvenil",
+      "tldr": "la advertencia de la socióloga francesa Anne Muxel sobre el uso de la inteligencia artificial en la política y el temor de los jóvenes al fin del mundo.",
       "url": "https://elpais.com/ideas/2026-12-28/anne-muxel-sociologa-muchos-jovenes-piensan-que-en-decadas-puede-llegar-el-fin-del-mundo.html",
       "sources": [
         "El País (Ideas)"
@@ -176,10 +176,10 @@
       "id": "st-d8056e0363",
       "date": "2026-12-29",
       "topic": "filosofia",
-      "subtopic": "Trabajo remoto vigilado",
+      "subtopic": "Trabajo remoto",
       "region": "europa",
-      "headline": "El impacto de la monitorización en el trabajo remoto y la pérdida del compañerismo",
-      "tldr": "la vigilancia de la colaboración laboral en el ámbito remoto elimina la voluntariabilidad y afecta el bienestar.",
+      "headline": "Debaten sobre el impacto de la vigilancia en el trabajo remoto y la pérdida de colaboración",
+      "tldr": "cómo la monitorización del trabajo a distancia afecta el bienestar y la cooperación voluntaria entre empleados.",
       "url": "https://theconversation.com/trabajo-remoto-vigilado-el-fin-del-companerismo-en-la-oficina-299618",
       "sources": [
         "The Conversation (ES)"
@@ -296,7 +296,7 @@
       "subtopic": "Economía real",
       "region": "america_sur",
       "headline": "Las ventas en supermercados cayeron un 4,9 por ciento durante el mes de octubre",
-      "tldr": "la contracción interanual en el volumen de ventas registrado en supermercados en octubre.",
+      "tldr": "la retracción del consumo en supermercados registrada en octubre.",
       "url": "https://cenital.com/en-octubre-las-ventas-en-supermercados-cayeron-un-49/",
       "sources": [
         "Cenital"
@@ -384,10 +384,10 @@
       "id": "st-8e23f09e1d",
       "date": "2026-12-29",
       "topic": "ia",
-      "subtopic": "Geopolítica de la IA",
+      "subtopic": "Geopolítica de la IA en China",
       "region": "asia_oriental",
-      "headline": "China’s AI data center boom is drawing in non-tech companies — and debt",
-      "tldr": "young IT engineers inspecting data center servers",
+      "headline": "Empresas no tecnológicas en China se endeudan para sumarse al auge de centros de datos de IA",
+      "tldr": "el endeudamiento de empresas tradicionales chinas en la infraestructura de IA.",
       "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
       "sources": [
         "Rest of World"
@@ -397,10 +397,10 @@
       "id": "st-579b7f0df0",
       "date": "2026-12-29",
       "topic": "filosofia",
-      "subtopic": "Megamenazas globales",
+      "subtopic": "Megamenazas económicas",
       "region": "europa",
-      "headline": "El año arranca marcado por megamenazas que anticipan un panorama mundial más cruel y desigual",
-      "tldr": "el inicio del año trae temores sobre un capitalismo más injusto, desigual y cargado de burbujas en las deudas públicas y privadas.",
+      "headline": "Advierten sobre el impacto de megamenazas económicas y una mayor desigualdad global",
+      "tldr": "el inicio de año marcado por temores sobre un capitalismo más injusto y el peso de las deudas públicas y privadas.",
       "url": "https://elpais.com/ideas/2026-12-27/el-ano-arranca-con-una-serie-de-megamenazas-que-conducen-a-un-mundo-mas-cruel.html",
       "sources": [
         "El País (Ideas)"
@@ -441,6 +441,201 @@
       "headline": "La CGT se reúne por primera vez con Pettovello en busca de paritarias libres",
       "tldr": "el primer encuentro entre la central obrera y la ministra de Capital Humano.",
       "url": "https://www.eldiarioar.com/politica/cgt-reune-primera-vez-pettovello-foco-paritarias-libres-busca-dialogo-permanente_1_13763659.html",
+      "sources": [
+        "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-2f89360994",
+      "date": "2026-12-29",
+      "topic": "arquitectura",
+      "subtopic": "Vivienda rural",
+      "region": "europa",
+      "headline": "Estudio francés une una granja de piedra con una extensión de roble en el campo",
+      "tldr": "la integración de un volumen de roble entre dos construcciones rurales originales de 1930 al sur de París.",
+      "url": "https://www.dezeen.com/2026/12/29/france-farmhouse-renovation-dusapin-associes-architectes/",
+      "sources": [
+        "Dezeen (Architecture)"
+      ]
+    },
+    {
+      "id": "st-13efe32ff6",
+      "date": "2026-12-29",
+      "topic": "arquitectura",
+      "subtopic": "Centro deportivo",
+      "region": "europa",
+      "headline": "Centro deportivo S'aigua Dolça en Palma de Mallorca",
+      "tldr": "el centro deportivo S'aigua Dolça ubicado en Palma de Mallorca.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHR5TGVHMFhpU3ZUMV92M3A4WGNxVHJJZ1hBN2pGbDZQZF94cXl3cnVvcTYxOWpKTjhCQkMyTWUycWdFUThPbkFPdloteGI2WmVpeFFtTTdQeEFRZEYzQ0YwWDI2R3FBZ1MzS2VNTkx6WjJZSXlOUmlhWTYyYnUtUnVUa1Q5THBVenlzZ19R?oc=5",
+      "sources": [
+        "Arquitectura Viva"
+      ]
+    },
+    {
+      "id": "st-e68ae2e207",
+      "date": "2026-12-29",
+      "topic": "arquitectura",
+      "subtopic": "Concursos y premios",
+      "region": "america_norte",
+      "headline": "Nuevos concursos de arquitectura y diseño: premios AZ, After Dark y vivienda en Maui",
+      "tldr": "la convocatoria a cuatro certámenes internacionales de arquitectura, diseño y desarrollo pedagógico.",
+      "url": "https://bustler.net/news/11260/new-architecture-and-design-competitions-az-awards-after-dark-course-development-prize-hawai-i-affordable-housing-challenge",
+      "sources": [
+        "Bustler (Concursos)"
+      ]
+    },
+    {
+      "id": "st-f9a7f71851",
+      "date": "2026-12-29",
+      "topic": "diseno",
+      "subtopic": "Feria Design Shanghai",
+      "region": "asia_oriental",
+      "headline": "Design Shanghai 2026: la evolución del diseño chino en un contexto de cambios globales",
+      "tldr": "la decimotercera edición de la feria Design Shanghai y la transformación del mercado local.",
+      "url": "https://www.axismag.jp/posts/2026/12/735628.html",
+      "sources": [
+        "AXIS Web Magazine"
+      ]
+    },
+    {
+      "id": "st-64cc8c6d3e",
+      "date": "2026-12-29",
+      "topic": "diseno",
+      "subtopic": "Exhibiciones de diseño",
+      "region": "europa",
+      "headline": "David Del Valle reinterpreta la canoa tradicional en acero inoxidable en Art Basel París",
+      "tldr": "una obra escultórica del diseñador colombiano David Del Valle exhibida en París.",
+      "url": "https://www.designboom.com/design/david-del-valle-canoe-sculptural-stainless-steel-flower-vessel-holder-art-basel-paris/",
+      "sources": [
+        "Designboom"
+      ]
+    },
+    {
+      "id": "st-5cf1684c7e",
+      "date": "2026-12-29",
+      "topic": "diseno",
+      "subtopic": "Pruebas de accesibilidad",
+      "region": "europa",
+      "headline": "Evaluación de pruebas de accesibilidad web manuales y automatizadas",
+      "tldr": "las fallas y alcances de los métodos de prueba de accesibilidad digital.",
+      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+      "sources": [
+        "Smashing Magazine (UX / Web)"
+      ]
+    },
+    {
+      "id": "st-88fc3223f0",
+      "date": "2026-12-29",
+      "topic": "ia",
+      "subtopic": "Impacto cultural de la IA",
+      "region": "america_norte",
+      "headline": "El lanzamiento de la suite de oficina de Claude y su impacto en la producción laboral",
+      "tldr": "la integración de herramientas ofimáticas en asistentes de inteligencia artificial.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "sources": [
+        "The Verge (AI)"
+      ]
+    },
+    {
+      "id": "st-4fe8b53c58",
+      "date": "2026-12-29",
+      "topic": "filosofia",
+      "subtopic": "Inundaciones regionales",
+      "region": "america_sur",
+      "headline": "Miles de evacuados y zonas afectadas por crecidas de ríos en el Litoral",
+      "tldr": "las inundaciones que afectan a más de setenta localidades y obligaron a miles de personas a dejar sus hogares.",
+      "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-chaco-el-nino/",
+      "sources": [
+        "Revista Anfibia"
+      ]
+    },
+    {
+      "id": "st-451e7cef48",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Ataque en La Habana",
+      "region": "america_norte",
+      "headline": "Imágenes satelitales confirman daños en un edificio tras un ataque en La Habana",
+      "tldr": "los registros satelitales que muestran la destrucción de al menos un edificio tras una acción militar en Cuba.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "BBC News (World)"
+      ]
+    },
+    {
+      "id": "st-de1e619024",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Milicias en Irak",
+      "region": "america_norte",
+      "headline": "Irán incrementa el envío de armas y fondos a milicias aliadas en Irak",
+      "tldr": "el aumento del respaldo militar y financiero de Irán a un grupo armado iraquí presionado por el gobierno local.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNtbmRHalZ5RlpoUmNjNlp0VHBBTWVwelJmT2hQcklNTjBvSlhkMF9qdnhKQkRjTkhEVGVhZ2RCY0Y3SkN0VXNfUDNkU1habjZuZ2U3X1dWMngzTHoyVm9ZMzFENjlYdDVfMnlOMWNEQWxUR0xobVZRaXc1d0QzTXpvQUowUjNyMkN5RFpQLUZ1VlNONVFOTTRqVi1oUEhKdWNNd0l0SWZQMDBLeTRQdDhQUnktclBHWFU4dXlR?oc=5",
+      "sources": [
+        "Reuters (Global)"
+      ]
+    },
+    {
+      "id": "st-65f66dabcf",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Crisis políticas",
+      "region": "asia_oriental",
+      "headline": "Japón demora la aprobación del nuevo enviado chino en medio de una tensión diplomática",
+      "tldr": "la retención por parte de Japón de la habilitación para el nuevo representante diplomático de China.",
+      "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japan-holds-up-approval-of-new-chinese-envoy-in-diplomatic-standoff",
+      "sources": [
+        "Nikkei Asia"
+      ]
+    },
+    {
+      "id": "st-58517bfff9",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Economía internacional",
+      "region": "europa",
+      "headline": "El Parlamento italiano aprueba de forma definitiva el presupuesto gubernamental para 2027",
+      "tldr": "la sanción final del presupuesto económico 2027 por parte del parlamento de Italia.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTXZaUjZ5YUJqU1dhNTl3WGxwQTRSMkw4ekxqbEhPM0h1NVJsSW9CMGhBRnNhVHZfTFlHb05odE9rMzQ2VEZBbWVTcE1FVjBqcEVFNVJGRl95ZXVTNVNPbUU2ODNJWmc0OUhFOWE0RzBPa3pTZ3g5LUwtSnVFRVlMRXViTGthZUNEY3pTV05sV1ZtYUJYMV8wTGRRNWlxcW5VWkhreE9YWHlmSXBNa3RjRkYwYzc?oc=5",
+      "sources": [
+        "Reuters (Global)"
+      ]
+    },
+    {
+      "id": "st-aadce89056",
+      "date": "2026-12-29",
+      "topic": "argentina",
+      "subtopic": "Universidad y ciencia",
+      "region": "america_sur",
+      "headline": "Investigador del CONICET reconstruye la expansión territorial argentina con mapas inéditos",
+      "tldr": "la reconstrucción histórica del territorio argentino en el siglo XIX mediante nuevos mapas.",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd1hOTjc2dXk4eVFtZ2dDZG8zWG1UVS15c0N6OTBmQWlpYlhrRVAxTktlYTA0SXc4RjFTeTB6OG9IQkQxY1dBS19ualVGeGUzWkx3QmJ2RVFSMC1EM3B5MmZyS1NyQXVwSVVfV2c2eGJvTGRLNGlkNFQ3RTEza1BKb213OHAweV9EZHFXN3hvRFdRSldHdGpUMHpnLUJHbEljRk1SaWVPX1R4ck1xeXlWR1JmR0RqQjF5Qmsza1ZGZFc2c3BjdWFUbHBhSGg3cWVsQ1RpTUtJNWFVTlBBb3ZtVk82TEp1dGFxUjlwWWtZOXJBelBNd1ZPNmlQYU8?oc=5",
+      "sources": [
+        "Universidad, Ciencia y Cultura AR/BA"
+      ]
+    },
+    {
+      "id": "st-a50273d0c3",
+      "date": "2026-12-29",
+      "topic": "argentina",
+      "subtopic": "Política nacional",
+      "region": "america_sur",
+      "headline": "Milei viaja a Estados Unidos para respaldar a Trump en una cumbre atravesada por el ataque a Cuba",
+      "tldr": "la llegada del presidente argentino a Estados Unidos para participar de una cumbre junto a Donald Trump.",
+      "url": "https://www.eldiarioar.com/politica/milei-llego-estados-unidos-respaldar-trump-cumbre-marcada-ataque-cuba_1_13764189.html",
+      "sources": [
+        "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-659a4cac2e",
+      "date": "2026-12-29",
+      "topic": "argentina",
+      "subtopic": "Debates culturales",
+      "region": "america_sur",
+      "headline": "Cuba en el centro del debate político y la necesidad de evitar miradas simplificadas",
+      "tldr": "la complejidad de abordar la situación de Cuba más allá de posturas polarizadas.",
+      "url": "https://www.eldiarioar.com/opinion/cuba-debate-no-dar-blanco-negro_129_13764577.html",
       "sources": [
         "elDiarioAR"
       ]
