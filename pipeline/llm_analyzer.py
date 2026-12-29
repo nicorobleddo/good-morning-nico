@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import time
 from typing import Any
 
@@ -93,6 +94,7 @@ def _call_gemini(prompt: str, api_key: str, model: str) -> str | None:
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
             "temperature": 0.2,
+            "maxOutputTokens": 8192,
             "responseMimeType": "application/json",
         },
     }
@@ -114,6 +116,19 @@ def _call_gemini(prompt: str, api_key: str, model: str) -> str | None:
         return _strip_json_fences(text) if text else None
     print(f"[llm_analyzer] {model} fallo: HTTP {resp.status_code}: {resp.text[:220]}")
     return None
+
+
+def _safe_parse_json(text: str) -> dict[str, Any]:
+    cleaned = _strip_json_fences(text)
+    try:
+        return json.loads(cleaned)
+    except json.JSONDecodeError:
+        repaired = re.sub(r",\s*([}\]])", r"\1", cleaned)
+        start = repaired.find("{")
+        end = repaired.rfind("}")
+        if start != -1 and end != -1 and end > start:
+            repaired = repaired[start : end + 1]
+        return json.loads(repaired)
 
 
 def _clean_plain_tldr(text: str) -> str:
@@ -217,7 +232,7 @@ def semantic_cluster_articles(
             raw = _call_gemini(prompt, api_key, model)
             if not raw:
                 continue
-            parsed = json.loads(raw)
+            parsed = _safe_parse_json(raw)
             clusters = parsed.get("clusters")
             if isinstance(clusters, list) and clusters:
                 return clusters
@@ -266,9 +281,9 @@ def _build_batch_prompt(batch: list[dict[str, Any]]) -> str:
         '      "plain_tldr": "Frase ultra simple que complete la idea \'Trata sobre ...\' (SIN escribir \'Trata sobre\', empezando en minúscula, máx 115 caracteres).",\n'
         '      "summary_neutral": "Síntesis factual de 2 a 3 oraciones con lo confirmado entre fuentes.",\n'
         '      "key_points": ["Punto desarrollado 1 en español con datos, actores o argumentos concretos del extracto.", "Punto 2.", "Punto 3.", "Punto 4 opcional."],\n'
-        '      "historical_context": "1 a 2 oraciones de contexto previo (\'De dónde viene esto\') explicando el antecedente inmediato que ayuda a entender la noticia hoy; si no hay antecedente claro, cadena vacía.",\n'
-        '      "opposing_views": [{"label": "Postura A (máx 4 palabras)", "argument": "Argumento concreto en 1 oración"}, {"label": "Postura B", "argument": "Argumento concreto en 1 oración"} ] (SOLO si la historia tiene disputa o tensiones reales; sino lista vacía []),\n'
-        '      "key_quotes": [{"quote": "Cita traducida fielmente al español si el extracto trae una declaración directa atribuida a una persona real", "speaker": "Nombre y rol según el texto"}] (máx 2 citas; lista vacía [] si NO hay citas directas reales en el extracto; PROHIBIDO inventar citas),\n'
+        '      "historical_context": "1 a 2 oraciones de contexto previo (De dónde viene esto) explicando el antecedente inmediato que ayuda a entender la noticia hoy; si no hay antecedente claro, cadena vacía.",\n'
+        '      "opposing_views": [{"label": "Postura A (máx 4 palabras)", "argument": "Argumento concreto en 1 oración"}, {"label": "Postura B", "argument": "Argumento concreto en 1 oración"}],\n'
+        '      "key_quotes": [{"quote": "Declaración textual traducida al español sin comillas internas", "speaker": "Nombre y rol según el texto"}],\n'
         '      "framing_comparison": "1 a 2 oraciones contrastando qué enfatiza, cita u omite cada medio (incluyendo contraste geográfico si hay voces locales vs occidentales).",\n'
         '      "blindspot_reason": "Si is_blindspot es true, explicar en 1 oración qué lado o enfoque falta; sino cadena vacía.",\n'
         '      "pr_originality": {\n'
@@ -283,7 +298,11 @@ def _build_batch_prompt(batch: list[dict[str, Any]]) -> str:
         "      }\n"
         "    }\n"
         "  ]\n"
-        "}\n\n"
+        "}\n"
+        "Reglas adicionales obligatorias:\n"
+        "- En historias de gobiernos, argentina, ia o filosofia donde haya debate, conflicto, regulación o crítica, completá SIEMPRE opposing_views con 2 posturas concretas contrastantes basadas en el texto. Solo dejá [] en notas puramente descriptivas de una obra u objeto.\n"
+        "- Completá key_quotes (1 o 2 citas) únicamente cuando el titular o extracto incluya una declaración directa real atribuible a una persona u organismo; si no hay cita directa, devolvé [].\n"
+        "- Devolvé JSON 100% válido y bien cerrado; no uses comillas dobles sin escapar dentro de textos.\n\n"
         f"HISTORIAS:\n{json.dumps(compact_input, ensure_ascii=False)}"
     )
 
@@ -375,7 +394,7 @@ def enrich_stories(stories: list[dict[str, Any]]) -> tuple[list[dict[str, Any]],
         return stories, "deterministic_no_api_key"
 
     active_model: str | None = None
-    batch_size = 8
+    batch_size = 6
     by_id = {s["id"]: s for s in stories}
 
     for i in range(0, len(stories), batch_size):
@@ -393,7 +412,7 @@ def enrich_stories(stories: list[dict[str, Any]]) -> tuple[list[dict[str, Any]],
                     raw_text = _call_gemini(prompt, api_key, model)
                     if raw_text is None:
                         continue
-                    candidate_parsed = json.loads(raw_text)
+                    candidate_parsed = _safe_parse_json(raw_text)
                     if isinstance(candidate_parsed.get("stories"), list) and candidate_parsed["stories"]:
                         parsed = candidate_parsed
                         active_model = model
@@ -547,6 +566,7 @@ def generate_editorial_extras(
         "Si una historia de hoy es continuación directa del MISMO proceso, conflicto, ley, obra o debate, devolvé el enlace con qué cambió hoy en 1 oración. "
         "Si el historial está vacío o no hay continuaciones reales, devolvé []. PROHIBIDO forzar coincidencias débiles.\n"
         "3. 'agenda_items' (Agenda abierta): de los CANDIDATOS_AGENDA, seleccioná hasta 6 convocatorias, concursos, premios, bienales o muestras/exhibiciones en Buenos Aires o globales realmente vigentes. "
+        "NUNCA repitas el mismo concurso o muestra aunque figure en dos idiomas o dos medios distintos (quedate con la versión en español si existe). "
         "Traducí el título al español claro. En 'deadline_text' poné la fecha de cierre SOLO si figura explícitamente en el texto recibido; si no figura, escribí exactamente 'Ver fecha en el sitio' (PROHIBIDO inventar fechas).\n\n"
         "Formato JSON estricto:\n"
         "{\n"
@@ -565,7 +585,7 @@ def generate_editorial_extras(
             raw = _call_gemini(prompt, api_key, model)
             if not raw:
                 continue
-            parsed = json.loads(raw)
+            parsed = _safe_parse_json(raw)
 
             cc = parsed.get("cross_connection")
             if isinstance(cc, dict) and cc.get("title") and cc.get("synthesis"):
