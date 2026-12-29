@@ -403,6 +403,7 @@ def build_story_object(
         "headline_es": "",
         "plain_tldr": "",
         "summary_neutral": "",
+        "key_points": [],
         "framing_comparison": "",
         "bias_breakdown": bias_breakdown,
         "ownership_breakdown": ownership_breakdown,
@@ -463,7 +464,7 @@ def main() -> None:
     # Enriquecer fotos og:image + primeros párrafos para historias ganadoras
     headers = {"User-Agent": USER_AGENT}
     for s in stories[:24]:
-        for art in s["articles"][:2]:
+        for art in s["articles"][:3]:
             img, excerpt = fetch_article_preview(art["url"], headers)
             if img and not art.get("image_url"):
                 art["image_url"] = img

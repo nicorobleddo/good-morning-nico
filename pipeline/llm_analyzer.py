@@ -229,7 +229,7 @@ def _build_batch_prompt(batch: list[dict[str, Any]]) -> str:
                     "pr_risk": a["pr_risk"],
                     "ownership": a["owner_detail"],
                     "title": a["original_title"],
-                    "excerpt": (a.get("body_excerpt") or a.get("snippet") or "")[:650],
+                    "excerpt": (a.get("body_excerpt") or a.get("snippet") or "")[:900],
                 }
                 for a in story["articles"][:6]
             ],
@@ -244,9 +244,10 @@ def _build_batch_prompt(batch: list[dict[str, Any]]) -> str:
         "    {\n"
         '      "id": "igual al recibido",\n'
         '      "subtopic": "Etiqueta corta de 1 a 3 palabras en español (ej. Concursos, Urbanismo, Detalle, Tipografía, Exhibiciones, Flujos de trabajo, Crítica social, Historia de las ideas, Geopolítica, Universidad y ciencia)",\n'
-        '      "headline_es": "Titular descriptivo y claro en español rioplatense (máx 105 caracteres; traducir siempre si viene en inglés o japonés)",\n'
+        '      "headline_es": "Titular descriptivo y claro SIEMPRE en español rioplatense (máx 105 caracteres; traducir obligatoriamente si viene en inglés, japonés u otro idioma)",\n'
         '      "plain_tldr": "Frase ultra simple y directa que complete la idea \'Trata sobre ...\' (SIN escribir las palabras \'Trata sobre\', empezando en minúscula, máx 115 caracteres, explicando en criollo qué pasó para que el lector decida en 2 segundos si le importa).",\n'
         '      "summary_neutral": "Síntesis factual de 2 a 3 oraciones con lo confirmado entre fuentes.",\n'
+        '      "key_points": ["Punto desarrollado 1 en español con datos, actores o argumentos concretos tomados del extracto (1 oración completa).", "Punto desarrollado 2.", "Punto desarrollado 3.", "Punto desarrollado 4 (opcional si el extracto aporta contexto suficiente)."],\n'
         '      "framing_comparison": "1 a 2 oraciones contrastando qué enfatiza, cita u omite cada medio (incluyendo contraste geográfico si hay voces locales vs occidentales).",\n'
         '      "blindspot_reason": "Si is_blindspot es true, explicar en 1 oración qué lado o enfoque falta; sino cadena vacía.",\n'
         '      "disciplinary_lenses": {\n'
@@ -279,6 +280,8 @@ def _apply_deterministic_fallback(story: dict[str, Any]) -> None:
         story["summary_neutral"] = snippet[:280] if snippet else (
             f"Cobertura registrada en {story['source_count']} fuente(s). Abrí el comparador para revisar titulares y propiedad editorial."
         )
+    if not isinstance(story.get("key_points"), list):
+        story["key_points"] = []
     if not story.get("framing_comparison"):
         if story["source_count"] > 1:
             names = ", ".join(a["source_name"] for a in story["articles"][:4])
@@ -328,45 +331,60 @@ def enrich_stories(stories: list[dict[str, Any]]) -> tuple[list[dict[str, Any]],
     for i in range(0, len(stories), batch_size):
         batch = stories[i : i + batch_size]
         prompt = _build_batch_prompt(batch)
-        raw_text = None
+        parsed = None
 
-        for model in ([active_model] if active_model else models_to_try):
-            try:
-                raw_text = _call_gemini(prompt, api_key, model)
-                if raw_text is not None:
-                    active_model = model
-                    break
-            except Exception as exc:
-                print(f"[llm_analyzer] Error con {model} en lote {i // batch_size + 1}: {exc}")
+        candidate_models = ([active_model] if active_model else []) + [
+            m for m in models_to_try if m != active_model
+        ]
 
-        if raw_text:
-            try:
-                parsed = json.loads(raw_text)
-                for item in parsed.get("stories", []):
-                    sid = item.get("id")
-                    if sid not in by_id:
+        for attempt in range(2):
+            for model in candidate_models:
+                try:
+                    raw_text = _call_gemini(prompt, api_key, model)
+                    if raw_text is None:
                         continue
-                    target = by_id[sid]
-                    for field in ("subtopic", "headline_es", "plain_tldr", "summary_neutral", "framing_comparison", "blindspot_reason"):
-                        if item.get(field):
-                            val = str(item[field]).strip()
-                            target[field] = _clean_plain_tldr(val) if field == "plain_tldr" else val
-                    lenses = item.get("disciplinary_lenses")
-                    if target["analysis_model"] == "disciplinary" and isinstance(lenses, dict) and lenses.get("pr_vs_critique"):
-                        target["disciplinary_lenses"] = {
-                            "pr_vs_critique": lenses.get("pr_vs_critique"),
-                            "hype_vs_evidence": lenses.get("hype_vs_evidence"),
-                            "primary_source": lenses.get("primary_source"),
-                            "lens_note": lenses.get("lens_note") or "",
-                        }
-            except Exception as exc:
-                print(f"[llm_analyzer] JSON inválido en lote {i // batch_size + 1}: {exc}")
+                    candidate_parsed = json.loads(raw_text)
+                    if isinstance(candidate_parsed.get("stories"), list) and candidate_parsed["stories"]:
+                        parsed = candidate_parsed
+                        active_model = model
+                        break
+                except Exception as exc:
+                    print(f"[llm_analyzer] Error con {model} en lote {i // batch_size + 1} (intento {attempt + 1}): {exc}")
+            if parsed is not None:
+                break
+            if attempt == 0:
+                print(f"[llm_analyzer] Reintentando lote {i // batch_size + 1} tras pausa de 15s...")
+                time.sleep(15)
+
+        if parsed:
+            for item in parsed.get("stories", []):
+                sid = item.get("id")
+                if sid not in by_id:
+                    continue
+                target = by_id[sid]
+                for field in ("subtopic", "headline_es", "plain_tldr", "summary_neutral", "framing_comparison", "blindspot_reason"):
+                    if item.get(field):
+                        val = str(item[field]).strip()
+                        target[field] = _clean_plain_tldr(val) if field == "plain_tldr" else val
+                kps = item.get("key_points")
+                if isinstance(kps, list):
+                    clean_kps = [str(p).strip() for p in kps if str(p).strip()][:4]
+                    if clean_kps:
+                        target["key_points"] = clean_kps
+                lenses = item.get("disciplinary_lenses")
+                if target["analysis_model"] == "disciplinary" and isinstance(lenses, dict) and lenses.get("pr_vs_critique"):
+                    target["disciplinary_lenses"] = {
+                        "pr_vs_critique": lenses.get("pr_vs_critique"),
+                        "hype_vs_evidence": lenses.get("hype_vs_evidence"),
+                        "primary_source": lenses.get("primary_source"),
+                        "lens_note": lenses.get("lens_note") or "",
+                    }
 
         for s in batch:
             _apply_deterministic_fallback(s)
 
         if i + batch_size < len(stories):
-            time.sleep(6)
+            time.sleep(8)
 
     return stories, f"gemini:{active_model}" if active_model else "deterministic_fallback"
 

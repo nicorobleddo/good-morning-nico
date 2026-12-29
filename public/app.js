@@ -157,6 +157,11 @@
     return REGION_LABELS[regionId] || regionId || "";
   }
 
+  function buildTranslateUrl(url) {
+    if (!url) return "";
+    return `https://translate.google.com/translate?sl=auto&tl=es&u=${encodeURIComponent(url)}`;
+  }
+
   function getPlainTldr(story) {
     if (story.plain_tldr) return story.plain_tldr;
     const raw = (story.summary_neutral || story.articles?.[0]?.snippet || "").trim();
@@ -820,22 +825,58 @@
           story.analysis_model === "political"
             ? BIAS_LABELS[a.bias] || a.bias
             : `Riesgo PR ${a.pr_risk || "medio"}`;
+        const langCode = String(a.lang || "es").toLowerCase();
+        const isForeign = langCode !== "es";
+        const translateHref = isForeign ? buildTranslateUrl(a.url) : "";
+        const rawExcerpt = (a.body_excerpt || a.snippet || "").trim();
+        const showOriginalExcerpt = rawExcerpt.length >= 120;
+        const langLabel = langCode.toUpperCase();
         return `
           <div class="compare-row">
             <div class="compare-source-bar">
               <span class="compare-outlet">${escapeHTML(a.source_name)}</span>
-              <span class="meta-muted">${escapeHTML(getRegionLabel(a.region))} · ${escapeHTML((a.lang || "es").toUpperCase())} · ${escapeHTML(badge)} · Confiabilidad ${escapeHTML(FACTUALITY_LABELS[a.factuality] || a.factuality)}</span>
+              <span class="meta-muted">${escapeHTML(getRegionLabel(a.region))} · ${escapeHTML(langLabel)} · ${escapeHTML(badge)} · Confiabilidad ${escapeHTML(FACTUALITY_LABELS[a.factuality] || a.factuality)}</span>
             </div>
             <h4 class="compare-headline">${escapeHTML(a.original_title)}</h4>
-            ${a.snippet ? `<p class="drawer-prose">${escapeHTML(a.snippet)}</p>` : ""}
+            ${a.snippet && !showOriginalExcerpt ? `<p class="drawer-prose">${escapeHTML(a.snippet)}</p>` : ""}
+            ${
+              showOriginalExcerpt
+                ? `
+              <details class="original-excerpt-box">
+                <summary class="excerpt-toggle">Ver extracto inicial en idioma original (${escapeHTML(langLabel)})</summary>
+                <p class="excerpt-original-text">${escapeHTML(rawExcerpt)}</p>
+                <p class="excerpt-disclaimer">Fragmento público de apertura del medio. Abrí la nota completa en Chrome para leer el texto íntegro y ver las imágenes originales.</p>
+              </details>
+            `
+                : ""
+            }
             <div class="compare-source-bar">
               <span class="meta-muted">Propiedad: ${escapeHTML(a.owner_detail || "No declarada")}</span>
-              <a class="compare-link" href="${escapeHTML(a.url)}" target="_blank" rel="noopener noreferrer">Leer nota original</a>
+              <div class="compare-links">
+                ${
+                  translateHref
+                    ? `<a class="compare-link compare-link-secondary" href="${escapeHTML(translateHref)}" target="_blank" rel="noopener noreferrer">Leer traducida (ES)</a>`
+                    : ""
+                }
+                <a class="compare-link" href="${escapeHTML(a.url)}" target="_blank" rel="noopener noreferrer">Leer nota original</a>
+              </div>
             </div>
           </div>
         `;
       })
       .join("");
+
+    const keyPoints = Array.isArray(story.key_points) ? story.key_points.filter(Boolean) : [];
+    const keyPointsSection = keyPoints.length
+      ? `
+        <div class="drawer-section">
+          <h3 class="drawer-section-title">Claves desarrolladas (lectura en profundidad)</h3>
+          <ul class="key-points-list">
+            ${keyPoints.map((pt) => `<li>${escapeHTML(pt)}</li>`).join("")}
+          </ul>
+        </div>
+      `
+      : "";
 
     body.innerHTML = `
       ${photoBlock}
@@ -848,6 +889,8 @@
           <h3 class="drawer-section-title">Síntesis factual</h3>
           <p class="drawer-prose">${escapeHTML(story.summary_neutral || "")}</p>
         </div>
+
+        ${keyPointsSection}
 
         <div class="drawer-section">
           <h3 class="drawer-section-title">Cómo la encuadra cada medio</h3>
