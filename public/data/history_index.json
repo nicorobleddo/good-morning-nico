@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-29T10:42:42.207561+00:00",
+  "window_days": 30,
+  "entries": [
+    {
+      "id": "st-22fc4c3b88",
+      "date": "2026-12-29",
+      "topic": "arquitectura",
+      "subtopic": "Vivienda social",
+      "region": "america_sur",
+      "headline": "Vivienda social Chacarita Alta en Asunción",
+      "tldr": "el proyecto de vivienda social Chacarita Alta ubicado en Asunción.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdUpDdGhFNWFSb0pLak9wdi1Vbk1SSzhOMzB4Z3Z3dno5WHpJTEVUR1ptMGh0YXpuWDhESzNTOV8xZ1pKdzBheG85Q1lfdEFRcnh1ZERkSUVUQUxxSVNHeHo1NjJfTDRGUkczcVA4ZWVtdTFya0VoeTJfUy1TSzlRR2gzdw?oc=5",
+      "sources": [
+        "Arquitectura Viva"
+      ]
+    },
+    {
+      "id": "st-1170d3dfc2",
+      "date": "2026-12-29",
+      "topic": "arquitectura",
+      "subtopic": "Vivienda rural",
+      "region": "america_norte",
+      "headline": "Diseñan un chalet de metal en Quebec inspirado en una cabaña destruida",
+      "tldr": "un chalet trapezoidal en Quebec diseñado a partir de recuerdos de la infancia.",
+      "url": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage/",
+      "sources": [
+        "Dezeen (Architecture)"
+      ]
+    },
+    {
+      "id": "st-9dc3232274",
+      "date": "2026-12-29",
+      "topic": "arquitectura",
+      "subtopic": "Teoría arquitectónica",
+      "region": "europa",
+      "headline": "Arquitectura y ritual: el diseño espacial que exige inclinarse",
+      "tldr": "cómo la arquitectura tradicional japonesa exige gestos físicos de reverencia y humildad.",
+      "url": "https://www.designboom.com/architecture/bow-ritual-restraint-japanese-teahouses-mosques-altars-appetites/",
+      "sources": [
+        "Designboom"
+      ]
+    },
+    {
+      "id": "st-a4bed8fee5",
+      "date": "2026-12-29",
+      "topic": "arquitectura",
+      "subtopic": "Diseño interior",
+      "region": "europa",
+      "headline": "Azulejos cerámicos y madera en un bar izakaya de Brasil",
+      "tldr": "un bar en Curitiba que reinterpreta un izakaya japonés mediante texturas y cerámicos.",
+      "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
+      "sources": [
+        "Designboom"
+      ]
+    },
+    {
+      "id": "st-6f7c070a33",
+      "date": "2026-12-29",
+      "topic": "diseno",
+      "subtopic": "Movilidad urbana",
+      "region": "asia_oriental",
+      "headline": "Premian a un vehículo de carga eléctrico diseñado para la ciudad",
+      "tldr": "una bicicleta de carga de cuatro ruedas premiada por su eficiencia en la logística urbana.",
+      "url": "https://www.axismag.jp/posts/2026/12/734691.html",
+      "sources": [
+        "AXIS Web Magazine"
+      ]
+    },
+    {
+      "id": "st-1841d74650",
+      "date": "2026-12-29",
+      "topic": "diseno",
+      "subtopic": "Arte y tecnología",
+      "region": "europa",
+      "headline": "Una instalación convierte palabras mecanografiadas en luz en Los Ángeles",
+      "tldr": "una obra de arte interactiva en Los Ángeles que transforma texto tipeado en estructuras de luz.",
+      "url": "https://www.designboom.com/readers/zeo-zhang-fugue-on-the-weight-of-words-art-installation/",
+      "sources": [
+        "Designboom"
+      ]
+    },
+    {
+      "id": "st-47578df505",
+      "date": "2026-12-29",
+      "topic": "diseno",
+      "subtopic": "Diseño de productos",
+      "region": "america_norte",
+      "headline": "Destacan los mejores objetos de organización del año",
+      "tldr": "una selección de los mejores diseños de objetos orientados a la organización.",
+      "url": "https://www.core77.com/posts/146442/Best-Organizational-Objects-n-Designs-Spotted-in-2026",
+      "sources": [
+        "Core77"
+      ]
+    },
+    {
+      "id": "st-9740689d99",
+      "date": "2026-12-29",
+      "topic": "diseno",
+      "subtopic": "Diseño de audio",
+      "region": "europa",
+      "headline": "Diseñan una tornamesa de aluminio vertical que reproduce vinilos",
+      "tldr": "un reproductor de vinilos vertical de aluminio desarrollado por exempleados de Apple.",
+      "url": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
+      "sources": [
+        "Designboom"
+      ]
+    },
+    {
+      "id": "st-6ebcf9f74e",
+      "date": "2026-12-29",
+      "topic": "ia",
+      "subtopic": "Impacto cultural",
+      "region": "america_norte",
+      "headline": "The year AI broke our faith in the written world",
+      "tldr": "aI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "sources": [
+        "The Verge (AI)"
+      ]
+    },
+    {
+      "id": "st-0d2ea10102",
+      "date": "2026-12-29",
+      "topic": "ia",
+      "subtopic": "Regulación",
+      "region": "america_norte",
+      "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "tldr": "president Donald Trump says he won't sign an export control bill limiting China's access to advanced AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "sources": [
+        "The Verge (AI)"
+      ]
+    },
+    {
+      "id": "st-7ae2ee63e6",
+      "date": "2026-12-29",
+      "topic": "ia",
+      "subtopic": "Ensayos críticos",
+      "region": "europa",
+      "headline": "La IA en 2027: ¿pincha la burbuja o habrá superinteligencia?",
+      "tldr": "análisis de un experto del desarrollo de la inteligencia artificial en el año 2027",
+      "url": "https://theconversation.com/la-ia-en-2027-pincha-la-burbuja-o-habra-superinteligencia-287095",
+      "sources": [
+        "The Conversation (ES)"
+      ]
+    },
+    {
+      "id": "st-06627cfe54",
+      "date": "2026-12-29",
+      "topic": "ia",
+      "subtopic": "Flujos de trabajo",
+      "region": "america_norte",
+      "headline": "Publishing Git repos with a static site generator",
+      "tldr": "publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "sources": [
+        "Simon Willison's Weblog"
+      ]
+    },
+    {
+      "id": "st-a75047487f",
+      "date": "2026-12-29",
+      "topic": "filosofia",
+      "subtopic": "Filosofía contemporánea",
+      "region": "europa",
+      "headline": "Anne Muxel, socióloga: “Muchos jovénes piensan que en décadas puede llegar el fin del mundo”",
+      "tldr": "la investigadora francesa, referente en el estudio de política y juventud, sostiene que cada vez más gente le",
+      "url": "https://elpais.com/ideas/2026-12-28/anne-muxel-sociologa-muchos-jovenes-piensan-que-en-decadas-puede-llegar-el-fin-del-mundo.html",
+      "sources": [
+        "El País (Ideas)"
+      ]
+    },
+    {
+      "id": "st-d8056e0363",
+      "date": "2026-12-29",
+      "topic": "filosofia",
+      "subtopic": "Capitalismo y trabajo",
+      "region": "europa",
+      "headline": "Trabajo remoto vigilado: ¿el fin del compañerismo en la oficina?",
+      "tldr": "los trabajadores dispuestos a colaborar con sus compañeros mejoran el bienestar general, pero si esa conducta",
+      "url": "https://theconversation.com/trabajo-remoto-vigilado-el-fin-del-companerismo-en-la-oficina-299618",
+      "sources": [
+        "The Conversation (ES)"
+      ]
+    },
+    {
+      "id": "st-53696a4b2e",
+      "date": "2026-12-29",
+      "topic": "filosofia",
+      "subtopic": "Historia de la filosofía",
+      "region": "europa",
+      "headline": "La Quinta del Sordo: una casa mental",
+      "tldr": "la Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia",
+      "url": "https://ethic.es/quinta-del-sordo-goya",
+      "sources": [
+        "Ethic"
+      ]
+    },
+    {
+      "id": "st-31f645df98",
+      "date": "2026-12-29",
+      "topic": "filosofia",
+      "subtopic": "Crítica social global",
+      "region": "america_sur",
+      "headline": "Panic reality show",
+      "tldr": "me pregunto qué tipo de reflexión amerita la entrevista de ayer, o si sólo es dieta exclusiva de la voracidad",
+      "url": "https://www.revistaanfibia.com/entrevista-milei-rosemblat-panic-reality-show/",
+      "sources": [
+        "Revista Anfibia"
+      ]
+    },
+    {
+      "id": "st-bec051b088",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Geopolítica global",
+      "region": "america_norte",
+      "headline": "Demócratas evalúan limitar fondos militares tras ataques de Trump a Cuba",
+      "tldr": "legisladores demócratas insatisfechos con los ataques a Cuba que amenazan con frenar financiamiento.",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "BBC News (World)"
+      ]
+    },
+    {
+      "id": "st-a5bba9e317",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Crisis políticas",
+      "region": "europa",
+      "headline": "El fallido regreso de Hasina pone a prueba la apuesta de India en Bangladesh",
+      "tldr": "cómo el frustrado retorno de Hasina complica la estrategia de India con la Liga Awami y Dhaka.",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "BBC News (World)"
+      ]
+    },
+    {
+      "id": "st-5af64770a5",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Economía internacional",
+      "region": "asia_oriental",
+      "headline": "Acciones de China Vanke caen a mínimo histórico por plan de reestructuración de deuda",
+      "tldr": "la caída bursátil de China Vanke tras anunciar un millonario plan para reestructurar pasivos.",
+      "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
+      "sources": [
+        "Nikkei Asia"
+      ]
+    },
+    {
+      "id": "st-a323be0004",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Comercio global",
+      "region": "africa",
+      "headline": "Reclaman que mineras de oro reparen la infraestructura colapsada de Johannesburgo",
+      "tldr": "la responsabilidad histórica de las mineras de oro en la crisis de infraestructura urbana.",
+      "url": "https://www.dailymaverick.co.za/opinionista/2026-12-29-johannesburg-made-them-rich-so-gold-miners-have-a-duty-to-help-fix-it/",
+      "sources": [
+        "Daily Maverick"
+      ]
+    },
+    {
+      "id": "st-0e674695cd",
+      "date": "2026-12-29",
+      "topic": "argentina",
+      "subtopic": "Universidad pública",
+      "region": "america_sur",
+      "headline": "La Universidad de Buenos Aires creó una cátedra libre en homenaje a Jorge Luis Borges",
+      "tldr": "la creación de un espacio académico en la UBA dedicado a la obra y figura de Jorge Luis Borges.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeHJDbU1aRUhlbnpvUHJUTzNLQjQ2VVJQTUp4ZWFLQVVDbks1dUpsYmhzM2VVdjM5S0h6b3lHby1ZQUhFT3dCeWxDbW5SUkdLXzNhbjJoOFRQcVlIYmJqMTlUYU9TNlcwRG1KWVRNWVRVUnE2aHA3YkMxc1Jvekd0MTBHZm9QZzZtVkhCQjJB?oc=5",
+      "sources": [
+        "Universidad, Ciencia y Cultura AR/BA"
+      ]
+    },
+    {
+      "id": "st-ca4facbdcb",
+      "date": "2026-12-29",
+      "topic": "argentina",
+      "subtopic": "Política nacional",
+      "region": "america_sur",
+      "headline": "Milei viaja a Estados Unidos para reunirse con Trump en medio de tensiones con Cuba",
+      "tldr": "el viaje presidencial a Mar-a-Lago para participar de una cena y abordar el conflicto en Cuba.",
+      "url": "https://www.eldiarioar.com/politica/milei-viaja-mar-lago-cerrar-filas-trump-plena-ofensiva-militar-cuba_1_13762398.html",
+      "sources": [
+        "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-66257bd55a",
+      "date": "2026-12-29",
+      "topic": "argentina",
+      "subtopic": "Economía real",
+      "region": "america_sur",
+      "headline": "Las ventas en supermercados cayeron un 4,9 por ciento durante el mes de octubre",
+      "tldr": "la contracción interanual en el volumen de ventas registrado en supermercados en octubre.",
+      "url": "https://cenital.com/en-octubre-las-ventas-en-supermercados-cayeron-un-49/",
+      "sources": [
+        "Cenital"
+      ]
+    },
+    {
+      "id": "st-fbafd43ede",
+      "date": "2026-12-29",
+      "topic": "argentina",
+      "subtopic": "CABA y urbanismo",
+      "region": "america_sur",
+      "headline": "La pobreza en la Ciudad de Buenos Aires afecta a más de medio millón de personas",
+      "tldr": "el incremento de la pobreza en CABA con mayor incidencia en niños y niñas.",
+      "url": "https://www.eldiarioar.com/economia/pobreza-ciudad-alcanza-medio-millon-personas-crece-ninos-ninas_1_13763277.html",
+      "sources": [
+        "elDiarioAR"
+      ]
+    }
+  ]
+}

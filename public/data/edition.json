@@ -1,38 +1,104 @@
 {
-  "generated_at": "2026-12-29T09:30:36.906102+00:00",
+  "schema_version": "3.0",
+  "generated_at": "2026-12-29T10:42:42.207561+00:00",
   "edition_date_ar": "2026-12-29",
-  "edition_time_ar": "06:30 ART",
+  "edition_time_ar": "07:42 ART",
   "edition_label": "Edición Matutina",
-  "llm_mode": "gemini:gemini-flash-lite-latest",
+  "llm_mode": "gemini:gemini-3.5-flash-lite",
   "longform_story_id": "st-22fc4c3b88",
+  "cross_connection": {
+    "title": "La crisis del relato: entre la erosión textual de la IA y el impacto material de la deuda",
+    "synthesis": "Mientras la inteligencia artificial genera una crisis de fe en el lenguaje escrito y la veracidad de los textos, la economía real experimenta contracciones severas como la caída de ventas en supermercados y el colapso financiero de desarrolladores urbanos. Esta simultaneidad expone una tensión profunda: la hiperproducción de artificios digitales discurre en paralelo a un empobrecimiento material y urbano insostenible. Ambas dimensiones cuestionan la estabilidad de las estructuras que sostienen tanto la cultura contemporánea como la supervivencia cotidiana.",
+    "story_ids": [
+      "st-6ebcf9f74e",
+      "st-66257bd55a",
+      "st-5af64770a5"
+    ]
+  },
+  "agenda_items": [
+    {
+      "title": "Concurso: Exposición de diseño arquitectónico en países en desarrollo",
+      "kind": "Concurso",
+      "deadline_text": "Ver fecha en el sitio",
+      "location": "Global",
+      "source_name": "Bustler (Concursos)",
+      "url": "https://bustler.net/competitions/10803/exhibition-of-architectural-design-in-developing-countries-2026"
+    },
+    {
+      "title": "Premios Brick in Architecture",
+      "kind": "Bienal / Premio",
+      "deadline_text": "Ver fecha en el sitio",
+      "location": "Global",
+      "source_name": "Archinect News",
+      "url": "https://archinect.com/news/bustler/11258/meet-the-2026-brick-in-architecture-award-winners"
+    },
+    {
+      "title": "Concurso de ideas The Missing Place",
+      "kind": "Concurso",
+      "deadline_text": "Ver fecha en el sitio",
+      "location": "Global",
+      "source_name": "ArchDaily en Español",
+      "url": "https://www.archdaily.cl/es/1191005/convocatoria-concurso-the-missing-place"
+    },
+    {
+      "title": "Concurso Nettle for Us sobre materiales olvidados",
+      "kind": "Concurso",
+      "deadline_text": "Ver fecha en el sitio",
+      "location": "Global",
+      "source_name": "ArchDaily en Español",
+      "url": "https://www.archdaily.cl/es/1191001/nettle-for-us-convocatoria"
+    },
+    {
+      "title": "2.º Concurso de Diseño Sostenible Subtropical (Viaje Verde)",
+      "kind": "Concurso",
+      "deadline_text": "Ver fecha en el sitio",
+      "location": "Global",
+      "source_name": "ArchDaily en Español",
+      "url": "https://www.archdaily.cl/es/1190999/luke-him-sau-educational-foundation-convocatoria-viaje-verde-concurso-de-diseno-sostenible-subtropical"
+    },
+    {
+      "title": "Convocatoria internacional The Missing Place",
+      "kind": "Concurso",
+      "deadline_text": "Ver fecha en el sitio",
+      "location": "Global",
+      "source_name": "ArchDaily",
+      "url": "https://www.archdaily.com/1191004/call-for-entries-the-missing-place-competition"
+    }
+  ],
+  "evolving_story_ids": [],
   "stats": {
     "total_stories": 24,
     "multi_source_stories": 0,
     "blindspot_stories": 5,
+    "evolving_stories": 0,
+    "agenda_items_count": 6,
     "sources_active": 51,
-    "sources_total": 71,
-    "total_articles_scanned": 446
+    "sources_total": 73,
+    "total_articles_scanned": 440
   },
   "stories": [
     {
       "id": "st-22fc4c3b88",
       "topic": "arquitectura",
-      "subtopic": "Vivienda",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
+      "subtopic": "Vivienda social",
+      "region": "america_sur",
+      "geo_coverage": "Solo prensa occidental (sin voz local)",
       "analysis_model": "disciplinary",
       "is_longform": true,
       "published_at": "2026-12-28T11:24:46+00:00",
       "source_count": 1,
       "lead_image": "",
       "headline_es": "Vivienda social Chacarita Alta en Asunción",
-      "plain_tldr": "el proyecto de vivienda social desarrollado en la zona de Chacarita Alta, en la capital paraguaya.",
-      "summary_neutral": "La publicación especializada aborda la iniciativa habitacional y urbana implementada en el sector de Chacarita Alta en Asunción. El proyecto se enmarca dentro de las intervenciones de vivienda social en la región.",
+      "plain_tldr": "el proyecto de vivienda social Chacarita Alta ubicado en Asunción.",
+      "summary_neutral": "El proyecto de vivienda social Chacarita Alta se desarrolla en Asunción. La iniciativa aborda intervenciones habitacionales en dicho sector urbano.",
       "key_points": [
-        "El proyecto se centra en el área de Chacarita Alta en Asunción.",
-        "La iniciativa aborda la problemática de la vivienda social."
+        "El proyecto se enfoca en la vivienda social Chacarita Alta.",
+        "La intervención está situada en Asunción."
       ],
-      "framing_comparison": "El medio presenta una gacetilla o reseña directa sobre arquitectura habitacional en América del Sur desde una perspectiva europea.",
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "El medio presenta el proyecto de arquitectura con foco en su ubicación geográfica.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -54,14 +120,22 @@
       ],
       "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
+        "pr_vs_critique": "Cobertura informativa",
         "hype_vs_evidence": "Basado en evidencia",
         "primary_source": "Refrito secundario",
-        "lens_note": "Se limita a mencionar la obra sin aportar datos críticos o técnicos profundos."
+        "lens_note": "Es una mención breve de un proyecto sin desarrollo técnico detallado."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Se limita a mencionar el proyecto registrado sin aportar un análisis crítico profundo."
       },
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "arquitectura-viva",
@@ -87,171 +161,28 @@
       ]
     },
     {
-      "id": "st-16d824285a",
+      "id": "st-1170d3dfc2",
       "topic": "arquitectura",
-      "subtopic": "Concursos",
+      "subtopic": "Vivienda rural",
       "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-28T00:00:00+00:00",
+      "published_at": "2026-12-28T18:00:00+00:00",
       "source_count": 1,
-      "lead_image": "https://archinect.gumlet.io/uploads/1o/1op0qnu0shy9x33b.gif",
-      "headline_es": "Convocan a exposición de diseño arquitectónico en países en desarrollo",
-      "plain_tldr": "una convocatoria internacional para exhibir proyectos de arquitectura centrados en las necesidades de países en desarrollo.",
-      "summary_neutral": "La Sociedad Internacional de Arquitectura y la Sociedad de Medio Ambiente y Hábitat de Asia Pacífico organizan una exhibición para reunir obras de diseño arquitectónico en naciones en desarrollo. La convocatoria busca destacar respuestas a problemáticas de clima, sociedad y tecnología, aceptando propuestas construidas o académicas.",
+      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/pavillon-le-suzuki-metal-quebec-chalet_dezeen_2364_sq-1024x1024.jpg",
+      "headline_es": "Diseñan un chalet de metal en Quebec inspirado en una cabaña destruida",
+      "plain_tldr": "un chalet trapezoidal en Quebec diseñado a partir de recuerdos de la infancia.",
+      "summary_neutral": "La firma Pavillon diseñó un chalet trapezoidal en La Minerve, Quebec. El proyecto se basa en los recuerdos de infancia del fundador vinculados a una cabaña de los años setenta destruida.",
       "key_points": [
-        "Los organizadores son la International Architecture Society y la Habitat Environment Society of Asia Pacific.",
-        "La temática central de la convocatoria es 'Diseño como respuesta' ante diversos factores contextuales.",
-        "Se admiten tanto propuestas construidas como trabajos académicos o maquetas en papel."
+        "El estudio Pavillon estuvo a cargo del diseño del chalet en La Minerve, Quebec.",
+        "La estructura posee una forma trapezoidal construida en metal.",
+        "El concepto arquitectónico se apoya en la memoria de una cabaña anterior destruida."
       ],
-      "framing_comparison": "El artículo enfatiza la oportunidad de visibilidad internacional para diseñadores y el intercambio cultural, omitiendo posibles cuestionamientos sobre los criterios de selección de los organizadores.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "El texto funciona como difusión directa de las bases del concurso organizado por las sociedades convocantes."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Falta la perspectiva crítica independiente sobre el verdadero impacto de estas muestras en las comunidades locales involucradas.",
-      "articles": [
-        {
-          "source_id": "bustler-competitions",
-          "source_name": "Bustler (Concursos)",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Directorio internacional de concursos abiertos, premios y bienales de arquitectura",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Archinect / Bustler (EE. UU.)",
-          "pr_risk": "bajo",
-          "original_title": "Competitions: Exhibition of Architectural Design in Developing Countries 2026",
-          "snippet": "Registration Deadline: Feb 28, 2027; Submission Deadline Mar 15, 2027 Organizers: International Architecture Society(IAS) Habitat Environment Society of Asia Pacific(HESAP) Theme: Design as Response The architectural design of developing countries is full of vigor and vitality, representing a milestone in the history of world architecture. The purpose of thi",
-          "body_excerpt": "Organizers: International Architecture Society(IAS) Habitat Environment Society of Asia Pacific(HESAP) The architectural design of developing countries is full of vigor and vitality, representing a milestone in the history of world architecture. The purpose of this exhibition is to gather a wide range of design works. At the same time, the exhibition will maximize the selection process and enhance the recognition of designers' creative works, and thereby promote international architectural cultural exchange. The theme of this edition is \"Design as Response\". Every work is a response. It may respond to place, climate, people, function, society, culture, technology, time, and more. You may choose one or several of these as your focus—whatever you find reasonable. Whether it is an unbuilt proposal on paper or a studio assignment, both are welcome. And a response may take the form of a building, a district, a landscape, an interior… Teachers and students from universities and colleges worldwide, as well as designers and design enthusiasts, are all eligible to participate in the competition. Participants may enter as individuals or teams (with no more than 5 members per team). 1. The design work must be located in developing countries. It can be a completed project, a project under construction, or an unbuilt actual project. It can also be a pilot study, a discussion, or a student design work; 2. The drawings and content of the design work are not restricted, but electronic documents should be in JPG or PDF format, and their resolution should be no less than 100 DPI; 3. The draw",
-          "image_url": "https://archinect.gumlet.io/uploads/1o/1op0qnu0shy9x33b.gif",
-          "url": "https://bustler.net/competitions/10803/exhibition-of-architectural-design-in-developing-countries-2026",
-          "published_at": "2026-12-28T00:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-cedc67e9dc",
-      "topic": "arquitectura",
-      "subtopic": "Urbanismo",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-28T17:35:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://archinect.gumlet.io/uploads/37/3706d0d4070e89da782ab6575ea78c6b.jpg?fit=crop&auto=compress&format=&enlarge=true&w=1200",
-      "headline_es": "Retiran fondos federales para la restauración del río Los Ángeles",
-      "plain_tldr": "la decisión del gobierno estadounidense de desviar millones de dólares destinados al río Los Ángeles hacia un embalse en Florida.",
-      "summary_neutral": "La administración de Donald Trump planea redirigir 26,8 millones de dólares asignados originalmente al Proyecto de Restauración del Ecosistema del Río Los Ángeles para financiar la construcción de un embalse en Florida. La medida afecta a un plan de restauración de once millas aprobado previamente y genera rechazo entre legisladores californianos.",
-      "key_points": [
-        "Se desviarán 26,8 millones de dólares aprobados en 2022 para el río Los Ángeles.",
-        "Los fondos irán destinados a un proyecto de reserva de agua en Florida para los Everglades.",
-        "El plan original contemplaba restaurar más de 700 acres de hábitat natural y remover infraestructura de hormigón en Taylor Yard.",
-        "Los senadores de California Alex Padilla y Adam Schiff manifestaron su oposición a la medida."
-      ],
-      "framing_comparison": "El medio independiente norteamericano detalla el impacto presupuestario local y la pérdida de continuidad institucional frente a las prioridades de la nueva administración federal.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Contrasta datos oficiales de asignaciones presupuestarias con la reacción de legisladores y antecedentes del proyecto."
-      },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "archinect",
-          "source_name": "Archinect News",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 2,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Noticias de práctica profesional, concursos, bienales y laboral en arquitectura",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Archinect (independiente, EE. UU.)",
-          "pr_risk": "medio",
-          "original_title": "Trump administration moves to divert $26.8 million from Los Angeles River restoration",
-          "snippet": "The Trump administration plans to redirect $26.8 million in federal funding earmarked for the Los Angeles River Ecosystem Restoration Project to the construction of a reservoir in Florida as part of ongoing efforts to restore the Everglades. The decision marks another setback for a project that Archinect has followed since at least 2013 . In 2014, the U.S. A",
-          "body_excerpt": "The Trump administration plans to redirect $26.8 million in federal funding earmarked for the Los Angeles River Ecosystem Restoration Project to the construction of a reservoir in Florida as part of ongoing efforts to restore the Everglades. The decision marks another setback for a project that Archinect has followed since at least 2013 . In 2014, the U.S. Army Corps of Engineers recommended a $1 billion restoration plan following months of lobbying by the city. The funding, allocated in 2022, was intended to help launch construction on an 11-mile stretch of the river, restoring more than 700 acres of natural habitat while maintaining existing flood protection. The project includes the selective removal of concrete infrastructure and the transformation of former industrial land at Taylor Yard into public parkland and wetlands. California Senators Alex Padilla and Adam Schiff have joined other lawmakers in opposing the decision , which forms part of a broader $762 million reallocation of federal water infrastructure funding nationwide. In a December 23 letter to Army officials, congressional representatives called for the reallocation to be halted.",
-          "image_url": "https://archinect.gumlet.io/uploads/37/3706d0d4070e89da782ab6575ea78c6b.jpg?fit=crop&auto=compress&format=&enlarge=true&w=1200",
-          "url": "https://archinect.com/news/article/150581013/trump-administration-moves-to-divert-26-8-million-from-los-angeles-river-restoration",
-          "published_at": "2026-12-28T17:35:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-05e6009318",
-      "topic": "arquitectura",
-      "subtopic": "Teoría",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-28T21:35:38+00:00",
-      "source_count": 1,
-      "lead_image": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-chapter-stories-2026-designboom-700-500x400-22b08q85r914.jpg",
-      "headline_es": "Diez historias clave sobre utopías y diseño en 2026",
-      "plain_tldr": "un repaso editorial que agrupa proyectos de arquitectura y diseño bajo ejes temáticos sobre el futuro y la sostenibilidad.",
-      "summary_neutral": "El medio recopila diez de sus publicaciones más destacadas del año 2026, estructuradas bajo el lema general de 'Optimismo Utópico'. Las entregas abordan desde el pensamiento utópico y la ecología hasta la artesanía y la materialidad experimental.",
-      "key_points": [
-        "El ciclo editorial de 2026 se organizó mediante capítulos curatoriales temáticos.",
-        "Los temas incluyeron utopías históricas, ecología, conciencia ambiental y nuevas formas de habitar."
-      ],
-      "framing_comparison": "El artículo recopila contenidos propios bajo una curaduría orientada al balance anual de tendencias y debates culturales de la disciplina.",
+      "historical_context": "La propuesta toma como referencia un edificio residencial de la década de 1970 que fue derruido.",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "La cobertura resalta el vínculo emocional y biográfico del diseñador con la obra construida.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -276,11 +207,104 @@
         "pr_vs_critique": "Comunicado / PR",
         "hype_vs_evidence": "Alto hype",
         "primary_source": "Cita fuente primaria",
-        "lens_note": "Es un resumen autorreferencial de los propios contenidos publicados por el medio durante el año."
+        "lens_note": "Se prioriza la bajada de gacetilla del estudio de diseño."
+      },
+      "pr_originality": {
+        "verdict": "Posible gacetilla replicada",
+        "reason": "El texto repite la narrativa promocional sobre la inspiración nostálgica del estudio."
       },
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "dezeen-arch",
+          "source_name": "Dezeen (Architecture)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 2,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Cobertura global rápida; mezcla prensa de estudios con debate editorial",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "JP/Politikens Hus (Dinamarca)",
+          "pr_risk": "medio",
+          "original_title": "Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage",
+          "snippet": "Pavillon has designed a trapezoidal chalet in La Minerve, Quebec, based on memories from the childhood of Pavillon's founder that give it a \"distinctive aura\". The post Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage appeared first on Dezeen .",
+          "body_excerpt": "",
+          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/pavillon-le-suzuki-metal-quebec-chalet_dezeen_2364_sq-1024x1024.jpg",
+          "url": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage/",
+          "published_at": "2026-12-28T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-9dc3232274",
+      "topic": "arquitectura",
+      "subtopic": "Teoría arquitectónica",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T21:35:53+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-700-1-500x400-22b08q85r458.jpg",
+      "headline_es": "Arquitectura y ritual: el diseño espacial que exige inclinarse",
+      "plain_tldr": "cómo la arquitectura tradicional japonesa exige gestos físicos de reverencia y humildad.",
+      "summary_neutral": "Un análisis sobre la arquitectura destinada al ritual examina cómo los espacios tradicionales japoneses imponen gestos corporales de reverencia. El acceso a las casas de té mediante la apertura nijiriguchi obliga a los visitantes a agacharse y gatear antes de cualquier encuentro social.",
+      "key_points": [
+        "El diseño de las casas de té tradicionales requiere que las personas inclinen el cuerpo para ingresar.",
+        "La abertura nijiriguchi mide aproximadamente 60 por 65 centímetros.",
+        "En la tradición de Sen no Rikyū, los samuráis debían dejar sus espadas afuera.",
+        "La disposición arquitectónica busca expresar igualdad social a través de un gesto físico obligatorio."
+      ],
+      "historical_context": "La tipología remonta sus reglas al siglo XVI bajo la influencia del maestro de té Sen no Rikyū y las costumbres de la clase samurái.",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "El artículo aborda la disciplina desde una perspectiva teórica e histórica, priorizando el análisis conceptual del espacio por sobre la novedad comercial.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Analiza antecedentes históricos concretos de la tipología del té."
+      },
+      "pr_originality": {
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Constituye un ensayo reflexivo sobre teoría arquitectónica y condicionamiento espacial."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "designboom",
@@ -296,19 +320,104 @@
           "ownership_type": "conglomerado_corporativo",
           "owner_detail": "DAAily / NZZ Mediengruppe",
           "pr_risk": "medio",
-          "original_title": "TOP 10 chapter stories of 2026",
-          "snippet": "explore 10 designboom stories from 2026, covering architecture, craft, experimental homes, material innovation, and new ways of living. The post TOP 10 chapter stories of 2026 appeared first on designboom .",
-          "body_excerpt": "explore 10 designboom stories from 2026, covering architecture, craft, experimental homes, material innovation, and new ways of living. In 2026, we introduced a new editorial structure built around curated chapters, bringing architecture, art, design, and technology together through shared cultural questions. Under the overarching theme of Utopian Optimism, each chapter explores a different possibility for the future, looking at how creative thinking can open up alternative ways of living. The year began with Utopia, Then and Now , asking whether utopian thinking could become a practical method for shaping the future, followed by Dreams in Motion , which explored how imagination moves beyond speculation into tangible experiences. Radical Softness shifted attention toward care, ecological awareness, intimacy, and collective imagination, while Crafting the Future examined the relationship between ancestral techniques, material knowledge, and emerging technologies. With Play , we challenged conventional ideas of function and efficiency, celebrating pleasure, spontaneity, and the importance of spaces designed simply for spending time. The following chapters expanded these questions into our relationship with the world around us. Modes of Habitation reconsidered domesticity as a starting point for imagining new ways of living together, while Spectator and Spectacle explored how architecture, art, performance , and media shape our collective gaze. Posthuman Utopias moved beyond human-centered design to consider how we might build with, rather than simply on, the planet. States of",
-          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-chapter-stories-2026-designboom-700-500x400-22b08q85r914.jpg",
-          "url": "https://www.designboom.com/design/top-10-chapter-stories-2026/",
-          "published_at": "2026-12-28T21:35:38+00:00"
+          "original_title": "architecture that asks us to bow: designing for ritual and restraint",
+          "snippet": "through acts of bowing and kneeling, architects invite us to experience space with a heightened sense of reverence. The post architecture that asks us to bow: designing for ritual and restraint appeared first on designboom .",
+          "body_excerpt": "through acts of bowing and kneeling, architects invite us to experience space with a heightened sense of reverence. To enter a traditional Japanese teahouse, or chashitsu, a guest must first bring their body close to the ground. The nijiriguchi, a small opening typically around 60 by 65 centimeters, requires even the most distinguished visitor to bend down and crawl inside. In the tradition associated with the 16th-century tea master Sen no Rikyū, samurai would leave their swords outside. The dimensions of the doorway expressed an ideal of social equality through a simple architectural gesture. What’s especially interesting about the teahouse is the order in which this gesture occurs. We tend to think of a bow as the physical expression of an existing feeling of respect, yet here the architecture asks us to perform the gesture before the social encounter has even begun. This way, the body precedes the mind. French sociologist Marcel Mauss, in his 1934 lecture Techniques of the Body , described the body as ‘ man’s first and most natural instrument. ‘ Our seemingly instinctive ways of moving through the world are, to a great extent, culturally acquired. Architecture plays a role in that education. The preparations for tea begin well before the guest reaches the doorway. Within the roji, or tea garden, the placement of stepping stones influences the rhythm of one’s walk. A low stone basin known as a tsukubai holds water with which guests wash their hands and rinse their mouths. Its proximity to the ground requires another bow. Even the journey through the garden becomes a smal",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-700-1-500x400-22b08q85r458.jpg",
+          "url": "https://www.designboom.com/architecture/bow-ritual-restraint-japanese-teahouses-mosques-altars-appetites/",
+          "published_at": "2026-12-27T21:35:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-a4bed8fee5",
+      "topic": "arquitectura",
+      "subtopic": "Diseño interior",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T07:15:02+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-700-500x400-22b08q85r209.jpg",
+      "headline_es": "Azulejos cerámicos y madera en un bar izakaya de Brasil",
+      "plain_tldr": "un bar en Curitiba que reinterpreta un izakaya japonés mediante texturas y cerámicos.",
+      "summary_neutral": "El estudio Faust Arquitetos diseñó el Yokozuna Izakaya en Curitiba, Brasil, reinterpretando el espacio tradicional japonés de reunión. El proyecto emplea una paleta de materiales sobria que incluye azulejos de techo superpuestos, telas y ensamblajes de madera inspirados en la indumentaria samurái.",
+      "key_points": [
+        "El Yokozuna Izakaya está ubicado en Curitiba, Brasil, y fue diseñado por Faust Arquitetos.",
+        "La distribución se organiza alrededor de una barra central para comidas y reuniones.",
+        "El diseño incorpora azulejos superpuestos y carpintería de madera.",
+        "Los materiales hacen referencia tanto a la arquitectura japonesa como a la brasileña y a la indumentaria samurái."
+      ],
+      "historical_context": "El proyecto retoma tipologías tradicionales de los izakayas japoneses adaptándolos al contexto urbano sudamericano.",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "El medio destaca la fusión de referencias artesanales japonesas con la materialidad constructiva local de Brasil.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Detalla con precisión los materiales y la autoría del proyecto."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Describe una obra de arquitectura comercial completada basándose en la memoria descriptiva del estudio."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "designboom",
+          "source_name": "Designboom",
+          "lang": "en",
+          "region": "europa",
+          "tier": 2,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Publicación internacional de arquitectura, diseño industrial, exhibiciones y arte",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "DAAily / NZZ Mediengruppe",
+          "pr_risk": "medio",
+          "original_title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+          "snippet": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese craftsmanship. The post layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil appeared first on designboom .",
+          "body_excerpt": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese craftsmanship. Franco Faust edited by christina vergopoulou December 27, 2026 3 min Designed by Faust Arquitetos, Yokozuna Izakaya in Curitiba, Brazil , reinterprets the traditional Japanese izakaya as an informal urban gathering space organized around a central counter. Reflecting conventional typologies, the counter anchors the layout and accommodates multiple modes of use, from seated dining facing the kitchen to standing gatherings along its perimeter. For the interior, the design team at Faust Arquitetos relies on a restrained palette of materials referencing both construction traditions and historical attire. Ceramic roof tiles, common to both Japanese and Brazilian architecture, are repositioned to clad the counter in overlapping, slightly flared rows that recall the lamellae of ō-yoroi samurai armor. Suspended overhead, a timber frame threaded with undulating fabric strips diffuses light across the social area, echoing the layered drapery of the ceremonial jūni-hitoe kimono. Wood unifies the space across the countertop, stools, finishes, and overhead structure. Elements intersect and extend past their connections, expressing structural joinery in a nod to traditional Japanese timber construction. Set against deep blue walls and ceilings tied to the brand’s visual identity, the materials and lighting stand out above a neutral base of gray burnt cement flooring and cou",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-700-500x400-22b08q85r209.jpg",
+          "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
+          "published_at": "2026-12-27T07:15:02+00:00"
         }
       ]
     },
     {
       "id": "st-6f7c070a33",
       "topic": "diseno",
-      "subtopic": "Diseño industrial",
+      "subtopic": "Movilidad urbana",
       "region": "asia_oriental",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "disciplinary",
@@ -316,16 +425,19 @@
       "published_at": "2026-12-24T01:58:50+00:00",
       "source_count": 1,
       "lead_image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/124654-full_8004-1_124654_sc_v2com-720x480.jpg",
-      "headline_es": "Premian a un vehículo de carga eléctrico para logística urbana",
-      "plain_tldr": "un cuatriciclo de carga eléctrico diseñado en Londres para optimizar la distribución de paquetes en las ciudades.",
-      "summary_neutral": "El vehículo 'Pedal 4', desarrollado por la firma británica Minimal, obtuvo el máximo galardón en la categoría de diseño de consumo en los premios Dezeen 2026. Diseñado específicamente para evitar el uso de furgonetas en centros urbanos, cuenta con una capacidad de carga de 300 kilogramos y una autonomía de 60 kilómetros.",
+      "headline_es": "Premian a un vehículo de carga eléctrico diseñado para la ciudad",
+      "plain_tldr": "una bicicleta de carga de cuatro ruedas premiada por su eficiencia en la logística urbana.",
+      "summary_neutral": "La empresa británica Minimal ganó un premio en los Dezeen Awards 2026 por su vehículo de carga eléctrico 'Pedal 4'. La unidad está concebida específicamente para la logística urbana con el fin de reemplazar a las furgonetas de reparto tradicionales en espacios reducidos.",
       "key_points": [
-        "El 'Pedal 4' mide 3 metros de largo y ofrece 2,5 metros cúbicos de capacidad de carga.",
-        "Incorpora un motor de asistencia eléctrica de 250W y baterías intercambiables.",
-        "Ya se utiliza en servicios postales británicos, logrando un aumento del 36 por ciento en la eficiencia de entrega por hora frente a las furgonetas tradicionales.",
-        "Los datos de uso operativo se conectan a una plataforma propia llamada FleetOS para futuras mejoras de diseño."
+        "El 'Pedal 4' obtuvo el premio en la categoría de diseño de consumo en los Dezeen Awards 2026.",
+        "El vehículo mide 3 metros de largo, 1 metro de ancho y 1,95 metros de alto, con una capacidad de carga de hasta 300 kilos.",
+        "Utiliza un motor de asistencia eléctrica de 250W y dos baterías extraíbles que otorgan una autonomía de 60 kilómetros.",
+        "En pruebas piloto en Londres, el sistema incrementó en un 36 por ciento las entregas por hora en comparación con vans convencionales."
       ],
-      "framing_comparison": "La cobertura desde Japón destaca con precisión técnica las especificaciones mecánicas del vehículo y su impacto operativo en la reducción del tráfico europeo.",
+      "historical_context": "Surge como respuesta al incremento de furgonetas de reparto y a las restricciones de congestión vehicular en centros urbanos europeos.",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "El medio de origen asiático detalla métricas operativas y datos de rendimiento en pruebas reales en Londres.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -350,11 +462,19 @@
         "pr_vs_critique": "Cobertura informativa",
         "hype_vs_evidence": "Basado en evidencia",
         "primary_source": "Cita fuente primaria",
-        "lens_note": "Aporta datos cuantitativos concretos sobre rendimiento operativo y métricas de uso real."
+        "lens_note": "Aporta cifras operativas concretas de la prueba piloto en Londres."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Reporta sobre un producto premiado utilizando datos provistos por los creadores y pruebas piloto."
       },
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "axismag",
@@ -382,7 +502,7 @@
     {
       "id": "st-1841d74650",
       "topic": "diseno",
-      "subtopic": "Instalaciones",
+      "subtopic": "Arte y tecnología",
       "region": "europa",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
@@ -390,15 +510,18 @@
       "published_at": "2026-12-29T08:57:35+00:00",
       "source_count": 1,
       "lead_image": "https://www.designboom.com/wp-content/dbsub/471571/2026-12-16/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-700-6b223975cd69c-500x400-22b08q85r196.jpg",
-      "headline_es": "Instalación artística convierte textos escritos por visitantes en luz",
-      "plain_tldr": "una obra en Los Ángeles que transforma frases tipeadas por el público en proyecciones lumínicas que simulan desintegrarse.",
-      "summary_neutral": "La artista Zeo Zhang presentó su primera exposición individual en Estados Unidos titulada 'Fugue: On the Weight of Words', desarrollada junto al estudio Actual Objects. La instalación permite a los visitantes ingresar sus sentimientos en un sistema que descompone las letras y las transforma en proyecciones de luz y estructuras cristalinas.",
+      "headline_es": "Una instalación convierte palabras mecanografiadas en luz en Los Ángeles",
+      "plain_tldr": "una obra de arte interactiva en Los Ángeles que transforma texto tipeado en estructuras de luz.",
+      "summary_neutral": "La artista Zeo Zhang presentó su primera exposición individual en EE. UU. titulada 'Fugue: On the Weight of Words' en Los Ángeles. La instalación permite a los visitantes escribir sus sentimientos para que el sistema desintegre las letras en proyecciones lumínicas y físicas.",
       "key_points": [
-        "La muestra se exhibió en el espacio angelino 2N1T3.",
-        "La obra utiliza mapeo de proyección y tiras de LED para simular la gravedad y descomposición del lenguaje escrito.",
-        "El proyecto conceptualiza las frases de los usuarios como elementos sujetos a acumulación y decaimiento físico."
+        "La muestra se exhibe en la plataforma 2N1T3 de Los Ángeles en colaboración con Actual Objects.",
+        "La obra procesa oraciones tipeadas por los asistentes y las descompone en elementos visuales.",
+        "El proyecto emplea mapeo de proyección y tiras de LED."
       ],
-      "framing_comparison": "El medio europeo describe la instalación enfatizando la fusión entre tecnología interactiva, poesía visual y experimentación espacial en Los Ángeles.",
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "El medio expone la propuesta artística enfocándose en la interacción tecnológica y la materialización visual del lenguaje.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -423,11 +546,19 @@
         "pr_vs_critique": "Cobertura informativa",
         "hype_vs_evidence": "Equilibrado",
         "primary_source": "Cita fuente primaria",
-        "lens_note": "Describe objetivamente el funcionamiento técnico y conceptual de la instalación artística."
+        "lens_note": "Informa sobre los aspectos técnicos y conceptuales de la exhibición."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Describe una exposición artística reciente según la gacetilla de la galería."
       },
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "designboom",
@@ -455,7 +586,7 @@
     {
       "id": "st-47578df505",
       "topic": "diseno",
-      "subtopic": "Exhibiciones",
+      "subtopic": "Diseño de productos",
       "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
@@ -463,14 +594,17 @@
       "published_at": "2026-12-28T15:00:00+00:00",
       "source_count": 1,
       "lead_image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866739_lead_400_146442_.jpeg",
-      "headline_es": "Destacan los mejores objetos y diseños de organización de 2026",
-      "plain_tldr": "un balance de productos de diseño industrial centrados en la organización y el orden doméstico o laboral.",
-      "summary_neutral": "La publicación especializada recopila una selección de objetos y proyectos de diseño industrial orientados a resolver problemas de almacenamiento y organización espacial a nivel global.",
+      "headline_es": "Destacan los mejores objetos de organización del año",
+      "plain_tldr": "una selección de los mejores diseños de objetos orientados a la organización.",
+      "summary_neutral": "El medio recopila una serie de proyectos de diseño industrial enfocados en la organización de objetos cotidianos. La selección incluye propuestas globales de diversas agencias de desarrollo de productos.",
       "key_points": [
-        "El relevamiento abarca productos de diseño orientados al orden y la gestión de objetos cotidianos.",
-        "La selección incluye ejemplos de diferentes estudios de diseño a escala internacional."
+        "La categoría recopila soluciones de diseño industrial orientadas al almacenamiento y orden.",
+        "Participan firmas de consultoría y diseño de diferentes regiones del mundo."
       ],
-      "framing_comparison": "El sitio norteamericano presenta un listado comercial curado para sus suscriptores, omitiendo un análisis crítico de la sobreproducción de objetos.",
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "El enfoque agrupa múltiples proyectos comerciales sin profundizar en una sola línea de investigación.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -495,11 +629,19 @@
         "pr_vs_critique": "Comunicado / PR",
         "hype_vs_evidence": "Alto hype",
         "primary_source": "Refrito secundario",
-        "lens_note": "Funciona como un resumen comercial de productos sin auditoría técnica independiente."
+        "lens_note": "Es un listado general de promociones de estudios de diseño."
+      },
+      "pr_originality": {
+        "verdict": "Posible gacetilla replicada",
+        "reason": "Funciona como un resumen comercial de agencias y productos destacados."
       },
       "is_blindspot": true,
       "blindspot_side": "critique_only",
-      "blindspot_reason": "Carece de una mirada crítica sobre la necesidad de consumir más objetos de almacenamiento frente a la acumulación material.",
+      "blindspot_reason": "Falta una mirada crítica sobre la sobreproducción de objetos destinados exclusivamente al almacenamiento.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "core77",
@@ -517,7 +659,7 @@
           "pr_risk": "bajo",
           "original_title": "Best Organizational Objects & Designs Spotted in 2026",
           "snippet": "We've got so much stuff that there's an entire category of product design dedicated to helping us organize that stuff. Here are the best organizational objects and designs we spotted this year, with examples from all over the globe. Note: Some of these projects require Core77 Newsletter access to see. To sign up for free, click here . Honest product design: ",
-          "body_excerpt": "We've got so much stuff that there's an entire category of product design dedicated to helping us organize that stuff. Here are the best organizational objects and designs we spotted this year, with examples from all over the globe. Note: Some of these projects require Core77 Newsletter access to see. To sign up for free, click here . Test it out; it only takes a single click to unsubscribe We partner with teams to deliver fresh thinking and award winning products for passionate audiences.... CARD 79 gives form to future states by converging strategy, brand, and design. We excel in technical... 4DESIGN | www.4design.com.au | +612 9280 4454 4DESIGN are a team of focussed, talented, motivated a... Olivialand Studio, founded by Olivia Blechschmidt, is a boutique industrial design consultancy that ... Unbox Product Design is an international award-winning, full-stack product development firm based in... What is your future in a connected world? We create impactful strategies and build beautiful connec... RKS is an award-winning global product design firm and innovation consultancy specializing in indust... By creating a Core77 account you confirm that you accept the Terms of Use Please enter your email and we will send an email to reset your password. Test it out; it only takes a single click to unsubscribe",
+          "body_excerpt": "We've got so much stuff that there's an entire category of product design dedicated to helping us organize that stuff. Here are the best organizational objects and designs we spotted this year, with examples from all over the globe. Note: Some of these projects require Core77 Newsletter access to see. To sign up for free, click here . Test it out; it only takes a single click to unsubscribe Y Studios is an award-winning Industrial Design and Research consultancy in San Francisco with exten... We specialize in electronic product design and engineering for wearables, electronics, bioscience an... Located in the greater Cleveland, Ohio area, we are an experienced full-service product design firm ... Shark Design is a full service product development company with offices in Hong Kong, Shenzhen (Chin... We are an independently owned design agency that helps teams drive change. Together, we partner wit... Access a product team with over 100 years of Dyson experience. One team, idea to shelf. Hardware is... Shikatani Lacroix Design (SLD) is a Toronto-based strategic design agency with over 35 years of expe... By creating a Core77 account you confirm that you accept the Terms of Use Please enter your email and we will send an email to reset your password. Test it out; it only takes a single click to unsubscribe",
           "image_url": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866739_lead_400_146442_.jpeg",
           "url": "https://www.core77.com/posts/146442/Best-Organizational-Objects-n-Designs-Spotted-in-2026",
           "published_at": "2026-12-28T15:00:00+00:00"
@@ -525,25 +667,28 @@
       ]
     },
     {
-      "id": "st-73eff4b373",
+      "id": "st-9740689d99",
       "topic": "diseno",
-      "subtopic": "Biodiseño",
+      "subtopic": "Diseño de audio",
       "region": "europa",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-29T06:00:00+00:00",
+      "published_at": "2026-12-26T21:35:56+00:00",
       "source_count": 1,
-      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/made-by-insects-ori-orisun-merhav-design_dezeen_2364_sq-1024x1024.jpg",
-      "headline_es": "Lámparas de biopolímero e insectos creadas por Ori Orisun Merhav",
-      "plain_tldr": "objetos de iluminación fabricados con polímeros generados por insectos y tecnología de impresión 3D.",
-      "summary_neutral": "El diseñador Ori Orisun Merhav desarrolló una serie de lámparas utilizando polímeros de laca producidos por insectos, los cuales son modelados e impresos en 3D. El trabajo se sitúa en la intersección entre la experimentación con biomateriales y el diseño de objetos coleccionables.",
+      "lead_image": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-05-1-500x400-22b08q85r968.jpg",
+      "headline_es": "Diseñan una tornamesa de aluminio vertical que reproduce vinilos",
+      "plain_tldr": "un reproductor de vinilos vertical de aluminio desarrollado por exempleados de Apple.",
+      "summary_neutral": "Ruka Studio, fundado por exingenieros de Apple en Los Ángeles, desarrolló el modelo TD-1. Se trata de una tornamesa vertical construida en aluminio mecanizado que permite colgar el dispositivo en la pared o ubicarlo sobre un soporte.",
       "key_points": [
-        "El material base consiste en un polímero de laca fabricado biológicamente por insectos.",
-        "El proceso de fabricación combina técnicas de soplado, moldeado e impresión 3D en capas.",
-        "La obra investiga las aplicaciones estéticas y funcionales de los biomateriales en el diseño de autor."
+        "El dispositivo TD-1 fue creado por exempleados de Apple en Ruka Studio, con sede en Los Ángeles.",
+        "Posee una estructura de aluminio mecanizado de tres pulgadas de ancho.",
+        "Su orientación vertical expone la geometría del disco y el movimiento de la púa."
       ],
-      "framing_comparison": "El medio europeo resalta la innovación material y la categoría de objeto de colección de las piezas sin profundizar en la escalabilidad industrial del proceso.",
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "La cobertura enfatiza la procedencia de los diseñadores y la innovación formal en un electrodoméstico tradicional.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -568,106 +713,40 @@
         "pr_vs_critique": "Cobertura informativa",
         "hype_vs_evidence": "Equilibrado",
         "primary_source": "Cita fuente primaria",
-        "lens_note": "Detalla con precisión el origen biológico del material y el método de fabricación empleado."
+        "lens_note": "Detalla las características físicas y técnicas del reproductor."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Presenta el lanzamiento de un producto tecnológico de diseño industrial."
       },
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
-          "source_id": "dezeen-design",
-          "source_name": "Dezeen (Design)",
+          "source_id": "designboom",
+          "source_name": "Designboom",
           "lang": "en",
           "region": "europa",
           "tier": 2,
           "longform": false,
           "topic": "diseno",
           "bias": "center",
-          "bias_source": "Lanzamientos de diseño industrial y exhibiciones con filtro editorial",
+          "bias_source": "Publicación internacional de arquitectura, diseño industrial, exhibiciones y arte",
           "factuality": "high",
           "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "JP/Politikens Hus (Dinamarca)",
+          "owner_detail": "DAAily / NZZ Mediengruppe",
           "pr_risk": "medio",
-          "original_title": "Biodesign meets collectible objects in the insect resin lights of Ori Orisun Merhav",
-          "snippet": "Insect-made lac polymer is blown, shaped and 3D-printed into intricate layers by designer Ori Orisun Merhav, whose work occupies a rare space between biomaterial experimentation and collectible design. The post Biodesign meets collectible objects in the insect resin lights of Ori Orisun Merhav appeared first on Dezeen .",
-          "body_excerpt": "",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/made-by-insects-ori-orisun-merhav-design_dezeen_2364_sq-1024x1024.jpg",
-          "url": "https://www.dezeen.com/2026/12/29/made-by-insects-ori-orisun-merhav/",
-          "published_at": "2026-12-29T06:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-0d9c7bcd35",
-      "topic": "ia",
-      "subtopic": "Flujos de trabajo",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-25T11:31:54+00:00",
-      "source_count": 1,
-      "lead_image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
-      "headline_es": "Cómo crear y lanzar plugins de Datasette usando plantillas y herramientas de inteligencia artificial",
-      "plain_tldr": "el paso a paso detallado para construir un plugin que convierte matrices JSON en gráficos de línea.",
-      "summary_neutral": "El desarrollador Simon Willison detalla su proceso completo para construir y publicar complementos de Datasette. El flujo de trabajo utiliza una plantilla de cookiecutter, GitHub Actions y asistencia de Claude Code para crear la herramienta.",
-      "key_points": [
-        "El autor explica el procedimiento completo aplicado durante el desarrollo del plugin llamado datasette-sparklines.",
-        "La herramienta permite transformar arreglos numéricos de formato JSON en pequeños gráficos integrados.",
-        "El proceso de desarrollo se apoya en una plantilla específica de cookiecutter y en la automatización mediante GitHub Actions.",
-        "El proyecto final se encuentra publicado en el repositorio PyPI para su uso y prueba en Datasette Lite."
-      ],
-      "framing_comparison": "El artículo ofrece una perspectiva estrictamente técnica y práctica desde la experiencia directa del autor, omitiendo cualquier debate crítico sobre el uso de asistentes de código.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "El autor expone su propio flujo de trabajo con código y herramientas verificables."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Carece de una evaluación crítica sobre la dependencia de herramientas automatizadas en el desarrollo de software.",
-      "articles": [
-        {
-          "source_id": "simon-willison",
-          "source_name": "Simon Willison's Weblog",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "ia",
-          "bias": "center",
-          "bias_source": "Blog técnico independiente de altísima señal sobre LLMs, flujos de trabajo y benchmarks reales",
-          "factuality": "very_high",
-          "ownership_type": "independiente",
-          "owner_detail": "Autor independiente (sin patrocinadores)",
-          "pr_risk": "bajo",
-          "original_title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-          "snippet": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts",
-          "body_excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) . My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . This is a link post by Simon Willison, posted on 25th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-          "image_url": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
-          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-          "published_at": "2026-12-25T11:31:54+00:00"
+          "original_title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
+          "snippet": "developed by former apple engineers, this TD-1 turntable plays vinyl vertically from a slim, machined aluminum body. The post vertical aluminum turntable by ruka studio transforms spinning records into kinetic art appeared first on designboom .",
+          "body_excerpt": "developed by former apple engineers, this TD-1 turntable plays vinyl vertically from a slim, machined aluminum body. A team of former Apple engineers and designers at Los Angeles-based Ruka Studio has developed the TD-1, a vertical turntable that puts spinning vinyl on display. The record player takes the form of a narrow bar of machined aluminum , just three inches wide, from which the tonearm extends across the surface of the disc. With much of the conventional turntable body stripped away, the circular geometry of the record comes into focus, and even the movement of the needle through its grooves becomes part of the visual experience. The upright orientation also opens up some interesting possibilities for where a record player can live within the home. The TD-1 can hang directly on a wall or sit on a slender floor stand that brings the record to around waist height. A smaller tabletop stand accompanies the turntable for those who prefer to keep it among their record collection. Each time the listener puts on a different album, the appearance of the object changes with the color of the vinyl and the artwork at its center. Behind the pared-back industrial design, the team at Ruka Studio had to rethink some of the fundamental mechanics of a record player. A magnetic clamp secures the vinyl against a compact platter, while a belt-drive system isolates the platter from vibrations produced by the motor. The aluminum housing measures 12 inches in height and just 1.6 inches in depth, which gives the entire assembly a surprisingly slim profile when viewed from the side. One of ",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-05-1-500x400-22b08q85r968.jpg",
+          "url": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
+          "published_at": "2026-12-26T21:35:56+00:00"
         }
       ]
     },
@@ -682,15 +761,14 @@
       "published_at": "2026-12-28T12:30:00+00:00",
       "source_count": 1,
       "lead_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "headline_es": "El impacto de la inteligencia artificial en la escritura y la pérdida de confianza en los textos",
-      "plain_tldr": "cómo la masificación de textos generados por inteligencia artificial alteró la credibilidad de la lectura.",
-      "summary_neutral": "La proliferación de textos generados por inteligencia artificial afecta a diversos espacios editoriales, desde sitios de fanfiction hasta páginas de opinión y revistas literarias. Como consecuencia, las editoriales retiran libros y surgen cuestionamientos en la entrega de premios literarios.",
-      "key_points": [
-        "Los contenidos redactados por modelos de lenguaje aparecen en una amplia variedad de publicaciones y plataformas.",
-        "Editoriales tradicionales se han visto obligadas a retirar obras cuyos autores fueron acusados de usar inteligencia artificial.",
-        "Los premios literarios enfrentan cuestionamientos por la posible presencia de textos generados o asistidos por algoritmos."
-      ],
-      "framing_comparison": "El medio adopta un enfoque cultural y escéptico sobre la transformación del ecosistema editorial ante la irrupción tecnológica.",
+      "headline_es": "The year AI broke our faith in the written world",
+      "plain_tldr": "aI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary",
+      "summary_neutral": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being award",
+      "key_points": [],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "Por ahora reportado por The Verge (AI). Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -712,14 +790,22 @@
       ],
       "factuality_summary": "Alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
+        "pr_vs_critique": "Cobertura informativa",
         "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Refrito secundario",
-        "lens_note": "Analiza una tendencia cultural general sin aportar datos primarios propios."
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Nota informativa general sin señales marcadas de comunicado promocional."
       },
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "the-verge-ai",
@@ -755,15 +841,14 @@
       "published_at": "2026-12-28T15:13:10+00:00",
       "source_count": 1,
       "lead_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "headline_es": "Donald Trump no firmará el proyecto de ley sobre exportación de chips de inteligencia artificial",
-      "plain_tldr": "el presidente estadounidense permitirá que la ley de control de exportaciones avance sin su firma oficial.",
-      "summary_neutral": "El presidente Donald Trump anunció que no firmará la legislación destinada a limitar el acceso de China a chips avanzados de inteligencia artificial, aunque permitirá que la normativa se convierta en ley. En una publicación en redes sociales, calificó la medida como desacertada y perjudicial para la relación bilateral.",
-      "key_points": [
-        "La iniciativa legislativa busca restringir la venta de semiconductores avanzados hacia el mercado chino.",
-        "Trump comunicó su decisión a través de la plataforma Truth Social tras un reporte previo de CNBC.",
-        "El mandatario sostuvo que la ley genera un daño serio en los vínculos diplomáticos y comerciales con China."
-      ],
-      "framing_comparison": "La cobertura se concentra en la dimensión política y las declaraciones públicas del mandatario sobre las relaciones bilaterales.",
+      "headline_es": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "plain_tldr": "president Donald Trump says he won't sign an export control bill limiting China's access to advanced AI",
+      "summary_neutral": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious",
+      "key_points": [],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "Por ahora reportado por The Verge (AI). Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -786,13 +871,21 @@
       "factuality_summary": "Alta",
       "disciplinary_lenses": {
         "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Se basa en declaraciones textuales de la máxima autoridad y reportes de agencias."
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Nota informativa general sin señales marcadas de comunicado promocional."
       },
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "the-verge-ai",
@@ -828,14 +921,14 @@
       "published_at": "2026-12-28T06:39:05+00:00",
       "source_count": 1,
       "lead_image": "https://images.theconversation.com/files/779867/original/file-20261221-76-gdut4w.jpg?ixlib=rb-4.1.1&rect=0%2C1%2C8256%2C5504&q=45&auto=format&w=1050&h=700&fit=crop",
-      "headline_es": "El desarrollo de la inteligencia artificial en 2027 frente al dilema de la burbuja o la superinteligencia",
-      "plain_tldr": "un análisis experto sobre el estado y el futuro de los desarrollos tecnológicos proyectados para 2027.",
-      "summary_neutral": "Un análisis académico examina el estado de desarrollo de la inteligencia artificial previsto para el año 2027, planteando interrogantes sobre la sostenibilidad económica del sector y la posible llegada de la superinteligencia.",
-      "key_points": [
-        "El texto plantea un balance entre las expectativas comerciales y la viabilidad técnica de los modelos actuales.",
-        "Se discute la posibilidad de un colapso financiero del sector frente a escenarios de avance exponencial."
-      ],
-      "framing_comparison": "El artículo ofrece una reflexión académica y de largo plazo sobre las expectativas tecnológicas, contrastando con el ritmo diario de la industria.",
+      "headline_es": "La IA en 2027: ¿pincha la burbuja o habrá superinteligencia?",
+      "plain_tldr": "análisis de un experto del desarrollo de la inteligencia artificial en el año 2027",
+      "summary_neutral": "Análisis de un experto del desarrollo de la inteligencia artificial en el año 2027.",
+      "key_points": [],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "Por ahora reportado por The Conversation (ES). Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -858,13 +951,21 @@
       "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
         "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Refrito secundario",
-        "lens_note": "Funciona como un ensayo de opinión especializada sin aportar evidencia empírica directa."
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "pr_originality": {
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
       },
       "is_blindspot": true,
       "blindspot_side": "critique_only",
-      "blindspot_reason": "Se limita a una mirada especulativa sin incorporar datos financieros concretos de las empresas del sector.",
+      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "the-conversation-es",
@@ -890,9 +991,89 @@
       ]
     },
     {
+      "id": "st-06627cfe54",
+      "topic": "ia",
+      "subtopic": "Flujos de trabajo",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-27T12:25:25+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "Publishing Git repos with a static site generator",
+      "plain_tldr": "publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their",
+      "summary_neutral": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static fil",
+      "key_points": [],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "Por ahora reportado por Simon Willison's Weblog. Conviene verificar si otros medios suman cobertura.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "pr_originality": {
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "simon-willison",
+          "source_name": "Simon Willison's Weblog",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "ia",
+          "bias": "center",
+          "bias_source": "Blog técnico independiente de altísima señal sobre LLMs, flujos de trabajo y benchmarks reales",
+          "factuality": "very_high",
+          "ownership_type": "independiente",
+          "owner_detail": "Autor independiente (sin patrocinadores)",
+          "pr_risk": "bajo",
+          "original_title": "Publishing Git repos with a static site generator",
+          "snippet": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+          "body_excerpt": "Publishing Git repos with a static site generator ( via ) Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. This is a link post by Simon Willison, posted on 27th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+          "image_url": "",
+          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+          "published_at": "2026-12-27T12:25:25+00:00"
+        }
+      ]
+    },
+    {
       "id": "st-a75047487f",
       "topic": "filosofia",
-      "subtopic": "Crítica social",
+      "subtopic": "Filosofía contemporánea",
       "region": "europa",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
@@ -900,15 +1081,14 @@
       "published_at": "2026-12-28T04:30:00+00:00",
       "source_count": 1,
       "lead_image": "https://imagenes.elpais.com/resizer/v2/IWOEKB5ZT5H5DCFL2BAFFHSOJU.jpg?auth=54aed74319ec124f5da28da29c7cba2870c373585d0c3b009fc8ba2a8ff1a876",
-      "headline_es": "La socióloga Anne Muxel advierte sobre el uso de la inteligencia artificial en las decisiones políticas",
-      "plain_tldr": "la investigadora señala que cada vez más jóvenes consultan a la inteligencia artificial para decidir su voto.",
-      "summary_neutral": "La investigadora francesa Anne Muxel advierte sobre la creciente tendencia de los jóvenes a consultar a sistemas de inteligencia artificial para definir su voto. Además, señala que existe un temor generalizado sobre el impacto cognitivo de estas herramientas en las próximas generaciones.",
-      "key_points": [
-        "La especialista en política y juventud destaca que amplios sectores juveniles consultan algoritmos para elecciones electorales.",
-        "Muxel advierte sobre el riesgo de un deterioro intelectual colectivo debido a la dependencia tecnológica en el transcurso de dos generaciones.",
-        "La socióloga analiza la percepción de crisis y la idea de un inminente fin del mundo presente en muchos jóvenes."
-      ],
-      "framing_comparison": "El medio prioriza una perspectiva sociológica y humanística sobre los efectos subjetivos de la tecnología en la ciudadanía.",
+      "headline_es": "Anne Muxel, socióloga: “Muchos jovénes piensan que en décadas puede llegar el fin del mundo”",
+      "plain_tldr": "la investigadora francesa, referente en el estudio de política y juventud, sostiene que cada vez más gente le",
+      "summary_neutral": "La investigadora francesa, referente en el estudio de política y juventud, sostiene que cada vez más gente le pregunta a la IA a quien votar y que en dos generaciones corremos el peligro de volvernos tontos",
+      "key_points": [],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "Por ahora reportado por El País (Ideas). Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -931,13 +1111,21 @@
       "factuality_summary": "Alta",
       "disciplinary_lenses": {
         "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Se sustenta en una entrevista directa con una referente académica del área."
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "pr_originality": {
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
       },
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "elpais-ideas",
@@ -963,82 +1151,9 @@
       ]
     },
     {
-      "id": "st-5e50add7e5",
-      "topic": "filosofia",
-      "subtopic": "Estética y ciudad",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "disciplinary",
-      "is_longform": true,
-      "published_at": "2026-12-28T07:44:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://www.revistaanfibia.com/wp-content/uploads/2026/01/Nostalgia-imperial_01Port.jpg",
-      "headline_es": "Declaraciones de Donald Trump tras la captura de Nicolás Maduro y la situación política en Venezuela",
-      "plain_tldr": "donald Trump afirmó que Estados Unidos está a cargo de Venezuela y descartó una transición democrática tradicional.",
-      "summary_neutral": "Un día después de la captura de Nicolás Maduro, el presidente estadounidense Donald Trump concedió una entrevista telefónica en la que afirmó que Estados Unidos asumió el control de la situación. Asimismo, descartó el inicio de una transición democrática inmediata y evitó reconocer a Delcy Rodríguez como autoridad legítima.",
-      "key_points": [
-        "La declaración se produjo tras la captura del mandatario venezolano Nicolás Maduro a comienzos de enero de 2026.",
-        "Trump expresó en la entrevista con The Atlantic que las autoridades estadounidenses se encuentran a cargo del proceso.",
-        "El gobierno de Estados Unidos no avala la legitimidad de Delcy Rodríguez como figura de autoridad real en el país caribeño."
-      ],
-      "framing_comparison": "El medio regional analiza el impacto geopolítico y territorial de la intervención estadounidense desde una perspectiva crítica latinoamericana.",
-      "bias_breakdown": {
-        "left": 100,
-        "center": 0,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "estatal_publico",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Cita textualmente las declaraciones oficiales brindadas a un medio internacional."
-      },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "revista-anfibia",
-          "source_name": "Revista Anfibia",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": true,
-          "topic": "filosofia",
-          "bias": "lean_left",
-          "bias_source": "Ensayos y crónicas de pensamiento contemporáneo, cultura y política desde UNSAM (Argentina)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "Universidad Nacional de San Martín (UNSAM)",
-          "pr_risk": "bajo",
-          "original_title": "Un nuevo mapa para el patio trasero",
-          "snippet": "Publicado el 6 de enero de 2026 Es el día después de la captura de Nicolás Maduro. Donald Trump da una breve entrevista telefónica a The Atlantic. No deja lugar a dudas: lo de Venezuela no abre una transición democrática. Tampoco reconoce a Delcy Rodríguez como autoridad real. “Nosotros estamos a cargo”. El presidente de ... Leer más La entrada Un nuevo mapa",
-          "body_excerpt": "",
-          "image_url": "https://www.revistaanfibia.com/wp-content/uploads/2026/01/Nostalgia-imperial_01Port.jpg",
-          "url": "https://www.revistaanfibia.com/un-nuevo-mapa-para-el-patio-trasero-esferas-de-influencia/",
-          "published_at": "2026-12-28T07:44:00+00:00"
-        }
-      ]
-    },
-    {
       "id": "st-d8056e0363",
       "topic": "filosofia",
-      "subtopic": "Trabajo y cultura",
+      "subtopic": "Capitalismo y trabajo",
       "region": "europa",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
@@ -1046,15 +1161,14 @@
       "published_at": "2026-12-28T17:17:39+00:00",
       "source_count": 1,
       "lead_image": "https://counter.theconversation.com/content/299618/count.gif",
-      "headline_es": "El impacto de la monitorización en el trabajo remoto y la pérdida de colaboración voluntaria",
-      "plain_tldr": "cuando las empresas vigilan la ayuda entre compañeros en entornos remotos, la colaboración deja de ser espontánea.",
-      "summary_neutral": "Un análisis académico examina cómo la supervisión de las conductas de colaboración en modalidad de teletrabajo altera las dinámicas laborales. La investigación señala que la vigilancia corporativa elimina el carácter voluntario de la ayuda mutua y afecta el bienestar general.",
-      "key_points": [
-        "La predisposición de los empleados a colaborar mejora el clima de trabajo en las oficinas y equipos.",
-        "La monitorización de estas conductas, especialmente frecuente en empleos remotos, altera su naturaleza voluntaria.",
-        "El control institucional sobre las interacciones cotidianas erosiona el compañerismo tradicional."
-      ],
-      "framing_comparison": "El artículo aborda la problemática desde la sociología laboral, enfocándose en las consecuencias del control algorítmico y presencial sobre los empleados.",
+      "headline_es": "Trabajo remoto vigilado: ¿el fin del compañerismo en la oficina?",
+      "plain_tldr": "los trabajadores dispuestos a colaborar con sus compañeros mejoran el bienestar general, pero si esa conducta",
+      "summary_neutral": "Los trabajadores dispuestos a colaborar con sus compañeros mejoran el bienestar general, pero si esa conducta pasa a ser monitorizada, especialmente cuando el trabajo se vuelve remoto, deja de ser voluntaria.",
+      "key_points": [],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "Por ahora reportado por The Conversation (ES). Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1077,13 +1191,21 @@
       "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
         "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Refrito secundario",
-        "lens_note": "Presenta consideraciones teóricas sobre el mundo laboral sin datos estadísticos propios."
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "pr_originality": {
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
       },
       "is_blindspot": true,
       "blindspot_side": "critique_only",
-      "blindspot_reason": "Omite la perspectiva empresarial que justifica la supervisión por cuestiones de productividad.",
+      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "the-conversation-es",
@@ -1109,26 +1231,104 @@
       ]
     },
     {
-      "id": "st-2093af1132",
+      "id": "st-53696a4b2e",
       "topic": "filosofia",
-      "subtopic": "Ideas contemporáneas",
+      "subtopic": "Historia de la filosofía",
       "region": "europa",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": true,
-      "published_at": "2026-12-27T04:30:00+00:00",
+      "published_at": "2026-12-28T09:20:19+00:00",
       "source_count": 1,
-      "lead_image": "https://imagenes.elpais.com/resizer/v2/TQS2RP4U75E4NA6GDPLHGRLTVE.jpg?auth=3e9edf158c6c8664b456ea0b70beaeb727244d3ca71260e9e6e2ac6685bce247",
-      "headline_es": "Los seis intelectuales que marcaron el pensamiento global durante el año 2026",
-      "plain_tldr": "un repaso por los economistas, ensayistas y juristas cuyas ideas definieron el debate público del año.",
-      "summary_neutral": "Una selección de pensadores internacionales destaca a figuras clave del debate intelectual durante el año 2026. La lista incluye a los economistas Daron Acemoglu, Mariana Mazzucato e Isabella Weber, a la ensayista Naomi Klein, a la jurista Kimberlé Crenshaw y un reconocimiento general a voces influyentes.",
-      "key_points": [
-        "El listado reúne a tres referentes de la economía global dedicados al estudio de mercados y desarrollo.",
-        "Se reconoce el aporte crítico de la ensayista canadiense Naomi Klein frente a las crisis contemporáneas.",
-        "Se incorpora el trabajo de la abogada estadounidense Kimberlé Crenshaw en el ámbito de los derechos y la justicia.",
-        "La selección destaca corrientes de pensamiento enfocadas en las tensiones sociales y económicas del período."
+      "lead_image": "https://ethic.es/wp-content/uploads/2026/12/quinta-del-sordo.jpg",
+      "headline_es": "La Quinta del Sordo: una casa mental",
+      "plain_tldr": "la Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia",
+      "summary_neutral": "La Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia. Allí Francisco de Goya no se limita a pintar sus pesadillas, sino que levanta el mausoleo de una idea de Europa. La entrada La Quinta del Sordo: una casa mental se publicó primero en Ethic .",
+      "key_points": [],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "Por ahora reportado por Ethic. Conviene verificar si otros medios suman cobertura.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
       ],
-      "framing_comparison": "El medio sintetiza las principales corrientes intelectuales del período mediante una selección de referentes de occidente.",
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "pr_originality": {
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "ethic",
+          "source_name": "Ethic",
+          "lang": "es",
+          "region": "europa",
+          "tier": 1,
+          "longform": true,
+          "topic": "filosofia",
+          "bias": "center",
+          "bias_source": "Pensamiento contemporáneo, filosofía, siglo XXI, capitalismo y crítica cultural en español",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Ethic (Madrid, independiente)",
+          "pr_risk": "bajo",
+          "original_title": "La Quinta del Sordo: una casa mental",
+          "snippet": "La Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia. Allí Francisco de Goya no se limita a pintar sus pesadillas, sino que levanta el mausoleo de una idea de Europa. La entrada La Quinta del Sordo: una casa mental se publicó primero en Ethic .",
+          "body_excerpt": "La Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia. Allí Francisco de Goya no se limita a pintar sus pesadillas, sino que levanta el mausoleo de una idea de Europa. Si quieres apoyar el periodismo de calidad y comprometido puedes hacerte socio de Ethic y recibir en tu casa los 4 números en papel que editamos al año a partir de una cuota mínima de 30 euros , (IVA y gastos de envío a ESPAÑA incluidos). «Goya pinta monstruos porque está viejo, enfermo o deprimido» es lo que tal vez haya calado desde hace años en el imaginario colectivo. Nada más lejos de la realidad. Si pensamos en sus Pinturas Negras en un contexto histórico e intelectual mucho más amplio, se nos abre un paisaje singular, pues lo que se derrumba en la Quinta del Sordo no es solo el ánimo de un hombre: es todo un proyecto de civilización. La Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia . Allí Goya no se limita a pintar sus pesadillas, sino que podríamos decir que levanta el mausoleo de una idea de Europa. Durante buena parte de su vida había sido un hombre de la Ilustración. Más que un revolucionario en el sentido jacobino, había sido un «ilustrado español»: un artista convencido de que el conocimiento, la razón y las reformas podían modernizar una nación anclada en la superstición y el privilegio. Frecuentó los círculos ilustrados de Jovellanos, Ceán Bermúdez, Moratín y Meléndez Valdés. Admiró el reformismo borbónico de Carlos III y contempló con esperanza el despertar intelectual que llegaba desde Francia. La Revolución le horrorizó cua",
+          "image_url": "https://ethic.es/wp-content/uploads/2026/12/quinta-del-sordo.jpg",
+          "url": "https://ethic.es/quinta-del-sordo-goya",
+          "published_at": "2026-12-28T09:20:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-31f645df98",
+      "topic": "filosofia",
+      "subtopic": "Crítica social global",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-24T15:58:39+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.revistaanfibia.com/wp-content/uploads/2026/12/Mileientrevista2.jpg",
+      "headline_es": "Panic reality show",
+      "plain_tldr": "me pregunto qué tipo de reflexión amerita la entrevista de ayer, o si sólo es dieta exclusiva de la voracidad",
+      "summary_neutral": "Me pregunto qué tipo de reflexión amerita la entrevista de ayer, o si sólo es dieta exclusiva de la voracidad digital que nos aqueja y nos agota. De esa infinita sed mal saciada con el agua podrida de “contenidos” capaces de arruinar nuestra sensibilidad para distinguir lo que va",
+      "key_points": [],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "Por ahora reportado por Revista Anfibia. Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -1143,7 +1343,7 @@
       },
       "ownership_breakdown": [
         {
-          "type": "conglomerado_corporativo",
+          "type": "estatal_publico",
           "count": 1,
           "pct": 100
         }
@@ -1151,191 +1351,68 @@
       "factuality_summary": "Alta",
       "disciplinary_lenses": {
         "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Refrito secundario",
-        "lens_note": "Elabora un balance cultural basado en la trayectoria pública de pensadores reconocidos."
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "pr_originality": {
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
       },
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
-          "source_id": "elpais-ideas",
-          "source_name": "El País (Ideas)",
+          "source_id": "revista-anfibia",
+          "source_name": "Revista Anfibia",
           "lang": "es",
-          "region": "europa",
+          "region": "america_sur",
           "tier": 1,
           "longform": true,
           "topic": "filosofia",
           "bias": "lean_left",
-          "bias_source": "Suplemento semanal de ensayos filosóficos, debates contemporáneos y teoría social",
+          "bias_source": "Ensayos y crónicas de pensamiento contemporáneo, cultura y política desde UNSAM (Argentina)",
           "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Grupo PRISA (España)",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "Universidad Nacional de San Martín (UNSAM)",
           "pr_risk": "bajo",
-          "original_title": "Seis pensadores que marcaron el año 2026",
-          "snippet": "Tres economistas —el Nobel turco Daron Acemoglu; la italoestadounidense Mariana Mazzucato y la alemana Isabella Weber —, una gran ensayista — la canadiense Naomi Klein — y una abogada estadounidense, negra y visionaria —Kimberlé Crenshaw —, son los intelectuales que marcaron el año que se va. En esta ocasión, además, nos permitimos sumar a la lista, de maner",
-          "body_excerpt": "",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/TQS2RP4U75E4NA6GDPLHGRLTVE.jpg?auth=3e9edf158c6c8664b456ea0b70beaeb727244d3ca71260e9e6e2ac6685bce247",
-          "url": "https://elpais.com/ideas/2026-12-27/seis-pensadores-que-marcaron-el-ano-2026.html",
-          "published_at": "2026-12-27T04:30:00+00:00"
+          "original_title": "Panic reality show",
+          "snippet": "Me pregunto qué tipo de reflexión amerita la entrevista de ayer, o si sólo es dieta exclusiva de la voracidad digital que nos aqueja y nos agota. De esa infinita sed mal saciada con el agua podrida de “contenidos” capaces de arruinar nuestra sensibilidad para distinguir lo que vale la pena de lo que no. ... Leer más La entrada Panic reality show se publicó p",
+          "body_excerpt": "El mano a mano de Milei y Rosemblat fue un win-win para los protagonistas y abre la pregunta por el significado de la entrevista de cara a los destinos colectivos del país. En lugar de leerse como un duelo de fuerzas, en línea con la expectativa generada por el acontecimiento, proponemos leer seis síntomas de un momento bisagra en el que se reperfilan el Presidente, la palabra pública, y la Argentina del 2027.",
+          "image_url": "https://www.revistaanfibia.com/wp-content/uploads/2026/12/Mileientrevista2.jpg",
+          "url": "https://www.revistaanfibia.com/entrevista-milei-rosemblat-panic-reality-show/",
+          "published_at": "2026-12-24T15:58:39+00:00"
         }
       ]
     },
     {
-      "id": "st-7018e373bd",
+      "id": "st-bec051b088",
       "topic": "gobiernos",
-      "subtopic": "Geopolítica",
+      "subtopic": "Geopolítica global",
       "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-29T08:11:16+00:00",
+      "published_at": "2026-12-29T01:41:10+00:00",
       "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Legisladores y expertos de EE.UU. cuestionan la afirmación de Trump sobre una amenaza mortal de Cuba",
-      "plain_tldr": "analiza los cuestionamientos a los dichos de Trump sobre Cuba.",
-      "summary_neutral": "Diversos legisladores y expertos estadounidenses cuestionaron la afirmación del presidente Donald Trump acerca de una supuesta amenaza mortal proveniente de Cuba. La postura generó dudas en el ámbito político y especializado del país del norte.",
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+      "headline_es": "Demócratas evalúan limitar fondos militares tras ataques de Trump a Cuba",
+      "plain_tldr": "legisladores demócratas insatisfechos con los ataques a Cuba que amenazan con frenar financiamiento.",
+      "summary_neutral": "Altos dirigentes demócratas manifestaron su disconformidad con las justificaciones del gobierno de Donald Trump sobre los ataques recientes a Cuba. En respuesta, amenazaron con restringir el financiamiento militar destinado a estas operaciones.",
       "key_points": [
-        "Legisladores y expertos de Estados Unidos pusieron en duda la caracterización de Cuba como una amenaza mortal hecha por Trump.",
-        "El posicionamiento oficial norteamericano enfrenta objeciones internas sobre la veracidad del riesgo planteado."
+        "Demócratas principales cuestionan la justificación oficial del gobierno de Trump.",
+        "Se evalúa limitar el financiamiento militar en el Congreso.",
+        "Los ataques a Cuba generan tensión institucional en Estados Unidos."
       ],
-      "framing_comparison": "El reporte de Reuters (Global) se limita a consignar el cuestionamiento de los actores estadounidenses sin agregar mayores detalles sobre la respuesta de la administración.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "reuters-gn",
-          "source_name": "Reuters (Global)",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
-          "factuality": "very_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Thomson Reuters Corporation",
-          "pr_risk": "bajo",
-          "original_title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
-          "snippet": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba Reuters",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
-          "published_at": "2026-12-29T08:11:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-4957a81fec",
-      "topic": "gobiernos",
-      "subtopic": "Comercio global",
-      "region": "asia_oriental",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-29T09:27:21.472488+00:00",
-      "source_count": 1,
-      "lead_image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F7%2F4%2F8%2F13678473-2-eng-GB%2F2ea10010ae21-2021-03-05T093553Z_686935660_RC2X4M92ABMN_RTRMADP_3_SINGAPORE-BUSINESS-2-.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-      "headline_es": "Tailandia endurece los controles a las importaciones baratas en una reforma del comercio electrónico",
-      "plain_tldr": "informa sobre las nuevas barreras de Tailandia a las compras online económicas.",
-      "summary_neutral": "Tailandia decidió implementar mayores barreras para frenar el ingreso de importaciones baratas en el marco de una renovación y control de su sector de comercio electrónico.",
-      "key_points": [
-        "Tailandia adoptó medidas para elevar las restricciones a las importaciones de bajo costo.",
-        "La modificación forma parte de una transformación en la regulación del comercio electrónico local."
-      ],
-      "framing_comparison": "Nikkei Asia aborda la medida desde una perspectiva regional enfocada en el impacto normativo dentro del mercado asiático.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "nikkei-asia",
-          "source_name": "Nikkei Asia",
-          "lang": "en",
-          "region": "asia_oriental",
-          "tier": 1,
-          "longform": false,
-          "topic": "ia",
-          "bias": "center",
-          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
-          "factuality": "very_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Nikkei Inc. (Japón)",
-          "pr_risk": "bajo",
-          "original_title": "Thailand raises barriers to cheap imports in e-commerce shake-up",
-          "snippet": "",
-          "body_excerpt": "",
-          "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F7%2F4%2F8%2F13678473-2-eng-GB%2F2ea10010ae21-2021-03-05T093553Z_686935660_RC2X4M92ABMN_RTRMADP_3_SINGAPORE-BUSINESS-2-.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-          "url": "https://asia.nikkei.com/business/retail/thailand-raises-barriers-to-cheap-imports-in-e-commerce-shake-up",
-          "published_at": "2026-12-29T09:27:21.472488+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-bec7e2627e",
-      "topic": "gobiernos",
-      "subtopic": "Conflictos armados",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-29T05:11:42+00:00",
-      "source_count": 1,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg",
-      "headline_es": "La ONU advierte por reportes alarmantes en Sudán ante el temor de un conflicto transfronterizo",
-      "plain_tldr": "cuenta que la ONU alerta sobre desplazados y víctimas cerca de la frontera con Etiopía.",
-      "summary_neutral": "El jefe humanitario de la Organización de las Naciones Unidas expresó su profunda preocupación por los reportes alarmantes provenientes de Sudán. Crecen los temores de un conflicto que se expanda a través de la frontera debido a los combates cerca de Etiopía.",
-      "key_points": [
-        "La ONU alertó sobre una situación preocupante de víctimas y desplazados en Sudán.",
-        "Los enfrentamientos se registran en las inmediaciones de la frontera con Etiopía.",
-        "Miles de personas debieron huir de la zona a causa de la escalada de la violencia."
-      ],
-      "framing_comparison": "La BBC News (World) enfatiza el rol de advertencia del organismo internacional y la dimensión humanitaria de la crisis de desplazamiento en la región.",
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "La cobertura se centra en la reacción parlamentaria en Estados Unidos frente a una acción militar ejecutada por el Ejecutivo.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1357,9 +1434,14 @@
       ],
       "factuality_summary": "Alta",
       "disciplinary_lenses": null,
+      "pr_originality": null,
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "bbc-world",
@@ -1375,34 +1457,113 @@
           "ownership_type": "estatal_publico",
           "owner_detail": "British Broadcasting Corporation (Reino Unido)",
           "pr_risk": "bajo",
-          "original_title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-          "snippet": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "original_title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "snippet": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
           "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-29T05:11:42+00:00"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T01:41:10+00:00"
         }
       ]
     },
     {
-      "id": "st-9eadca5592",
+      "id": "st-a5bba9e317",
       "topic": "gobiernos",
-      "subtopic": "Economía internacional",
-      "region": "america_norte",
+      "subtopic": "Crisis políticas",
+      "region": "europa",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-29T04:10:44+00:00",
+      "published_at": "2026-12-29T00:02:30+00:00",
+      "source_count": 1,
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
+      "headline_es": "El fallido regreso de Hasina pone a prueba la apuesta de India en Bangladesh",
+      "plain_tldr": "cómo el frustrado retorno de Hasina complica la estrategia de India con la Liga Awami y Dhaka.",
+      "summary_neutral": "El intento fallido de retorno de Hasina expone la estrategia de India respecto a la Liga Awami y genera tensiones diplomáticas con las autoridades de Dhaka.",
+      "key_points": [
+        "El regreso frustrado de Hasina evidencia riesgos en la política exterior de India.",
+        "La situación afecta los vínculos bilaterales con Bangladesh y el gobierno en Dhaka.",
+        "Se pone bajo escrutinio el respaldo previo al sector político de Hasina."
+      ],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "El medio destaca la repercusión regional de los movimientos políticos internos en Bangladesh y el rol de India.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "estatal_publico",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "pr_originality": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "bbc-world",
+          "source_name": "BBC News (World)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / High Factuality)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "British Broadcasting Corporation (Reino Unido)",
+          "pr_risk": "bajo",
+          "original_title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "snippet": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+          "body_excerpt": "",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T00:02:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-5af64770a5",
+      "topic": "gobiernos",
+      "subtopic": "Economía internacional",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-29T10:36:18.463207+00:00",
       "source_count": 1,
       "lead_image": "",
-      "headline_es": "Las acciones mineras de Indonesia caen tras la imposición de un nuevo gravamen gubernamental del 60%",
-      "plain_tldr": "explica la caída de las acciones mineras indonesias por un nuevo impuesto.",
-      "summary_neutral": "Las acciones de las empresas mineras en Indonesia sufrieron una baja importante en sus cotizaciones tras la oficialización de una nueva normativa gubernamental que establece un impuesto del 60%.",
+      "headline_es": "Acciones de China Vanke caen a mínimo histórico por plan de reestructuración de deuda",
+      "plain_tldr": "la caída bursátil de China Vanke tras anunciar un millonario plan para reestructurar pasivos.",
+      "summary_neutral": "Las acciones de la empresa China Vanke alcanzaron un valor mínimo histórico tras el anuncio de un plan de reestructuración de deuda por 1.900 millones de dólares.",
       "key_points": [
-        "El gobierno indonesio dispuso un nuevo impuesto del 60% que afecta al sector minero.",
-        "Como reacción inmediata en los mercados, las acciones de las mineras locales registraron una caída."
+        "Las acciones de China Vanke llegaron a su nivel más bajo.",
+        "El plan involucra una reestructuración de deuda por 1.900 millones de dólares."
       ],
-      "framing_comparison": "El reporte de Reuters se centra estrictamente en la reacción financiera inmediata de las acciones frente al cambio normativo estatal.",
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "La información aborda de manera directa el impacto financiero en el mercado bursátil asiático.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1424,120 +1585,61 @@
       ],
       "factuality_summary": "Muy alta",
       "disciplinary_lenses": null,
+      "pr_originality": null,
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
-          "source_id": "reuters-gn",
-          "source_name": "Reuters (Global)",
+          "source_id": "nikkei-asia",
+          "source_name": "Nikkei Asia",
           "lang": "en",
-          "region": "america_norte",
+          "region": "asia_oriental",
           "tier": 1,
           "longform": false,
           "topic": "gobiernos",
           "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
+          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
           "factuality": "very_high",
           "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Thomson Reuters Corporation",
+          "owner_detail": "Nikkei Inc. (Japón)",
           "pr_risk": "bajo",
-          "original_title": "Indonesian mining shares drop after new 60% government levy ruling - Reuters",
-          "snippet": "Indonesian mining shares drop after new 60% government levy ruling Reuters",
+          "original_title": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
+          "snippet": "",
           "body_excerpt": "",
           "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5",
-          "published_at": "2026-12-29T04:10:44+00:00"
+          "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
+          "published_at": "2026-12-29T10:36:18.463207+00:00"
         }
       ]
     },
     {
-      "id": "st-aadce89056",
-      "topic": "argentina",
-      "subtopic": "Universidad y ciencia",
-      "region": "america_sur",
+      "id": "st-a323be0004",
+      "topic": "gobiernos",
+      "subtopic": "Comercio global",
+      "region": "africa",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-29T02:06:00+00:00",
+      "published_at": "2026-12-29T11:54:23+00:00",
       "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Un investigador del CONICET reconstruye la expansión territorial argentina del siglo XIX con mapas inéditos",
-      "plain_tldr": "muestra cómo un investigador del CONICET analizó la expansión territorial del siglo XIX.",
-      "summary_neutral": "Un científico perteneciente al CONICET logró reconstruir la expansión territorial de la Argentina durante el siglo XIX utilizando material cartográfico que no había sido publicado hasta el momento.",
+      "lead_image": "https://cdn.dailymaverick.co.za/i/h-Nj4f96FHqLtfeg4DocEpYLG5Q=/1600x0/smart/filters:strip_exif()/file/authors/1798070057988882122.jpg",
+      "headline_es": "Reclaman que mineras de oro reparen la infraestructura colapsada de Johannesburgo",
+      "plain_tldr": "la responsabilidad histórica de las mineras de oro en la crisis de infraestructura urbana.",
+      "summary_neutral": "Un análisis sostiene que el colapso infrastructural en Johannesburgo proviene de legados coloniales y extracción descontrolada, por lo que las empresas mineras históricas deben responsabilizarse por las reparaciones.",
       "key_points": [
-        "El trabajo fue desarrollado por un investigador del CONICET.",
-        "La investigación se basó en el análisis de mapas inéditos para estudiar el avance territorial argentino en el siglo XIX."
+        "Johannesburgo sufre un colapso de su infraestructura acumulado por décadas.",
+        "Se apunta a los legados coloniales y a la extracción minera desregulada.",
+        "Se exige a los beneficiarios históricos del oro que aporten a la reparación urbana."
       ],
-      "framing_comparison": "El medio local argentino destaca la producción científica nacional y el rescate de fuentes documentales históricas.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "editorial_especializada",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "cultura-uni-ar",
-          "source_name": "Universidad, Ciencia y Cultura AR/BA",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "center",
-          "bias_source": "Cobertura cruzada de universidad pública, ciencia, exhibiciones y cultura en Argentina y CABA",
-          "factuality": "high",
-          "ownership_type": "editorial_especializada",
-          "owner_detail": "Agregación verificada de medios argentinos",
-          "pr_risk": "bajo",
-          "original_title": "Un investigador del CONICET reconstruyó la expansión territorial argentina del siglo XIX con mapas inéditos - ADNSUR",
-          "snippet": "Un investigador del CONICET reconstruyó la expansión territorial argentina del siglo XIX con mapas inéditos ADNSUR",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd1hOTjc2dXk4eVFtZ2dDZG8zWG1UVS15c0N6OTBmQWlpYlhrRVAxTktlYTA0SXc4RjFTeTB6OG9IQkQxY1dBS19ualVGeGUzWkx3QmJ2RVFSMC1EM3B5MmZyS1NyQXVwSVVfV2c2eGJvTGRLNGlkNFQ3RTEza1BKb213OHAweV9EZHFXN3hvRFdRSldHdGpUMHpnLUJHbEljRk1SaWVPX1R4ck1xeXlWR1JmR0RqQjF5Qmsza1ZGZFc2c3BjdWFUbHBhSGg3cWVsQ1RpTUtJNWFVTlBBb3ZtVk82TEp1dGFxUjlwWWtZOXJBelBNd1ZPNmlQYU8?oc=5",
-          "published_at": "2026-12-29T02:06:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-ca4facbdcb",
-      "topic": "argentina",
-      "subtopic": "Política nacional",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-28T15:00:57+00:00",
-      "source_count": 1,
-      "lead_image": "https://static.eldiario.es/clip/58e1e88c-bedb-48c0-ab20-e381d53b66b2_16-9-discover-aspect-ratio_default_1143368.jpg",
-      "headline_es": "Milei viaja a Estados Unidos para reunirse con Trump en medio de tensiones y posturas sobre Cuba",
-      "plain_tldr": "detalla el viaje de Milei a EE.UU. para encontrarse con Trump y su postura sobre Cuba.",
-      "summary_neutral": "El presidente argentino viajará este lunes rumbo a Estados Unidos para participar en una cena de mandatarios organizada por Donald Trump. El mandatario nacional ofreció colaborar con la situación de Cuba, mientras que funcionarios de su entorno como Santiago Caputo plantearon posturas más duras hacia el régimen de la isla.",
-      "key_points": [
-        "Javier Milei parte este lunes hacia EE.UU. para reunirse con Donald Trump en Mar-a-Lago.",
-        "El Ejecutivo argentino ofreció colaboración respecto a la situación en Cuba sin especificar detalles.",
-        "Santiago Caputo se pronunció públicamente sobre la necesidad de destruir el régimen cubano."
-      ],
-      "framing_comparison": "elDiarioAR vincula el viaje presidencial con la alineación geopolítica internacional y las declaraciones de funcionarios locales sobre la política exterior hacia Cuba.",
+      "historical_context": "La ciudad arrastra problemas estructurales vinculados a su desarrollo económico histórico basado en la minería extractiva.",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "El artículo enfatiza la dimensión de responsabilidad histórica y de justicia distributiva frente al deterioro urbano.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -1559,9 +1661,165 @@
       ],
       "factuality_summary": "Alta",
       "disciplinary_lenses": null,
+      "pr_originality": null,
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "dailymaverick",
+          "source_name": "Daily Maverick",
+          "lang": "en",
+          "region": "africa",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "lean_left",
+          "bias_source": "MBFC (Left-Center / High Factuality — periodismo investigativo sudafricano)",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Daily Maverick (independiente por membresías, Sudáfrica)",
+          "pr_risk": "bajo",
+          "original_title": "Johannesburg made them rich, so gold miners have a duty to help fix it",
+          "snippet": "Johannesburg’s compounding infrastructural collapse stems from colonial legacies and decades of unchecked extraction, and it is the historical mining beneficiaries that must be held accountable for repairing the city’s infrastructure.",
+          "body_excerpt": "Enter your email below and we'll send you a one-time pin to log in. Johannesburgâs compounding infrastructural collapse stems from colonial legacies and decades of unchecked extraction, and it is the historical mining beneficiaries that must be held accountable for repairing the cityâs infrastructure.",
+          "image_url": "https://cdn.dailymaverick.co.za/i/h-Nj4f96FHqLtfeg4DocEpYLG5Q=/1600x0/smart/filters:strip_exif()/file/authors/1798070057988882122.jpg",
+          "url": "https://www.dailymaverick.co.za/opinionista/2026-12-29-johannesburg-made-them-rich-so-gold-miners-have-a-duty-to-help-fix-it/",
+          "published_at": "2026-12-29T11:54:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-0e674695cd",
+      "topic": "argentina",
+      "subtopic": "Universidad pública",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-29T05:44:07+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "La Universidad de Buenos Aires creó una cátedra libre en homenaje a Jorge Luis Borges",
+      "plain_tldr": "la creación de un espacio académico en la UBA dedicado a la obra y figura de Jorge Luis Borges.",
+      "summary_neutral": "La Universidad de Buenos Aires formalizó la creación de una Cátedra Libre dedicada a la figura y la obra de Jorge Luis Borges.",
+      "key_points": [
+        "La UBA impulsó la apertura de una nueva cátedra libre.",
+        "El espacio académico rinde homenaje a Jorge Luis Borges."
+      ],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "La noticia destaca un acontecimiento de carácter cultural e institucional dentro del ámbito universitario argentino.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "editorial_especializada",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "pr_originality": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "cultura-uni-ar",
+          "source_name": "Universidad, Ciencia y Cultura AR/BA",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "center",
+          "bias_source": "Cobertura cruzada de universidad pública, ciencia, exhibiciones y cultura en Argentina y CABA",
+          "factuality": "high",
+          "ownership_type": "editorial_especializada",
+          "owner_detail": "Agregación verificada de medios argentinos",
+          "pr_risk": "bajo",
+          "original_title": "La UBA creó una Cátedra Libre dedicada a Jorge Luis Borges - Trama Educativa",
+          "snippet": "La UBA creó una Cátedra Libre dedicada a Jorge Luis Borges Trama Educativa",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeHJDbU1aRUhlbnpvUHJUTzNLQjQ2VVJQTUp4ZWFLQVVDbks1dUpsYmhzM2VVdjM5S0h6b3lHby1ZQUhFT3dCeWxDbW5SUkdLXzNhbjJoOFRQcVlIYmJqMTlUYU9TNlcwRG1KWVRNWVRVUnE2aHA3YkMxc1Jvekd0MTBHZm9QZzZtVkhCQjJB?oc=5",
+          "published_at": "2026-12-29T05:44:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-ca4facbdcb",
+      "topic": "argentina",
+      "subtopic": "Política nacional",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-28T15:00:57+00:00",
+      "source_count": 1,
+      "lead_image": "https://static.eldiario.es/clip/58e1e88c-bedb-48c0-ab20-e381d53b66b2_16-9-discover-aspect-ratio_default_1143368.jpg",
+      "headline_es": "Milei viaja a Estados Unidos para reunirse con Trump en medio de tensiones con Cuba",
+      "plain_tldr": "el viaje presidencial a Mar-a-Lago para participar de una cena y abordar el conflicto en Cuba.",
+      "summary_neutral": "El presidente Javier Milei viajará a Estados Unidos para participar en una cena de mandatarios organizada por Donald Trump. El mandatario argentino ofreció colaborar con la situación en Cuba, mientras que funcionarios de su entorno expresaron una postura más dura contra el régimen de la isla.",
+      "key_points": [
+        "El Presidente parte hacia Estados Unidos para un encuentro con Donald Trump en Mar-a-Lago.",
+        "Se ofreció colaboración para la situación en Cuba sin especificar detalles operativos.",
+        "Santiago Caputo se posicionó a favor de la destrucción del régimen cubano."
+      ],
+      "historical_context": "El viaje se produce en un escenario de escalada militar y amenazas geopolíticas encabezadas por Estados Unidos contra Cuba.",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "El medio vincula la agenda internacional del Ejecutivo con los posicionamientos ideológicos y discursivos de la administración local frente a aliados externos.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "pr_originality": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "eldiarioar",
@@ -1587,74 +1845,6 @@
       ]
     },
     {
-      "id": "st-fbafd43ede",
-      "topic": "argentina",
-      "subtopic": "CABA y urbanismo",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-28T22:35:34+00:00",
-      "source_count": 1,
-      "lead_image": "https://static.eldiario.es/clip/42932647-ccea-49c5-87bb-37f70185f600_16-9-discover-aspect-ratio_default_0.jpg",
-      "headline_es": "La pobreza en la Ciudad de Buenos Aires afecta a más de medio millón de personas y golpea a la infancia",
-      "plain_tldr": "indica que la pobreza en CABA subió al 18,4% y afecta con fuerza a los niños.",
-      "summary_neutral": "Durante el tercer trimestre de 2026, la pobreza en la Ciudad de Buenos Aires trepó al 18,4% de la población, lo que equivale a unas 565.000 personas. El indicador creció 2,2 puntos porcentuales interanuales, con un impacto más marcado en los hogares que no cubren bienes y servicios básicos, afectando especialmente a niños y adolescentes.",
-      "key_points": [
-        "La pobreza porteña alcanzó al 18,4% de los habitantes en el tercer trimestre de 2026.",
-        "El número de personas afectadas asciende a aproximadamente 565.000 en la Ciudad.",
-        "El incremento interanual fue de 2,2 puntos porcentuales, con mayor incidencia en niños y niñas."
-      ],
-      "framing_comparison": "elDiarioAR pone el foco en la dimensión social de las estadísticas urbanas y el deterioro de las condiciones de vida de los menores en el distrito.",
-      "bias_breakdown": {
-        "left": 100,
-        "center": 0,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "articles": [
-        {
-          "source_id": "eldiarioar",
-          "source_name": "elDiarioAR",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_left",
-          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
-          "pr_risk": "bajo",
-          "original_title": "La pobreza en la Ciudad alcanza a más de medio millón de personas y crece entre niños y niñas",
-          "snippet": "El indicador aumentó 2,2 puntos porcentuales en un año. El deterioro se concentró en los hogares que no logran cubrir todos los bienes y servicios básicos y golpeó especialmente a niños y adolescentes. La pobreza volvió a crecer en la Ciudad de Buenos Aires. Durante el tercer trimestre de 2026 alcanzó al 18,4% de la población porteña, unas 565.000 personas, ",
-          "body_excerpt": "",
-          "image_url": "https://static.eldiario.es/clip/42932647-ccea-49c5-87bb-37f70185f600_16-9-discover-aspect-ratio_default_0.jpg",
-          "url": "https://www.eldiarioar.com/economia/pobreza-ciudad-alcanza-medio-millon-personas-crece-ninos-ninas_1_13763277.html",
-          "published_at": "2026-12-28T22:35:34+00:00"
-        }
-      ]
-    },
-    {
       "id": "st-66257bd55a",
       "topic": "argentina",
       "subtopic": "Economía real",
@@ -1665,14 +1855,17 @@
       "published_at": "2026-12-28T21:30:00+00:00",
       "source_count": 1,
       "lead_image": "https://cenital.com/wp-content/uploads/2025/04/1729803007241024126-1200x854.jpg",
-      "headline_es": "Las ventas en los supermercados argentinos cayeron un 4,9% durante el mes de octubre",
-      "plain_tldr": "muestra que las ventas en supermercados bajaron un 4,9% en octubre.",
-      "summary_neutral": "El nivel de ventas registrado en los supermercados de la Argentina experimentó una retracción del 4,9% durante el mes de octubre, según datos difundidos por Cenital.",
+      "headline_es": "Las ventas en supermercados cayeron un 4,9 por ciento durante el mes de octubre",
+      "plain_tldr": "la contracción interanual en el volumen de ventas registrado en supermercados en octubre.",
+      "summary_neutral": "Un informe económico indicó que las ventas en los supermercados del país experimentaron una caída del 4,9% durante el mes de octubre.",
       "key_points": [
-        "Las ventas en supermercados mostraron una caída intermensual o interanual del 4,9%.",
-        "El dato refleja la contracción del consumo en el sector minorista durante octubre."
+        "El consumo en supermercados mostró un retroceso interanual en octubre.",
+        "La caída se ubicó en el orden del 4,9 por ciento."
       ],
-      "framing_comparison": "Cenital agrupa este indicador dentro de un panorama general que incluye la caída del consumo y la coyuntura económica del período.",
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "El reporte prioriza los indicadores de contracción del consumo interno dentro del panorama macroeconómico actual.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1694,9 +1887,14 @@
       ],
       "factuality_summary": "Alta",
       "disciplinary_lenses": null,
+      "pr_originality": null,
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "cenital",
@@ -1714,10 +1912,85 @@
           "pr_risk": "bajo",
           "original_title": "En octubre, las ventas en supermercados cayeron un 4,9%",
           "snippet": "Esto es algo de lo que vas a encontrar hoy: ataque a Cuba y sus repercusiones, caída del consumo, parálisis de obras y daminificados por $LIBRA.",
-          "body_excerpt": "Usá este botón para cambiar entre claro, oscuro y automático. Abrí el menú y tocá el ícono del sol junto al buscador para cambiar de tema. Tocá este botón para cambiar entre claro, oscuro y automático. Esto es algo de lo que vas a encontrar hoy: ataque a Cuba y sus repercusiones, caída del consumo, parálisis de obras y daminificados por $LIBRA.",
+          "body_excerpt": "Usá este botón para cambiar entre claro, oscuro y automático. Abrí el menú y tocá el ícono del sol junto al buscador para cambiar de tema. Tocá este botón para cambiar entre claro, oscuro y automático. Esto es algo de lo que vas a encontrar hoy: ataque a Cuba y sus repercusiones, caída del consumo, parálisis de obras y daminificados por $LIBRA. Buenas, ¿cómo va? Antes de empezar, un aviso: durante enero, #AntesDeMañana descansa. La cobertura periodística diaria de Cenital la vas a encontrar en #PrimeraMañana : ahí voy a estar cubriendo a Flor Halfon durante sus vacaciones. Ya te podés ir suscribiendo desde acá . Esto es algo de lo que pasó hoy: el ataque a Cuba y sus repercusiones; la caída del consumo; la parálisis de las obras iniciadas con el Fondo de Infraestructura Hídrica; damnificados por $LIBRA buscan llegar a la CSJN. Leer este mail te va a llevar tres minutos y medio. Si te gusta Antes de mañana podés suscribirte y recibirlo en tu casilla de lunes a viernes.",
           "image_url": "https://cenital.com/wp-content/uploads/2025/04/1729803007241024126-1200x854.jpg",
           "url": "https://cenital.com/en-octubre-las-ventas-en-supermercados-cayeron-un-49/",
           "published_at": "2026-12-28T21:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-fbafd43ede",
+      "topic": "argentina",
+      "subtopic": "CABA y urbanismo",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-28T22:35:34+00:00",
+      "source_count": 1,
+      "lead_image": "https://static.eldiario.es/clip/42932647-ccea-49c5-87bb-37f70185f600_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "La pobreza en la Ciudad de Buenos Aires afecta a más de medio millón de personas",
+      "plain_tldr": "el incremento de la pobreza en CABA con mayor incidencia en niños y niñas.",
+      "summary_neutral": "Registros recientes indican que la pobreza en la Ciudad de Buenos Aires supera a más de medio millón de habitantes, con un incremento particular en los sectores de niños y niñas.",
+      "key_points": [
+        "La pobreza urbana en CABA alcanza a más de 500.000 personas.",
+        "Se registra un crecimiento sostenido del indicador entre los niños y niñas."
+      ],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "La cobertura enfatiza las estadísticas de vulnerabilidad social y el impacto en la infancia dentro del distrito porteño.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "pr_originality": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "lean_left",
+          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "original_title": "La pobreza en la Ciudad alcanza a más de medio millón de personas y crece entre niños y niñas",
+          "snippet": "El indicador aumentó 2,2 puntos porcentuales en un año. El deterioro se concentró en los hogares que no logran cubrir todos los bienes y servicios básicos y golpeó especialmente a niños y adolescentes. La pobreza volvió a crecer en la Ciudad de Buenos Aires. Durante el tercer trimestre de 2026 alcanzó al 18,4% de la población porteña, unas 565.000 personas, ",
+          "body_excerpt": "Por favor, actualiza tus datos de pago para que podamos renovar tu suscripción y sigas siendo socia/o de elDiario.es. Tu tarjeta caduca el . Te seguimos necesitando, . Parece que tuviste problemas para darte de alta como socio/a en elDiario.es. Termina el proceso en solo unos minutos. Te necesitamos más que nunca. Tus datos de pago son erróneos o incompletos. Actualiza tus datos para renovar la cuota y no causar baja como socio/a de elDiario.es",
+          "image_url": "https://static.eldiario.es/clip/42932647-ccea-49c5-87bb-37f70185f600_16-9-discover-aspect-ratio_default_0.jpg",
+          "url": "https://www.eldiarioar.com/economia/pobreza-ciudad-alcanza-medio-millon-personas-crece-ninos-ninas_1_13763277.html",
+          "published_at": "2026-12-28T22:35:34+00:00"
         }
       ]
     }
@@ -1790,7 +2063,7 @@
       "factuality": "high",
       "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 2,
+      "articles_fetched": 1,
       "error": ""
     },
     {
@@ -1807,7 +2080,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 4,
+      "articles_fetched": 3,
       "error": ""
     },
     {
@@ -1824,9 +2097,9 @@
       "owner_detail": "Magazine House (Tokio, Japón)",
       "factuality": "high",
       "pr_risk": "medio",
-      "status": "ok",
-      "articles_fetched": 10,
-      "error": ""
+      "status": "error",
+      "articles_fetched": 0,
+      "error": "Exceeded 30 redirects."
     },
     {
       "id": "bustler-competitions",
@@ -1858,9 +2131,9 @@
       "owner_detail": "EMAP Publishing (Reino Unido)",
       "factuality": "very_high",
       "pr_risk": "bajo",
-      "status": "error",
+      "status": "empty",
       "articles_fetched": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.architectural-review.com/feed"
+      "error": ""
     },
     {
       "id": "failed-arch",
@@ -2140,7 +2413,7 @@
       "factuality": "high",
       "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 4,
+      "articles_fetched": 3,
       "error": ""
     },
     {
@@ -2488,9 +2761,9 @@
       "owner_detail": "Los Angeles Review of Books (sin fines de lucro)",
       "factuality": "very_high",
       "pr_risk": "bajo",
-      "status": "error",
-      "articles_fetched": 0,
-      "error": "404 Client Error: Not Found for url: https://lareviewofbooks.org/feed/"
+      "status": "ok",
+      "articles_fetched": 2,
+      "error": ""
     },
     {
       "id": "eflux",
@@ -2559,7 +2832,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 2,
+      "articles_fetched": 3,
       "error": ""
     },
     {
@@ -2804,7 +3077,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 10,
+      "articles_fetched": 11,
       "error": ""
     },
     {
@@ -2839,7 +3112,7 @@
       "factuality": "mixed_high",
       "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 8,
+      "articles_fetched": 10,
       "error": ""
     },
     {
@@ -2925,7 +3198,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 13,
+      "articles_fetched": 14,
       "error": ""
     },
     {
@@ -2957,6 +3230,43 @@
       "ownership_type": "conglomerado_corporativo",
       "owner_detail": "Grupo Octubre (SUTERH)",
       "factuality": "mixed",
+      "pr_risk": "bajo",
+      "status": "empty",
+      "articles_fetched": 0,
+      "error": ""
+    },
+    {
+      "id": "sca-fadea-concursos",
+      "name": "SCA / FADEA (Concursos AR)",
+      "region": "america_sur",
+      "tier": 1,
+      "topics": [
+        "arquitectura",
+        "argentina"
+      ],
+      "bias": "center",
+      "ownership_type": "sin_fines_de_lucro",
+      "owner_detail": "Sociedad Central de Arquitectos / FADEA",
+      "factuality": "very_high",
+      "pr_risk": "bajo",
+      "status": "empty",
+      "articles_fetched": 0,
+      "error": ""
+    },
+    {
+      "id": "museos-muestras-caba",
+      "name": "Muestras CABA (MALBA / Proa / Moderno)",
+      "region": "america_sur",
+      "tier": 1,
+      "topics": [
+        "diseno",
+        "arquitectura",
+        "argentina"
+      ],
+      "bias": "center",
+      "ownership_type": "sin_fines_de_lucro",
+      "owner_detail": "Instituciones culturales de CABA (MALBA, Fundación Proa, Museo Moderno)",
+      "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "empty",
       "articles_fetched": 0,
