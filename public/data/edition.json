@@ -1,31 +1,30 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-29T10:42:42.207561+00:00",
+  "generated_at": "2026-12-29T10:52:48.461620+00:00",
   "edition_date_ar": "2026-12-29",
-  "edition_time_ar": "07:42 ART",
+  "edition_time_ar": "07:52 ART",
   "edition_label": "Edición Matutina",
   "llm_mode": "gemini:gemini-3.5-flash-lite",
   "longform_story_id": "st-22fc4c3b88",
   "cross_connection": {
-    "title": "La crisis del relato: entre la erosión textual de la IA y el impacto material de la deuda",
-    "synthesis": "Mientras la inteligencia artificial genera una crisis de fe en el lenguaje escrito y la veracidad de los textos, la economía real experimenta contracciones severas como la caída de ventas en supermercados y el colapso financiero de desarrolladores urbanos. Esta simultaneidad expone una tensión profunda: la hiperproducción de artificios digitales discurre en paralelo a un empobrecimiento material y urbano insostenible. Ambas dimensiones cuestionan la estabilidad de las estructuras que sostienen tanto la cultura contemporánea como la supervivencia cotidiana.",
+    "title": "La optimización logística y la erosión institucional del territorio",
+    "synthesis": "Mientras la innovación tecnológica celebra la eficiencia urbana mediante vehículos eléctricos de carga en Asia, las políticas estatales en América del Norte reasignan fondos de restauración hídrica hacia otros fines. Este contraste expone la tensión entre el diseño de soluciones hiperespecializadas para la movilidad contemporánea y el abandono simultáneo de la infraestructura ambiental básica.",
     "story_ids": [
-      "st-6ebcf9f74e",
-      "st-66257bd55a",
-      "st-5af64770a5"
+      "st-6f7c070a33",
+      "st-cedc67e9dc"
     ]
   },
   "agenda_items": [
     {
-      "title": "Concurso: Exposición de diseño arquitectónico en países en desarrollo",
-      "kind": "Concurso",
-      "deadline_text": "Ver fecha en el sitio",
+      "title": "Exhibición de Diseño Arquitectónico en Países en Desarrollo 2026",
+      "kind": "Exhibición",
+      "deadline_text": "Mar 15, 2027",
       "location": "Global",
       "source_name": "Bustler (Concursos)",
       "url": "https://bustler.net/competitions/10803/exhibition-of-architectural-design-in-developing-countries-2026"
     },
     {
-      "title": "Premios Brick in Architecture",
+      "title": "Premios Brick in Architecture 2026",
       "kind": "Bienal / Premio",
       "deadline_text": "Ver fecha en el sitio",
       "location": "Global",
@@ -33,15 +32,15 @@
       "url": "https://archinect.com/news/bustler/11258/meet-the-2026-brick-in-architecture-award-winners"
     },
     {
-      "title": "Concurso de ideas The Missing Place",
-      "kind": "Concurso",
+      "title": "Concurso The Missing Place",
+      "kind": "Bienal / Premio",
       "deadline_text": "Ver fecha en el sitio",
       "location": "Global",
       "source_name": "ArchDaily en Español",
       "url": "https://www.archdaily.cl/es/1191005/convocatoria-concurso-the-missing-place"
     },
     {
-      "title": "Concurso Nettle for Us sobre materiales olvidados",
+      "title": "Nettle for Us - Convocatoria",
       "kind": "Concurso",
       "deadline_text": "Ver fecha en el sitio",
       "location": "Global",
@@ -49,7 +48,7 @@
       "url": "https://www.archdaily.cl/es/1191001/nettle-for-us-convocatoria"
     },
     {
-      "title": "2.º Concurso de Diseño Sostenible Subtropical (Viaje Verde)",
+      "title": "Viaje Verde — 2.º Concurso de Diseño Sostenible Subtropical",
       "kind": "Concurso",
       "deadline_text": "Ver fecha en el sitio",
       "location": "Global",
@@ -57,32 +56,32 @@
       "url": "https://www.archdaily.cl/es/1190999/luke-him-sau-educational-foundation-convocatoria-viaje-verde-concurso-de-diseno-sostenible-subtropical"
     },
     {
-      "title": "Convocatoria internacional The Missing Place",
-      "kind": "Concurso",
+      "title": "Task Eternal — Un museo dentro de un museo por OPEN Architecture",
+      "kind": "Exhibición",
       "deadline_text": "Ver fecha en el sitio",
       "location": "Global",
       "source_name": "ArchDaily",
-      "url": "https://www.archdaily.com/1191004/call-for-entries-the-missing-place-competition"
+      "url": "https://www.archdaily.com/1190900/task-eternal-a-museum-within-a-museum-open-architecture"
     }
   ],
   "evolving_story_ids": [],
   "stats": {
     "total_stories": 24,
     "multi_source_stories": 0,
-    "blindspot_stories": 5,
+    "blindspot_stories": 7,
     "evolving_stories": 0,
     "agenda_items_count": 6,
     "sources_active": 51,
     "sources_total": 73,
-    "total_articles_scanned": 440
+    "total_articles_scanned": 441
   },
   "stories": [
     {
       "id": "st-22fc4c3b88",
       "topic": "arquitectura",
-      "subtopic": "Vivienda social",
-      "region": "america_sur",
-      "geo_coverage": "Solo prensa occidental (sin voz local)",
+      "subtopic": "Vivienda",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": true,
       "published_at": "2026-12-28T11:24:46+00:00",
@@ -90,15 +89,16 @@
       "lead_image": "",
       "headline_es": "Vivienda social Chacarita Alta en Asunción",
       "plain_tldr": "el proyecto de vivienda social Chacarita Alta ubicado en Asunción.",
-      "summary_neutral": "El proyecto de vivienda social Chacarita Alta se desarrolla en Asunción. La iniciativa aborda intervenciones habitacionales en dicho sector urbano.",
+      "summary_neutral": "La publicación aborda el desarrollo de vivienda social denominado Chacarita Alta en la ciudad de Asunción. El proyecto forma parte de las iniciativas de arquitectura y hábitat en la región.",
       "key_points": [
-        "El proyecto se enfoca en la vivienda social Chacarita Alta.",
-        "La intervención está situada en Asunción."
+        "Presenta el proyecto de vivienda social Chacarita Alta.",
+        "Se ubica en la ciudad de Asunción.",
+        "Aborda temáticas de arquitectura y hábitat."
       ],
       "historical_context": "",
       "opposing_views": [],
       "key_quotes": [],
-      "framing_comparison": "El medio presenta el proyecto de arquitectura con foco en su ubicación geográfica.",
+      "framing_comparison": "El medio se limita a mencionar el proyecto de vivienda sin explayarse sobre debates políticos o técnicos en torno a su ejecución.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -120,14 +120,14 @@
       ],
       "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
+        "pr_vs_critique": "Comunicado / PR",
         "hype_vs_evidence": "Basado en evidencia",
         "primary_source": "Refrito secundario",
-        "lens_note": "Es una mención breve de un proyecto sin desarrollo técnico detallado."
+        "lens_note": "La escasez de datos en el extracto impide realizar un análisis crítico profundo de la obra."
       },
       "pr_originality": {
-        "verdict": "Cobertura estándar",
-        "reason": "Se limita a mencionar el proyecto registrado sin aportar un análisis crítico profundo."
+        "verdict": "Posible gacetilla replicada",
+        "reason": "El extracto es extremadamente breve y se limita a repetir el título, sugiriendo un formato promocional o de gacetilla."
       },
       "is_blindspot": false,
       "blindspot_side": null,
@@ -161,28 +161,38 @@
       ]
     },
     {
-      "id": "st-1170d3dfc2",
+      "id": "st-cedc67e9dc",
       "topic": "arquitectura",
-      "subtopic": "Vivienda rural",
+      "subtopic": "Urbanismo",
       "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-28T18:00:00+00:00",
+      "published_at": "2026-12-28T17:35:00+00:00",
       "source_count": 1,
-      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/pavillon-le-suzuki-metal-quebec-chalet_dezeen_2364_sq-1024x1024.jpg",
-      "headline_es": "Diseñan un chalet de metal en Quebec inspirado en una cabaña destruida",
-      "plain_tldr": "un chalet trapezoidal en Quebec diseñado a partir de recuerdos de la infancia.",
-      "summary_neutral": "La firma Pavillon diseñó un chalet trapezoidal en La Minerve, Quebec. El proyecto se basa en los recuerdos de infancia del fundador vinculados a una cabaña de los años setenta destruida.",
+      "lead_image": "https://archinect.gumlet.io/uploads/37/3706d0d4070e89da782ab6575ea78c6b.jpg?fit=crop&auto=compress&format=&enlarge=true&w=1200",
+      "headline_es": "Gobierno de EE. UU. desvía fondos del río Los Ángeles hacia Florida",
+      "plain_tldr": "la decisión de la administración estadounidense de redirigir fondos de restauración fluvial hacia los Everglades.",
+      "summary_neutral": "La administración federal planea redirigir 26,8 millones de dólares destinados al Proyecto de Restauración del Ecosistema del Río Los Ángeles hacia la construcción de un reservorio en Florida. La decisión afecta a un plan que contemplaba restaurar más de 700 acres de hábitat natural y crear espacios públicos en terrenos industriales. Los senadores demócratas Alex Padilla y Adam Schiff se opusieron a la medida.",
       "key_points": [
-        "El estudio Pavillon estuvo a cargo del diseño del chalet en La Minerve, Quebec.",
-        "La estructura posee una forma trapezoidal construida en metal.",
-        "El concepto arquitectónico se apoya en la memoria de una cabaña anterior destruida."
+        "Se desvían 26,8 millones de dólares asignados en 2022 al río Los Ángeles.",
+        "Los fondos se utilizarán para un reservorio en Florida en el marco de la restauración de los Everglades.",
+        "El proyecto original incluía la recuperación de 700 acres de hábitat y la transformación de terrenos en parques.",
+        "Los legisladores de California cuestionaron públicamente la medida."
       ],
-      "historical_context": "La propuesta toma como referencia un edificio residencial de la década de 1970 que fue derruido.",
-      "opposing_views": [],
+      "historical_context": "En 2014, el Cuerpo de Ingenieros del Ejército de EE. UU. recomendó un plan de restauración de mil millones de dólares para el río Los Ángeles tras años de gestiones locales.",
+      "opposing_views": [
+        {
+          "label": "Administración federal",
+          "argument": "Prioriza la construcción de un reservorio en Florida para restaurar los Everglades."
+        },
+        {
+          "label": "Legisladores de California",
+          "argument": "Rechazan el desvío de fondos que perjudica la restauración ambiental y urbana del río Los Ángeles."
+        }
+      ],
       "key_quotes": [],
-      "framing_comparison": "La cobertura resalta el vínculo emocional y biográfico del diseñador con la obra construida.",
+      "framing_comparison": "La cobertura enfatiza el impacto negativo local de una decisión presupuestaria federal, contrastando las prioridades geográficas entre California y Florida.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -197,177 +207,7 @@
       },
       "ownership_breakdown": [
         {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Se prioriza la bajada de gacetilla del estudio de diseño."
-      },
-      "pr_originality": {
-        "verdict": "Posible gacetilla replicada",
-        "reason": "El texto repite la narrativa promocional sobre la inspiración nostálgica del estudio."
-      },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "dezeen-arch",
-          "source_name": "Dezeen (Architecture)",
-          "lang": "en",
-          "region": "europa",
-          "tier": 2,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Cobertura global rápida; mezcla prensa de estudios con debate editorial",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "JP/Politikens Hus (Dinamarca)",
-          "pr_risk": "medio",
-          "original_title": "Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage",
-          "snippet": "Pavillon has designed a trapezoidal chalet in La Minerve, Quebec, based on memories from the childhood of Pavillon's founder that give it a \"distinctive aura\". The post Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage appeared first on Dezeen .",
-          "body_excerpt": "",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/pavillon-le-suzuki-metal-quebec-chalet_dezeen_2364_sq-1024x1024.jpg",
-          "url": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage/",
-          "published_at": "2026-12-28T18:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-9dc3232274",
-      "topic": "arquitectura",
-      "subtopic": "Teoría arquitectónica",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T21:35:53+00:00",
-      "source_count": 1,
-      "lead_image": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-700-1-500x400-22b08q85r458.jpg",
-      "headline_es": "Arquitectura y ritual: el diseño espacial que exige inclinarse",
-      "plain_tldr": "cómo la arquitectura tradicional japonesa exige gestos físicos de reverencia y humildad.",
-      "summary_neutral": "Un análisis sobre la arquitectura destinada al ritual examina cómo los espacios tradicionales japoneses imponen gestos corporales de reverencia. El acceso a las casas de té mediante la apertura nijiriguchi obliga a los visitantes a agacharse y gatear antes de cualquier encuentro social.",
-      "key_points": [
-        "El diseño de las casas de té tradicionales requiere que las personas inclinen el cuerpo para ingresar.",
-        "La abertura nijiriguchi mide aproximadamente 60 por 65 centímetros.",
-        "En la tradición de Sen no Rikyū, los samuráis debían dejar sus espadas afuera.",
-        "La disposición arquitectónica busca expresar igualdad social a través de un gesto físico obligatorio."
-      ],
-      "historical_context": "La tipología remonta sus reglas al siglo XVI bajo la influencia del maestro de té Sen no Rikyū y las costumbres de la clase samurái.",
-      "opposing_views": [],
-      "key_quotes": [],
-      "framing_comparison": "El artículo aborda la disciplina desde una perspectiva teórica e histórica, priorizando el análisis conceptual del espacio por sobre la novedad comercial.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Analiza antecedentes históricos concretos de la tipología del té."
-      },
-      "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "Constituye un ensayo reflexivo sobre teoría arquitectónica y condicionamiento espacial."
-      },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "designboom",
-          "source_name": "Designboom",
-          "lang": "en",
-          "region": "europa",
-          "tier": 2,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Publicación internacional de arquitectura, diseño industrial, exhibiciones y arte",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe",
-          "pr_risk": "medio",
-          "original_title": "architecture that asks us to bow: designing for ritual and restraint",
-          "snippet": "through acts of bowing and kneeling, architects invite us to experience space with a heightened sense of reverence. The post architecture that asks us to bow: designing for ritual and restraint appeared first on designboom .",
-          "body_excerpt": "through acts of bowing and kneeling, architects invite us to experience space with a heightened sense of reverence. To enter a traditional Japanese teahouse, or chashitsu, a guest must first bring their body close to the ground. The nijiriguchi, a small opening typically around 60 by 65 centimeters, requires even the most distinguished visitor to bend down and crawl inside. In the tradition associated with the 16th-century tea master Sen no Rikyū, samurai would leave their swords outside. The dimensions of the doorway expressed an ideal of social equality through a simple architectural gesture. What’s especially interesting about the teahouse is the order in which this gesture occurs. We tend to think of a bow as the physical expression of an existing feeling of respect, yet here the architecture asks us to perform the gesture before the social encounter has even begun. This way, the body precedes the mind. French sociologist Marcel Mauss, in his 1934 lecture Techniques of the Body , described the body as ‘ man’s first and most natural instrument. ‘ Our seemingly instinctive ways of moving through the world are, to a great extent, culturally acquired. Architecture plays a role in that education. The preparations for tea begin well before the guest reaches the doorway. Within the roji, or tea garden, the placement of stepping stones influences the rhythm of one’s walk. A low stone basin known as a tsukubai holds water with which guests wash their hands and rinse their mouths. Its proximity to the ground requires another bow. Even the journey through the garden becomes a smal",
-          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-700-1-500x400-22b08q85r458.jpg",
-          "url": "https://www.designboom.com/architecture/bow-ritual-restraint-japanese-teahouses-mosques-altars-appetites/",
-          "published_at": "2026-12-27T21:35:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-a4bed8fee5",
-      "topic": "arquitectura",
-      "subtopic": "Diseño interior",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T07:15:02+00:00",
-      "source_count": 1,
-      "lead_image": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-700-500x400-22b08q85r209.jpg",
-      "headline_es": "Azulejos cerámicos y madera en un bar izakaya de Brasil",
-      "plain_tldr": "un bar en Curitiba que reinterpreta un izakaya japonés mediante texturas y cerámicos.",
-      "summary_neutral": "El estudio Faust Arquitetos diseñó el Yokozuna Izakaya en Curitiba, Brasil, reinterpretando el espacio tradicional japonés de reunión. El proyecto emplea una paleta de materiales sobria que incluye azulejos de techo superpuestos, telas y ensamblajes de madera inspirados en la indumentaria samurái.",
-      "key_points": [
-        "El Yokozuna Izakaya está ubicado en Curitiba, Brasil, y fue diseñado por Faust Arquitetos.",
-        "La distribución se organiza alrededor de una barra central para comidas y reuniones.",
-        "El diseño incorpora azulejos superpuestos y carpintería de madera.",
-        "Los materiales hacen referencia tanto a la arquitectura japonesa como a la brasileña y a la indumentaria samurái."
-      ],
-      "historical_context": "El proyecto retoma tipologías tradicionales de los izakayas japoneses adaptándolos al contexto urbano sudamericano.",
-      "opposing_views": [],
-      "key_quotes": [],
-      "framing_comparison": "El medio destaca la fusión de referencias artesanales japonesas con la materialidad constructiva local de Brasil.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
+          "type": "independiente",
           "count": 1,
           "pct": 100
         }
@@ -377,11 +217,11 @@
         "pr_vs_critique": "Cobertura informativa",
         "hype_vs_evidence": "Equilibrado",
         "primary_source": "Cita fuente primaria",
-        "lens_note": "Detalla con precisión los materiales y la autoría del proyecto."
+        "lens_note": "Informa sobre movimientos presupuestarios gubernamentales y posturas legislativas sin sesgos publicitarios."
       },
       "pr_originality": {
         "verdict": "Cobertura estándar",
-        "reason": "Describe una obra de arquitectura comercial completada basándose en la memoria descriptiva del estudio."
+        "reason": "Reporta una decisión administrativa oficial y la reacción política consiguiente utilizando información de seguimiento."
       },
       "is_blindspot": false,
       "blindspot_side": null,
@@ -392,32 +232,209 @@
       "timeline": [],
       "articles": [
         {
-          "source_id": "designboom",
-          "source_name": "Designboom",
+          "source_id": "archinect",
+          "source_name": "Archinect News",
           "lang": "en",
-          "region": "europa",
+          "region": "america_norte",
           "tier": 2,
           "longform": false,
           "topic": "arquitectura",
           "bias": "center",
-          "bias_source": "Publicación internacional de arquitectura, diseño industrial, exhibiciones y arte",
+          "bias_source": "Noticias de práctica profesional, concursos, bienales y laboral en arquitectura",
           "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe",
+          "ownership_type": "independiente",
+          "owner_detail": "Archinect (independiente, EE. UU.)",
           "pr_risk": "medio",
-          "original_title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
-          "snippet": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese craftsmanship. The post layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil appeared first on designboom .",
-          "body_excerpt": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese craftsmanship. Franco Faust edited by christina vergopoulou December 27, 2026 3 min Designed by Faust Arquitetos, Yokozuna Izakaya in Curitiba, Brazil , reinterprets the traditional Japanese izakaya as an informal urban gathering space organized around a central counter. Reflecting conventional typologies, the counter anchors the layout and accommodates multiple modes of use, from seated dining facing the kitchen to standing gatherings along its perimeter. For the interior, the design team at Faust Arquitetos relies on a restrained palette of materials referencing both construction traditions and historical attire. Ceramic roof tiles, common to both Japanese and Brazilian architecture, are repositioned to clad the counter in overlapping, slightly flared rows that recall the lamellae of ō-yoroi samurai armor. Suspended overhead, a timber frame threaded with undulating fabric strips diffuses light across the social area, echoing the layered drapery of the ceremonial jūni-hitoe kimono. Wood unifies the space across the countertop, stools, finishes, and overhead structure. Elements intersect and extend past their connections, expressing structural joinery in a nod to traditional Japanese timber construction. Set against deep blue walls and ceilings tied to the brand’s visual identity, the materials and lighting stand out above a neutral base of gray burnt cement flooring and cou",
-          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-700-500x400-22b08q85r209.jpg",
-          "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
-          "published_at": "2026-12-27T07:15:02+00:00"
+          "original_title": "Trump administration moves to divert $26.8 million from Los Angeles River restoration",
+          "snippet": "The Trump administration plans to redirect $26.8 million in federal funding earmarked for the Los Angeles River Ecosystem Restoration Project to the construction of a reservoir in Florida as part of ongoing efforts to restore the Everglades. The decision marks another setback for a project that Archinect has followed since at least 2013 . In 2014, the U.S. A",
+          "body_excerpt": "The Trump administration plans to redirect $26.8 million in federal funding earmarked for the Los Angeles River Ecosystem Restoration Project to the construction of a reservoir in Florida as part of ongoing efforts to restore the Everglades. The decision marks another setback for a project that Archinect has followed since at least 2013 . In 2014, the U.S. Army Corps of Engineers recommended a $1 billion restoration plan following months of lobbying by the city. The funding, allocated in 2022, was intended to help launch construction on an 11-mile stretch of the river, restoring more than 700 acres of natural habitat while maintaining existing flood protection. The project includes the selective removal of concrete infrastructure and the transformation of former industrial land at Taylor Yard into public parkland and wetlands. California Senators Alex Padilla and Adam Schiff have joined other lawmakers in opposing the decision , which forms part of a broader $762 million reallocation of federal water infrastructure funding nationwide. In a December 23 letter to Army officials, congressional representatives called for the reallocation to be halted.",
+          "image_url": "https://archinect.gumlet.io/uploads/37/3706d0d4070e89da782ab6575ea78c6b.jpg?fit=crop&auto=compress&format=&enlarge=true&w=1200",
+          "url": "https://archinect.com/news/article/150581013/trump-administration-moves-to-divert-26-8-million-from-los-angeles-river-restoration",
+          "published_at": "2026-12-28T17:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-16d824285a",
+      "topic": "arquitectura",
+      "subtopic": "Concursos",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://archinect.gumlet.io/uploads/1o/1op0qnu0shy9x33b.gif",
+      "headline_es": "Anuncian exhibición internacional de diseño en países en desarrollo",
+      "plain_tldr": "la convocatoria a una muestra internacional enfocada en respuestas arquitectónicas de países en desarrollo.",
+      "summary_neutral": "Organizaciones internacionales convocan a la exhibición 'Design as Response' para reunir obras de arquitectura en países en desarrollo. La iniciativa busca reconocer la creatividad de los diseñadores y fomentar el intercambio cultural global. Se aceptan propuestas construidas y trabajos académicos o conceptuales.",
+      "key_points": [
+        "La convocatoria está organizada por la Sociedad Internacional de Arquitectura y la Sociedad de Medio Ambiente y Hábitat de Asia Pacífico.",
+        "El eje temático de la edición es 'Design as Response' ante diversos factores sociales y climáticos.",
+        "Se admiten propuestas tanto construidas como proyectos académicos en papel."
+      ],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "El texto adopta un tono promocional propio de gacetillas de concursos, destacando los objetivos de intercambio cultural sin incorporar miradas críticas.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Funciona como difusor de bases institucionales sin análisis crítico de la convocatoria."
+      },
+      "pr_originality": {
+        "verdict": "Posible gacetilla replicada",
+        "reason": "El texto reproduce fielmente los argumentos y consignas de los organizadores del evento."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Al ser un artículo centrado exclusivamente en la difusión de bases de un concurso, falta la perspectiva crítica sobre los criterios de curaduría o el impacto real de este tipo de muestras en los países del Sur Global.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "bustler-competitions",
+          "source_name": "Bustler (Concursos)",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Directorio internacional de concursos abiertos, premios y bienales de arquitectura",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Archinect / Bustler (EE. UU.)",
+          "pr_risk": "bajo",
+          "original_title": "Competitions: Exhibition of Architectural Design in Developing Countries 2026",
+          "snippet": "Registration Deadline: Feb 28, 2027; Submission Deadline Mar 15, 2027 Organizers: International Architecture Society(IAS) Habitat Environment Society of Asia Pacific(HESAP) Theme: Design as Response The architectural design of developing countries is full of vigor and vitality, representing a milestone in the history of world architecture. The purpose of thi",
+          "body_excerpt": "Organizers: International Architecture Society(IAS) Habitat Environment Society of Asia Pacific(HESAP) The architectural design of developing countries is full of vigor and vitality, representing a milestone in the history of world architecture. The purpose of this exhibition is to gather a wide range of design works. At the same time, the exhibition will maximize the selection process and enhance the recognition of designers' creative works, and thereby promote international architectural cultural exchange. The theme of this edition is \"Design as Response\". Every work is a response. It may respond to place, climate, people, function, society, culture, technology, time, and more. You may choose one or several of these as your focus—whatever you find reasonable. Whether it is an unbuilt proposal on paper or a studio assignment, both are welcome. And a response may take the form of a building, a district, a landscape, an interior… Teachers and students from universities and colleges worldwide, as well as designers and design enthusiasts, are all eligible to participate in the competition. Participants may enter as individuals or teams (with no more than 5 members per team). 1. The design work must be located in developing countries. It can be a completed project, a project under construction, or an unbuilt actual project. It can also be a pilot study, a discussion, or a student design work; 2. The drawings and content of the design work are not restricted, but electronic documents should be in JPG or PDF format, and their resolution should be no less than 100 DPI; 3. The draw",
+          "image_url": "https://archinect.gumlet.io/uploads/1o/1op0qnu0shy9x33b.gif",
+          "url": "https://bustler.net/competitions/10803/exhibition-of-architectural-design-in-developing-countries-2026",
+          "published_at": "2026-12-28T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-b7e95c9adb",
+      "topic": "arquitectura",
+      "subtopic": "Teoría",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-28T14:38:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://archinect.gumlet.io/uploads/03/031ca36bb7471e54dff5c0dc111ac301.jpg?fit=crop&auto=compress&format=&enlarge=true&w=1200",
+      "headline_es": "Cuestionan la utilidad de sumar más estudios formales tras graduarse",
+      "plain_tldr": "la conveniencia y los límites de continuar la formación académica tras obtener el título de arquitectura.",
+      "summary_neutral": "Un análisis sobre la formación en arquitectura plantea que continuar los estudios tradicionales con más clases teóricas o proyectos ficticios puede no ser útil para los graduados. Se argumenta que la industria necesita profesionales con visión cultural amplia y pensamiento crítico más que nuevos diplomas académicos convencionales.",
+      "key_points": [
+        "Cuestiona la acumulación automática de posgrados y títulos tradicionales en arquitectura.",
+        "Plantea que la educación posterior al grado debe ser radicalmente diferente para aportar valor.",
+        "Señala la necesidad de desarrollar una visión cultural amplia y capacidad crítica."
+      ],
+      "historical_context": "",
+      "opposing_views": [
+        {
+          "label": "Formación tradicional",
+          "argument": "Sostiene que se requieren más años de estudio y especialización técnica tras la graduación."
+        },
+        {
+          "label": "Visión crítica",
+          "argument": "Afirma que sumar diplomas convencionales no es útil y se debe priorizar la experiencia y la amplitud cultural."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "El artículo contrasta la inercia del sistema educativo formal con la demanda real del mercado profesional de contar con perfiles culturalmente amplios.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Mixto",
+        "lens_note": "Plantea un debate de opinión sobre la formación profesional sin depender de comunicados institucionales."
+      },
+      "pr_originality": {
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Ofrece una reflexión de opinión sobre el modelo educativo y profesional de la disciplina."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "archinect",
+          "source_name": "Archinect News",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 2,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Noticias de práctica profesional, concursos, bienales y laboral en arquitectura",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Archinect (independiente, EE. UU.)",
+          "pr_risk": "medio",
+          "original_title": "Is it worth it to keep on training after a degree in architecture?",
+          "snippet": "This post is brought to you by Yacademy You have spent years studying architecture. You have survived sleepless nights, endless design reviews and countless hours in front of a screen. You finally have a degree. And now someone is telling you that you need more education. Seriously? The honest answer is that further education is not necessarily worth your ti",
+          "body_excerpt": "You have spent years studying architecture. You have survived sleepless nights, endless design reviews and countless hours in front of a screen. You finally have a degree. And now someone is telling you that you need more education. The honest answer is that further education is not necessarily worth your time. If it means sitting through more conventional lectures, working on another fictional project or simply adding another qualification to your CV, you might be better off entering the professional world . But what if education after university could be something radically different ? The architecture industry does not need more architects with more diplomas. It needs professionals with a broad cultural vision, an open mind and the ability to look beyond familiar perspectives . After years spent within the same academic environment, perhaps the most valuable educational experience is one that challenges your own understanding of architecture. At Yacademy , students work alongside peers from all over the world, engage directly with leading architectural practices and live in an international environment , where different cultural backgrounds, architectural traditions and design approaches constantly intersect. The point of postgraduate education should not be to study more architecture, but to expand your horizons, question your assumptions and discover new possibilities for your future in the profession . You probably already know everything about Herzog & de Meuron ’s Royal College of Art, Foster + Partners ’ Yale School of Management and Eduardo Souto de Moura ’s inter",
+          "image_url": "https://archinect.gumlet.io/uploads/03/031ca36bb7471e54dff5c0dc111ac301.jpg?fit=crop&auto=compress&format=&enlarge=true&w=1200",
+          "url": "https://archinect.com/news/article/150580590/is-it-worth-it-to-keep-on-training-after-a-degree-in-architecture",
+          "published_at": "2026-12-28T14:38:00+00:00"
         }
       ]
     },
     {
       "id": "st-6f7c070a33",
       "topic": "diseno",
-      "subtopic": "Movilidad urbana",
+      "subtopic": "Diseño Industrial",
       "region": "asia_oriental",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "disciplinary",
@@ -425,19 +442,28 @@
       "published_at": "2026-12-24T01:58:50+00:00",
       "source_count": 1,
       "lead_image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/124654-full_8004-1_124654_sc_v2com-720x480.jpg",
-      "headline_es": "Premian a un vehículo de carga eléctrico diseñado para la ciudad",
-      "plain_tldr": "una bicicleta de carga de cuatro ruedas premiada por su eficiencia en la logística urbana.",
-      "summary_neutral": "La empresa británica Minimal ganó un premio en los Dezeen Awards 2026 por su vehículo de carga eléctrico 'Pedal 4'. La unidad está concebida específicamente para la logística urbana con el fin de reemplazar a las furgonetas de reparto tradicionales en espacios reducidos.",
+      "headline_es": "Premian en Londres a un vehículo de carga eléctrico para logística urbana",
+      "plain_tldr": "el vehículo de carga 'Pedal 4' diseñado por la tecnológica Minimal para optimizar la logística en ciudades.",
+      "summary_neutral": "El cuatriciclo de carga con asistencia eléctrica 'Pedal 4', diseñado por la firma británica Minimal, recibió el premio principal en los Dezeen Awards 2026. El vehículo mide tres metros de largo, ofrece una capacidad de carga de hasta 300 kg y está pensado para reemplazar a las furgonetas de reparto en áreas urbanas congestionadas. Ya fue adoptado por el servicio postal en el Reino Unido y conecta sus datos a una plataforma propia de gestión.",
       "key_points": [
-        "El 'Pedal 4' obtuvo el premio en la categoría de diseño de consumo en los Dezeen Awards 2026.",
-        "El vehículo mide 3 metros de largo, 1 metro de ancho y 1,95 metros de alto, con una capacidad de carga de hasta 300 kilos.",
-        "Utiliza un motor de asistencia eléctrica de 250W y dos baterías extraíbles que otorgan una autonomía de 60 kilómetros.",
-        "En pruebas piloto en Londres, el sistema incrementó en un 36 por ciento las entregas por hora en comparación con vans convencionales."
+        "El vehículo 'Pedal 4' ganó en la categoría de diseño de producto en los Dezeen Awards 2026.",
+        "Tiene una capacidad de carga de 2,5 metros cúbicos y hasta 300 kg, con asistencia eléctrica de 250W.",
+        "Permite acceder a zonas peatonales y ciclovías vedadas a furgonetas tradicionales.",
+        "Operadores postales británicos ya lo utilizan, logrando un aumento del 36 por ciento en entregas por hora."
       ],
-      "historical_context": "Surge como respuesta al incremento de furgonetas de reparto y a las restricciones de congestión vehicular en centros urbanos europeos.",
-      "opposing_views": [],
+      "historical_context": "",
+      "opposing_views": [
+        {
+          "label": "Vehículos de reparto tradicionales",
+          "argument": "Generan congestión vehicular y problemas de espacio en áreas urbanas densas."
+        },
+        {
+          "label": "Nuevo vehículo Pedal 4",
+          "argument": "Optimiza la logística con menor tamaño, acceso a ciclovías y mayor eficiencia operativa."
+        }
+      ],
       "key_quotes": [],
-      "framing_comparison": "El medio de origen asiático detalla métricas operativas y datos de rendimiento en pruebas reales en Londres.",
+      "framing_comparison": "La cobertura resalta las prestaciones técnicas del producto premiado y su validación mediante pruebas piloto comerciales en el Reino Unido.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -462,11 +488,11 @@
         "pr_vs_critique": "Cobertura informativa",
         "hype_vs_evidence": "Basado en evidencia",
         "primary_source": "Cita fuente primaria",
-        "lens_note": "Aporta cifras operativas concretas de la prueba piloto en Londres."
+        "lens_note": "Detalla especificaciones técnicas concretas y resultados de pruebas piloto en operadores reales."
       },
       "pr_originality": {
         "verdict": "Cobertura estándar",
-        "reason": "Reporta sobre un producto premiado utilizando datos provistos por los creadores y pruebas piloto."
+        "reason": "Informa sobre un premio de diseño y las características técnicas de un producto comercial ya implementado."
       },
       "is_blindspot": false,
       "blindspot_side": null,
@@ -500,28 +526,28 @@
       ]
     },
     {
-      "id": "st-1841d74650",
+      "id": "st-95611ec6ea",
       "topic": "diseno",
-      "subtopic": "Arte y tecnología",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
+      "subtopic": "Exhibiciones",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-29T08:57:35+00:00",
+      "published_at": "2026-12-28T01:16:00+00:00",
       "source_count": 1,
-      "lead_image": "https://www.designboom.com/wp-content/dbsub/471571/2026-12-16/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-700-6b223975cd69c-500x400-22b08q85r196.jpg",
-      "headline_es": "Una instalación convierte palabras mecanografiadas en luz en Los Ángeles",
-      "plain_tldr": "una obra de arte interactiva en Los Ángeles que transforma texto tipeado en estructuras de luz.",
-      "summary_neutral": "La artista Zeo Zhang presentó su primera exposición individual en EE. UU. titulada 'Fugue: On the Weight of Words' en Los Ángeles. La instalación permite a los visitantes escribir sus sentimientos para que el sistema desintegre las letras en proyecciones lumínicas y físicas.",
+      "lead_image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/main-8-720x480.jpg",
+      "headline_es": "Inauguran hotel en Roppongi con un jardín zen e instalaciones de arte",
+      "plain_tldr": "la apertura del hotel Base Layer en Tokio que incluye un jardín zen diseñado por Yoshirotten.",
+      "summary_neutral": "El hotel Base Layer Ropongui abrirá en Tokio incorporando una instalación artística en su azotea denominada 'BLH_WAVE GARDEN', creada por el artista Yoshirotten. El espacio combina un jardín zen de piedra negra con agua y sonido ambiental para propiciar la meditación. La propuesta se completa con un bar sin personal en la planta baja que extiende el concepto estético del proyecto.",
       "key_points": [
-        "La muestra se exhibe en la plataforma 2N1T3 de Los Ángeles en colaboración con Actual Objects.",
-        "La obra procesa oraciones tipeadas por los asistentes y las descompone en elementos visuales.",
-        "El proyecto emplea mapeo de proyección y tiras de LED."
+        "El hotel Base Layer abrirá en el distrito tokiota de Roppongi.",
+        "La azotea cuenta con un jardín zen e instalación lumínica y sonora de Yoshirotten.",
+        "La planta baja incluye un bar automatizado que mantiene el concepto estético del lugar."
       ],
       "historical_context": "",
       "opposing_views": [],
       "key_quotes": [],
-      "framing_comparison": "El medio expone la propuesta artística enfocándose en la interacción tecnológica y la materialización visual del lenguaje.",
+      "framing_comparison": "El medio enfatiza la integración entre la hotelería comercial y las intervenciones artísticas contemporáneas en el entorno urbano.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -536,21 +562,21 @@
       },
       "ownership_breakdown": [
         {
-          "type": "conglomerado_corporativo",
+          "type": "editorial_especializada",
           "count": 1,
           "pct": 100
         }
       ],
-      "factuality_summary": "Alta",
+      "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Informa sobre los aspectos técnicos y conceptuales de la exhibición."
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Describe un lanzamiento comercial y artístico sin cuestionamientos críticos."
       },
       "pr_originality": {
-        "verdict": "Cobertura estándar",
-        "reason": "Describe una exposición artística reciente según la gacetilla de la galería."
+        "verdict": "Posible gacetilla replicada",
+        "reason": "La descripción detallada de las comodidades y la autoría de las instalaciones responde a una gacetilla de apertura hotelera."
       },
       "is_blindspot": false,
       "blindspot_side": null,
@@ -561,32 +587,32 @@
       "timeline": [],
       "articles": [
         {
-          "source_id": "designboom",
-          "source_name": "Designboom",
-          "lang": "en",
-          "region": "europa",
-          "tier": 2,
+          "source_id": "axismag",
+          "source_name": "AXIS Web Magazine",
+          "lang": "ja",
+          "region": "asia_oriental",
+          "tier": 1,
           "longform": false,
           "topic": "diseno",
           "bias": "center",
-          "bias_source": "Publicación internacional de arquitectura, diseño industrial, exhibiciones y arte",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe",
-          "pr_risk": "medio",
-          "original_title": "zeo zhang’s fugue turns visitors’ typed feelings into falling, crystallizing light",
-          "snippet": "in los angeles, zeo zhang uses projection mapping and LED strands to give human language physical weight, gravity, and decay. The post zeo zhang’s fugue turns visitors’ typed feelings into falling, crystallizing light appeared first on designboom .",
-          "body_excerpt": "in los angeles, zeo zhang uses projection mapping and LED strands to give human language physical weight, gravity, and decay. Cole Daly edited by tim spears December 29, 2026 3 min In August 2026, Los Angeles-based artist Zeo Zhang unveiled her first solo exhibition in the United States: Fugue: On the Weight of Words (2024–2026). Presented at 2N1T3 — a selective Los Angeles platform for emerging artists — in collaboration with multidisciplinary studio Actual Objects, the signature triptych transforms language into a physical material subject to gravity, accumulation, and decay. Inside a darkened room, visitors type how they feel into a simple prompt, only to watch their private thoughts disintegrate into loose letters, pile up, crystallize into branching graphs, and eventually dissolve into noise. True to its musical namesake, Fugue treats each visitor’s typed sentence as a single subject, weaving it together with the overlapping words of strangers who came before and after. Through a combination of projection mapping, addressable LED light, and real-time audience input, private emotions momentarily become part of a shared architectural structure. Overhead, strands of addressable LEDs hang in sweeping catenary curves from the ceiling grid, interspersed with suspended cut-out letters resembling loose type waiting to be set. Across the walls, projected columns of characters respond instantaneously to the room’s collective input without any instructional screens, ensuring the installation is felt viscerally before it is understood intellectually. Comprising three interactive t",
-          "image_url": "https://www.designboom.com/wp-content/dbsub/471571/2026-12-16/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-700-6b223975cd69c-500x400-22b08q85r196.jpg",
-          "url": "https://www.designboom.com/readers/zeo-zhang-fugue-on-the-weight-of-words-art-installation/",
-          "published_at": "2026-12-29T08:57:35+00:00"
+          "bias_source": "Revista japonesa clave de diseño industrial, interfaces, exhibiciones y pensamiento proyectual",
+          "factuality": "very_high",
+          "ownership_type": "editorial_especializada",
+          "owner_detail": "AXIS Inc. (Tokio, Japón)",
+          "pr_risk": "bajo",
+          "original_title": "六本木のホテル屋上に禅の庭。YOSHIROTTENが手がける瞑想のためのアート空間",
+          "snippet": "東京・六本木にカルチャービジネスホテル「BASE LAYER HOTEL ROPPONGI（ベースレイヤーホテル六本木）」が12月28日（月）に開業する。屋上にはアーティスト・アートディレクターのYOSHIROTTEN（ […]",
+          "body_excerpt": "東京・六本木にカルチャービジネスホテル「 BASE LAYER HOTEL ROPPONGI （ベースレイヤーホテル六本木）」が12月28日（月）に開業する。屋上にはアーティスト・アートディレクターの YOSHIROTTEN （ヨシロットン）が手がけるインスタレーション「BLH_WAVE GARDEN」、1階にはその世界観を引き継ぐ無人バー「BLH_WAVE BAR」が誕生する。 ファインアートと商業美術、デジタルと物質、都市文化と自然世界など、さまざまな領域を横断して活動するYOSHIROTTEN。今回、ホテルの屋上に設けたのは、都市の喧騒から離れ、自らの内面と向き合うための約100㎡の「禅の空間」だ。黒い石を敷き詰めた庭の中央には円形の水面を配置。水面に浮かぶ光が外側から中心へと収束するように波紋を描き、鑑賞者を静かな瞑想の時間へと誘う。札幌を拠点に国内外で活動する音楽家KUNIYUKIが、この空間のために制作したアンビエント音源も採用されている。 一方、1階の無人バーでは、屋上の波動のモチーフを用いたアートをカウンターの天板に展開。柔らかな光に包まれながらドリンクを楽しみ、屋上でのアート体験の余韻を味わうことができる。いずれの施設も宿泊者専用となる。 「BASE LAYER HOTEL」は、アウトドアで着用する基礎的機能ウェア「ベースレイヤー」に着想を得たホテルブランド。旅の拠点としての機能を備えながら、街とのつながりやカルチャーを取り入れた滞在体験を提案しており、六本木の施設には全6タイプ、64室の客室を設ける。 都市を楽しむための拠点であると同時に、都市から意識を一時的に切り離す場でもあるホテル。光と水、音によって構成されたアート空間が、都市における滞在に新たな体験をもたらしている。 Webマガジン「AXIS」の編集チーム。 デザイン専門メディアらしい情報から、日々の業務で溢れ出しそうなことまで、メンバーの有り余るエネルギーをもってお伝えします。",
+          "image_url": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/main-8-720x480.jpg",
+          "url": "https://www.axismag.jp/posts/2026/12/735458.html",
+          "published_at": "2026-12-28T01:16:00+00:00"
         }
       ]
     },
     {
       "id": "st-47578df505",
       "topic": "diseno",
-      "subtopic": "Diseño de productos",
+      "subtopic": "Sistemas visuales",
       "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
@@ -594,17 +620,14 @@
       "published_at": "2026-12-28T15:00:00+00:00",
       "source_count": 1,
       "lead_image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866739_lead_400_146442_.jpeg",
-      "headline_es": "Destacan los mejores objetos de organización del año",
-      "plain_tldr": "una selección de los mejores diseños de objetos orientados a la organización.",
-      "summary_neutral": "El medio recopila una serie de proyectos de diseño industrial enfocados en la organización de objetos cotidianos. La selección incluye propuestas globales de diversas agencias de desarrollo de productos.",
-      "key_points": [
-        "La categoría recopila soluciones de diseño industrial orientadas al almacenamiento y orden.",
-        "Participan firmas de consultoría y diseño de diferentes regiones del mundo."
-      ],
+      "headline_es": "Best Organizational Objects & Designs Spotted in 2026",
+      "plain_tldr": "we've got so much stuff that there's an entire category of product design dedicated to helping us organize",
+      "summary_neutral": "We've got so much stuff that there's an entire category of product design dedicated to helping us organize that stuff. Here are the best organizational objects and designs we spotted this year, with examples from all over the globe. Note: Some of these projects require Core77 New",
+      "key_points": [],
       "historical_context": "",
       "opposing_views": [],
       "key_quotes": [],
-      "framing_comparison": "El enfoque agrupa múltiples proyectos comerciales sin profundizar en una sola línea de investigación.",
+      "framing_comparison": "Por ahora reportado por Core77. Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -626,18 +649,18 @@
       ],
       "factuality_summary": "Alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Refrito secundario",
-        "lens_note": "Es un listado general de promociones de estudios de diseño."
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
       },
       "pr_originality": {
-        "verdict": "Posible gacetilla replicada",
-        "reason": "Funciona como un resumen comercial de agencias y productos destacados."
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
       },
       "is_blindspot": true,
       "blindspot_side": "critique_only",
-      "blindspot_reason": "Falta una mirada crítica sobre la sobreproducción de objetos destinados exclusivamente al almacenamiento.",
+      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
       "thread_label": "",
       "thread_day_span": 0,
       "thread_update_note": "",
@@ -667,86 +690,82 @@
       ]
     },
     {
-      "id": "st-9740689d99",
+      "id": "st-764559f982",
       "topic": "diseno",
-      "subtopic": "Diseño de audio",
-      "region": "europa",
+      "subtopic": "Ensayos de diseño",
+      "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-26T21:35:56+00:00",
+      "is_longform": true,
+      "published_at": "2026-12-26T13:31:51+00:00",
       "source_count": 1,
-      "lead_image": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-05-1-500x400-22b08q85r968.jpg",
-      "headline_es": "Diseñan una tornamesa de aluminio vertical que reproduce vinilos",
-      "plain_tldr": "un reproductor de vinilos vertical de aluminio desarrollado por exempleados de Apple.",
-      "summary_neutral": "Ruka Studio, fundado por exingenieros de Apple en Los Ángeles, desarrolló el modelo TD-1. Se trata de una tornamesa vertical construida en aluminio mecanizado que permite colgar el dispositivo en la pared o ubicarlo sobre un soporte.",
-      "key_points": [
-        "El dispositivo TD-1 fue creado por exempleados de Apple en Ruka Studio, con sede en Los Ángeles.",
-        "Posee una estructura de aluminio mecanizado de tres pulgadas de ancho.",
-        "Su orientación vertical expone la geometría del disco y el movimiento de la púa."
-      ],
+      "lead_image": "",
+      "headline_es": "The Sinking Raft of Understanding - Los Angeles Review of Books",
+      "plain_tldr": "the Sinking Raft of Understanding Los Angeles Review of Books",
+      "summary_neutral": "The Sinking Raft of Understanding Los Angeles Review of Books",
+      "key_points": [],
       "historical_context": "",
       "opposing_views": [],
       "key_quotes": [],
-      "framing_comparison": "La cobertura enfatiza la procedencia de los diseñadores y la innovación formal en un electrodoméstico tradicional.",
+      "framing_comparison": "Por ahora reportado por Los Angeles Review of Books. Conviene verificar si otros medios suman cobertura.",
       "bias_breakdown": {
-        "left": 0,
-        "center": 100,
+        "left": 100,
+        "center": 0,
         "right": 0,
         "counts": {
           "left": 0,
-          "lean_left": 0,
-          "center": 1,
+          "lean_left": 1,
+          "center": 0,
           "lean_right": 0,
           "right": 0
         }
       },
       "ownership_breakdown": [
         {
-          "type": "conglomerado_corporativo",
+          "type": "sin_fines_de_lucro",
           "count": 1,
           "pct": 100
         }
       ],
-      "factuality_summary": "Alta",
+      "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Detalla las características físicas y técnicas del reproductor."
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
       },
       "pr_originality": {
-        "verdict": "Cobertura estándar",
-        "reason": "Presenta el lanzamiento de un producto tecnológico de diseño industrial."
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
       },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
       "thread_label": "",
       "thread_day_span": 0,
       "thread_update_note": "",
       "timeline": [],
       "articles": [
         {
-          "source_id": "designboom",
-          "source_name": "Designboom",
+          "source_id": "larb",
+          "source_name": "Los Angeles Review of Books",
           "lang": "en",
-          "region": "europa",
-          "tier": 2,
-          "longform": false,
+          "region": "america_norte",
+          "tier": 1,
+          "longform": true,
           "topic": "diseno",
-          "bias": "center",
-          "bias_source": "Publicación internacional de arquitectura, diseño industrial, exhibiciones y arte",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "DAAily / NZZ Mediengruppe",
-          "pr_risk": "medio",
-          "original_title": "vertical aluminum turntable by ruka studio transforms spinning records into kinetic art",
-          "snippet": "developed by former apple engineers, this TD-1 turntable plays vinyl vertically from a slim, machined aluminum body. The post vertical aluminum turntable by ruka studio transforms spinning records into kinetic art appeared first on designboom .",
-          "body_excerpt": "developed by former apple engineers, this TD-1 turntable plays vinyl vertically from a slim, machined aluminum body. A team of former Apple engineers and designers at Los Angeles-based Ruka Studio has developed the TD-1, a vertical turntable that puts spinning vinyl on display. The record player takes the form of a narrow bar of machined aluminum , just three inches wide, from which the tonearm extends across the surface of the disc. With much of the conventional turntable body stripped away, the circular geometry of the record comes into focus, and even the movement of the needle through its grooves becomes part of the visual experience. The upright orientation also opens up some interesting possibilities for where a record player can live within the home. The TD-1 can hang directly on a wall or sit on a slender floor stand that brings the record to around waist height. A smaller tabletop stand accompanies the turntable for those who prefer to keep it among their record collection. Each time the listener puts on a different album, the appearance of the object changes with the color of the vinyl and the artwork at its center. Behind the pared-back industrial design, the team at Ruka Studio had to rethink some of the fundamental mechanics of a record player. A magnetic clamp secures the vinyl against a compact platter, while a belt-drive system isolates the platter from vibrations produced by the motor. The aluminum housing measures 12 inches in height and just 1.6 inches in depth, which gives the entire assembly a surprisingly slim profile when viewed from the side. One of ",
-          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/td-1-turntable-ruka-studio-designboom-05-1-500x400-22b08q85r968.jpg",
-          "url": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
-          "published_at": "2026-12-26T21:35:56+00:00"
+          "bias": "lean_left",
+          "bias_source": "Crítica cultural, historia de las ideas, teoría social y reseñas largas",
+          "factuality": "very_high",
+          "ownership_type": "sin_fines_de_lucro",
+          "owner_detail": "Los Angeles Review of Books (sin fines de lucro)",
+          "pr_risk": "bajo",
+          "original_title": "The Sinking Raft of Understanding - Los Angeles Review of Books",
+          "snippet": "The Sinking Raft of Understanding Los Angeles Review of Books",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTWI4LXFSV295djZDRHd0akt6V0txMkVvQlBndGM3bnRCY3VqMzVFUkNoSV91aUs2VUprQjIybVVYbGo1c255UzJ6SzNLNWVqM0FOWVJlc1AxenpOaFdlN3d0dE1kZWRhSHAzTUFOWXZXVFdyTEtpQ09tejh2X0NZV2NfU3R4dlFNeEE?oc=5",
+          "published_at": "2026-12-26T13:31:51+00:00"
         }
       ]
     },
@@ -911,9 +930,89 @@
       ]
     },
     {
+      "id": "st-8e23f09e1d",
+      "topic": "ia",
+      "subtopic": "Geopolítica de la IA",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-28T11:00:06+00:00",
+      "source_count": 1,
+      "lead_image": "https://fastly.restofworld.org/uploads/2026/12/iStock-682230150.jpg?width=380&dpr=2&crop=16:9",
+      "headline_es": "China’s AI data center boom is drawing in non-tech companies — and debt",
+      "plain_tldr": "young IT engineers inspecting data center servers",
+      "summary_neutral": "Young IT engineers inspecting data center servers.",
+      "key_points": [],
+      "historical_context": "",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "Por ahora reportado por Rest of World. Conviene verificar si otros medios suman cobertura.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "sin_fines_de_lucro",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "pr_originality": {
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "restofworld",
+          "source_name": "Rest of World",
+          "lang": "en",
+          "region": "asia_oriental",
+          "tier": 1,
+          "longform": true,
+          "topic": "ia",
+          "bias": "center",
+          "bias_source": "Geopolítica tecnológica e IA fuera del eje Silicon Valley-Europa (MBFC Very High)",
+          "factuality": "very_high",
+          "ownership_type": "sin_fines_de_lucro",
+          "owner_detail": "Rest of World (organización sin fines de lucro)",
+          "pr_risk": "bajo",
+          "original_title": "China’s AI data center boom is drawing in non-tech companies — and debt",
+          "snippet": "Young IT engineers inspecting data center servers.",
+          "body_excerpt": "As economy slows, traditional businesses from toys to textiles are loading up on debt to chase the computing boom, risking wasted capital and unused hardware capacity. A rush by Chinese companies to cash in on the AI boom is leaving behind canceled hardware deals, underutilized computing clusters, and mounting corporate debt. Over the past year, dozens of Chinese companies outside the tech sector — including a toymaker, an urban sanitation firm, and an MSG producer — have announced plans to buy AI chips and rent out computing power, often relying on debt to finance the investments. That gold rush is showing signs of strain. Some firms have abandoned their projects midway, citing difficulties securing servers and changing market conditions. Maixinlin, an aerospace equipment company, canceled an 890 million yuan ($133 million) deal to purchase 128 computing servers in December because the supplier failed to deliver them on time. The company did not disclose the type of servers involved. It’s incredibly inefficient. … it seems more like a free-for-all situation.” Kyle Chan, Brookings Institution Entive Smart, a kitchen appliance company that announced its entry into the data center business in 2023, terminated a $17 million deal this year to provide computing power to AI infrastructure company Infinigence AI. It also cut the value of another AI computing deal by 30%. Other companies are taking on record debt as they bet on AI infrastructure. In June and August, toymaker Goldlok announced two deals to purchase computing equipment and rent it out for a combined 6.8 billion yuan ",
+          "image_url": "https://fastly.restofworld.org/uploads/2026/12/iStock-682230150.jpg?width=380&dpr=2&crop=16:9",
+          "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+          "published_at": "2026-12-28T11:00:06+00:00"
+        }
+      ]
+    },
+    {
       "id": "st-7ae2ee63e6",
       "topic": "ia",
-      "subtopic": "Ensayos críticos",
+      "subtopic": "Flujos de trabajo",
       "region": "europa",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
@@ -991,104 +1090,37 @@
       ]
     },
     {
-      "id": "st-06627cfe54",
-      "topic": "ia",
-      "subtopic": "Flujos de trabajo",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-27T12:25:25+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Publishing Git repos with a static site generator",
-      "plain_tldr": "publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their",
-      "summary_neutral": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static fil",
-      "key_points": [],
-      "historical_context": "",
-      "opposing_views": [],
-      "key_quotes": [],
-      "framing_comparison": "Por ahora reportado por Simon Willison's Weblog. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "simon-willison",
-          "source_name": "Simon Willison's Weblog",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "ia",
-          "bias": "center",
-          "bias_source": "Blog técnico independiente de altísima señal sobre LLMs, flujos de trabajo y benchmarks reales",
-          "factuality": "very_high",
-          "ownership_type": "independiente",
-          "owner_detail": "Autor independiente (sin patrocinadores)",
-          "pr_risk": "bajo",
-          "original_title": "Publishing Git repos with a static site generator",
-          "snippet": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
-          "body_excerpt": "Publishing Git repos with a static site generator ( via ) Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. This is a link post by Simon Willison, posted on 27th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-          "image_url": "",
-          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-          "published_at": "2026-12-27T12:25:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-a75047487f",
+      "id": "st-579b7f0df0",
       "topic": "filosofia",
-      "subtopic": "Filosofía contemporánea",
+      "subtopic": "Megamenazas globales",
       "region": "europa",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": true,
-      "published_at": "2026-12-28T04:30:00+00:00",
+      "published_at": "2026-12-27T04:30:00+00:00",
       "source_count": 1,
-      "lead_image": "https://imagenes.elpais.com/resizer/v2/IWOEKB5ZT5H5DCFL2BAFFHSOJU.jpg?auth=54aed74319ec124f5da28da29c7cba2870c373585d0c3b009fc8ba2a8ff1a876",
-      "headline_es": "Anne Muxel, socióloga: “Muchos jovénes piensan que en décadas puede llegar el fin del mundo”",
-      "plain_tldr": "la investigadora francesa, referente en el estudio de política y juventud, sostiene que cada vez más gente le",
-      "summary_neutral": "La investigadora francesa, referente en el estudio de política y juventud, sostiene que cada vez más gente le pregunta a la IA a quien votar y que en dos generaciones corremos el peligro de volvernos tontos",
-      "key_points": [],
-      "historical_context": "",
-      "opposing_views": [],
+      "lead_image": "https://imagenes.elpais.com/resizer/v2/OADEYURYLVCNVMUGP42IEN2FZM.jpg?auth=f2554bd7add65b588e5e04ddc688f4b39ce304b2465017c1ce5dbe79f461a138",
+      "headline_es": "El año arranca marcado por megamenazas que anticipan un panorama mundial más cruel y desigual",
+      "plain_tldr": "el inicio del año trae temores sobre un capitalismo más injusto, desigual y cargado de burbujas en las deudas públicas y privadas.",
+      "summary_neutral": "El análisis señala que el año comienza bajo la sombra de diversas megamenazas que generan temor por el establecimiento de un modelo capitalista más injusto y desigual. Asimismo, preocupa la estabilidad económica debido a la burbuja de las deudas tanto públicas como privadas.",
+      "key_points": [
+        "El año arranca condicionado por la presencia de múltiples megamenazas.",
+        "Existe el temor de que se consolide un capitalismo más injusto y desigual.",
+        "Preocupa la existencia de una burbuja en las deudas públicas y privadas a nivel global."
+      ],
+      "historical_context": "Las advertencias sobre crisis sistémicas y deudas acumuladas se suman a la incertidumbre económica persistente tras los desajustes financieros y geopolíticos de los últimos años.",
+      "opposing_views": [
+        {
+          "label": "Visión crítica",
+          "argument": "Advierte sobre la consolidación de un sistema capitalista más injusto y desigual."
+        },
+        {
+          "label": "Perspectiva financiera",
+          "argument": "Enfatiza el peligro latente en la burbuja de las deudas públicas y privadas."
+        }
+      ],
       "key_quotes": [],
-      "framing_comparison": "Por ahora reportado por El País (Ideas). Conviene verificar si otros medios suman cobertura.",
+      "framing_comparison": "El medio enfatiza los riesgos sistémicos y económicos globales, priorizando un enfoque de advertencia sobre la desigualdad y las finanzas internacionales.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -1110,14 +1142,298 @@
       ],
       "factuality_summary": "Alta",
       "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Se exponen riesgos globales desde una perspectiva analítica general."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "El artículo analiza tendencias macroeconómicas y sociales a partir de proyecciones generales sin constituir una investigación de campo propia."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "elpais-ideas",
+          "source_name": "El País (Ideas)",
+          "lang": "es",
+          "region": "europa",
+          "tier": 1,
+          "longform": true,
+          "topic": "filosofia",
+          "bias": "lean_left",
+          "bias_source": "Suplemento semanal de ensayos filosóficos, debates contemporáneos y teoría social",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Grupo PRISA (España)",
+          "pr_risk": "bajo",
+          "original_title": "El año arranca con una serie de ‘megamenazas’ que conducen a un mundo más cruel",
+          "snippet": "Hay temor a que se instale otra modalidad de capitalismo más injusta y desigual. Y preocupa la burbuja de las deudas pública y privada",
+          "body_excerpt": "",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/OADEYURYLVCNVMUGP42IEN2FZM.jpg?auth=f2554bd7add65b588e5e04ddc688f4b39ce304b2465017c1ce5dbe79f461a138",
+          "url": "https://elpais.com/ideas/2026-12-27/el-ano-arranca-con-una-serie-de-megamenazas-que-conducen-a-un-mundo-mas-cruel.html",
+          "published_at": "2026-12-27T04:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-53696a4b2e",
+      "topic": "filosofia",
+      "subtopic": "Estética y civilización",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-28T09:20:19+00:00",
+      "source_count": 1,
+      "lead_image": "https://ethic.es/wp-content/uploads/2026/12/quinta-del-sordo.jpg",
+      "headline_es": "La Quinta del Sordo de Goya como arquitectura de la conciencia y crisis de civilización",
+      "plain_tldr": "las Pinturas Negras de Goya reflejan el derrumbe de todo un proyecto de civilización europeo y no solo la depresión personal.",
+      "summary_neutral": "La residencia de Francisco de Goya, la Quinta del Sordo, es interpretada no como el producto exclusivo de la vejez o la enfermedad del pintor, sino como una arquitectura de la conciencia. Al analizar las Pinturas Negras en un contexto intelectual amplio, se sostiene que en ellas se derrumba todo un proyecto de civilización europeo.",
+      "key_points": [
+        "La Quinta del Sordo funciona como una arquitectura de la conciencia.",
+        "Se rechaza la idea de que Goya pintara monstruos únicamente por vejez, enfermedad o depresión.",
+        "Las Pinturas Negras representan el colapso de un proyecto de civilización europeo."
+      ],
+      "historical_context": "Tradicionalmente se ha atribuido la obra tardía de Goya a motivos puramente biográficos o psicológicos, desvinculándola del clima político e intelectual de la época.",
+      "opposing_views": [
+        {
+          "label": "Lectura biográfica tradicional",
+          "argument": "Atribuye las obras oscuras de Goya a su deterioro físico, edad avanzada y depresión."
+        },
+        {
+          "label": "Lectura intelectual amplia",
+          "argument": "Interpreta las Pinturas Negras como el derrumbe y mausoleo de un proyecto civilizatorio."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "El artículo subvierte la interpretación psicológica tradicional para proponer un análisis político y civilizatorio de la obra de arte.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
         "pr_vs_critique": "Crítica independiente",
         "hype_vs_evidence": "Basado en evidencia",
         "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+        "lens_note": "Se utiliza un enfoque ensayístico y de crítica cultural sobre fuentes históricas."
       },
       "pr_originality": {
         "verdict": "Reporteo / crítica propia",
-        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
+        "reason": "Ofrece un ensayo crítico original que reinterpreta el legado histórico y estético de Francisco de Goya."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Se enfoca exclusivamente en la relectura cultural e histórica, omitiendo aspectos museológicos o turísticos del patrimonio.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "ethic",
+          "source_name": "Ethic",
+          "lang": "es",
+          "region": "europa",
+          "tier": 1,
+          "longform": true,
+          "topic": "filosofia",
+          "bias": "center",
+          "bias_source": "Pensamiento contemporáneo, filosofía, siglo XXI, capitalismo y crítica cultural en español",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Ethic (Madrid, independiente)",
+          "pr_risk": "bajo",
+          "original_title": "La Quinta del Sordo: una casa mental",
+          "snippet": "La Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia. Allí Francisco de Goya no se limita a pintar sus pesadillas, sino que levanta el mausoleo de una idea de Europa. La entrada La Quinta del Sordo: una casa mental se publicó primero en Ethic .",
+          "body_excerpt": "La Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia. Allí Francisco de Goya no se limita a pintar sus pesadillas, sino que levanta el mausoleo de una idea de Europa. Si quieres apoyar el periodismo de calidad y comprometido puedes hacerte socio de Ethic y recibir en tu casa los 4 números en papel que editamos al año a partir de una cuota mínima de 30 euros , (IVA y gastos de envío a ESPAÑA incluidos). «Goya pinta monstruos porque está viejo, enfermo o deprimido» es lo que tal vez haya calado desde hace años en el imaginario colectivo. Nada más lejos de la realidad. Si pensamos en sus Pinturas Negras en un contexto histórico e intelectual mucho más amplio, se nos abre un paisaje singular, pues lo que se derrumba en la Quinta del Sordo no es solo el ánimo de un hombre: es todo un proyecto de civilización. La Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia . Allí Goya no se limita a pintar sus pesadillas, sino que podríamos decir que levanta el mausoleo de una idea de Europa. Durante buena parte de su vida había sido un hombre de la Ilustración. Más que un revolucionario en el sentido jacobino, había sido un «ilustrado español»: un artista convencido de que el conocimiento, la razón y las reformas podían modernizar una nación anclada en la superstición y el privilegio. Frecuentó los círculos ilustrados de Jovellanos, Ceán Bermúdez, Moratín y Meléndez Valdés. Admiró el reformismo borbónico de Carlos III y contempló con esperanza el despertar intelectual que llegaba desde Francia. La Revolución le horrorizó cua",
+          "image_url": "https://ethic.es/wp-content/uploads/2026/12/quinta-del-sordo.jpg",
+          "url": "https://ethic.es/quinta-del-sordo-goya",
+          "published_at": "2026-12-28T09:20:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-d8056e0363",
+      "topic": "filosofia",
+      "subtopic": "Trabajo remoto vigilado",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-28T17:17:39+00:00",
+      "source_count": 1,
+      "lead_image": "https://counter.theconversation.com/content/299618/count.gif",
+      "headline_es": "El impacto de la monitorización en el trabajo remoto y la pérdida del compañerismo",
+      "plain_tldr": "la vigilancia de la colaboración laboral en el ámbito remoto elimina la voluntariabilidad y afecta el bienestar.",
+      "summary_neutral": "La colaboración espontánea entre compañeros mejora el bienestar laboral general, pero pierde su carácter voluntario al ser sometida a monitorización, especialmente en contextos de trabajo remoto. Esta vigilancia tecnológica altera la dinámica tradicional de las relaciones de oficina.",
+      "key_points": [
+        "La ayuda mutua entre compañeros favorece el bienestar general en el trabajo.",
+        "La monitorización de estas conductas altera su naturaleza voluntaria.",
+        "El problema se agudiza especialmente en las modalidades de trabajo remoto."
+      ],
+      "historical_context": "La expansión del teletrabajo tras la crisis sanitaria global aceleró la implementación de herramientas corporativas de seguimiento y control de la actividad digital de los empleados.",
+      "opposing_views": [
+        {
+          "label": "Enfoque de gestión empresarial",
+          "argument": "Busca medir y controlar la productividad y la colaboración mediante herramientas digitales."
+        },
+        {
+          "label": "Perspectiva de bienestar laboral",
+          "argument": "Advierte que la monitorización destruye la voluntariabilidad y el compañerismo genuino."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "El texto aborda la digitalización del entorno laboral desde la perspectiva de las consecuencias sociales y humanas en los empleados.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "sin_fines_de_lucro",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Plantea una reflexión académica estándar sobre dinámicas laborales contemporáneas."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Expone una problemática sociológica habitual sobre las nuevas tecnologías de control laboral sin aportar datos empíricos nuevos."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Se centra en la pérdida del vínculo social y omite la discusión sobre la eficiencia económica o la seguridad de datos para las empresas.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "the-conversation-es",
+          "source_name": "The Conversation (ES)",
+          "lang": "es",
+          "region": "europa",
+          "tier": 1,
+          "longform": true,
+          "topic": "filosofia",
+          "bias": "center",
+          "bias_source": "Ensayos de investigadores universitarios sobre filosofía, historia, ciencia, IA y sociedad",
+          "factuality": "very_high",
+          "ownership_type": "sin_fines_de_lucro",
+          "owner_detail": "The Conversation (red universitaria sin fines de lucro)",
+          "pr_risk": "bajo",
+          "original_title": "Trabajo remoto vigilado: ¿el fin del compañerismo en la oficina?",
+          "snippet": "Los trabajadores dispuestos a colaborar con sus compañeros mejoran el bienestar general, pero si esa conducta pasa a ser monitorizada, especialmente cuando el trabajo se vuelve remoto, deja de ser voluntaria.",
+          "body_excerpt": "",
+          "image_url": "https://counter.theconversation.com/content/299618/count.gif",
+          "url": "https://theconversation.com/trabajo-remoto-vigilado-el-fin-del-companerismo-en-la-oficina-299618",
+          "published_at": "2026-12-28T17:17:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-a75047487f",
+      "topic": "filosofia",
+      "subtopic": "Juventud y tecnología",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-28T04:30:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://imagenes.elpais.com/resizer/v2/IWOEKB5ZT5H5DCFL2BAFFHSOJU.jpg?auth=54aed74319ec124f5da28da29c7cba2870c373585d0c3b009fc8ba2a8ff1a876",
+      "headline_es": "La socióloga Anne Muxel advierte sobre el pesimismo juvenil y el uso de la inteligencia artificial",
+      "plain_tldr": "muchos jóvenes temen el fin del mundo y consultan a la inteligencia artificial para decidir su voto.",
+      "summary_neutral": "La socióloga francesa Anne Muxel señala que un sector importante de los jóvenes cree que el fin del mundo podría llegar en pocas décadas. Además, advierte sobre la tendencia creciente de consultar a la inteligencia artificial para definir el voto y alerta sobre el riesgo de un deterioro cognitivo generacional.",
+      "key_points": [
+        "Muchos jóvenes consideran posible el fin del mundo en el transcurso de las próximas décadas.",
+        "Se registra un incremento en el uso de la inteligencia artificial para decidir a quién votar.",
+        "La investigadora advierte sobre el peligro de un retroceso intelectual en las próximas dos generaciones."
+      ],
+      "historical_context": "Las inquietudes sobre el futuro climáticos, la desafección democrática y la irrupción masiva de la inteligencia artificial generan nuevos escenarios de socialización política en la juventud.",
+      "opposing_views": [
+        {
+          "label": "Innovación tecnológica",
+          "argument": "Integra la inteligencia artificial como una herramienta de consulta para la toma de decisiones ciudadanas."
+        },
+        {
+          "label": "Crítica sociológica",
+          "argument": "Advierte sobre la pérdida de autonomía crítica y el peligro de un deterioro cognitivo generacional."
+        }
+      ],
+      "key_quotes": [
+        {
+          "quote": "Muchos jovénes piensan que en décadas puede llegar el fin del mundo",
+          "speaker": "Anne Muxel, socióloga"
+        }
+      ],
+      "framing_comparison": "La entrevista destaca las preocupaciones generacionales sobre el futuro global y la dependencia de los algoritmos en la esfera democrática.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Utiliza testimonios directos de una especialista en sociología política."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Se basa en declaraciones y reflexiones de una investigadora experta publicadas en un medio de referencia."
       },
       "is_blindspot": false,
       "blindspot_side": null,
@@ -1151,24 +1467,37 @@
       ]
     },
     {
-      "id": "st-d8056e0363",
-      "topic": "filosofia",
-      "subtopic": "Capitalismo y trabajo",
-      "region": "europa",
+      "id": "st-9eadca5592",
+      "topic": "gobiernos",
+      "subtopic": "Minería en Indonesia",
+      "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": true,
-      "published_at": "2026-12-28T17:17:39+00:00",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-29T10:02:29+00:00",
       "source_count": 1,
-      "lead_image": "https://counter.theconversation.com/content/299618/count.gif",
-      "headline_es": "Trabajo remoto vigilado: ¿el fin del compañerismo en la oficina?",
-      "plain_tldr": "los trabajadores dispuestos a colaborar con sus compañeros mejoran el bienestar general, pero si esa conducta",
-      "summary_neutral": "Los trabajadores dispuestos a colaborar con sus compañeros mejoran el bienestar general, pero si esa conducta pasa a ser monitorizada, especialmente cuando el trabajo se vuelve remoto, deja de ser voluntaria.",
-      "key_points": [],
-      "historical_context": "",
-      "opposing_views": [],
+      "lead_image": "",
+      "headline_es": "Las acciones mineras en Indonesia caen tras la implementación de un nuevo gravamen gubernamental",
+      "plain_tldr": "las acciones de empresas mineras indonesias bajan en la bolsa luego de un impuesto estatal del 60 por ciento.",
+      "summary_neutral": "Las acciones de las empresas mineras de Indonesia registraron bajas en sus cotizaciones bursátiles. La caída se produjo como reacción directa a la normativa gubernamental que establece un nuevo gravamen del 60 por ciento en el sector.",
+      "key_points": [
+        "Las acciones mineras en Indonesia sufrieron una caída en el mercado bursátil.",
+        "La medida responde a una resolución oficial del gobierno sobre un nuevo gravamen.",
+        "El impuesto fijado por el Estado es del 60 por ciento."
+      ],
+      "historical_context": "Las políticas de control estatal sobre los recursos naturales y la fiscalidad minera son herramientas utilizadas frecuentemente en Indonesia para maximizar los ingresos públicos locales.",
+      "opposing_views": [
+        {
+          "label": "Decisión gubernamental",
+          "argument": "Impone un gravamen del 60 por ciento para incrementar la recaudación y el control estatal."
+        },
+        {
+          "label": "Mercado bursátil",
+          "argument": "Reacciona con la caída de las acciones mineras ante el aumento de la presión fiscal."
+        }
+      ],
       "key_quotes": [],
-      "framing_comparison": "Por ahora reportado por The Conversation (ES). Conviene verificar si otros medios suman cobertura.",
+      "framing_comparison": "La agencia internacional adopta un enfoque financiero y de mercado directo, informando sobre la reacción bursátil inmediata a la medida estatal.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1183,182 +1512,14 @@
       },
       "ownership_breakdown": [
         {
-          "type": "sin_fines_de_lucro",
+          "type": "conglomerado_corporativo",
           "count": 1,
           "pct": 100
         }
       ],
       "factuality_summary": "Muy alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "the-conversation-es",
-          "source_name": "The Conversation (ES)",
-          "lang": "es",
-          "region": "europa",
-          "tier": 1,
-          "longform": true,
-          "topic": "filosofia",
-          "bias": "center",
-          "bias_source": "Ensayos de investigadores universitarios sobre filosofía, historia, ciencia, IA y sociedad",
-          "factuality": "very_high",
-          "ownership_type": "sin_fines_de_lucro",
-          "owner_detail": "The Conversation (red universitaria sin fines de lucro)",
-          "pr_risk": "bajo",
-          "original_title": "Trabajo remoto vigilado: ¿el fin del compañerismo en la oficina?",
-          "snippet": "Los trabajadores dispuestos a colaborar con sus compañeros mejoran el bienestar general, pero si esa conducta pasa a ser monitorizada, especialmente cuando el trabajo se vuelve remoto, deja de ser voluntaria.",
-          "body_excerpt": "",
-          "image_url": "https://counter.theconversation.com/content/299618/count.gif",
-          "url": "https://theconversation.com/trabajo-remoto-vigilado-el-fin-del-companerismo-en-la-oficina-299618",
-          "published_at": "2026-12-28T17:17:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-53696a4b2e",
-      "topic": "filosofia",
-      "subtopic": "Historia de la filosofía",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": true,
-      "published_at": "2026-12-28T09:20:19+00:00",
-      "source_count": 1,
-      "lead_image": "https://ethic.es/wp-content/uploads/2026/12/quinta-del-sordo.jpg",
-      "headline_es": "La Quinta del Sordo: una casa mental",
-      "plain_tldr": "la Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia",
-      "summary_neutral": "La Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia. Allí Francisco de Goya no se limita a pintar sus pesadillas, sino que levanta el mausoleo de una idea de Europa. La entrada La Quinta del Sordo: una casa mental se publicó primero en Ethic .",
-      "key_points": [],
-      "historical_context": "",
-      "opposing_views": [],
-      "key_quotes": [],
-      "framing_comparison": "Por ahora reportado por Ethic. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Abordado solo por medios críticos o investigativos; ausente en catálogos masivos del rubro.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "ethic",
-          "source_name": "Ethic",
-          "lang": "es",
-          "region": "europa",
-          "tier": 1,
-          "longform": true,
-          "topic": "filosofia",
-          "bias": "center",
-          "bias_source": "Pensamiento contemporáneo, filosofía, siglo XXI, capitalismo y crítica cultural en español",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Ethic (Madrid, independiente)",
-          "pr_risk": "bajo",
-          "original_title": "La Quinta del Sordo: una casa mental",
-          "snippet": "La Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia. Allí Francisco de Goya no se limita a pintar sus pesadillas, sino que levanta el mausoleo de una idea de Europa. La entrada La Quinta del Sordo: una casa mental se publicó primero en Ethic .",
-          "body_excerpt": "La Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia. Allí Francisco de Goya no se limita a pintar sus pesadillas, sino que levanta el mausoleo de una idea de Europa. Si quieres apoyar el periodismo de calidad y comprometido puedes hacerte socio de Ethic y recibir en tu casa los 4 números en papel que editamos al año a partir de una cuota mínima de 30 euros , (IVA y gastos de envío a ESPAÑA incluidos). «Goya pinta monstruos porque está viejo, enfermo o deprimido» es lo que tal vez haya calado desde hace años en el imaginario colectivo. Nada más lejos de la realidad. Si pensamos en sus Pinturas Negras en un contexto histórico e intelectual mucho más amplio, se nos abre un paisaje singular, pues lo que se derrumba en la Quinta del Sordo no es solo el ánimo de un hombre: es todo un proyecto de civilización. La Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia . Allí Goya no se limita a pintar sus pesadillas, sino que podríamos decir que levanta el mausoleo de una idea de Europa. Durante buena parte de su vida había sido un hombre de la Ilustración. Más que un revolucionario en el sentido jacobino, había sido un «ilustrado español»: un artista convencido de que el conocimiento, la razón y las reformas podían modernizar una nación anclada en la superstición y el privilegio. Frecuentó los círculos ilustrados de Jovellanos, Ceán Bermúdez, Moratín y Meléndez Valdés. Admiró el reformismo borbónico de Carlos III y contempló con esperanza el despertar intelectual que llegaba desde Francia. La Revolución le horrorizó cua",
-          "image_url": "https://ethic.es/wp-content/uploads/2026/12/quinta-del-sordo.jpg",
-          "url": "https://ethic.es/quinta-del-sordo-goya",
-          "published_at": "2026-12-28T09:20:19+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-31f645df98",
-      "topic": "filosofia",
-      "subtopic": "Crítica social global",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "disciplinary",
-      "is_longform": true,
-      "published_at": "2026-12-24T15:58:39+00:00",
-      "source_count": 1,
-      "lead_image": "https://www.revistaanfibia.com/wp-content/uploads/2026/12/Mileientrevista2.jpg",
-      "headline_es": "Panic reality show",
-      "plain_tldr": "me pregunto qué tipo de reflexión amerita la entrevista de ayer, o si sólo es dieta exclusiva de la voracidad",
-      "summary_neutral": "Me pregunto qué tipo de reflexión amerita la entrevista de ayer, o si sólo es dieta exclusiva de la voracidad digital que nos aqueja y nos agota. De esa infinita sed mal saciada con el agua podrida de “contenidos” capaces de arruinar nuestra sensibilidad para distinguir lo que va",
-      "key_points": [],
-      "historical_context": "",
-      "opposing_views": [],
-      "key_quotes": [],
-      "framing_comparison": "Por ahora reportado por Revista Anfibia. Conviene verificar si otros medios suman cobertura.",
-      "bias_breakdown": {
-        "left": 100,
-        "center": 0,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "estatal_publico",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
-      },
+      "disciplinary_lenses": null,
+      "pr_originality": null,
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
@@ -1368,51 +1529,60 @@
       "timeline": [],
       "articles": [
         {
-          "source_id": "revista-anfibia",
-          "source_name": "Revista Anfibia",
-          "lang": "es",
-          "region": "america_sur",
+          "source_id": "reuters-gn",
+          "source_name": "Reuters (Global)",
+          "lang": "en",
+          "region": "america_norte",
           "tier": 1,
-          "longform": true,
-          "topic": "filosofia",
-          "bias": "lean_left",
-          "bias_source": "Ensayos y crónicas de pensamiento contemporáneo, cultura y política desde UNSAM (Argentina)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "Universidad Nacional de San Martín (UNSAM)",
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Thomson Reuters Corporation",
           "pr_risk": "bajo",
-          "original_title": "Panic reality show",
-          "snippet": "Me pregunto qué tipo de reflexión amerita la entrevista de ayer, o si sólo es dieta exclusiva de la voracidad digital que nos aqueja y nos agota. De esa infinita sed mal saciada con el agua podrida de “contenidos” capaces de arruinar nuestra sensibilidad para distinguir lo que vale la pena de lo que no. ... Leer más La entrada Panic reality show se publicó p",
-          "body_excerpt": "El mano a mano de Milei y Rosemblat fue un win-win para los protagonistas y abre la pregunta por el significado de la entrevista de cara a los destinos colectivos del país. En lugar de leerse como un duelo de fuerzas, en línea con la expectativa generada por el acontecimiento, proponemos leer seis síntomas de un momento bisagra en el que se reperfilan el Presidente, la palabra pública, y la Argentina del 2027.",
-          "image_url": "https://www.revistaanfibia.com/wp-content/uploads/2026/12/Mileientrevista2.jpg",
-          "url": "https://www.revistaanfibia.com/entrevista-milei-rosemblat-panic-reality-show/",
-          "published_at": "2026-12-24T15:58:39+00:00"
+          "original_title": "Indonesian mining shares drop after new 60% government levy ruling - Reuters",
+          "snippet": "Indonesian mining shares drop after new 60% government levy ruling Reuters",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5",
+          "published_at": "2026-12-29T10:02:29+00:00"
         }
       ]
     },
     {
       "id": "st-bec051b088",
       "topic": "gobiernos",
-      "subtopic": "Geopolítica global",
-      "region": "america_norte",
+      "subtopic": "Poderes de guerra en EE.UU.",
+      "region": "europa",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "political",
       "is_longform": false,
       "published_at": "2026-12-29T01:41:10+00:00",
       "source_count": 1,
       "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
-      "headline_es": "Demócratas evalúan limitar fondos militares tras ataques de Trump a Cuba",
-      "plain_tldr": "legisladores demócratas insatisfechos con los ataques a Cuba que amenazan con frenar financiamiento.",
-      "summary_neutral": "Altos dirigentes demócratas manifestaron su disconformidad con las justificaciones del gobierno de Donald Trump sobre los ataques recientes a Cuba. En respuesta, amenazaron con restringir el financiamiento militar destinado a estas operaciones.",
+      "headline_es": "Demócratas impulsan medida de poderes de guerra tras los ataques de la administración Trump a Cuba",
+      "plain_tldr": "legisladores demócratas amenazan con frenar fondos militares al no estar conformes con los ataques a Cuba.",
+      "summary_neutral": "Los principales líderes demócratas manifestaron su disconformidad con las justificaciones brindadas por la administración de Trump en relación con los ataques realizados contra Cuba. Como respuesta, impulsaron una medida sobre poderes de guerra y amenazaron con recortar el financiamiento militar.",
       "key_points": [
-        "Demócratas principales cuestionan la justificación oficial del gobierno de Trump.",
-        "Se evalúa limitar el financiamiento militar en el Congreso.",
-        "Los ataques a Cuba generan tensión institucional en Estados Unidos."
+        "Los demócratas promueven una medida sobre poderes de guerra en el Congreso.",
+        "La acción surge ante la insatisfacción con las explicaciones del gobierno por los ataques a Cuba.",
+        "Se evalúa la posibilidad de limitar o frenar el presupuesto destinado a las fuerzas armadas."
       ],
-      "historical_context": "",
-      "opposing_views": [],
+      "historical_context": "El debate sobre los poderes de guerra en Estados Unidos enfrenta recurrentemente al Congreso y al Poder Ejecutivo respecto a la autorización constitucional para el uso de la fuerza militar en el exterior.",
+      "opposing_views": [
+        {
+          "label": "Administración Trump",
+          "argument": "Ejecutó ataques militares en Cuba y ofreció una justificación considerada insuficiente por la oposición."
+        },
+        {
+          "label": "Liderazgo Demócrata",
+          "argument": "impulsa restricciones de poderes de guerra y amenaza con bloquear fondos militares."
+        }
+      ],
       "key_quotes": [],
-      "framing_comparison": "La cobertura se centra en la reacción parlamentaria en Estados Unidos frente a una acción militar ejecutada por el Ejecutivo.",
+      "framing_comparison": "La cadena británica enfatiza el conflicto institucional entre el poder legislativo y el ejecutivo estadounidense a raíz de operaciones militares en el exterior.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1469,26 +1639,35 @@
     {
       "id": "st-a5bba9e317",
       "topic": "gobiernos",
-      "subtopic": "Crisis políticas",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
+      "subtopic": "Bangladés e India",
+      "region": "asia_oriental",
+      "geo_coverage": "Solo prensa occidental (sin voz local)",
       "analysis_model": "political",
       "is_longform": false,
       "published_at": "2026-12-29T00:02:30+00:00",
       "source_count": 1,
       "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
-      "headline_es": "El fallido regreso de Hasina pone a prueba la apuesta de India en Bangladesh",
-      "plain_tldr": "cómo el frustrado retorno de Hasina complica la estrategia de India con la Liga Awami y Dhaka.",
-      "summary_neutral": "El intento fallido de retorno de Hasina expone la estrategia de India respecto a la Liga Awami y genera tensiones diplomáticas con las autoridades de Dhaka.",
+      "headline_es": "El frustrado regreso de Hasina pone a prueba la apuesta de la India en Bangladés",
+      "plain_tldr": "el impacto político y las tensiones bilaterales tras el fallido retorno de la exmandataria bangladesí.",
+      "summary_neutral": "El intento fallido de retorno de Hasina expone los riesgos de la apuesta geopolítica de la India en relación con la Liga Awami. Esta situación genera tensiones y pone a prueba el vínculo diplomático con la ciudad de Daca.",
       "key_points": [
-        "El regreso frustrado de Hasina evidencia riesgos en la política exterior de India.",
-        "La situación afecta los vínculos bilaterales con Bangladesh y el gobierno en Dhaka.",
-        "Se pone bajo escrutinio el respaldo previo al sector político de Hasina."
+        "El frustrado regreso de Hasina evidencia las dificultades de la estrategia de la India en Bangladés.",
+        "La situación tensa los lazos diplomáticos y políticos bilaterales con Daca.",
+        "Se cuestiona el respaldo previo a la Liga Awami en el actual escenario regional."
       ],
-      "historical_context": "",
-      "opposing_views": [],
+      "historical_context": "La caída y salida del poder de Hasina en Bangladés alteró drásticamente el equilibrio político interno y reconfiguró las alianzas estratégicas tradicionales en el sur de Asia, especialmente con su vecina India.",
+      "opposing_views": [
+        {
+          "label": "Perspectiva India",
+          "argument": "Defiende la necesidad de sostener vínculos estratégicos regionales de estabilidad frente a la crisis."
+        },
+        {
+          "label": "Gobierno de Daca",
+          "argument": "Rechaza injerencias externas y cuestiona el asilo o respaldo político a la exmandataria."
+        }
+      ],
       "key_quotes": [],
-      "framing_comparison": "El medio destaca la repercusión regional de los movimientos políticos internos en Bangladesh y el rol de India.",
+      "framing_comparison": "La cobertura de la BBC enfatiza el riesgo geopolítico para Nueva Delhi y las fricciones diplomáticas derivadas del cambio de régimen en Bangladés.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1545,25 +1724,35 @@
     {
       "id": "st-5af64770a5",
       "topic": "gobiernos",
-      "subtopic": "Economía internacional",
+      "subtopic": "Crisis inmobiliaria",
       "region": "asia_oriental",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-29T10:36:18.463207+00:00",
+      "published_at": "2026-12-29T10:48:31.495441+00:00",
       "source_count": 1,
       "lead_image": "",
-      "headline_es": "Acciones de China Vanke caen a mínimo histórico por plan de reestructuración de deuda",
-      "plain_tldr": "la caída bursátil de China Vanke tras anunciar un millonario plan para reestructurar pasivos.",
-      "summary_neutral": "Las acciones de la empresa China Vanke alcanzaron un valor mínimo histórico tras el anuncio de un plan de reestructuración de deuda por 1.900 millones de dólares.",
+      "headline_es": "Las acciones de China Vanke caen a mínimo histórico por reestructuración de deuda",
+      "plain_tldr": "la caída bursátil de la desarrolladora china debido a un millonario plan financiero.",
+      "summary_neutral": "Las acciones de la empresa China Vanke alcanzaron un mínimo histórico en la bolsa. La caída responde al anuncio de un plan de reestructuración de deuda por valor de 1.900 millones de dólares.",
       "key_points": [
-        "Las acciones de China Vanke llegaron a su nivel más bajo.",
-        "El plan involucra una reestructuración de deuda por 1.900 millones de dólares."
+        "Las acciones de China Vanke sufrieron un desplome histórico en el mercado bursátil.",
+        "La medida se da en el marco de un plan para reestructurar pasivos por 1.900 millones de dólares.",
+        "Refleja las dificultades financieras persistentes en el sector inmobiliario del país asiático."
       ],
-      "historical_context": "",
-      "opposing_views": [],
+      "historical_context": "El sector inmobiliario chino arrastra una crisis severa y prolongada marcada por el default de varios gigantes de la construcción y la caída sostenida en las ventas de viviendas.",
+      "opposing_views": [
+        {
+          "label": "Mercados financieros",
+          "argument": "Advierten sobre el riesgo sistémico y la falta de liquidez en las grandes desarrolladoras."
+        },
+        {
+          "label": "Empresa y analistas",
+          "argument": "Consideran la reestructuración un paso necesario para ordenar los pasivos y evitar una quiebra mayor."
+        }
+      ],
       "key_quotes": [],
-      "framing_comparison": "La información aborda de manera directa el impacto financiero en el mercado bursátil asiático.",
+      "framing_comparison": "Nikkei Asia prioriza el dato financiero y bursátil de la compañía en medio de la crisis de deuda que afecta al sector ladrillero chino.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1613,108 +1802,42 @@
           "body_excerpt": "",
           "image_url": "",
           "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
-          "published_at": "2026-12-29T10:36:18.463207+00:00"
+          "published_at": "2026-12-29T10:48:31.495441+00:00"
         }
       ]
     },
     {
-      "id": "st-a323be0004",
-      "topic": "gobiernos",
-      "subtopic": "Comercio global",
-      "region": "africa",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-29T11:54:23+00:00",
-      "source_count": 1,
-      "lead_image": "https://cdn.dailymaverick.co.za/i/h-Nj4f96FHqLtfeg4DocEpYLG5Q=/1600x0/smart/filters:strip_exif()/file/authors/1798070057988882122.jpg",
-      "headline_es": "Reclaman que mineras de oro reparen la infraestructura colapsada de Johannesburgo",
-      "plain_tldr": "la responsabilidad histórica de las mineras de oro en la crisis de infraestructura urbana.",
-      "summary_neutral": "Un análisis sostiene que el colapso infrastructural en Johannesburgo proviene de legados coloniales y extracción descontrolada, por lo que las empresas mineras históricas deben responsabilizarse por las reparaciones.",
-      "key_points": [
-        "Johannesburgo sufre un colapso de su infraestructura acumulado por décadas.",
-        "Se apunta a los legados coloniales y a la extracción minera desregulada.",
-        "Se exige a los beneficiarios históricos del oro que aporten a la reparación urbana."
-      ],
-      "historical_context": "La ciudad arrastra problemas estructurales vinculados a su desarrollo económico histórico basado en la minería extractiva.",
-      "opposing_views": [],
-      "key_quotes": [],
-      "framing_comparison": "El artículo enfatiza la dimensión de responsabilidad histórica y de justicia distributiva frente al deterioro urbano.",
-      "bias_breakdown": {
-        "left": 100,
-        "center": 0,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "pr_originality": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "dailymaverick",
-          "source_name": "Daily Maverick",
-          "lang": "en",
-          "region": "africa",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "lean_left",
-          "bias_source": "MBFC (Left-Center / High Factuality — periodismo investigativo sudafricano)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Daily Maverick (independiente por membresías, Sudáfrica)",
-          "pr_risk": "bajo",
-          "original_title": "Johannesburg made them rich, so gold miners have a duty to help fix it",
-          "snippet": "Johannesburg’s compounding infrastructural collapse stems from colonial legacies and decades of unchecked extraction, and it is the historical mining beneficiaries that must be held accountable for repairing the city’s infrastructure.",
-          "body_excerpt": "Enter your email below and we'll send you a one-time pin to log in. Johannesburgâs compounding infrastructural collapse stems from colonial legacies and decades of unchecked extraction, and it is the historical mining beneficiaries that must be held accountable for repairing the cityâs infrastructure.",
-          "image_url": "https://cdn.dailymaverick.co.za/i/h-Nj4f96FHqLtfeg4DocEpYLG5Q=/1600x0/smart/filters:strip_exif()/file/authors/1798070057988882122.jpg",
-          "url": "https://www.dailymaverick.co.za/opinionista/2026-12-29-johannesburg-made-them-rich-so-gold-miners-have-a-duty-to-help-fix-it/",
-          "published_at": "2026-12-29T11:54:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-0e674695cd",
+      "id": "st-d2ccf31776",
       "topic": "argentina",
-      "subtopic": "Universidad pública",
+      "subtopic": "Premio científico",
       "region": "america_sur",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-29T05:44:07+00:00",
+      "published_at": "2026-12-28T18:02:49+00:00",
       "source_count": 1,
       "lead_image": "",
-      "headline_es": "La Universidad de Buenos Aires creó una cátedra libre en homenaje a Jorge Luis Borges",
-      "plain_tldr": "la creación de un espacio académico en la UBA dedicado a la obra y figura de Jorge Luis Borges.",
-      "summary_neutral": "La Universidad de Buenos Aires formalizó la creación de una Cátedra Libre dedicada a la figura y la obra de Jorge Luis Borges.",
+      "headline_es": "Premian a científica argentina por un proyecto para cambiar la extracción de litio",
+      "plain_tldr": "el reconocimiento a una investigadora local por innovar en los métodos de extracción del mineral.",
+      "summary_neutral": "Una investigadora de la Argentina fue galardonada por desarrollar un proyecto orientado a modificar y mejorar los métodos de extracción de litio. La distinción fue difundida por medios periodísticos locales.",
       "key_points": [
-        "La UBA impulsó la apertura de una nueva cátedra libre.",
-        "El espacio académico rinde homenaje a Jorge Luis Borges."
+        "Una científica argentina recibió un premio por su innovación tecnológica en minería.",
+        "El proyecto apunta a transformar el proceso tradicional de extracción de litio.",
+        "La iniciativa destaca en el contexto del desarrollo científico y tecnológico vinculado a los recursos naturales."
       ],
-      "historical_context": "",
-      "opposing_views": [],
+      "historical_context": "El litio se convirtió en un recurso estratégico clave para la transición energética global, impulsando la búsqueda local de tecnologías más eficientes y sustentables para su explotación.",
+      "opposing_views": [
+        {
+          "label": "Sector científico",
+          "argument": "Valora la innovación local como herramienta para agregar valor y reducir el impacto ambiental."
+        },
+        {
+          "label": "Sector minero tradicional",
+          "argument": "Analiza la viabilidad a escala industrial de las nuevas tecnologías frente a los métodos evaporíticos."
+        }
+      ],
       "key_quotes": [],
-      "framing_comparison": "La noticia destaca un acontecimiento de carácter cultural e institucional dentro del ámbito universitario argentino.",
+      "framing_comparison": "Los medios locales resaltan el reconocimiento individual y el aporte de la ciencia argentina a la industria del litio.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1759,170 +1882,19 @@
           "ownership_type": "editorial_especializada",
           "owner_detail": "Agregación verificada de medios argentinos",
           "pr_risk": "bajo",
-          "original_title": "La UBA creó una Cátedra Libre dedicada a Jorge Luis Borges - Trama Educativa",
-          "snippet": "La UBA creó una Cátedra Libre dedicada a Jorge Luis Borges Trama Educativa",
+          "original_title": "Una científica argentina fue premiada por su proyecto para cambiar la extracción de litio - La Gaceta",
+          "snippet": "Una científica argentina fue premiada por su proyecto para cambiar la extracción de litio La Gaceta",
           "body_excerpt": "",
           "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeHJDbU1aRUhlbnpvUHJUTzNLQjQ2VVJQTUp4ZWFLQVVDbks1dUpsYmhzM2VVdjM5S0h6b3lHby1ZQUhFT3dCeWxDbW5SUkdLXzNhbjJoOFRQcVlIYmJqMTlUYU9TNlcwRG1KWVRNWVRVUnE2aHA3YkMxc1Jvekd0MTBHZm9QZzZtVkhCQjJB?oc=5",
-          "published_at": "2026-12-29T05:44:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-ca4facbdcb",
-      "topic": "argentina",
-      "subtopic": "Política nacional",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-28T15:00:57+00:00",
-      "source_count": 1,
-      "lead_image": "https://static.eldiario.es/clip/58e1e88c-bedb-48c0-ab20-e381d53b66b2_16-9-discover-aspect-ratio_default_1143368.jpg",
-      "headline_es": "Milei viaja a Estados Unidos para reunirse con Trump en medio de tensiones con Cuba",
-      "plain_tldr": "el viaje presidencial a Mar-a-Lago para participar de una cena y abordar el conflicto en Cuba.",
-      "summary_neutral": "El presidente Javier Milei viajará a Estados Unidos para participar en una cena de mandatarios organizada por Donald Trump. El mandatario argentino ofreció colaborar con la situación en Cuba, mientras que funcionarios de su entorno expresaron una postura más dura contra el régimen de la isla.",
-      "key_points": [
-        "El Presidente parte hacia Estados Unidos para un encuentro con Donald Trump en Mar-a-Lago.",
-        "Se ofreció colaboración para la situación en Cuba sin especificar detalles operativos.",
-        "Santiago Caputo se posicionó a favor de la destrucción del régimen cubano."
-      ],
-      "historical_context": "El viaje se produce en un escenario de escalada militar y amenazas geopolíticas encabezadas por Estados Unidos contra Cuba.",
-      "opposing_views": [],
-      "key_quotes": [],
-      "framing_comparison": "El medio vincula la agenda internacional del Ejecutivo con los posicionamientos ideológicos y discursivos de la administración local frente a aliados externos.",
-      "bias_breakdown": {
-        "left": 100,
-        "center": 0,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "pr_originality": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "eldiarioar",
-          "source_name": "elDiarioAR",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_left",
-          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
-          "pr_risk": "bajo",
-          "original_title": "Milei viaja a Mar-a-Lago para cerrar filas con Trump en plena ofensiva militar contra Cuba",
-          "snippet": "El Presidente partirá este lunes rumbo a Estados Unidos para participar de una cena de mandatarios convocada por el republicano. Se ofreció a colaborar con la “liberación” de la isla, aunque no precisó los alcances de ese compromiso. Santiago Caputo fue un paso más allá y postuló la destrucción del régimen cubano. En momentos en que Donald Trump amenaza con ",
-          "body_excerpt": "",
-          "image_url": "https://static.eldiario.es/clip/58e1e88c-bedb-48c0-ab20-e381d53b66b2_16-9-discover-aspect-ratio_default_1143368.jpg",
-          "url": "https://www.eldiarioar.com/politica/milei-viaja-mar-lago-cerrar-filas-trump-plena-ofensiva-militar-cuba_1_13762398.html",
-          "published_at": "2026-12-28T15:00:57+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-66257bd55a",
-      "topic": "argentina",
-      "subtopic": "Economía real",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": true,
-      "published_at": "2026-12-28T21:30:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://cenital.com/wp-content/uploads/2025/04/1729803007241024126-1200x854.jpg",
-      "headline_es": "Las ventas en supermercados cayeron un 4,9 por ciento durante el mes de octubre",
-      "plain_tldr": "la contracción interanual en el volumen de ventas registrado en supermercados en octubre.",
-      "summary_neutral": "Un informe económico indicó que las ventas en los supermercados del país experimentaron una caída del 4,9% durante el mes de octubre.",
-      "key_points": [
-        "El consumo en supermercados mostró un retroceso interanual en octubre.",
-        "La caída se ubicó en el orden del 4,9 por ciento."
-      ],
-      "historical_context": "",
-      "opposing_views": [],
-      "key_quotes": [],
-      "framing_comparison": "El reporte prioriza los indicadores de contracción del consumo interno dentro del panorama macroeconómico actual.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "pr_originality": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "cenital",
-          "source_name": "Cenital",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": true,
-          "topic": "argentina",
-          "bias": "center",
-          "bias_source": "Referencia editorial Argentina (Centro / Análisis político-económico)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Cenital (independiente por membresías)",
-          "pr_risk": "bajo",
-          "original_title": "En octubre, las ventas en supermercados cayeron un 4,9%",
-          "snippet": "Esto es algo de lo que vas a encontrar hoy: ataque a Cuba y sus repercusiones, caída del consumo, parálisis de obras y daminificados por $LIBRA.",
-          "body_excerpt": "Usá este botón para cambiar entre claro, oscuro y automático. Abrí el menú y tocá el ícono del sol junto al buscador para cambiar de tema. Tocá este botón para cambiar entre claro, oscuro y automático. Esto es algo de lo que vas a encontrar hoy: ataque a Cuba y sus repercusiones, caída del consumo, parálisis de obras y daminificados por $LIBRA. Buenas, ¿cómo va? Antes de empezar, un aviso: durante enero, #AntesDeMañana descansa. La cobertura periodística diaria de Cenital la vas a encontrar en #PrimeraMañana : ahí voy a estar cubriendo a Flor Halfon durante sus vacaciones. Ya te podés ir suscribiendo desde acá . Esto es algo de lo que pasó hoy: el ataque a Cuba y sus repercusiones; la caída del consumo; la parálisis de las obras iniciadas con el Fondo de Infraestructura Hídrica; damnificados por $LIBRA buscan llegar a la CSJN. Leer este mail te va a llevar tres minutos y medio. Si te gusta Antes de mañana podés suscribirte y recibirlo en tu casilla de lunes a viernes.",
-          "image_url": "https://cenital.com/wp-content/uploads/2025/04/1729803007241024126-1200x854.jpg",
-          "url": "https://cenital.com/en-octubre-las-ventas-en-supermercados-cayeron-un-49/",
-          "published_at": "2026-12-28T21:30:00+00:00"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1pMdXdORl9faVNrM0Jyem00bXhuM3dZcmlZTG9CUUlkNEt2cmhTcnhPdDB5TkUzMEJQLVFrS0Y4VU45QXhFQnlXejMybzdZT0VSek9UTnFCSGlHNzN0ZG85akdsaUlIRFgxS28tLWNJSWFUUnYyTVRLMjJnLWNTTWhMbGs0eDU2TEx5anNqdmJ4dHZJTWU2SmpoNVhYX1lSSFZsVENIOWZVeTNGYnBFZm1xaDBpN3FreHR4ZHJmeFN4S2Q1ZHfSAcsBQVVfeXFMTXBwOXdjcmVxQUtXTzJ1THAwd24yVTB6V251TDdPUGRxV0I4a2ZsQnlqUFNBUlJMck04UHA4eVlUckRFRVRDZV9wRGd6MGtQZGZZM0FPY3hMbnhuXzVXY0llXzVWcFdOakg1QjBDZW9SeGhKTkk1VWNtXzg5ZDdqdE9QaUdEYnJYT2NLRUwzTnRQVmRCOFFMV2VrV2lIQkdfN2l4ZUtRUDRvUzM2UElTMzNxczJFaVBoX1M3M3phZXlhX1NYYTBxd3hISHM?oc=5",
+          "published_at": "2026-12-28T18:02:49+00:00"
         }
       ]
     },
     {
       "id": "st-fbafd43ede",
       "topic": "argentina",
-      "subtopic": "CABA y urbanismo",
+      "subtopic": "Pobreza urbana",
       "region": "america_sur",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
@@ -1931,16 +1903,26 @@
       "source_count": 1,
       "lead_image": "https://static.eldiario.es/clip/42932647-ccea-49c5-87bb-37f70185f600_16-9-discover-aspect-ratio_default_0.jpg",
       "headline_es": "La pobreza en la Ciudad de Buenos Aires afecta a más de medio millón de personas",
-      "plain_tldr": "el incremento de la pobreza en CABA con mayor incidencia en niños y niñas.",
-      "summary_neutral": "Registros recientes indican que la pobreza en la Ciudad de Buenos Aires supera a más de medio millón de habitantes, con un incremento particular en los sectores de niños y niñas.",
+      "plain_tldr": "el aumento de la pobreza en CABA con mayor incidencia en niños y niñas.",
+      "summary_neutral": "Un informe periodístico señala que la pobreza en la Ciudad Autónoma de Buenos Aires supera a medio millón de habitantes. El relevamiento advierte que el indicador registra un crecimiento sostenido entre los niños y niñas.",
       "key_points": [
-        "La pobreza urbana en CABA alcanza a más de 500.000 personas.",
-        "Se registra un crecimiento sostenido del indicador entre los niños y niñas."
+        "Más de medio millón de personas se encuentran en situación de pobreza en CABA.",
+        "El fenómeno registra un incremento particular en la población infantil.",
+        "El dato expone la vulnerabilidad social en los centros urbanos del país."
       ],
-      "historical_context": "",
-      "opposing_views": [],
+      "historical_context": "Las mediciones de pobreza urbana en los grandes aglomerados del país han reflejado el impacto de la inflación y la caída del poder adquisitivo en los ingresos de los hogares.",
+      "opposing_views": [
+        {
+          "label": "Sectores críticos y sociales",
+          "argument": "Atribuyen el aumento de la pobreza al ajuste macroeconómico y la pérdida de empleo."
+        },
+        {
+          "label": "Gestión oficial",
+          "argument": "Sostiene que se aplican políticas de asistencia directa para contener la emergencia social."
+        }
+      ],
       "key_quotes": [],
-      "framing_comparison": "La cobertura enfatiza las estadísticas de vulnerabilidad social y el impacto en la infancia dentro del distrito porteño.",
+      "framing_comparison": "elDiarioAR enfoca su cobertura en el impacto social negativo y el crecimiento de la vulnerabilidad en la infancia porteña.",
       "bias_breakdown": {
         "left": 100,
         "center": 0,
@@ -1991,6 +1973,176 @@
           "image_url": "https://static.eldiario.es/clip/42932647-ccea-49c5-87bb-37f70185f600_16-9-discover-aspect-ratio_default_0.jpg",
           "url": "https://www.eldiarioar.com/economia/pobreza-ciudad-alcanza-medio-millon-personas-crece-ninos-ninas_1_13763277.html",
           "published_at": "2026-12-28T22:35:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-5b2dba83f6",
+      "topic": "argentina",
+      "subtopic": "Diálogo paritario",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-29T09:45:35+00:00",
+      "source_count": 1,
+      "lead_image": "https://static.eldiario.es/clip/cff9eb11-379e-436b-945f-612137a0e186_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "La CGT se reúne por primera vez con Pettovello en busca de paritarias libres",
+      "plain_tldr": "el primer encuentro entre la central obrera y la ministra de Capital Humano.",
+      "summary_neutral": "La Confederación General del Trabajo mantuvo su primer encuentro formal con la ministra de Capital Humano, Sandra Pettovello. El eje central de la reunión fue reclamar paritarias libres y establecer un canal de diálogo permanente.",
+      "key_points": [
+        "Dirigentes de la CGT y la ministra Sandra Pettovello concretaron su primera reunión oficial.",
+        "El sindicalismo exigió la homologación y libertad plena para las negociaciones paritarias.",
+        "Ambas partes buscaron abrir un canal de diálogo institucional continuo."
+      ],
+      "historical_context": "Las relaciones entre el sindicalismo tradicional y el gobierno nacional se han caracterizado por tensiones en torno a la homologación de acuerdos salariales y las políticas de ajuste fiscal.",
+      "opposing_views": [
+        {
+          "label": "Confederación General del Trabajo",
+          "argument": "Reclama negociaciones salariales sin topes estatales y la defensa del poder adquisitivo."
+        },
+        {
+          "label": "Poder Ejecutivo",
+          "argument": "Busca poner límites a los aumentos paritarios en el marco de su política de desindexación y baja inflacionaria."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "El medio destaca la apertura de la mesa de diálogo entre el sindicato y el ministerio en un contexto de puja salarial.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "pr_originality": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "lean_left",
+          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "original_title": "La CGT se reúne por primera vez con Pettovello con foco en paritarias libres y en busca de un diálogo permanente",
+          "snippet": "En la central obrera advierten desde el comienzo de la era Javier Milei que las mesas de discusión de haberes entre sindicalistas y empresarios tienen acuerdos que la Secretaría de Trabajo no convalida porque no están alineados con el promedio de inflación mensual. La conducción de la Confederación General del Trabajo (CGT) tiene su agenda de reclamos lista ",
+          "body_excerpt": "Por favor, actualiza tus datos de pago para que podamos renovar tu suscripción y sigas siendo socia/o de elDiario.es. Tu tarjeta caduca el . Te seguimos necesitando, . Parece que tuviste problemas para darte de alta como socio/a en elDiario.es. Termina el proceso en solo unos minutos. Te necesitamos más que nunca. Tus datos de pago son erróneos o incompletos. Actualiza tus datos para renovar la cuota y no causar baja como socio/a de elDiario.es",
+          "image_url": "https://static.eldiario.es/clip/cff9eb11-379e-436b-945f-612137a0e186_16-9-discover-aspect-ratio_default_0.jpg",
+          "url": "https://www.eldiarioar.com/politica/cgt-reune-primera-vez-pettovello-foco-paritarias-libres-busca-dialogo-permanente_1_13763659.html",
+          "published_at": "2026-12-29T09:45:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-ca4facbdcb",
+      "topic": "argentina",
+      "subtopic": "Viaje a Estados Unidos",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-28T15:00:57+00:00",
+      "source_count": 1,
+      "lead_image": "https://static.eldiario.es/clip/58e1e88c-bedb-48c0-ab20-e381d53b66b2_16-9-discover-aspect-ratio_default_1143368.jpg",
+      "headline_es": "Milei viaja a Estados Unidos para reunirse con Trump en medio de tensiones con Cuba",
+      "plain_tldr": "el viaje del presidente argentino a Florida para participar de una cena de mandatarios.",
+      "summary_neutral": "El presidente Javier Milei partirá rumbo a Estados Unidos para participar en una cena de mandatarios convocada por Donald Trump en Mar-a-Lago. Desde el entorno oficial se ofreció colaboración para la situación de Cuba, mientras crecen las amenazas del líder republicano contra la isla.",
+      "key_points": [
+        "Javier Milei viaja a Estados Unidos para reunirse con Donald Trump en Florida.",
+        "El mandatario argentino ofreció colaborar con la situación política de Cuba.",
+        "Santiago Caputo se pronunció en favor de la destrucción del régimen cubano."
+      ],
+      "historical_context": "El gobierno de la Libertad Avanza ha alineado su política exterior de manera directa con los intereses de los Estados Unidos y sectores conservadores de la región.",
+      "opposing_views": [
+        {
+          "label": "Gobierno nacional",
+          "argument": "Promueve una alianza geopolítica incondicional con Estados Unidos y cuestiona a los gobiernos de izquierda en la región."
+        },
+        {
+          "label": "Críticos y oposición",
+          "argument": "Advierten sobre los riesgos de un alineamiento automático y la injerencia en asuntos de política exterior soberana."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "elDiarioAR subraya el alineamiento ideológico y las declaraciones de funcionarios nacionales sobre el régimen cubano en paralelo al viaje presidencial.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "pr_originality": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "lean_left",
+          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "original_title": "Milei viaja a Mar-a-Lago para cerrar filas con Trump en plena ofensiva militar contra Cuba",
+          "snippet": "El Presidente partirá este lunes rumbo a Estados Unidos para participar de una cena de mandatarios convocada por el republicano. Se ofreció a colaborar con la “liberación” de la isla, aunque no precisó los alcances de ese compromiso. Santiago Caputo fue un paso más allá y postuló la destrucción del régimen cubano. En momentos en que Donald Trump amenaza con ",
+          "body_excerpt": "",
+          "image_url": "https://static.eldiario.es/clip/58e1e88c-bedb-48c0-ab20-e381d53b66b2_16-9-discover-aspect-ratio_default_1143368.jpg",
+          "url": "https://www.eldiarioar.com/politica/milei-viaja-mar-lago-cerrar-filas-trump-plena-ofensiva-militar-cuba_1_13762398.html",
+          "published_at": "2026-12-28T15:00:57+00:00"
         }
       ]
     }
@@ -2080,7 +2232,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 3,
+      "articles_fetched": 4,
       "error": ""
     },
     {
@@ -2762,7 +2914,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 2,
+      "articles_fetched": 1,
       "error": ""
     },
     {
@@ -2832,7 +2984,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 3,
+      "articles_fetched": 4,
       "error": ""
     },
     {

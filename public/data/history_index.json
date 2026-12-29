@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T10:42:42.207561+00:00",
+  "updated_at": "2026-12-29T10:52:48.461620+00:00",
   "window_days": 30,
   "entries": [
     {
       "id": "st-22fc4c3b88",
       "date": "2026-12-29",
       "topic": "arquitectura",
-      "subtopic": "Vivienda social",
-      "region": "america_sur",
+      "subtopic": "Vivienda",
+      "region": "europa",
       "headline": "Vivienda social Chacarita Alta en Asunción",
       "tldr": "el proyecto de vivienda social Chacarita Alta ubicado en Asunción.",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdUpDdGhFNWFSb0pLak9wdi1Vbk1SSzhOMzB4Z3Z3dno5WHpJTEVUR1ptMGh0YXpuWDhESzNTOV8xZ1pKdzBheG85Q1lfdEFRcnh1ZERkSUVUQUxxSVNHeHo1NjJfTDRGUkczcVA4ZWVtdTFya0VoeTJfUy1TSzlRR2gzdw?oc=5",
@@ -59,10 +59,10 @@
       "id": "st-6f7c070a33",
       "date": "2026-12-29",
       "topic": "diseno",
-      "subtopic": "Movilidad urbana",
+      "subtopic": "Diseño Industrial",
       "region": "asia_oriental",
-      "headline": "Premian a un vehículo de carga eléctrico diseñado para la ciudad",
-      "tldr": "una bicicleta de carga de cuatro ruedas premiada por su eficiencia en la logística urbana.",
+      "headline": "Premian en Londres a un vehículo de carga eléctrico para logística urbana",
+      "tldr": "el vehículo de carga 'Pedal 4' diseñado por la tecnológica Minimal para optimizar la logística en ciudades.",
       "url": "https://www.axismag.jp/posts/2026/12/734691.html",
       "sources": [
         "AXIS Web Magazine"
@@ -85,10 +85,10 @@
       "id": "st-47578df505",
       "date": "2026-12-29",
       "topic": "diseno",
-      "subtopic": "Diseño de productos",
+      "subtopic": "Sistemas visuales",
       "region": "america_norte",
-      "headline": "Destacan los mejores objetos de organización del año",
-      "tldr": "una selección de los mejores diseños de objetos orientados a la organización.",
+      "headline": "Best Organizational Objects & Designs Spotted in 2026",
+      "tldr": "we've got so much stuff that there's an entire category of product design dedicated to helping us organize",
       "url": "https://www.core77.com/posts/146442/Best-Organizational-Objects-n-Designs-Spotted-in-2026",
       "sources": [
         "Core77"
@@ -137,7 +137,7 @@
       "id": "st-7ae2ee63e6",
       "date": "2026-12-29",
       "topic": "ia",
-      "subtopic": "Ensayos críticos",
+      "subtopic": "Flujos de trabajo",
       "region": "europa",
       "headline": "La IA en 2027: ¿pincha la burbuja o habrá superinteligencia?",
       "tldr": "análisis de un experto del desarrollo de la inteligencia artificial en el año 2027",
@@ -163,10 +163,10 @@
       "id": "st-a75047487f",
       "date": "2026-12-29",
       "topic": "filosofia",
-      "subtopic": "Filosofía contemporánea",
+      "subtopic": "Juventud y tecnología",
       "region": "europa",
-      "headline": "Anne Muxel, socióloga: “Muchos jovénes piensan que en décadas puede llegar el fin del mundo”",
-      "tldr": "la investigadora francesa, referente en el estudio de política y juventud, sostiene que cada vez más gente le",
+      "headline": "La socióloga Anne Muxel advierte sobre el pesimismo juvenil y el uso de la inteligencia artificial",
+      "tldr": "muchos jóvenes temen el fin del mundo y consultan a la inteligencia artificial para decidir su voto.",
       "url": "https://elpais.com/ideas/2026-12-28/anne-muxel-sociologa-muchos-jovenes-piensan-que-en-decadas-puede-llegar-el-fin-del-mundo.html",
       "sources": [
         "El País (Ideas)"
@@ -176,10 +176,10 @@
       "id": "st-d8056e0363",
       "date": "2026-12-29",
       "topic": "filosofia",
-      "subtopic": "Capitalismo y trabajo",
+      "subtopic": "Trabajo remoto vigilado",
       "region": "europa",
-      "headline": "Trabajo remoto vigilado: ¿el fin del compañerismo en la oficina?",
-      "tldr": "los trabajadores dispuestos a colaborar con sus compañeros mejoran el bienestar general, pero si esa conducta",
+      "headline": "El impacto de la monitorización en el trabajo remoto y la pérdida del compañerismo",
+      "tldr": "la vigilancia de la colaboración laboral en el ámbito remoto elimina la voluntariabilidad y afecta el bienestar.",
       "url": "https://theconversation.com/trabajo-remoto-vigilado-el-fin-del-companerismo-en-la-oficina-299618",
       "sources": [
         "The Conversation (ES)"
@@ -189,10 +189,10 @@
       "id": "st-53696a4b2e",
       "date": "2026-12-29",
       "topic": "filosofia",
-      "subtopic": "Historia de la filosofía",
+      "subtopic": "Estética y civilización",
       "region": "europa",
-      "headline": "La Quinta del Sordo: una casa mental",
-      "tldr": "la Quinta del Sordo puede entenderse como una auténtica arquitectura de la conciencia",
+      "headline": "La Quinta del Sordo de Goya como arquitectura de la conciencia y crisis de civilización",
+      "tldr": "las Pinturas Negras de Goya reflejan el derrumbe de todo un proyecto de civilización europeo y no solo la depresión personal.",
       "url": "https://ethic.es/quinta-del-sordo-goya",
       "sources": [
         "Ethic"
@@ -215,10 +215,10 @@
       "id": "st-bec051b088",
       "date": "2026-12-29",
       "topic": "gobiernos",
-      "subtopic": "Geopolítica global",
-      "region": "america_norte",
-      "headline": "Demócratas evalúan limitar fondos militares tras ataques de Trump a Cuba",
-      "tldr": "legisladores demócratas insatisfechos con los ataques a Cuba que amenazan con frenar financiamiento.",
+      "subtopic": "Poderes de guerra en EE.UU.",
+      "region": "europa",
+      "headline": "Demócratas impulsan medida de poderes de guerra tras los ataques de la administración Trump a Cuba",
+      "tldr": "legisladores demócratas amenazan con frenar fondos militares al no estar conformes con los ataques a Cuba.",
       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
       "sources": [
         "BBC News (World)"
@@ -228,10 +228,10 @@
       "id": "st-a5bba9e317",
       "date": "2026-12-29",
       "topic": "gobiernos",
-      "subtopic": "Crisis políticas",
-      "region": "europa",
-      "headline": "El fallido regreso de Hasina pone a prueba la apuesta de India en Bangladesh",
-      "tldr": "cómo el frustrado retorno de Hasina complica la estrategia de India con la Liga Awami y Dhaka.",
+      "subtopic": "Bangladés e India",
+      "region": "asia_oriental",
+      "headline": "El frustrado regreso de Hasina pone a prueba la apuesta de la India en Bangladés",
+      "tldr": "el impacto político y las tensiones bilaterales tras el fallido retorno de la exmandataria bangladesí.",
       "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
       "sources": [
         "BBC News (World)"
@@ -241,10 +241,10 @@
       "id": "st-5af64770a5",
       "date": "2026-12-29",
       "topic": "gobiernos",
-      "subtopic": "Economía internacional",
+      "subtopic": "Crisis inmobiliaria",
       "region": "asia_oriental",
-      "headline": "Acciones de China Vanke caen a mínimo histórico por plan de reestructuración de deuda",
-      "tldr": "la caída bursátil de China Vanke tras anunciar un millonario plan para reestructurar pasivos.",
+      "headline": "Las acciones de China Vanke caen a mínimo histórico por reestructuración de deuda",
+      "tldr": "la caída bursátil de la desarrolladora china debido a un millonario plan financiero.",
       "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
       "sources": [
         "Nikkei Asia"
@@ -280,10 +280,10 @@
       "id": "st-ca4facbdcb",
       "date": "2026-12-29",
       "topic": "argentina",
-      "subtopic": "Política nacional",
+      "subtopic": "Viaje a Estados Unidos",
       "region": "america_sur",
       "headline": "Milei viaja a Estados Unidos para reunirse con Trump en medio de tensiones con Cuba",
-      "tldr": "el viaje presidencial a Mar-a-Lago para participar de una cena y abordar el conflicto en Cuba.",
+      "tldr": "el viaje del presidente argentino a Florida para participar de una cena de mandatarios.",
       "url": "https://www.eldiarioar.com/politica/milei-viaja-mar-lago-cerrar-filas-trump-plena-ofensiva-militar-cuba_1_13762398.html",
       "sources": [
         "elDiarioAR"
@@ -306,11 +306,141 @@
       "id": "st-fbafd43ede",
       "date": "2026-12-29",
       "topic": "argentina",
-      "subtopic": "CABA y urbanismo",
+      "subtopic": "Pobreza urbana",
       "region": "america_sur",
       "headline": "La pobreza en la Ciudad de Buenos Aires afecta a más de medio millón de personas",
-      "tldr": "el incremento de la pobreza en CABA con mayor incidencia en niños y niñas.",
+      "tldr": "el aumento de la pobreza en CABA con mayor incidencia en niños y niñas.",
       "url": "https://www.eldiarioar.com/economia/pobreza-ciudad-alcanza-medio-millon-personas-crece-ninos-ninas_1_13763277.html",
+      "sources": [
+        "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-cedc67e9dc",
+      "date": "2026-12-29",
+      "topic": "arquitectura",
+      "subtopic": "Urbanismo",
+      "region": "america_norte",
+      "headline": "Gobierno de EE. UU. desvía fondos del río Los Ángeles hacia Florida",
+      "tldr": "la decisión de la administración estadounidense de redirigir fondos de restauración fluvial hacia los Everglades.",
+      "url": "https://archinect.com/news/article/150581013/trump-administration-moves-to-divert-26-8-million-from-los-angeles-river-restoration",
+      "sources": [
+        "Archinect News"
+      ]
+    },
+    {
+      "id": "st-16d824285a",
+      "date": "2026-12-29",
+      "topic": "arquitectura",
+      "subtopic": "Concursos",
+      "region": "america_norte",
+      "headline": "Anuncian exhibición internacional de diseño en países en desarrollo",
+      "tldr": "la convocatoria a una muestra internacional enfocada en respuestas arquitectónicas de países en desarrollo.",
+      "url": "https://bustler.net/competitions/10803/exhibition-of-architectural-design-in-developing-countries-2026",
+      "sources": [
+        "Bustler (Concursos)"
+      ]
+    },
+    {
+      "id": "st-b7e95c9adb",
+      "date": "2026-12-29",
+      "topic": "arquitectura",
+      "subtopic": "Teoría",
+      "region": "america_norte",
+      "headline": "Cuestionan la utilidad de sumar más estudios formales tras graduarse",
+      "tldr": "la conveniencia y los límites de continuar la formación académica tras obtener el título de arquitectura.",
+      "url": "https://archinect.com/news/article/150580590/is-it-worth-it-to-keep-on-training-after-a-degree-in-architecture",
+      "sources": [
+        "Archinect News"
+      ]
+    },
+    {
+      "id": "st-95611ec6ea",
+      "date": "2026-12-29",
+      "topic": "diseno",
+      "subtopic": "Exhibiciones",
+      "region": "asia_oriental",
+      "headline": "Inauguran hotel en Roppongi con un jardín zen e instalaciones de arte",
+      "tldr": "la apertura del hotel Base Layer en Tokio que incluye un jardín zen diseñado por Yoshirotten.",
+      "url": "https://www.axismag.jp/posts/2026/12/735458.html",
+      "sources": [
+        "AXIS Web Magazine"
+      ]
+    },
+    {
+      "id": "st-764559f982",
+      "date": "2026-12-29",
+      "topic": "diseno",
+      "subtopic": "Ensayos de diseño",
+      "region": "america_norte",
+      "headline": "The Sinking Raft of Understanding - Los Angeles Review of Books",
+      "tldr": "the Sinking Raft of Understanding Los Angeles Review of Books",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTWI4LXFSV295djZDRHd0akt6V0txMkVvQlBndGM3bnRCY3VqMzVFUkNoSV91aUs2VUprQjIybVVYbGo1c255UzJ6SzNLNWVqM0FOWVJlc1AxenpOaFdlN3d0dE1kZWRhSHAzTUFOWXZXVFdyTEtpQ09tejh2X0NZV2NfU3R4dlFNeEE?oc=5",
+      "sources": [
+        "Los Angeles Review of Books"
+      ]
+    },
+    {
+      "id": "st-8e23f09e1d",
+      "date": "2026-12-29",
+      "topic": "ia",
+      "subtopic": "Geopolítica de la IA",
+      "region": "asia_oriental",
+      "headline": "China’s AI data center boom is drawing in non-tech companies — and debt",
+      "tldr": "young IT engineers inspecting data center servers",
+      "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "sources": [
+        "Rest of World"
+      ]
+    },
+    {
+      "id": "st-579b7f0df0",
+      "date": "2026-12-29",
+      "topic": "filosofia",
+      "subtopic": "Megamenazas globales",
+      "region": "europa",
+      "headline": "El año arranca marcado por megamenazas que anticipan un panorama mundial más cruel y desigual",
+      "tldr": "el inicio del año trae temores sobre un capitalismo más injusto, desigual y cargado de burbujas en las deudas públicas y privadas.",
+      "url": "https://elpais.com/ideas/2026-12-27/el-ano-arranca-con-una-serie-de-megamenazas-que-conducen-a-un-mundo-mas-cruel.html",
+      "sources": [
+        "El País (Ideas)"
+      ]
+    },
+    {
+      "id": "st-9eadca5592",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Minería en Indonesia",
+      "region": "america_norte",
+      "headline": "Las acciones mineras en Indonesia caen tras la implementación de un nuevo gravamen gubernamental",
+      "tldr": "las acciones de empresas mineras indonesias bajan en la bolsa luego de un impuesto estatal del 60 por ciento.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5",
+      "sources": [
+        "Reuters (Global)"
+      ]
+    },
+    {
+      "id": "st-d2ccf31776",
+      "date": "2026-12-29",
+      "topic": "argentina",
+      "subtopic": "Premio científico",
+      "region": "america_sur",
+      "headline": "Premian a científica argentina por un proyecto para cambiar la extracción de litio",
+      "tldr": "el reconocimiento a una investigadora local por innovar en los métodos de extracción del mineral.",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1pMdXdORl9faVNrM0Jyem00bXhuM3dZcmlZTG9CUUlkNEt2cmhTcnhPdDB5TkUzMEJQLVFrS0Y4VU45QXhFQnlXejMybzdZT0VSek9UTnFCSGlHNzN0ZG85akdsaUlIRFgxS28tLWNJSWFUUnYyTVRLMjJnLWNTTWhMbGs0eDU2TEx5anNqdmJ4dHZJTWU2SmpoNVhYX1lSSFZsVENIOWZVeTNGYnBFZm1xaDBpN3FreHR4ZHJmeFN4S2Q1ZHfSAcsBQVVfeXFMTXBwOXdjcmVxQUtXTzJ1THAwd24yVTB6V251TDdPUGRxV0I4a2ZsQnlqUFNBUlJMck04UHA4eVlUckRFRVRDZV9wRGd6MGtQZGZZM0FPY3hMbnhuXzVXY0llXzVWcFdOakg1QjBDZW9SeGhKTkk1VWNtXzg5ZDdqdE9QaUdEYnJYT2NLRUwzTnRQVmRCOFFMV2VrV2lIQkdfN2l4ZUtRUDRvUzM2UElTMzNxczJFaVBoX1M3M3phZXlhX1NYYTBxd3hISHM?oc=5",
+      "sources": [
+        "Universidad, Ciencia y Cultura AR/BA"
+      ]
+    },
+    {
+      "id": "st-5b2dba83f6",
+      "date": "2026-12-29",
+      "topic": "argentina",
+      "subtopic": "Diálogo paritario",
+      "region": "america_sur",
+      "headline": "La CGT se reúne por primera vez con Pettovello en busca de paritarias libres",
+      "tldr": "el primer encuentro entre la central obrera y la ministra de Capital Humano.",
+      "url": "https://www.eldiarioar.com/politica/cgt-reune-primera-vez-pettovello-foco-paritarias-libres-busca-dialogo-permanente_1_13763659.html",
       "sources": [
         "elDiarioAR"
       ]
