@@ -1,0 +1,5 @@
+{
+  "schema_version": "1.0",
+  "description": "Hilos prioritarios de seguimiento largo para good morning Nico!. Cuando Nicolás exporta hilos desde el apartado Seguimiento, se agregan acá para que GitHub Actions los priorice activamente.",
+  "threads": []
+}

@@ -126,7 +126,7 @@
     {
       "id": "arch-review",
       "name": "The Architectural Review",
-      "rss_url": "https://www.architectural-review.com/feed",
+      "rss_url": "https://news.google.com/rss/search?q=site:architectural-review.com&hl=en-US&gl=US&ceid=US:en",
       "site_url": "https://www.architectural-review.com",
       "lang": "en",
       "region": "europa",
@@ -753,7 +753,7 @@
     {
       "id": "larb",
       "name": "Los Angeles Review of Books",
-      "rss_url": "https://lareviewofbooks.org/feed/",
+      "rss_url": "https://news.google.com/rss/search?q=site:lareviewofbooks.org&hl=en-US&gl=US&ceid=US:en",
       "site_url": "https://lareviewofbooks.org",
       "lang": "en",
       "region": "america_norte",
@@ -1230,6 +1230,40 @@
       "factuality": "mixed",
       "ownership_type": "conglomerado_corporativo",
       "owner_detail": "Grupo Octubre (SUTERH)",
+      "pr_risk": "bajo"
+    },
+    {
+      "id": "sca-fadea-concursos",
+      "name": "SCA / FADEA (Concursos AR)",
+      "rss_url": "https://news.google.com/rss/search?q=site:socearq.org+OR+site:fadea.org.ar+OR+(concurso+arquitectura+Argentina)&hl=es-419&gl=AR&ceid=AR:es-419",
+      "site_url": "https://socearq.org",
+      "lang": "es",
+      "region": "america_sur",
+      "tier": 1,
+      "topics": ["arquitectura", "argentina"],
+      "model": "disciplinary",
+      "bias": "center",
+      "bias_source": "Convocatorias, concursos nacionales y novedades institucionales de arquitectura en Argentina",
+      "factuality": "very_high",
+      "ownership_type": "sin_fines_de_lucro",
+      "owner_detail": "Sociedad Central de Arquitectos / FADEA",
+      "pr_risk": "bajo"
+    },
+    {
+      "id": "museos-muestras-caba",
+      "name": "Muestras CABA (MALBA / Proa / Moderno)",
+      "rss_url": "https://news.google.com/rss/search?q=site:malba.org.ar+OR+site:proa.org+OR+site:museomoderno.org+OR+(muestra+diseño+OR+arquitectura+\"Buenos+Aires\")&hl=es-419&gl=AR&ceid=AR:es-419",
+      "site_url": "https://www.malba.org.ar",
+      "lang": "es",
+      "region": "america_sur",
+      "tier": 1,
+      "topics": ["diseno", "arquitectura", "argentina"],
+      "model": "disciplinary",
+      "bias": "center",
+      "bias_source": "Agenda de exhibiciones, arquitectura, fotografía y diseño en museos de Buenos Aires",
+      "factuality": "very_high",
+      "ownership_type": "sin_fines_de_lucro",
+      "owner_detail": "Instituciones culturales de CABA (MALBA, Fundación Proa, Museo Moderno)",
       "pr_risk": "bajo"
     }
   ]

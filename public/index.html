@@ -14,7 +14,7 @@
   <link rel="apple-touch-icon" href="./icons/icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -29,9 +29,10 @@
 
         <nav class="desktop-nav" aria-label="Secciones principales">
           <button type="button" class="nav-link is-active" data-view="panorama">Portada</button>
+          <button type="button" class="nav-link" data-view="tracking">Seguimiento</button>
           <button type="button" class="nav-link" data-view="blindspots">Puntos ciegos</button>
           <button type="button" class="nav-link" data-view="factchecks">Fake news AR/BA</button>
-          <button type="button" class="nav-link" data-view="diet">Mi dieta</button>
+          <button type="button" class="nav-link" data-view="diet">Cuaderno y dieta</button>
         </nav>
 
         <div class="header-actions">
@@ -47,7 +48,7 @@
 
       <!-- VISTA: PORTADA / PANORAMA -->
       <section class="view-section is-active" id="view-panorama" aria-label="Portada de noticias">
-        <!-- Franja limpia de temáticas y búsqueda -->
+        <!-- Franja limpia de temáticas, filtros y progreso de lectura -->
         <div class="topic-bar-wrap">
           <div class="container topic-bar-inner">
             <div class="topic-tabs" id="topic-strip" role="tablist" aria-label="Filtrar por temática"></div>
@@ -63,11 +64,24 @@
                 <input type="checkbox" id="filter-multisource" />
                 <span>Multi-fuente</span>
               </label>
+              <label class="switch-inline" title="Ocultar historias que ya abriste en esta edición">
+                <input type="checkbox" id="filter-hide-read" />
+                <span>Ocultar leídas</span>
+              </label>
             </div>
+          </div>
+          <div class="container reading-progress-bar" id="reading-progress-bar">
+            <div class="reading-progress-meta">
+              <span id="reading-progress-text">Leídas 0 / 24 en esta edición</span>
+              <div class="reading-progress-track" aria-hidden="true">
+                <span class="reading-progress-fill" id="reading-progress-fill" style="width:0%"></span>
+              </div>
+            </div>
+            <button type="button" class="dismiss-link" id="btn-mark-all-read">Marcar edición como leída</button>
           </div>
         </div>
 
-        <!-- Contenedor dinámico de la portada editorial (Tapa + Radar AR/BA + Revista + Puntos ciegos) -->
+        <!-- Contenedor dinámico de la portada editorial (Tapa + Radar AR/BA + Panorama + Agenda + Cruce + Lectura larga + Puntos ciegos) -->
         <div id="panorama-content"></div>
 
         <div id="stories-empty" class="container empty-state" hidden>
@@ -76,18 +90,51 @@
         </div>
       </section>
 
+      <!-- VISTA: SEGUIMIENTO DE HILOS -->
+      <section class="view-section" id="view-tracking" aria-label="Seguimiento longitudinal de historias">
+        <div class="container section-intro">
+          <div class="section-intro-copy">
+            <h1 class="page-title">Hacer seguimiento</h1>
+            <p class="page-lead">Dos capas contra la amnesia diaria: arriba los hilos que marcás manualmente para vigilar avances; abajo los procesos que el motor detecta en evolución a lo largo de 30 días.</p>
+          </div>
+          <div class="diet-toolbar">
+            <button type="button" class="pill-btn pill-btn-dark" id="btn-copy-watchlist">Copiar hilos para el motor</button>
+            <button type="button" class="pill-btn" id="btn-download-watchlist">Descargar watchlist.json</button>
+          </div>
+        </div>
+
+        <div class="container tracking-sections">
+          <section class="tracking-block">
+            <div class="block-head">
+              <h2 class="block-title">Mis seguimientos</h2>
+              <span class="meta-muted" id="manual-tracking-count">0 hilos marcados</span>
+            </div>
+            <div id="manual-tracking-list" class="tracking-grid"></div>
+          </section>
+
+          <section class="tracking-block">
+            <div class="block-head">
+              <h2 class="block-title">Hilos en evolución automática (ventana 30 días)</h2>
+              <span class="meta-muted" id="auto-tracking-count">0 procesos enlazados hoy</span>
+            </div>
+            <div id="auto-tracking-list" class="tracking-grid"></div>
+          </section>
+        </div>
+      </section>
+
       <!-- VISTA: PUNTOS CIEGOS -->
       <section class="view-section" id="view-blindspots" aria-label="Puntos ciegos de cobertura">
         <div class="container section-intro">
           <div class="section-intro-copy">
             <h1 class="page-title">Puntos ciegos</h1>
-            <p class="page-lead">Historias relevantes que hoy circulan de un solo lado: sea por cobertura política unilateral o porque aparecieron únicamente como comunicado promocional sin lectura crítica.</p>
+            <p class="page-lead">Historias relevantes que hoy circulan de un solo lado: sea por cobertura política unilateral o porque aparecieron únicamente como comunicado promocional / gacetilla sin lectura crítica.</p>
           </div>
           <div class="segmented-control" id="blindspot-filters" role="group" aria-label="Filtrar tipo de punto ciego">
             <button type="button" class="seg-btn is-active" data-bs="all">Todos</button>
             <button type="button" class="seg-btn" data-bs="left">Solo izquierda</button>
             <button type="button" class="seg-btn" data-bs="right">Solo derecha</button>
             <button type="button" class="seg-btn" data-bs="pr_only">Solo PR / Hype</button>
+            <button type="button" class="seg-btn" data-bs="pr_replica">Posible gacetilla</button>
             <button type="button" class="seg-btn" data-bs="critique_only">Solo crítica</button>
           </div>
         </div>
@@ -118,12 +165,12 @@
         </div>
       </section>
 
-      <!-- VISTA: MI DIETA Y FUENTES -->
-      <section class="view-section" id="view-diet" aria-label="Mi dieta informativa y directorio de fuentes">
+      <!-- VISTA: CUADERNO DE RECORTES, DIETA Y FUENTES -->
+      <section class="view-section" id="view-diet" aria-label="Cuaderno de recortes, dieta informativa y directorio de fuentes">
         <div class="container section-intro">
           <div class="section-intro-copy">
-            <h1 class="page-title">Mi dieta informativa</h1>
-            <p class="page-lead">Cada historia que abrís se contabiliza solo en este dispositivo para medir tu balance real de fuentes, propiedad mediática y temas.</p>
+            <h1 class="page-title">Cuaderno de Recortes y dieta informativa</h1>
+            <p class="page-lead">Tus notas guardadas con etiqueta y reflexión de 1 línea listas para exportar a Markdown, junto con tu balance real de lectura y afinado del motor.</p>
           </div>
           <div class="diet-toolbar">
             <button type="button" class="pill-btn" id="btn-export-diet">Exportar respaldo</button>
@@ -131,11 +178,27 @@
               Importar
               <input type="file" id="input-import-diet" accept="application/json" hidden />
             </label>
-            <button type="button" class="pill-btn pill-btn-warn" id="btn-reset-diet">Reiniciar</button>
+            <button type="button" class="pill-btn pill-btn-warn" id="btn-reset-diet">Reiniciar métricas</button>
           </div>
         </div>
 
         <div class="container">
+          <!-- CUADERNO DE RECORTES -->
+          <section class="notebook-section" id="notebook-section" aria-label="Cuaderno de Recortes">
+            <div class="sources-head">
+              <div>
+                <h2 class="subsection-title">Cuaderno de Recortes</h2>
+                <p class="diet-card-sub" id="notebook-count-line">0 recortes guardados en este dispositivo.</p>
+              </div>
+              <div class="diet-toolbar">
+                <button type="button" class="pill-btn pill-btn-dark" id="btn-copy-notebook-md">Copiar Markdown</button>
+                <button type="button" class="pill-btn" id="btn-download-notebook-md">Descargar cuaderno (.md)</button>
+              </div>
+            </div>
+            <div class="tag-pills" id="notebook-tag-filters" role="group" aria-label="Filtrar recortes por etiqueta"></div>
+            <div id="notebook-list" class="notebook-grid"></div>
+          </section>
+
           <div id="diet-alert" class="diet-alert" hidden></div>
 
           <div class="diet-panels">
@@ -153,7 +216,7 @@
                 <h2 class="diet-card-title">Distribución por tema</h2>
                 <span class="meta-muted">6 ejes</span>
               </div>
-              <p class="diet-card-sub">Cómo repartís tu atención entre arquitectura, diseño, IA, tech y política.</p>
+              <p class="diet-card-sub">Cómo repartís tu atención entre arquitectura, diseño, IA, filosofía y política.</p>
               <div id="diet-topics-chart" class="meter-stack"></div>
             </article>
 
@@ -176,7 +239,7 @@
               <div class="repo-row">
                 <label for="repo-url-input" class="field-label">URL de tu repositorio GitHub</label>
                 <div class="repo-input-group">
-                  <input type="url" id="repo-url-input" class="search-input" placeholder="https://github.com/tu-usuario/good-morning-nico" />
+                  <input type="url" id="repo-url-input" class="search-input" placeholder="https://github.com/nicorobleddo/good-morning-nico" />
                   <button type="button" class="pill-btn pill-btn-dark" id="btn-save-repo">Guardar</button>
                 </div>
               </div>
@@ -256,12 +319,13 @@
       </div>
     </footer>
 
-    <!-- Navegación inferior fija en celular -->
+    <!-- Navegación inferior fija en celular (5 apartados) -->
     <nav class="mobile-dock" aria-label="Navegación móvil">
       <button type="button" class="dock-btn is-active" data-view="panorama">Portada</button>
+      <button type="button" class="dock-btn" data-view="tracking">Seguir</button>
       <button type="button" class="dock-btn" data-view="blindspots">Ciegos</button>
       <button type="button" class="dock-btn" data-view="factchecks">Fake AR</button>
-      <button type="button" class="dock-btn" data-view="diet">Mi dieta</button>
+      <button type="button" class="dock-btn" data-view="diet">Cuaderno</button>
     </nav>
   </div>
 
@@ -271,8 +335,9 @@
       <div class="drawer-bar">
         <span class="drawer-bar-meta" id="drawer-topic-tag">Tema</span>
         <div class="drawer-bar-actions">
-          <button type="button" class="pill-btn pill-btn-warn" id="drawer-dismiss-btn">No me interesa</button>
+          <button type="button" class="pill-btn" id="drawer-follow-btn">Hacer seguimiento</button>
           <button type="button" class="pill-btn" id="drawer-save-btn">Guardar</button>
+          <button type="button" class="pill-btn pill-btn-warn" id="drawer-dismiss-btn">No me interesa</button>
           <button type="button" class="pill-btn pill-btn-dark" id="drawer-close-btn" aria-label="Cerrar lector">Cerrar</button>
         </div>
       </div>

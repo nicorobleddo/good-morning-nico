@@ -1,16 +1,18 @@
 """
-Orquestador principal de ediciones para good morning Nico!.
-- Lee config/topics.json, config/sources.json y config/preferences.json.
-- Descarga feeds RSS de 6 regiones del mundo + Argentina/BA con extracción de fotografías.
-- Filtra palabras bloqueadas según preferences.json.
-- Agrupa eventos de forma semántica multilingüe (EN + ES) vía Gemini Flash (con respaldo léxico).
-- Extrae los primeros párrafos públicos de las historias ganadoras para detectar sesgos y omisiones reales.
-- Calcula sesgo político, propiedad, sesgo geográfico (Occidente vs. voces locales) y selecciona la Lectura larga del día.
-- Genera public/data/edition.json, factchecks.json y edition_data.js.
+Orquestador principal de ediciones v3 para good morning Nico!.
+- Lee config/topics.json, config/sources.json, config/preferences.json y config/watchlist.json.
+- Descarga feeds RSS de 6 regiones del mundo + Argentina/BA (incl. SCA/FADEA y Museos CABA).
+- Resuelve URLs reales de Google News RSS hacia el medio final cuando es posible.
+- Agrupa eventos de forma semántica multilingüe (EN + JA + ES) vía Gemini Flash.
+- Extrae og:image y primeros párrafos públicos de hasta 3 fuentes por historia.
+- Genera claves desarrolladas, contexto previo, posturas enfrentadas, citas textuales verificadas y detector de gacetilla.
+- Mantiene memoria longitudinal de 30 días (public/data/history_index.json), Cruce del día y Agenda abierta de concursos/muestras.
+- Genera public/data/edition.json, factchecks.json, history_index.json y edition_data.js.
 """
 
 from __future__ import annotations
 
+import base64
 import hashlib
 import json
 import re
@@ -18,6 +20,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote, urlparse
 
 import feedparser
 import requests
@@ -25,7 +28,12 @@ from bs4 import BeautifulSoup
 from dateutil import parser as date_parser
 
 from factcheck_ar import collect_factchecks
-from llm_analyzer import enrich_factchecks, enrich_stories, semantic_cluster_articles
+from llm_analyzer import (
+    enrich_factchecks,
+    enrich_stories,
+    generate_editorial_extras,
+    semantic_cluster_articles,
+)
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_DIR = ROOT / "config"
@@ -42,6 +50,24 @@ STOPWORDS = {
     "donde", "cuando", "quien", "ante", "bajo", "contra", "hacia", "segun", "según",
     "luego", "antes", "despues", "después", "ahora", "tiene", "tienen", "puede", "pueden",
     "argentina", "buenos", "aires", "gobierno", "mundo", "news", "world", "design", "architecture",
+}
+
+AGENDA_KEYWORDS = (
+    "competition", "concurso", "open call", "convocatoria", "prize", "award", "premio",
+    "biennale", "bienal", "triennale", "exhibition", "muestra", "exhibición", "exhibicion",
+    "fellowship", "beca", "residency", "residencia", "call for entries", "shortlist",
+    "malba", "proa", "museo moderno", "fadea", "socearq", "deadline", "inscripción", "inscripcion",
+)
+AGENDA_SOURCE_IDS = {
+    "bustler-competitions",
+    "sca-fadea-concursos",
+    "museos-muestras-caba",
+    "moderna-ba",
+    "eflux",
+    "metalocus",
+    "archinect",
+    "designindaba",
+    "arquitectura-viva",
 }
 
 
@@ -64,6 +90,75 @@ def tokenize(text: str) -> set[str]:
     low = (text or "").lower()
     low = re.sub(r"[^\wáéíóúñü\s]", " ", low)
     return {t for t in low.split() if len(t) >= 4 and t not in STOPWORDS}
+
+
+def resolve_google_news_url(article_url: str, headers: dict[str, str]) -> str:
+    """
+    Intenta resolver una URL intermedia de news.google.com/rss/articles/... hacia la URL canónica del medio.
+    Si falla o cambia el esquema de Google, devuelve la URL original sin romper la corrida.
+    """
+    if "news.google.com" not in (article_url or ""):
+        return article_url
+    try:
+        parsed = urlparse(article_url)
+        parts = [p for p in parsed.path.split("/") if p]
+        if not parts:
+            return article_url
+        article_token = parts[-1]
+
+        # Intento 1: decodificación directa de protobuf base64 (formato clásico de Google News)
+        try:
+            padded = article_token + "=" * (-len(article_token) % 4)
+            decoded = base64.urlsafe_b64decode(padded)
+            text_dec = decoded.decode("latin-1", errors="ignore")
+            m = re.search(r"https?://[^\s\x00-\x1f\"'<>\\]+", text_dec)
+            if m and "news.google.com" not in m.group(0):
+                candidate = m.group(0).rstrip("\x00\x01\x02\x03\x04\x05\x06\x07\x08\x0b\x0c\x0e\x0f")
+                if len(candidate) > 12:
+                    return candidate
+        except Exception:
+            pass
+
+        # Intento 2: endpoint batchexecute oficial de Google News (para tokens AU_yqL...)
+        page_resp = requests.get(
+            f"https://news.google.com/articles/{article_token}",
+            headers=headers,
+            timeout=7,
+            allow_redirects=True,
+        )
+        if page_resp.url and "news.google.com" not in page_resp.url and "consent.google.com" not in page_resp.url:
+            return page_resp.url
+        if page_resp.status_code == 200:
+            soup = BeautifulSoup(page_resp.text[:120000], "html.parser")
+            c_wiz = soup.select_one("c-wiz > div[jscontroller]")
+            if c_wiz and c_wiz.get("data-n-a-sg") and c_wiz.get("data-n-a-ts"):
+                sig = c_wiz["data-n-a-sg"]
+                ts = c_wiz["data-n-a-ts"]
+                req_payload = [
+                    "garturlreq",
+                    [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1],
+                     "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0],
+                    article_token,
+                    int(ts),
+                    sig,
+                ]
+                f_req = json.dumps([[["Fbv4je", json.dumps(req_payload), None, "generic"]]])
+                batch_resp = requests.post(
+                    "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+                    headers={
+                        "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+                        "User-Agent": headers.get("User-Agent", USER_AGENT),
+                    },
+                    data=f"f.req={quote(f_req)}",
+                    timeout=7,
+                )
+                if batch_resp.status_code == 200:
+                    m2 = re.search(r'"garturlres","(https?://[^"\\]+)"', batch_resp.text)
+                    if m2:
+                        return m2.group(1).replace("\\u003d", "=").replace("\\u0026", "&")
+    except Exception:
+        pass
+    return article_url
 
 
 def extract_image_from_entry(entry: Any) -> str:
@@ -105,12 +200,14 @@ def extract_image_from_entry(entry: Any) -> str:
 
 
 def fetch_article_preview(article_url: str, headers: dict[str, str]) -> tuple[str, str]:
-    """Obtiene og:image y los primeros ~1600 caracteres limpios de texto para un análisis profundo de sesgo."""
+    """Obtiene og:image y los primeros ~1600 caracteres limpios de texto para un análisis profundo."""
+    if not article_url or "news.google.com" in article_url:
+        return "", ""
     try:
         resp = requests.get(article_url, headers=headers, timeout=8)
         if resp.status_code != 200 or "text/html" not in (resp.headers.get("content-type") or "").lower():
             return "", ""
-        soup = BeautifulSoup(resp.text[:90000], "html.parser")
+        soup = BeautifulSoup(resp.text[:95000], "html.parser")
         img_url = ""
         for attr, val in (("property", "og:image"), ("name", "twitter:image")):
             tag = soup.find("meta", attrs={attr: val})
@@ -249,6 +346,56 @@ def fetch_all_articles(
     return articles, source_health
 
 
+def extract_agenda_candidates(articles: list[dict[str, Any]], headers: dict[str, str]) -> list[dict[str, Any]]:
+    """Pre-filtra convocatorias, concursos, becas y muestras CABA/globales desde todo el lote escaneado."""
+    candidates: list[dict[str, Any]] = []
+    seen_titles: set[str] = set()
+
+    for a in articles:
+        if a["topic"] not in ("arquitectura", "diseno", "argentina", "filosofia"):
+            continue
+        hay = f"{a['original_title']} {a.get('snippet', '')}".lower()
+        is_agenda_src = a["source_id"] in AGENDA_SOURCE_IDS
+        has_kw = any(kw in hay for kw in AGENDA_KEYWORDS)
+        if not (has_kw or (is_agenda_src and a["source_id"] in ("bustler-competitions", "sca-fadea-concursos", "museos-muestras-caba"))):
+            continue
+        key = a["original_title"].lower()[:70]
+        if key in seen_titles:
+            continue
+        seen_titles.add(key)
+
+        if any(w in hay for w in ("muestra", "exhibición", "exhibicion", "exhibition", "malba", "proa", "museo")):
+            kind_hint = "Muestra CABA" if a["region"] == "america_sur" else "Exhibición"
+        elif any(w in hay for w in ("bienal", "biennale", "triennale", "premio", "award", "prize")):
+            kind_hint = "Bienal / Premio"
+        elif any(w in hay for w in ("beca", "fellowship", "residency", "residencia")):
+            kind_hint = "Beca / Convocatoria"
+        else:
+            kind_hint = "Concurso"
+
+        loc_hint = "Buenos Aires / Argentina" if a["region"] == "america_sur" else "Internacional"
+        priority = (2 if a["region"] == "america_sur" else 1) + (2 if is_agenda_src else 0) + (1 if has_kw else 0)
+        candidates.append({
+            "priority": priority,
+            "source_name": a["source_name"],
+            "region": a["region"],
+            "kind_hint": kind_hint,
+            "location_hint": loc_hint,
+            "title": a["original_title"],
+            "snippet": a.get("snippet") or "",
+            "url": a["url"],
+            "published_at": a["published_at"],
+        })
+
+    candidates.sort(key=lambda c: (c["priority"], c["published_at"]), reverse=True)
+    top = candidates[:18]
+    # Resolver URLs de Google News en los candidatos top de agenda
+    for c in top[:10]:
+        if "news.google.com" in c["url"]:
+            c["url"] = resolve_google_news_url(c["url"], headers)
+    return top
+
+
 def jaccard_similarity(a: set[str], b: set[str]) -> float:
     if not a or not b:
         return 0.0
@@ -262,7 +409,7 @@ def jaccard_similarity(a: set[str], b: set[str]) -> float:
 def lexical_cluster_articles(
     articles: list[dict[str, Any]],
     topics_by_id: dict[str, dict[str, Any]],
-    max_per_topic: int = 5,
+    max_per_topic: int = 4,
 ) -> list[dict[str, Any]]:
     by_topic: dict[str, list[dict[str, Any]]] = {}
     for art in articles:
@@ -344,7 +491,6 @@ def build_story_object(
         for k, v in ownership_counts.most_common()
     ]
 
-    # Sesgo geográfico (Occidente vs voces locales de la región)
     source_regions = {a.get("region", "europa") for a in clean_articles}
     if region not in WESTERN_REGIONS:
         if source_regions.issubset(WESTERN_REGIONS):
@@ -404,16 +550,92 @@ def build_story_object(
         "plain_tldr": "",
         "summary_neutral": "",
         "key_points": [],
+        "historical_context": "",
+        "opposing_views": [],
+        "key_quotes": [],
         "framing_comparison": "",
         "bias_breakdown": bias_breakdown,
         "ownership_breakdown": ownership_breakdown,
         "factuality_summary": factuality_summary,
         "disciplinary_lenses": None,
+        "pr_originality": None,
         "is_blindspot": is_blindspot,
         "blindspot_side": blindspot_side,
         "blindspot_reason": "",
+        "thread_label": "",
+        "thread_day_span": 0,
+        "thread_update_note": "",
+        "timeline": [],
         "articles": clean_articles,
     }
+
+
+def load_history_index(now_utc: datetime) -> list[dict[str, Any]]:
+    raw = load_json(DATA_DIR / "history_index.json", default={"entries": []})
+    entries = raw.get("entries") if isinstance(raw, dict) else []
+    if not isinstance(entries, list):
+        return []
+    cutoff = (now_utc - timedelta(days=30)).strftime("%Y-%m-%d")
+    return [e for e in entries if isinstance(e, dict) and (e.get("date") or "") >= cutoff]
+
+
+def apply_thread_links_and_update_history(
+    stories: list[dict[str, Any]],
+    history_entries: list[dict[str, Any]],
+    thread_links: list[dict[str, Any]],
+    today_date_ar: str,
+) -> tuple[list[dict[str, Any]], list[str]]:
+    by_hid = {h["id"]: h for h in history_entries if h.get("id")}
+    by_sid = {s["id"]: s for s in stories}
+    evolving_ids: list[str] = []
+
+    for link in thread_links:
+        sid = link.get("story_id")
+        if sid not in by_sid:
+            continue
+        story = by_sid[sid]
+        matched = [by_hid[m] for m in (link.get("matched_history_ids") or []) if m in by_hid and by_hid[m].get("date") != today_date_ar]
+        if not matched:
+            continue
+        matched.sort(key=lambda x: x.get("date", ""))
+        try:
+            first_dt = datetime.strptime(matched[0]["date"], "%Y-%m-%d")
+            today_dt = datetime.strptime(today_date_ar, "%Y-%m-%d")
+            day_span = max(2, (today_dt - first_dt).days + 1)
+        except Exception:
+            day_span = 2
+
+        timeline = [
+            {
+                "date": m.get("date", ""),
+                "headline": m.get("headline", ""),
+                "summary": m.get("tldr", ""),
+                "url": m.get("url", ""),
+            }
+            for m in matched[-4:]
+        ]
+        story["thread_label"] = link.get("thread_label") or story.get("subtopic") or "Hilo en curso"
+        story["thread_day_span"] = day_span
+        story["thread_update_note"] = link.get("what_changed") or ""
+        story["timeline"] = timeline
+        evolving_ids.append(sid)
+
+    # Incorporar historias de hoy al índice histórico de 30 días (sin duplicar ids)
+    updated_map = {h["id"]: h for h in history_entries if h.get("id")}
+    for s in stories:
+        updated_map[s["id"]] = {
+            "id": s["id"],
+            "date": today_date_ar,
+            "topic": s["topic"],
+            "subtopic": s.get("subtopic", ""),
+            "region": s.get("region", ""),
+            "headline": s.get("headline_es", ""),
+            "tldr": s.get("plain_tldr", ""),
+            "url": s["articles"][0]["url"] if s.get("articles") else "",
+            "sources": [a["source_name"] for a in (s.get("articles") or [])[:3]],
+        }
+    updated_list = sorted(updated_map.values(), key=lambda x: x.get("date", ""))[-260:]
+    return updated_list, evolving_ids
 
 
 def main() -> None:
@@ -421,6 +643,7 @@ def main() -> None:
     topics_cfg = load_json(CONFIG_DIR / "topics.json")
     sources_cfg = load_json(CONFIG_DIR / "sources.json")
     prefs_cfg = load_json(CONFIG_DIR / "preferences.json", default={})
+    watchlist_cfg = load_json(CONFIG_DIR / "watchlist.json", default={"threads": []})
     topics_by_id = {t["id"]: t for t in topics_cfg["topics"]}
 
     print("[build_edition] Recolectando feeds RSS de 6 regiones...")
@@ -431,11 +654,9 @@ def main() -> None:
     )
     print(f"[build_edition] Artículos recientes válidos: {len(articles)}")
 
-    # Clustering semántico multilingüe (EN + ES) con Gemini Flash; respaldo léxico si no hay clave
     stories: list[dict[str, Any]] = []
-    sem_clusters = semantic_cluster_articles(articles, prefs_cfg, max_clusters=24)
+    sem_clusters = semantic_cluster_articles(articles, prefs_cfg, watchlist=watchlist_cfg, max_clusters=24)
     if sem_clusters:
-        used_sources_global: set[str] = set()
         for cl in sem_clusters:
             idxs = [i for i in (cl.get("article_indices") or []) if isinstance(i, int) and 0 <= i < len(articles)]
             if not idxs:
@@ -461,10 +682,16 @@ def main() -> None:
         stories = lexical_cluster_articles(articles, topics_by_id, max_per_topic=4)
         print(f"[build_edition] Clustering léxico de respaldo: {len(stories)} historias")
 
-    # Enriquecer fotos og:image + primeros párrafos para historias ganadoras
+    # Resolver URLs de Google News + enriquecer og:image y primeros párrafos
     headers = {"User-Agent": USER_AGENT}
+    resolved_gn_count = 0
     for s in stories[:24]:
         for art in s["articles"][:3]:
+            if "news.google.com" in (art.get("url") or ""):
+                new_url = resolve_google_news_url(art["url"], headers)
+                if new_url != art["url"]:
+                    art["url"] = new_url
+                    resolved_gn_count += 1
             img, excerpt = fetch_article_preview(art["url"], headers)
             if img and not art.get("image_url"):
                 art["image_url"] = img
@@ -472,33 +699,54 @@ def main() -> None:
                 s["lead_image"] = img
             if excerpt:
                 art["body_excerpt"] = excerpt
+    if resolved_gn_count:
+        print(f"[build_edition] URLs de Google News resueltas al medio final: {resolved_gn_count}")
 
     stories, llm_mode = enrich_stories(stories)
     print(f"[build_edition] Análisis completado ({llm_mode})")
+
+    now_utc = datetime.now(timezone.utc)
+    ar_tz = timezone(timedelta(hours=-3))
+    now_ar = now_utc.astimezone(ar_tz)
+    today_date_ar = now_ar.strftime("%Y-%m-%d")
+
+    # Capa editorial v3: Memoria 30 días + Cruce del día + Agenda abierta
+    history_entries = load_history_index(now_utc)
+    agenda_candidates = extract_agenda_candidates(articles, headers)
+    print(f"[build_edition] Candidatos de Agenda abierta detectados: {len(agenda_candidates)} | Memoria 30d: {len(history_entries)} entradas")
+    extras = generate_editorial_extras(stories, history_entries, agenda_candidates)
+
+    updated_history, evolving_ids = apply_thread_links_and_update_history(
+        stories,
+        history_entries,
+        extras.get("thread_links") or [],
+        today_date_ar,
+    )
 
     print("[build_edition] Recolectando Top 10 verificaciones AR/BA...")
     factchecks = collect_factchecks(limit=10)
     factchecks = enrich_factchecks(factchecks)
 
-    # Elegir 1 Lectura larga del día
     longform_story_id = next((s["id"] for s in stories if s.get("is_longform")), stories[0]["id"] if stories else "")
-
-    now_utc = datetime.now(timezone.utc)
-    ar_tz = timezone(timedelta(hours=-3))
-    now_ar = now_utc.astimezone(ar_tz)
     edition_label = "Edición Matutina" if now_ar.hour < 14 else "Edición Vespertina"
 
     edition_payload = {
+        "schema_version": "3.0",
         "generated_at": now_utc.isoformat(),
-        "edition_date_ar": now_ar.strftime("%Y-%m-%d"),
+        "edition_date_ar": today_date_ar,
         "edition_time_ar": now_ar.strftime("%H:%M ART"),
         "edition_label": edition_label,
         "llm_mode": llm_mode,
         "longform_story_id": longform_story_id,
+        "cross_connection": extras.get("cross_connection"),
+        "agenda_items": extras.get("agenda_items") or [],
+        "evolving_story_ids": evolving_ids,
         "stats": {
             "total_stories": len(stories),
             "multi_source_stories": sum(1 for s in stories if s["source_count"] >= 2),
             "blindspot_stories": sum(1 for s in stories if s["is_blindspot"]),
+            "evolving_stories": len(evolving_ids),
+            "agenda_items_count": len(extras.get("agenda_items") or []),
             "sources_active": sum(1 for h in source_health if h["status"] == "ok"),
             "sources_total": len(source_health),
             "total_articles_scanned": len(articles),
@@ -507,21 +755,31 @@ def main() -> None:
         "source_health": source_health,
     }
 
+    history_payload = {
+        "schema_version": "1.0",
+        "updated_at": now_utc.isoformat(),
+        "window_days": 30,
+        "entries": updated_history,
+    }
+
     (DATA_DIR / "edition.json").write_text(json.dumps(edition_payload, ensure_ascii=False, indent=2), encoding="utf-8")
     (DATA_DIR / "factchecks.json").write_text(json.dumps(factchecks, ensure_ascii=False, indent=2), encoding="utf-8")
+    (DATA_DIR / "history_index.json").write_text(json.dumps(history_payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
     bootstrap = {
         "edition": edition_payload,
         "factchecks": factchecks,
+        "history_index": history_payload,
         "topics": topics_cfg,
         "sources": sources_cfg,
         "preferences": prefs_cfg,
+        "watchlist": watchlist_cfg,
     }
     (DATA_DIR / "edition_data.js").write_text(
         "window.CRITERIO_BOOTSTRAP = " + json.dumps(bootstrap, ensure_ascii=False) + ";\n",
         encoding="utf-8",
     )
-    print("[build_edition] Archivos escritos en public/data/")
+    print("[build_edition] Archivos v3 escritos en public/data/")
 
 
 if __name__ == "__main__":
