@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30T02:07:47.635083+00:00",
+  "updated_at": "2026-12-30T17:55:53.331702+00:00",
   "window_days": 30,
   "entries": [
     {
@@ -459,45 +459,6 @@
       ]
     },
     {
-      "id": "st-13efe32ff6",
-      "date": "2026-12-29",
-      "topic": "arquitectura",
-      "subtopic": "Espacio público",
-      "region": "europa",
-      "headline": "Centro deportivo S’aigua Dolça en Palma de Mallorca",
-      "tldr": "la presentación del centro deportivo S’aigua Dolça ubicado en Palma de Mallorca.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHR5TGVHMFhpU3ZUMV92M3A4WGNxVHJJZ1hBN2pGbDZQZF94cXl3cnVvcTYxOWpKTjhCQkMyTWUycWdFUThPbkFPdloteGI2WmVpeFFtTTdQeEFRZEYzQ0YwWDI2R3FBZ1MzS2VNTkx6WjJZSXlOUmlhWTYyYnUtUnVUa1Q5THBVenlzZ19R?oc=5",
-      "sources": [
-        "Arquitectura Viva"
-      ]
-    },
-    {
-      "id": "st-e68ae2e207",
-      "date": "2026-12-29",
-      "topic": "arquitectura",
-      "subtopic": "Concursos de diseño",
-      "region": "america_norte",
-      "headline": "Nuevos concursos de arquitectura y diseño para 2027",
-      "tldr": "la convocatoria a concursos de arquitectura y diseño enfocados en clima y vivienda.",
-      "url": "https://bustler.net/news/11260/new-architecture-and-design-competitions-az-awards-after-dark-course-development-prize-hawai-i-affordable-housing-challenge",
-      "sources": [
-        "Bustler (Concursos)"
-      ]
-    },
-    {
-      "id": "st-f9a7f71851",
-      "date": "2026-12-29",
-      "topic": "diseno",
-      "subtopic": "Diseño en Asia",
-      "region": "asia_oriental",
-      "headline": "El escenario del diseño en China tras la feria Design Shanghai 2026",
-      "tldr": "la evolución del diseño en China reflejada en la edición 2026 de Design Shanghai.",
-      "url": "https://www.axismag.jp/posts/2026/12/735628.html",
-      "sources": [
-        "AXIS Web Magazine"
-      ]
-    },
-    {
       "id": "st-64cc8c6d3e",
       "date": "2026-12-29",
       "topic": "diseno",
@@ -508,19 +469,6 @@
       "url": "https://www.designboom.com/design/david-del-valle-canoe-sculptural-stainless-steel-flower-vessel-holder-art-basel-paris/",
       "sources": [
         "Designboom"
-      ]
-    },
-    {
-      "id": "st-5cf1684c7e",
-      "date": "2026-12-29",
-      "topic": "diseno",
-      "subtopic": "UX y accesibilidad",
-      "region": "europa",
-      "headline": "Evaluación de pruebas de accesibilidad manuales y automatizadas en plataformas digitales",
-      "tldr": "analiza los fallos y aciertos de las pruebas manuales y automatizadas en la accesibilidad web.",
-      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
-      "sources": [
-        "Smashing Magazine (UX / Web)"
       ]
     },
     {
@@ -820,6 +768,321 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFBrZXhCTmtKRjhaXzdLQUY2MzdYbE4wb3A2TWZRVmVoZjlCa3VZMUMxVzFGd2pJOENqOEV1cWZOYnd6elRLY0oxb19DcXhFbDFicVNUdmhFY1MyRHR0Q2R0eGZoWXhGd1RMNEpleGpvaXYzZnI1dDgwaDNGTVRqS2xuSXhZZW85V1R5RS01X3BPM0F2dmloSHFuRktPNjJObmtQNTY0Xy1tTzE3bFZ4SGVfbjBSNmhOalJMcWNOWmxkYnppS3F4em5CLV8?oc=5",
       "sources": [
         "Universidad, Ciencia y Cultura AR/BA"
+      ]
+    },
+    {
+      "id": "st-13efe32ff6",
+      "date": "2026-12-30",
+      "topic": "arquitectura",
+      "subtopic": "Urbanismo y espacio público",
+      "region": "europa",
+      "headline": "El valor social de los baños públicos y las termas en la cultura japonesa",
+      "tldr": "cómo los onsen y sento en japón eliminan las diferencias sociales y fomentan la interacción.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHR5TGVHMFhpU3ZUMV92M3A4WGNxVHJJZ1hBN2pGbDZQZF94cXl3cnVvcTYxOWpKTjhCQkMyTWUycWdFUThPbkFPdloteGI2WmVpeFFtTTdQeEFRZEYzQ0YwWDI2R3FBZ1MzS2VNTkx6WjJZSXlOUmlhWTYyYnUtUnVUa1Q5THBVenlzZ19R?oc=5",
+      "sources": [
+        "Arquitectura Viva",
+        "Designboom"
+      ]
+    },
+    {
+      "id": "st-e68ae2e207",
+      "date": "2026-12-30",
+      "topic": "arquitectura",
+      "subtopic": "Concursos abiertos",
+      "region": "america_norte",
+      "headline": "Nuevas convocatorias internacionales de arquitectura y diseño urbano",
+      "tldr": "la apertura de concursos internacionales centrados en crisis climática, diseño ferroviario y vivienda.",
+      "url": "https://bustler.net/news/11260/new-architecture-and-design-competitions-az-awards-after-dark-course-development-prize-hawai-i-affordable-housing-challenge",
+      "sources": [
+        "Bustler (Concursos)"
+      ]
+    },
+    {
+      "id": "st-f9a7f71851",
+      "date": "2026-12-30",
+      "topic": "diseno",
+      "subtopic": "Exhibiciones y muestras",
+      "region": "asia_oriental",
+      "headline": "Balance del diseño contemporáneo en la edición 2026 de Design Shanghai",
+      "tldr": "la evolución del mercado y la escena de diseño en China durante la feria Design Shanghai 2026.",
+      "url": "https://www.axismag.jp/posts/2026/12/735628.html",
+      "sources": [
+        "AXIS Web Magazine"
+      ]
+    },
+    {
+      "id": "st-5cf1684c7e",
+      "date": "2026-12-30",
+      "topic": "diseno",
+      "subtopic": "UX y accesibilidad",
+      "region": "europa",
+      "headline": "Pruebas de accesibilidad web: análisis de las fallas entre métodos manuales y automatizados",
+      "tldr": "las diferencias y fallas entre las pruebas de accesibilidad manuales y las automatizadas en plataformas digitales.",
+      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+      "sources": [
+        "Smashing Magazine (UX / Web)"
+      ]
+    },
+    {
+      "id": "st-8d10023f33",
+      "date": "2026-12-30",
+      "topic": "arquitectura",
+      "subtopic": "Teoría contemporánea",
+      "region": "asia_oriental",
+      "headline": "Completar la primera etapa de la reconstrucción del complejo gubernamental de Oslo",
+      "tldr": "la finalización de la primera fase de las obras en el distrito gubernamental noruego tras los atentados de 2011.",
+      "url": "https://casabrutus.com/categories/architecture/499068",
+      "sources": [
+        "Casa BRUTUS",
+        "Gooood"
+      ]
+    },
+    {
+      "id": "st-b6fe45876c",
+      "date": "2026-12-30",
+      "topic": "arquitectura",
+      "subtopic": "Técnicas constructivas",
+      "region": "europa",
+      "headline": "Reforma residencial en Londres con detalles en malla de acero",
+      "tldr": "la transformación de una casa en Londres que incorpora una escalera escultórica y malla metálica.",
+      "url": "https://www.dezeen.com/2026/12/30/wadhal-max-radford-stepwell-house/",
+      "sources": [
+        "Dezeen (Architecture)"
+      ]
+    },
+    {
+      "id": "st-03db3940f7",
+      "date": "2026-12-30",
+      "topic": "diseno",
+      "subtopic": "Sistemas visuales",
+      "region": "america_norte",
+      "headline": "Aciertos y errores en el diseño de interfaces y experiencia de usuario en 2026",
+      "tldr": "los puntos críticos en el diseño de UI y UX observados en el sector tecnológico y automotriz.",
+      "url": "https://www.core77.com/posts/146444/UIUX-Hits-and-Misses-Spotted-in-2026",
+      "sources": [
+        "Core77"
+      ]
+    },
+    {
+      "id": "st-73eff4b373",
+      "date": "2026-12-30",
+      "topic": "diseno",
+      "subtopic": "Diseño industrial",
+      "region": "europa",
+      "headline": "Biodiseño y objetos de colección en las luces de resina de insectos de Ori Orisun Merhav",
+      "tldr": "la creación de lámparas de resina y polímeros fabricados por insectos mediante técnicas de diseño 3D.",
+      "url": "https://www.dezeen.com/2026/12/29/made-by-insects-ori-orisun-merhav/",
+      "sources": [
+        "Dezeen (Design)"
+      ]
+    },
+    {
+      "id": "st-d602b31f1f",
+      "date": "2026-12-30",
+      "topic": "ia",
+      "subtopic": "Seguridad en IA",
+      "region": "america_norte",
+      "headline": "Debate sobre seguridad en inteligencia artificial y la presunta filtración de pesos de Google",
+      "tldr": "las dudas en torno a la seguridad informática y la posible extracción no autorizada de modelos de Google.",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "sources": [
+        "Ars Technica",
+        "Simon Willison's Weblog"
+      ]
+    },
+    {
+      "id": "st-e40294fda0",
+      "date": "2026-12-30",
+      "topic": "ia",
+      "subtopic": "Ciberseguridad corporativa",
+      "region": "america_norte",
+      "headline": "El FBI investiga el ataque informático a Google que afectó a modelos de Gemini AI",
+      "tldr": "la investigación del FBI por el robo de código fuente de los modelos Gemini de Google.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "sources": [
+        "The Verge (AI)"
+      ]
+    },
+    {
+      "id": "st-e30f4a690b",
+      "date": "2026-12-30",
+      "topic": "ia",
+      "subtopic": "Desastres y cambio climático",
+      "region": "asia_oriental",
+      "headline": "Desastres climáticos y el debate sobre el uso de inteligencia artificial para alertas tempranas",
+      "tldr": "el uso potencial de sensores y modelos de inteligencia artificial para anticipar catástrofes climáticas.",
+      "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "sources": [
+        "Rest of World"
+      ]
+    },
+    {
+      "id": "st-f422ed1cc7",
+      "date": "2026-12-30",
+      "topic": "ia",
+      "subtopic": "Economía tecnológica 2026",
+      "region": "europa",
+      "headline": "Incertidumbre económica global en 2026: IA, mercados bursátiles y tensiones geopolíticas",
+      "tldr": "el impacto económico de la inteligencia artificial, las salidas a bolsa y los conflictos geopolíticos en 2026.",
+      "url": "https://theconversation.com/economia-2026-incertidumbre-inteligencia-artificial-guerra-y-energia-299604",
+      "sources": [
+        "The Conversation (ES)"
+      ]
+    },
+    {
+      "id": "st-80cd74b96b",
+      "date": "2026-12-30",
+      "topic": "filosofia",
+      "subtopic": "Algoritmos y belleza",
+      "region": "europa",
+      "headline": "Los algoritmos de las redes sociales redefinen la belleza a través de filtros y recomendaciones",
+      "tldr": "cómo los sistemas de recomendación priorizan contenidos ajenos para retener la atención del usuario.",
+      "url": "https://ethic.es/entrevista-kyle-chayka-gusto",
+      "sources": [
+        "Ethic"
+      ]
+    },
+    {
+      "id": "st-6ac062cd37",
+      "date": "2026-12-30",
+      "topic": "filosofia",
+      "subtopic": "Política y Sociedad",
+      "region": "europa",
+      "headline": "Un recorrido por los acontecimientos políticos y sociales destacados del año 2026",
+      "tldr": "un balance de los hechos políticos y sociales más relevantes ocurridos durante el año 2026.",
+      "url": "https://theconversation.com/politica-y-sociedad-2026-un-ano-que-no-se-entiende-con-un-solo-clic-299412",
+      "sources": [
+        "The Conversation (ES)"
+      ]
+    },
+    {
+      "id": "st-1a93f2ed91",
+      "date": "2026-12-30",
+      "topic": "filosofia",
+      "subtopic": "Inundaciones y clima",
+      "region": "america_sur",
+      "headline": "Persisten las alertas por inundaciones y la falta de asistencia estatal en Argentina",
+      "tldr": "la continuidad del fenómeno climático de El Niño y la falta de respuesta institucional ante los evacuados.",
+      "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/",
+      "sources": [
+        "Revista Anfibia"
+      ]
+    },
+    {
+      "id": "st-57253e0263",
+      "date": "2026-12-30",
+      "topic": "filosofia",
+      "subtopic": "Filantropía filosófica",
+      "region": "america_norte",
+      "headline": "Concluye la competencia de recaudación de fondos contra la malaria entre departamentos de filosofía",
+      "tldr": "el cierre de la iniciativa solidaria organizada por académicos para combatir la malaria.",
+      "url": "https://dailynous.com/2026/12/30/philosophers-against-malaria-2026-competition-results/",
+      "sources": [
+        "Daily Nous"
+      ]
+    },
+    {
+      "id": "st-4e9a65e5e5",
+      "date": "2026-12-30",
+      "topic": "gobiernos",
+      "subtopic": "Crisis en Irak",
+      "region": "america_norte",
+      "headline": "Irak reporta avances en las conversaciones de crisis con milicias respaldadas por Irán",
+      "tldr": "los progresos alcanzados en las negociaciones entre el primer ministro iraquí y los grupos armados.",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTRQMkQ5ZTlfLWNEbDctMENxRXNZbFlaR0tydFVOTE1qNVNiMUxqVmxJYzdsZGp3OWw4UzN5c3Fxd0djOUhKdzI0dmlhOGVhTDhuaFhzZHdlOEdKNEJnbDJnejIxV3N2QnVRbEZuYXFSRFZzcGM3Q21tVEtqVzhwNkxqTlhXbEZ5YS1rME90dWhkU25WWk9OUTlBQVlkbFdOaHBQckZFYWQxeDVwNEsteGg0VlFtb1B1ZU8wSzl3THRjeHZ3RHp1N0R6OA?oc=5",
+      "sources": [
+        "Reuters (Global)"
+      ]
+    },
+    {
+      "id": "st-0213ce9b98",
+      "date": "2026-12-30",
+      "topic": "gobiernos",
+      "subtopic": "Tensión Cuba-EE.UU.",
+      "region": "europa",
+      "headline": "Díaz-Canel afirma que Cuba no se arrodillará ante el imperio tras ataque en La Habana",
+      "tldr": "la respuesta del presidente cubano luego de la agresión militar estadounidense contra un astillero.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "BBC News (World)"
+      ]
+    },
+    {
+      "id": "st-ebb67e2468",
+      "date": "2026-12-30",
+      "topic": "gobiernos",
+      "subtopic": "Economía internacional",
+      "region": "asia_oriental",
+      "headline": "El rol de China en el conflicto de Rusia en Europa",
+      "tldr": "los cuatro puntos clave para entender la participación de China en el conflicto provocado por Rusia en Europa.",
+      "url": "https://asia.nikkei.com/politics/international-relations/china-s-role-in-russia-inflicted-chaos-in-europe-4-things-to-know",
+      "sources": [
+        "Nikkei Asia"
+      ]
+    },
+    {
+      "id": "st-f9e7cf9fa6",
+      "date": "2026-12-30",
+      "topic": "gobiernos",
+      "subtopic": "Conservación ambiental",
+      "region": "africa",
+      "headline": "La protección de los baobabs frente a amenazas en África",
+      "tldr": "el trabajo de conservación para proteger a los baobabs africanos de cabras, elefantes y paisajistas.",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-30-guardians-of-the-baobab/",
+      "sources": [
+        "Daily Maverick"
+      ]
+    },
+    {
+      "id": "st-9d265c01d9",
+      "date": "2026-12-30",
+      "topic": "argentina",
+      "subtopic": "Universidad y ciencia",
+      "region": "america_sur",
+      "headline": "Investigaciones del CONICET sobre cultura y sociedad",
+      "tldr": "los diversos estudios científicos realizados por el CONICET en torno a temas como Pokémon GO y Tinelli.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeS11YS1PSzVEdlQtOXZxTFpUODJYRVRsaDZwV05tQnFjN1otWDRzMVVITWJHeC02bE9lTVY4bGFmRmo4V0s3XzlPNUJTUmNXLUJUUzgtb3U1emtJMFdCMnNlYjFvZlVvOHJ6bng5bnhvRHFyaDRDcURySGktanczZW9NZU9xX2tRRk5kcTFodnNxSkdwVzF1RzVWLTlKMGfSAboBQVVfeXFMUHlyZnlDOGhDRV9tc0FzSFhGVDBzY2pHRDZUa1pqS0lrMEhUdDdpellZZTUwY29Kc015VkV2cWN3Z1hDVVV3dGE5WlpBXzhWendsNE5UcnVNcGd3U0dkRjFwYUxNblU0a1RsQ1d4SDY4dld6dm1TOWR2WmFYdHViWUJibjJxaWtEQWJjRDFOYkFpQmNmRTg2dkJEZHd1dHZjUU1oZkdzOENDTFFUNlF1YVNMSUhObGNQamJR?oc=5",
+      "sources": [
+        "Universidad, Ciencia y Cultura AR/BA"
+      ]
+    },
+    {
+      "id": "st-987acd0270",
+      "date": "2026-12-30",
+      "topic": "argentina",
+      "subtopic": "Política nacional",
+      "region": "america_sur",
+      "headline": "Milei asiste a cena con Trump y suma respaldos internacionales",
+      "tldr": "el regreso de Javier Milei al país tras participar en una cena convocada por Donald Trump en Estados Unidos.",
+      "url": "https://cenital.com/milei-el-gran-aliado-de-trump/",
+      "sources": [
+        "Cenital"
+      ]
+    },
+    {
+      "id": "st-9dcfb4a115",
+      "date": "2026-12-30",
+      "topic": "argentina",
+      "subtopic": "CABA y urbanismo",
+      "region": "america_sur",
+      "headline": "Temporal severo causa inundaciones y destrozos en Córdoba",
+      "tldr": "el fuerte temporal de lluvia y granizo que provocó inundaciones y casi 600 pedidos de asistencia en Córdoba.",
+      "url": "https://www.eldiarioar.com/sociedad/fuerte-temporal-cordoba-inundaciones-granizo-destrozos-600-pedidos-asistencia_1_13767053.html",
+      "sources": [
+        "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-a250ffb00c",
+      "date": "2026-12-30",
+      "topic": "argentina",
+      "subtopic": "Debates culturales",
+      "region": "america_sur",
+      "headline": "Funcionario de Trump define a América Latina como patio trasero",
+      "tldr": "las declaraciones de un funcionario del gobierno de Trump que definió a América Latina como el patio trasero de EE. UU.",
+      "url": "https://www.eldiarioar.com/mundo/silencio-milei-funcionario-trump-definio-america-latina-patio-trasero-estados-unidos_1_13767092.html",
+      "sources": [
+        "elDiarioAR"
       ]
     }
   ]
