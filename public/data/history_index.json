@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T18:15:07.297610+00:00",
+  "updated_at": "2026-12-30T02:07:47.635083+00:00",
   "window_days": 30,
   "entries": [
     {
@@ -8,9 +8,9 @@
       "date": "2026-12-29",
       "topic": "arquitectura",
       "subtopic": "Vivienda social",
-      "region": "america_sur",
+      "region": "europa",
       "headline": "Vivienda social Chacarita Alta en Asunción",
-      "tldr": "el proyecto de vivienda social Chacarita Alta emplazado en la capital de Paraguay.",
+      "tldr": "el proyecto de vivienda social Chacarita Alta desarrollado en Asunción.",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdUpDdGhFNWFSb0pLak9wdi1Vbk1SSzhOMzB4Z3Z3dno5WHpJTEVUR1ptMGh0YXpuWDhESzNTOV8xZ1pKdzBheG85Q1lfdEFRcnh1ZERkSUVUQUxxSVNHeHo1NjJfTDRGUkczcVA4ZWVtdTFya0VoeTJfUy1TSzlRR2gzdw?oc=5",
       "sources": [
         "Arquitectura Viva"
@@ -163,10 +163,10 @@
       "id": "st-a75047487f",
       "date": "2026-12-29",
       "topic": "filosofia",
-      "subtopic": "Juventud e IA",
+      "subtopic": "Crítica social",
       "region": "europa",
-      "headline": "Anne Muxel advierte sobre el impacto de la inteligencia artificial y el pesimismo juvenil",
-      "tldr": "la advertencia de la socióloga francesa Anne Muxel sobre el uso de la inteligencia artificial en la política y el temor de los jóvenes al fin del mundo.",
+      "headline": "La socióloga Anne Muxel advierte sobre el impacto de la inteligencia artificial y el miedo juvenil al fin del mundo",
+      "tldr": "las advertencias de una socióloga respecto a la consulta masiva a la inteligencia artificial para votar y el temor de los jóvenes al fin del mundo.",
       "url": "https://elpais.com/ideas/2026-12-28/anne-muxel-sociologa-muchos-jovenes-piensan-que-en-decadas-puede-llegar-el-fin-del-mundo.html",
       "sources": [
         "El País (Ideas)"
@@ -295,8 +295,8 @@
       "topic": "argentina",
       "subtopic": "Economía real",
       "region": "america_sur",
-      "headline": "Las ventas en supermercados cayeron un 4,9 por ciento durante el mes de octubre",
-      "tldr": "la retracción del consumo en supermercados registrada en octubre.",
+      "headline": "Las ventas en supermercados cayeron un 4,9% durante el mes de octubre",
+      "tldr": "baja interanual del consumo en los supermercados registrada en octubre",
       "url": "https://cenital.com/en-octubre-las-ventas-en-supermercados-cayeron-un-49/",
       "sources": [
         "Cenital"
@@ -462,10 +462,10 @@
       "id": "st-13efe32ff6",
       "date": "2026-12-29",
       "topic": "arquitectura",
-      "subtopic": "Centro deportivo",
+      "subtopic": "Espacio público",
       "region": "europa",
-      "headline": "Centro deportivo S'aigua Dolça en Palma de Mallorca",
-      "tldr": "el centro deportivo S'aigua Dolça ubicado en Palma de Mallorca.",
+      "headline": "Centro deportivo S’aigua Dolça en Palma de Mallorca",
+      "tldr": "la presentación del centro deportivo S’aigua Dolça ubicado en Palma de Mallorca.",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHR5TGVHMFhpU3ZUMV92M3A4WGNxVHJJZ1hBN2pGbDZQZF94cXl3cnVvcTYxOWpKTjhCQkMyTWUycWdFUThPbkFPdloteGI2WmVpeFFtTTdQeEFRZEYzQ0YwWDI2R3FBZ1MzS2VNTkx6WjJZSXlOUmlhWTYyYnUtUnVUa1Q5THBVenlzZ19R?oc=5",
       "sources": [
         "Arquitectura Viva"
@@ -475,10 +475,10 @@
       "id": "st-e68ae2e207",
       "date": "2026-12-29",
       "topic": "arquitectura",
-      "subtopic": "Concursos y premios",
+      "subtopic": "Concursos de diseño",
       "region": "america_norte",
-      "headline": "Nuevos concursos de arquitectura y diseño: premios AZ, After Dark y vivienda en Maui",
-      "tldr": "la convocatoria a cuatro certámenes internacionales de arquitectura, diseño y desarrollo pedagógico.",
+      "headline": "Nuevos concursos de arquitectura y diseño para 2027",
+      "tldr": "la convocatoria a concursos de arquitectura y diseño enfocados en clima y vivienda.",
       "url": "https://bustler.net/news/11260/new-architecture-and-design-competitions-az-awards-after-dark-course-development-prize-hawai-i-affordable-housing-challenge",
       "sources": [
         "Bustler (Concursos)"
@@ -488,10 +488,10 @@
       "id": "st-f9a7f71851",
       "date": "2026-12-29",
       "topic": "diseno",
-      "subtopic": "Feria Design Shanghai",
+      "subtopic": "Diseño en Asia",
       "region": "asia_oriental",
-      "headline": "Design Shanghai 2026: la evolución del diseño chino en un contexto de cambios globales",
-      "tldr": "la decimotercera edición de la feria Design Shanghai y la transformación del mercado local.",
+      "headline": "El escenario del diseño en China tras la feria Design Shanghai 2026",
+      "tldr": "la evolución del diseño en China reflejada en la edición 2026 de Design Shanghai.",
       "url": "https://www.axismag.jp/posts/2026/12/735628.html",
       "sources": [
         "AXIS Web Magazine"
@@ -514,10 +514,10 @@
       "id": "st-5cf1684c7e",
       "date": "2026-12-29",
       "topic": "diseno",
-      "subtopic": "Pruebas de accesibilidad",
+      "subtopic": "UX y accesibilidad",
       "region": "europa",
-      "headline": "Evaluación de pruebas de accesibilidad web manuales y automatizadas",
-      "tldr": "las fallas y alcances de los métodos de prueba de accesibilidad digital.",
+      "headline": "Evaluación de pruebas de accesibilidad manuales y automatizadas en plataformas digitales",
+      "tldr": "analiza los fallos y aciertos de las pruebas manuales y automatizadas en la accesibilidad web.",
       "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
       "sources": [
         "Smashing Magazine (UX / Web)"
@@ -540,10 +540,10 @@
       "id": "st-4fe8b53c58",
       "date": "2026-12-29",
       "topic": "filosofia",
-      "subtopic": "Inundaciones regionales",
+      "subtopic": "Estética y ciudad",
       "region": "america_sur",
-      "headline": "Miles de evacuados y zonas afectadas por crecidas de ríos en el Litoral",
-      "tldr": "las inundaciones que afectan a más de setenta localidades y obligaron a miles de personas a dejar sus hogares.",
+      "headline": "Más de veinte mil personas afectadas y decenas de localidades inundadas por la crecida de los ríos",
+      "tldr": "las inundaciones que afectan a varias provincias argentinas debido a la crecida de los ríos Paraná, Paraguay y Uruguay.",
       "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-chaco-el-nino/",
       "sources": [
         "Revista Anfibia"
@@ -620,8 +620,8 @@
       "topic": "argentina",
       "subtopic": "Política nacional",
       "region": "america_sur",
-      "headline": "Milei viaja a Estados Unidos para respaldar a Trump en una cumbre atravesada por el ataque a Cuba",
-      "tldr": "la llegada del presidente argentino a Estados Unidos para participar de una cumbre junto a Donald Trump.",
+      "headline": "Javier Milei viajó a Estados Unidos para participar de una cumbre y respaldar a Donald Trump",
+      "tldr": "viaje de Milei a Estados Unidos para una cena en Mar-a-Lago y búsqueda de apoyo político",
       "url": "https://www.eldiarioar.com/politica/milei-llego-estados-unidos-respaldar-trump-cumbre-marcada-ataque-cuba_1_13764189.html",
       "sources": [
         "elDiarioAR"
@@ -633,11 +633,193 @@
       "topic": "argentina",
       "subtopic": "Debates culturales",
       "region": "america_sur",
-      "headline": "Cuba en el centro del debate político y la necesidad de evitar miradas simplificadas",
-      "tldr": "la complejidad de abordar la situación de Cuba más allá de posturas polarizadas.",
+      "headline": "Señalan la complejidad de analizar la situación de Cuba más allá de posturas absolutas",
+      "tldr": "reflexión sobre la necesidad de evitar miradas simplistas frente a la coyuntura cubana",
       "url": "https://www.eldiarioar.com/opinion/cuba-debate-no-dar-blanco-negro_129_13764577.html",
       "sources": [
         "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-91e375827c",
+      "date": "2026-12-29",
+      "topic": "arquitectura",
+      "subtopic": "Educación arquitectónica",
+      "region": "america_norte",
+      "headline": "Balance y cambios en las escuelas de arquitectura durante 2026",
+      "tldr": "los cambios institucionales y debates en las escuelas de arquitectura durante 2026.",
+      "url": "https://archinect.com/news/article/150581059/architecture-school-and-academia-highlights-of-2026",
+      "sources": [
+        "Archinect News"
+      ]
+    },
+    {
+      "id": "st-abf3520304",
+      "date": "2026-12-29",
+      "topic": "diseno",
+      "subtopic": "Herramientas de diseño",
+      "region": "america_norte",
+      "headline": "Las mejores herramientas eléctricas evaluadas en 2026",
+      "tldr": "las herramientas eléctricas destacadas de 2026 y la irrupción de marcas chinas.",
+      "url": "https://www.core77.com/posts/146448/Best-Power-Tools-Spotted-in-2026",
+      "sources": [
+        "Core77"
+      ]
+    },
+    {
+      "id": "st-25187503d0",
+      "date": "2026-12-29",
+      "topic": "diseno",
+      "subtopic": "Exhibiciones CABA",
+      "region": "america_norte",
+      "headline": "Conversación sobre arte y teoría entre Johanna Hedva, Elvia Wilk y Ben Eastham",
+      "tldr": "una conversación pública entre figuras del arte contemporáneo y la teoría crítica.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzkxNW4tVU5rRWdmb1o5MWpmeDNJYUFRZjJCeDdrcndmeTcyek9qLUVjLVotTVNxc3g1YWFLbkpVZHpLbFI0TnEwdFBfZ3hLYXJ3TmZJaXhWRnYxRE9ETVB0Y2FtcWxaMWxNYm5GcHdVQlBTOUcxTDV1N1dIR25OUXQtdW1QZ0pOWGhMcy02akNNSXc5ZGo0c0ZsajZoWGpQV2xtRGY1bXF3S2hLdHQ2cTBBQjZlTkZXbXpoQzBlY1Vfa28?oc=5",
+      "sources": [
+        "e-flux"
+      ]
+    },
+    {
+      "id": "st-fe810ad9a3",
+      "date": "2026-12-29",
+      "topic": "ia",
+      "subtopic": "Flujos de trabajo",
+      "region": "america_norte",
+      "headline": "Control por voz de modelado 3D mediante inteligencia artificial en entorno Mac",
+      "tldr": "el uso experimental de herramientas de voz con inteligencia artificial para modelado 3D.",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "sources": [
+        "Simon Willison's Weblog"
+      ]
+    },
+    {
+      "id": "st-493df7c492",
+      "date": "2026-12-29",
+      "topic": "ia",
+      "subtopic": "Geopolítica de la IA",
+      "region": "asia_oriental",
+      "headline": "Investigación periodística vincula a operadores informáticos norcoreanos con actividades en Japón",
+      "tldr": "una investigación de Nikkei acerca de operadores informáticos norcoreanos en Japón usando IA.",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-opens-new-doors-for-north-korean-it-operatives-in-japan-nikkei-probe",
+      "sources": [
+        "Nikkei Asia"
+      ]
+    },
+    {
+      "id": "st-d06382d070",
+      "date": "2026-12-29",
+      "topic": "ia",
+      "subtopic": "Impacto cultural",
+      "region": "america_norte",
+      "headline": "Declaraciones del jefe de IA de Meta sobre el futuro del trabajo humano y la inteligencia artificial",
+      "tldr": "las polémicas declaraciones del responsable de IA en Meta acerca de la capacidad humana.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "sources": [
+        "The Verge (AI)"
+      ]
+    },
+    {
+      "id": "st-7b153abe9f",
+      "date": "2026-12-29",
+      "topic": "ia",
+      "subtopic": "Regulación",
+      "region": "america_norte",
+      "headline": "Agenda legislativa de los demócratas en el Congreso estadounidense sobre el poder de las grandes tecnológicas y la IA",
+      "tldr": "los planes del Congreso de EE.UU. para regular el impacto energético y económico de las tecnológicas.",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "sources": [
+        "The Verge (AI)"
+      ]
+    },
+    {
+      "id": "st-2093af1132",
+      "date": "2026-12-29",
+      "topic": "filosofia",
+      "subtopic": "Ensayos de ideas",
+      "region": "europa",
+      "headline": "Seis intelectuales destacados que marcaron el pensamiento global durante el año 2026",
+      "tldr": "los economistas, ensayistas y pensadores internacionales seleccionados por sus aportes intelectuales a lo largo del año.",
+      "url": "https://elpais.com/ideas/2026-12-27/seis-pensadores-que-marcaron-el-ano-2026.html",
+      "sources": [
+        "El País (Ideas)"
+      ]
+    },
+    {
+      "id": "st-5e50add7e5",
+      "date": "2026-12-29",
+      "topic": "filosofia",
+      "subtopic": "Pensamiento profundo",
+      "region": "america_sur",
+      "headline": "Analizan la estrategia exterior de Donald Trump y su proyecto de influencia directa en América Latina",
+      "tldr": "el análisis geopolítico acerca de la postura de Estados Unidos frente a Venezuela y su doctrina de control hemisférico.",
+      "url": "https://www.revistaanfibia.com/un-nuevo-mapa-para-el-patio-trasero-esferas-de-influencia/",
+      "sources": [
+        "Revista Anfibia"
+      ]
+    },
+    {
+      "id": "st-7594de6e78",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Geopolítica global",
+      "region": "europa",
+      "headline": "Estados Unidos defiende su ataque militar en Cuba ante las críticas de Rusia y China en la ONU",
+      "tldr": "la defensa estadounidense de un ataque militar en Cuba durante una reunión de emergencia en la Organización de las Naciones Unidas.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "BBC News (World)"
+      ]
+    },
+    {
+      "id": "st-27de1f7b68",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Crisis políticas",
+      "region": "america_norte",
+      "headline": "Donald Trump enfrenta crecientes cuestionamientos internacionales tras los ataques militares en Cuba",
+      "tldr": "los interrogantes y cuestionamientos que afronta la administración de Donald Trump luego de los bombardeos realizados en territorio cubano.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
+      "sources": [
+        "Reuters (Global)"
+      ]
+    },
+    {
+      "id": "st-f145bc58bb",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Economía internacional",
+      "region": "asia_oriental",
+      "headline": "Ito-Yokado venderá el 90% de su negocio en China a un minorista local",
+      "tldr": "venta de la mayor parte de las operaciones de Ito-Yokado en China a una empresa local",
+      "url": "https://asia.nikkei.com/business/retail/ito-yokado-to-sell-90-stake-in-china-business-to-local-retailer",
+      "sources": [
+        "Nikkei Asia"
+      ]
+    },
+    {
+      "id": "st-3a88d5194e",
+      "date": "2026-12-29",
+      "topic": "gobiernos",
+      "subtopic": "Comercio global",
+      "region": "africa",
+      "headline": "Analizan las motivaciones económicas y de recursos detrás de la presión de EE.UU. sobre Cuba",
+      "tldr": "factores económicos y recursos naturales ocultos en la ofensiva estadounidense contra Cuba",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-29-clutching-at-cobalt-economic-undercurrents-of-trumps-attack-on-cuba/",
+      "sources": [
+        "Daily Maverick"
+      ]
+    },
+    {
+      "id": "st-280d03176b",
+      "date": "2026-12-29",
+      "topic": "argentina",
+      "subtopic": "Universidad y ciencia",
+      "region": "america_sur",
+      "headline": "Jorge Luis Borges regresa a la Universidad de Buenos Aires con una cátedra libre",
+      "tldr": "apertura de una cátedra libre sobre Borges abierta al público en la UBA",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFBrZXhCTmtKRjhaXzdLQUY2MzdYbE4wb3A2TWZRVmVoZjlCa3VZMUMxVzFGd2pJOENqOEV1cWZOYnd6elRLY0oxb19DcXhFbDFicVNUdmhFY1MyRHR0Q2R0eGZoWXhGd1RMNEpleGpvaXYzZnI1dDgwaDNGTVRqS2xuSXhZZW85V1R5RS01X3BPM0F2dmloSHFuRktPNjJObmtQNTY0Xy1tTzE3bFZ4SGVfbjBSNmhOalJMcWNOWmxkYnppS3F4em5CLV8?oc=5",
+      "sources": [
+        "Universidad, Ciencia y Cultura AR/BA"
       ]
     }
   ]
