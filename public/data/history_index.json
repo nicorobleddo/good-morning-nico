@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-31T01:55:01.351389+00:00",
+  "updated_at": "2026-12-31T18:03:18.642524+00:00",
   "window_days": 30,
   "entries": [
     {
@@ -381,19 +381,6 @@
       ]
     },
     {
-      "id": "st-8e23f09e1d",
-      "date": "2026-12-29",
-      "topic": "ia",
-      "subtopic": "Geopolítica de la IA en China",
-      "region": "asia_oriental",
-      "headline": "Empresas no tecnológicas en China se endeudan para sumarse al auge de centros de datos de IA",
-      "tldr": "el endeudamiento de empresas tradicionales chinas en la infraestructura de IA.",
-      "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-      "sources": [
-        "Rest of World"
-      ]
-    },
-    {
       "id": "st-579b7f0df0",
       "date": "2026-12-29",
       "topic": "filosofia",
@@ -628,19 +615,6 @@
       ]
     },
     {
-      "id": "st-fe810ad9a3",
-      "date": "2026-12-29",
-      "topic": "ia",
-      "subtopic": "Flujos de trabajo",
-      "region": "america_norte",
-      "headline": "Control por voz de modelado 3D mediante inteligencia artificial en entorno Mac",
-      "tldr": "el uso experimental de herramientas de voz con inteligencia artificial para modelado 3D.",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "sources": [
-        "Simon Willison's Weblog"
-      ]
-    },
-    {
       "id": "st-493df7c492",
       "date": "2026-12-29",
       "topic": "ia",
@@ -784,19 +758,6 @@
       ]
     },
     {
-      "id": "st-e68ae2e207",
-      "date": "2026-12-30",
-      "topic": "arquitectura",
-      "subtopic": "Concursos abiertos",
-      "region": "america_norte",
-      "headline": "Nuevas convocatorias internacionales de arquitectura y diseño urbano",
-      "tldr": "la apertura de concursos internacionales centrados en crisis climática, diseño ferroviario y vivienda.",
-      "url": "https://bustler.net/news/11260/new-architecture-and-design-competitions-az-awards-after-dark-course-development-prize-hawai-i-affordable-housing-challenge",
-      "sources": [
-        "Bustler (Concursos)"
-      ]
-    },
-    {
       "id": "st-f9a7f71851",
       "date": "2026-12-30",
       "topic": "diseno",
@@ -807,19 +768,6 @@
       "url": "https://www.axismag.jp/posts/2026/12/735628.html",
       "sources": [
         "AXIS Web Magazine"
-      ]
-    },
-    {
-      "id": "st-5cf1684c7e",
-      "date": "2026-12-30",
-      "topic": "diseno",
-      "subtopic": "UX y accesibilidad",
-      "region": "europa",
-      "headline": "Pruebas de accesibilidad web: análisis de las fallas entre métodos manuales y automatizados",
-      "tldr": "las diferencias y fallas entre las pruebas de accesibilidad manuales y las automatizadas en plataformas digitales.",
-      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
-      "sources": [
-        "Smashing Magazine (UX / Web)"
       ]
     },
     {
@@ -846,19 +794,6 @@
       "url": "https://www.dezeen.com/2026/12/30/wadhal-max-radford-stepwell-house/",
       "sources": [
         "Dezeen (Architecture)"
-      ]
-    },
-    {
-      "id": "st-03db3940f7",
-      "date": "2026-12-30",
-      "topic": "diseno",
-      "subtopic": "UX y webs",
-      "region": "america_norte",
-      "headline": "Aciertos y desaciertos de diseño UI y UX registrados durante 2026",
-      "tldr": "un balance de los aciertos y fallas en diseño de interfaces y experiencias de usuario.",
-      "url": "https://www.core77.com/posts/146444/UIUX-Hits-and-Misses-Spotted-in-2026",
-      "sources": [
-        "Core77"
       ]
     },
     {
@@ -950,19 +885,6 @@
       "url": "https://theconversation.com/politica-y-sociedad-2026-un-ano-que-no-se-entiende-con-un-solo-clic-299412",
       "sources": [
         "The Conversation (ES)"
-      ]
-    },
-    {
-      "id": "st-1a93f2ed91",
-      "date": "2026-12-30",
-      "topic": "filosofia",
-      "subtopic": "Inundaciones y clima",
-      "region": "america_sur",
-      "headline": "Las inundaciones y la respuesta comunitaria ante el clima extremo",
-      "tldr": "la persistencia de las inundaciones en Argentina y el rol de las herramientas comunitarias.",
-      "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/",
-      "sources": [
-        "Revista Anfibia"
       ]
     },
     {
@@ -1096,19 +1018,6 @@
       ]
     },
     {
-      "id": "st-3bb7eeeff4",
-      "date": "2026-12-30",
-      "topic": "arquitectura",
-      "subtopic": "Concursos",
-      "region": "america_norte",
-      "headline": "Smiljan Radić Clarke galardonado con el Premio Pritzker 2026",
-      "tldr": "la concesión del Premio Pritzker 2026 al arquitecto chileno Smiljan Radić Clarke.",
-      "url": "https://bustler.net/news/11261/top-prize-winning-architects-design-leaders-and-academics-of-2026",
-      "sources": [
-        "Bustler (Concursos)"
-      ]
-    },
-    {
       "id": "st-983846d935",
       "date": "2026-12-30",
       "topic": "diseno",
@@ -1174,19 +1083,6 @@
       ]
     },
     {
-      "id": "st-2bf74533cb",
-      "date": "2026-12-30",
-      "topic": "gobiernos",
-      "subtopic": "Guerra y tregua",
-      "region": "europa",
-      "headline": "Comienza una nueva tregua de 48 horas entre Ucrania y Rusia",
-      "tldr": "la entrada en vigor de un alto el fuego temporario por las festividades de Año Nuevo.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        "BBC News (World)"
-      ]
-    },
-    {
       "id": "st-aeee7cd45c",
       "date": "2026-12-30",
       "topic": "gobiernos",
@@ -1226,19 +1122,6 @@
       ]
     },
     {
-      "id": "st-13186f7513",
-      "date": "2026-12-30",
-      "topic": "argentina",
-      "subtopic": "Universidad y ciencia",
-      "region": "america_sur",
-      "headline": "Auditoría en Conicet detecta fin claro en la inmensa mayoría de las investigaciones",
-      "tldr": "una auditoría al Conicet que determinó que casi la totalidad de los proyectos científicos tienen objetivos precisos.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2dCY0JLUUU0RzVIUVM5VThVd2hLYlRMSFQtU1IzMk54LTVxemtFMjZ2eHpSTDlET0taZDBfb3NqSlJLWXloWVNhbXlkYTVkdWNNR3E1a3JSUG5LRjlra3dKLWRGRjRnQ3dpNkdJbFphX2I2eHRieXBwNEhLVUQ3ajA5Qld0UHZXM0JWWU9YdVVMVTZUeWhHb2IyQWF4bDlpdWtVUGhNRG9xaWZqWk50OFZIcXlZYXVSaVZrYTVvbVp1UTZQMjFOdXcyeS1aMHYtRko3N2pMOHc1OEstM3ZiS1B1TnotUnRtM0V5MQ?oc=5",
-      "sources": [
-        "Universidad, Ciencia y Cultura AR/BA"
-      ]
-    },
-    {
       "id": "st-77082010ca",
       "date": "2026-12-30",
       "topic": "argentina",
@@ -1273,6 +1156,318 @@
       "headline": "Causa dólar blue: el juez Lijo citó a indagatoria a más de 70 personas por maniobras financieras",
       "tldr": "la citación a indagatoria a operadores y empresarios por presuntas operaciones irregulares con dólares en 2023.",
       "url": "https://www.eldiarioar.com/economia/dolar-blue-lijo-cito-indagatoria-piccirillo-migueles-napoli-vallejo-75-personas-maniobras-us-343-millones_1_13766478.html",
+      "sources": [
+        "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-8e23f09e1d",
+      "date": "2026-12-31",
+      "topic": "ia",
+      "subtopic": "Geopolítica de la IA",
+      "region": "asia_oriental",
+      "headline": "Endeudamiento y crisis en el sector no tecnológico de China por la fiebre de la IA",
+      "tldr": "cómo empresas ajenas a la tecnología en China se endeudan para invertir en infraestructura de IA.",
+      "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "sources": [
+        "Rest of World"
+      ]
+    },
+    {
+      "id": "st-fe810ad9a3",
+      "date": "2026-12-31",
+      "topic": "ia",
+      "subtopic": "Modelos nuevos",
+      "region": "america_norte",
+      "headline": "Control por voz mediante inteligencia artificial en diseño 3D",
+      "tldr": "la experiencia de modelado 3D por voz utilizando herramientas de OpenAI en Mac.",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "sources": [
+        "Simon Willison's Weblog"
+      ]
+    },
+    {
+      "id": "st-e68ae2e207",
+      "date": "2026-12-31",
+      "topic": "arquitectura",
+      "subtopic": "Concursos de diseño",
+      "region": "america_norte",
+      "headline": "Lanzan nuevos concursos internacionales de arquitectura y diseño para 2027",
+      "tldr": "las convocatorias abiertas para propuestas en educación, iluminación ferroviaria y vivienda accesible.",
+      "url": "https://bustler.net/news/11260/new-architecture-and-design-competitions-az-awards-after-dark-course-development-prize-hawai-i-affordable-housing-challenge",
+      "sources": [
+        "Bustler (Concursos)"
+      ]
+    },
+    {
+      "id": "st-5cf1684c7e",
+      "date": "2026-12-31",
+      "topic": "diseno",
+      "subtopic": "UX y webs",
+      "region": "europa",
+      "headline": "Pruebas de accesibilidad web: manuales versus automatizadas",
+      "tldr": "las fallas y alcances de las pruebas de accesibilidad manuales y automatizadas.",
+      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+      "sources": [
+        "Smashing Magazine (UX / Web)"
+      ]
+    },
+    {
+      "id": "st-03db3940f7",
+      "date": "2026-12-31",
+      "topic": "diseno",
+      "subtopic": "Interfaz y tecnología",
+      "region": "america_norte",
+      "headline": "Core77 analiza los aciertos y errores de diseño en UI/UX durante 2026",
+      "tldr": "un balance de diseño centrado en las fallas de usabilidad y los aciertos en interfaces digitales.",
+      "url": "https://www.core77.com/posts/146444/UIUX-Hits-and-Misses-Spotted-in-2026",
+      "sources": [
+        "Core77"
+      ]
+    },
+    {
+      "id": "st-1a93f2ed91",
+      "date": "2026-12-31",
+      "topic": "filosofia",
+      "subtopic": "Inundaciones y clima",
+      "region": "america_sur",
+      "headline": "Inundaciones en Argentina: alerta por continuidad del fenómeno de El Niño",
+      "tldr": "la persistencia de inundaciones en Argentina ante la continuidad del fenómeno climático y la falta de respuesta estatal.",
+      "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/",
+      "sources": [
+        "Revista Anfibia"
+      ]
+    },
+    {
+      "id": "st-3bb7eeeff4",
+      "date": "2026-12-31",
+      "topic": "arquitectura",
+      "subtopic": "Premio Pritzker",
+      "region": "america_norte",
+      "headline": "Smiljan Radić Clarke gana el Premio Pritzker de Arquitectura 2026",
+      "tldr": "el reconocimiento internacional otorgado al arquitecto chileno por su enfoque único en cada proyecto.",
+      "url": "https://bustler.net/news/11261/top-prize-winning-architects-design-leaders-and-academics-of-2026",
+      "sources": [
+        "Bustler (Concursos)"
+      ]
+    },
+    {
+      "id": "st-2bf74533cb",
+      "date": "2026-12-31",
+      "topic": "gobiernos",
+      "subtopic": "Guerra Rusia-Ucrania",
+      "region": "europa",
+      "headline": "Rusia y Ucrania realizan intercambio de prisioneros en medio de tregua de año nuevo",
+      "tldr": "canjean cientos de prisioneros mientras se registra la muerte de un joven por un dron ruso en Járkov durante la tregua.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "BBC News (World)"
+      ]
+    },
+    {
+      "id": "st-13186f7513",
+      "date": "2026-12-31",
+      "topic": "argentina",
+      "subtopic": "Auditoría en CONICET",
+      "region": "america_sur",
+      "headline": "Detectan que la gran mayoría de las investigaciones del CONICET tienen un fin claro según auditoría",
+      "tldr": "una auditoría impulsada por el gobierno sobre el CONICET señala que casi la totalidad de los estudios poseen un objetivo definido.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2dCY0JLUUU0RzVIUVM5VThVd2hLYlRMSFQtU1IzMk54LTVxemtFMjZ2eHpSTDlET0taZDBfb3NqSlJLWXloWVNhbXlkYTVkdWNNR3E1a3JSUG5LRjlra3dKLWRGRjRnQ3dpNkdJbFphX2I2eHRieXBwNEhLVUQ3ajA5Qld0UHZXM0JWWU9YdVVMVTZUeWhHb2IyQWF4bDlpdWtVUGhNRG9xaWZqWk50OFZIcXlZYXVSaVZrYTVvbVp1UTZQMjFOdXcyeS1aMHYtRko3N2pMOHc1OEstM3ZiS1B1TnotUnRtM0V5MQ?oc=5",
+      "sources": [
+        "Universidad, Ciencia y Cultura AR/BA"
+      ]
+    },
+    {
+      "id": "st-d299af2ee6",
+      "date": "2026-12-31",
+      "topic": "arquitectura",
+      "subtopic": "Vivienda y normativa",
+      "region": "america_norte",
+      "headline": "Concurso de diseño en Filadelfia desafía normativas de escalera única",
+      "tldr": "un certamen arquitectónico para ensayar bloques residenciales de escalera única en lotes urbanos.",
+      "url": "https://bustler.net/competitions/10804/point-access-block-a-single-stair-design-competition",
+      "sources": [
+        "Bustler (Concursos)"
+      ]
+    },
+    {
+      "id": "st-02266e7683",
+      "date": "2026-12-31",
+      "topic": "arquitectura",
+      "subtopic": "Espacio público",
+      "region": "europa",
+      "headline": "Estudio UNS diseña puente peatonal en Bakú para potenciar la vida social",
+      "tldr": "la finalización de una pasarela urbana en Azerbaiyán equipada con asientos para paseantes.",
+      "url": "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/",
+      "sources": [
+        "Dezeen (Architecture)"
+      ]
+    },
+    {
+      "id": "st-b89e9be6bd",
+      "date": "2026-12-31",
+      "topic": "diseno",
+      "subtopic": "Resumen anual de diseño",
+      "region": "asia_oriental",
+      "headline": "Medio japonés recopila los diez artículos más leídos sobre diseño y arquitectura",
+      "tldr": "una selección anual que repasa desde paraguas con sombra hasta tecnologías de escaneo 3D.",
+      "url": "https://www.axismag.jp/posts/2026/12/736034.html",
+      "sources": [
+        "AXIS Web Magazine"
+      ]
+    },
+    {
+      "id": "st-9a2e4d0ed4",
+      "date": "2026-12-31",
+      "topic": "diseno",
+      "subtopic": "Fotografía",
+      "region": "america_norte",
+      "headline": "Innovación en herramientas analógicas y manuales durante 2026",
+      "tldr": "el repunte de soluciones analógicas y herramientas de mano sin motor frente a las eléctricas.",
+      "url": "https://www.core77.com/posts/146451/Best-Analog-Tool-Designs-Spotted-in-2026",
+      "sources": [
+        "Core77"
+      ]
+    },
+    {
+      "id": "st-293463539c",
+      "date": "2026-12-31",
+      "topic": "ia",
+      "subtopic": "Flujos de trabajo",
+      "region": "america_norte",
+      "headline": "Debate sobre la posible filtración de pesos en modelos de Google",
+      "tldr": "las declaraciones de Helen Toner respecto a la ambigüedad en los anuncios de Google sobre sus modelos.",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "sources": [
+        "Simon Willison's Weblog"
+      ]
+    },
+    {
+      "id": "st-1a8dcdf6c5",
+      "date": "2026-12-31",
+      "topic": "ia",
+      "subtopic": "Regulación",
+      "region": "america_norte",
+      "headline": "Reflexiones sobre la escritura de código asistida por inteligencia artificial",
+      "tldr": "la transición personal hacia la escritura de código mediada por herramientas de IA.",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "sources": [
+        "Simon Willison's Weblog"
+      ]
+    },
+    {
+      "id": "st-f81c61f893",
+      "date": "2026-12-31",
+      "topic": "filosofia",
+      "subtopic": "Inclusión laboral",
+      "region": "europa",
+      "headline": "Fundación Adecco impulsa campaña para abrir el empleo a personas con discapacidad",
+      "tldr": "la campaña de la Fundación Adecco para visibilizar y reducir los prejuicios que dificultan la inclusión laboral de personas con discapacidad.",
+      "url": "https://ethic.es/lo-normal-es-la-diversidad-abrir-las-puertas-del-empleo/",
+      "sources": [
+        "Ethic"
+      ]
+    },
+    {
+      "id": "st-c927ec08fb",
+      "date": "2026-12-31",
+      "topic": "filosofia",
+      "subtopic": "Inteligencia artificial",
+      "region": "europa",
+      "headline": "Capacidades humanas frente al avance de la inteligencia artificial y la automatización",
+      "tldr": "qué habilidades genuinamente humanas se volverán más valiosas ante el desarrollo de la automatización y la tecnología.",
+      "url": "https://ethic.es/mirada-humanista-siglo-inteligencia-artificial",
+      "sources": [
+        "Ethic"
+      ]
+    },
+    {
+      "id": "st-b8aab7e872",
+      "date": "2026-12-31",
+      "topic": "filosofia",
+      "subtopic": "Vida adulta",
+      "region": "europa",
+      "headline": "Reflexión sobre los momentos cruciales y las exigencias de la vida adulta",
+      "tldr": "cómo las decisiones y dificultades imprevistas configuran la madurez y la vida adulta.",
+      "url": "https://ethic.es/la-vida-adulta",
+      "sources": [
+        "Ethic"
+      ]
+    },
+    {
+      "id": "st-e23e71899e",
+      "date": "2026-12-31",
+      "topic": "gobiernos",
+      "subtopic": "Geopolítica en Madagascar",
+      "region": "africa",
+      "headline": "Madagascar se posiciona como nuevo punto de interés geopolítico internacional",
+      "tldr": "la intervención de potencias globales e instituciones financieras en la política interna de Madagascar tras su cambio de gobierno.",
+      "url": "https://africanarguments.org/2026/12/madagascar-the-new-crossroads/?utm_source=rss&utm_medium=rss&utm_campaign=madagascar-the-new-crossroads",
+      "sources": [
+        "African Arguments"
+      ]
+    },
+    {
+      "id": "st-9556bb011c",
+      "date": "2026-12-31",
+      "topic": "gobiernos",
+      "subtopic": "Comercio internacional",
+      "region": "africa",
+      "headline": "Sudáfrica quedará excluida de los beneficios comerciales de la ley Agoa de EE.UU.",
+      "tldr": "la exclusión de Sudáfrica de la ley Agoa de Estados Unidos y su impacto en la política comercial exterior.",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-31-sa-loses-its-agoa-benefits-in-2027-but-the-trade-door-is-still-open/",
+      "sources": [
+        "Daily Maverick"
+      ]
+    },
+    {
+      "id": "st-c0579a5ab4",
+      "date": "2026-12-31",
+      "topic": "gobiernos",
+      "subtopic": "Inmigración en UK",
+      "region": "america_norte",
+      "headline": "Las llegadas de migrantes en botes pequeños al Reino Unido caen al nivel más bajo en seis años",
+      "tldr": "la llegada de migrantes en embarcaciones pequeñas al Reino Unido alcanza su menor registro en un sexenio.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmQ2UzVrYXc2bU1iM1V3M0lKU0xsZnZ0NExLTjJIWnFIa284UVluNWp6X09zYkQxa1FGYTlVVWx0TkQ3Tm83UlhNZUVzZXdEQmd1N01IS3I5bHdPMjRDLXF5czlvMVBDaFJoUFQtQ0tFTEs5dVBwSE9iR1J1cjdsSkhrMWxGeHJuOWozR3ZEamZicV9yalBNZFh4SGRENjJYQ2plWG5aUVUwdw?oc=5",
+      "sources": [
+        "Reuters (Global)"
+      ]
+    },
+    {
+      "id": "st-41aebb51c8",
+      "date": "2026-12-31",
+      "topic": "argentina",
+      "subtopic": "Comunidad científica",
+      "region": "america_sur",
+      "headline": "Señalan complacencia de la comunidad científica frente al deterioro del sistema en el CONICET",
+      "tldr": "un análisis sostiene que el CONICET sufre por la pasividad de sus propios investigadores ante la crisis del sector.",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hPVUw5Sk5haUdRT0Z4MlRvN012Q0phaHdaZS1tcE1qNl9Qd2VpbnN2TGUzRnhaaXhRTHZiOTZTQm9SZF9UNEt0VF9tdmdQdW1oOXMxT1dhc2hUQUdUTmxjVkFia0ZERGtMeXJkWTVuUjlHdzhkMnVBWG90UEctZ2U0MVktXzJVUFFSdUNHRXVaRlFONk1aaUdmXzJTWVlOb0dkRGJibVVyV3NzRnRQRGFUVWhtRFVOTDFaTG1VUFFqOFhkTDFHb1FFWHRoT3JYM2o5VjhLQWk0dndsb3pIStIB-wFBVV95cUxNdUVyak9aeUNFbGVyMG56eGdDWi0wbnhsckxXZlIwTk02U2NnQTlJWGlFMXJHVG04UmhOYmUzcmNJblVEUWswTWlpSnJnU0dCSFVsR1JPYThzUkZrZEpfT2N3enV4Y3RDNTViakZwd2d1eDE1d0F6WGNmSmNab0h4UU5VZ2NOUlpKb2NVNXR4Tl9uTmozdVRnV0RPekFKQnVCYlNia2t4c0dlQ1JNdG1SQzhucUFjcE8wSDdXU1Y4WlpJWkJTZnYxVk5MdmJ1cm45Rk5tT28tcjFJOUFrbExQMHRxY1pOQnJnUTRHUU1LLWZfQ1U0X3ZsRUxUcw?oc=5",
+      "sources": [
+        "Universidad, Ciencia y Cultura AR/BA"
+      ]
+    },
+    {
+      "id": "st-c4ee2114b7",
+      "date": "2026-12-31",
+      "topic": "argentina",
+      "subtopic": "Cierre de año político",
+      "region": "america_sur",
+      "headline": "Kicillof cuestiona el rumbo económico del Gobierno nacional y defiende el rol del Estado",
+      "tldr": "el gobernador bonaerense cerró el año con críticas a la gestión de Milei y una fuerte reivindicación de las políticas estatales.",
+      "url": "https://www.eldiarioar.com/politica/kicillof-cerro-ano-mensaje-defensa-criticas-rumbo-gobierno-nacional_1_13768711.html",
+      "sources": [
+        "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-8686755271",
+      "date": "2026-12-31",
+      "topic": "argentina",
+      "subtopic": "Alineamientos políticos",
+      "region": "america_sur",
+      "headline": "Bullrich y Villarruel preparan el terreno político a la espera de un desgaste de la gestión Milei",
+      "tldr": "la vicepresidenta y otros dirigentes configuran estrategias y lanzan guiños políticos de cara al futuro.",
+      "url": "https://www.eldiarioar.com/politica/plan-b-bullrich-villarruel-espera-desgaste-milei-les-abra-oportunidad_1_13767642.html",
       "sources": [
         "elDiarioAR"
       ]
