@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30T17:55:53.331702+00:00",
+  "updated_at": "2026-12-31T01:55:01.351389+00:00",
   "window_days": 30,
   "entries": [
     {
@@ -774,14 +774,13 @@
       "id": "st-13efe32ff6",
       "date": "2026-12-30",
       "topic": "arquitectura",
-      "subtopic": "Urbanismo y espacio público",
+      "subtopic": "Urbanismo",
       "region": "europa",
-      "headline": "El valor social de los baños públicos y las termas en la cultura japonesa",
-      "tldr": "cómo los onsen y sento en japón eliminan las diferencias sociales y fomentan la interacción.",
+      "headline": "Centro deportivo S’aigua Dolça en Palma de Mallorca",
+      "tldr": "la obra del centro deportivo S’aigua Dolça en Palma de Mallorca.",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHR5TGVHMFhpU3ZUMV92M3A4WGNxVHJJZ1hBN2pGbDZQZF94cXl3cnVvcTYxOWpKTjhCQkMyTWUycWdFUThPbkFPdloteGI2WmVpeFFtTTdQeEFRZEYzQ0YwWDI2R3FBZ1MzS2VNTkx6WjJZSXlOUmlhWTYyYnUtUnVUa1Q5THBVenlzZ19R?oc=5",
       "sources": [
-        "Arquitectura Viva",
-        "Designboom"
+        "Arquitectura Viva"
       ]
     },
     {
@@ -801,10 +800,10 @@
       "id": "st-f9a7f71851",
       "date": "2026-12-30",
       "topic": "diseno",
-      "subtopic": "Exhibiciones y muestras",
+      "subtopic": "Exhibiciones",
       "region": "asia_oriental",
-      "headline": "Balance del diseño contemporáneo en la edición 2026 de Design Shanghai",
-      "tldr": "la evolución del mercado y la escena de diseño en China durante la feria Design Shanghai 2026.",
+      "headline": "Balance y evolución del diseño contemporáneo en la feria Design Shanghai 2026",
+      "tldr": "la decimotercera edición de la feria Design Shanghai y su evolución en el contexto actual.",
       "url": "https://www.axismag.jp/posts/2026/12/735628.html",
       "sources": [
         "AXIS Web Magazine"
@@ -829,12 +828,11 @@
       "topic": "arquitectura",
       "subtopic": "Teoría contemporánea",
       "region": "asia_oriental",
-      "headline": "Completar la primera etapa de la reconstrucción del complejo gubernamental de Oslo",
-      "tldr": "la finalización de la primera fase de las obras en el distrito gubernamental noruego tras los atentados de 2011.",
+      "headline": "Reconstrucción del complejo gubernamental de Oslo tras los atentados de 2011",
+      "tldr": "la finalización de la primera etapa del distrito gubernamental noruego tras los atentados.",
       "url": "https://casabrutus.com/categories/architecture/499068",
       "sources": [
-        "Casa BRUTUS",
-        "Gooood"
+        "Casa BRUTUS"
       ]
     },
     {
@@ -854,10 +852,10 @@
       "id": "st-03db3940f7",
       "date": "2026-12-30",
       "topic": "diseno",
-      "subtopic": "Sistemas visuales",
+      "subtopic": "UX y webs",
       "region": "america_norte",
-      "headline": "Aciertos y errores en el diseño de interfaces y experiencia de usuario en 2026",
-      "tldr": "los puntos críticos en el diseño de UI y UX observados en el sector tecnológico y automotriz.",
+      "headline": "Aciertos y desaciertos de diseño UI y UX registrados durante 2026",
+      "tldr": "un balance de los aciertos y fallas en diseño de interfaces y experiencias de usuario.",
       "url": "https://www.core77.com/posts/146444/UIUX-Hits-and-Misses-Spotted-in-2026",
       "sources": [
         "Core77"
@@ -880,24 +878,23 @@
       "id": "st-d602b31f1f",
       "date": "2026-12-30",
       "topic": "ia",
-      "subtopic": "Seguridad en IA",
+      "subtopic": "Seguridad y IA",
       "region": "america_norte",
-      "headline": "Debate sobre seguridad en inteligencia artificial y la presunta filtración de pesos de Google",
-      "tldr": "las dudas en torno a la seguridad informática y la posible extracción no autorizada de modelos de Google.",
+      "headline": "Analizan el impacto y los riesgos del rol de la inteligencia artificial en la seguridad informática",
+      "tldr": "un balance sobre cómo la tecnología de inteligencia artificial transformó de forma definitiva los esquemas de seguridad digital",
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "sources": [
-        "Ars Technica",
-        "Simon Willison's Weblog"
+        "Ars Technica"
       ]
     },
     {
       "id": "st-e40294fda0",
       "date": "2026-12-30",
       "topic": "ia",
-      "subtopic": "Ciberseguridad corporativa",
+      "subtopic": "Regulación y brechas",
       "region": "america_norte",
-      "headline": "El FBI investiga el ataque informático a Google que afectó a modelos de Gemini AI",
-      "tldr": "la investigación del FBI por el robo de código fuente de los modelos Gemini de Google.",
+      "headline": "El FBI investiga un ciberataque a Google que permitió robar código de modelos Gemini",
+      "tldr": "la agencia federal colabora con la empresa tecnológica tras una filtración de código fuente de versiones recientes de su inteligencia artificial",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "sources": [
         "The Verge (AI)"
@@ -907,10 +904,10 @@
       "id": "st-e30f4a690b",
       "date": "2026-12-30",
       "topic": "ia",
-      "subtopic": "Desastres y cambio climático",
+      "subtopic": "Desastres y clima",
       "region": "asia_oriental",
-      "headline": "Desastres climáticos y el debate sobre el uso de inteligencia artificial para alertas tempranas",
-      "tldr": "el uso potencial de sensores y modelos de inteligencia artificial para anticipar catástrofes climáticas.",
+      "headline": "Evalúan si las herramientas de inteligencia artificial pueden mejorar las alertas de desastres glaciares",
+      "tldr": "investigadores analizan la combinación de sensores avanzados y predicción algorítmica para prevenir catástrofes por deshielo",
       "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
       "sources": [
         "Rest of World"
@@ -933,10 +930,10 @@
       "id": "st-80cd74b96b",
       "date": "2026-12-30",
       "topic": "filosofia",
-      "subtopic": "Algoritmos y belleza",
+      "subtopic": "Algoritmos y redes",
       "region": "europa",
-      "headline": "Los algoritmos de las redes sociales redefinen la belleza a través de filtros y recomendaciones",
-      "tldr": "cómo los sistemas de recomendación priorizan contenidos ajenos para retener la atención del usuario.",
+      "headline": "Los algoritmos de recomendación redefinan lo que vemos en redes sociales",
+      "tldr": "cómo los sistemas de recomendación priorizan contenidos de desconocidos para retener al usuario.",
       "url": "https://ethic.es/entrevista-kyle-chayka-gusto",
       "sources": [
         "Ethic"
@@ -961,8 +958,8 @@
       "topic": "filosofia",
       "subtopic": "Inundaciones y clima",
       "region": "america_sur",
-      "headline": "Persisten las alertas por inundaciones y la falta de asistencia estatal en Argentina",
-      "tldr": "la continuidad del fenómeno climático de El Niño y la falta de respuesta institucional ante los evacuados.",
+      "headline": "Las inundaciones y la respuesta comunitaria ante el clima extremo",
+      "tldr": "la persistencia de las inundaciones en Argentina y el rol de las herramientas comunitarias.",
       "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/",
       "sources": [
         "Revista Anfibia"
@@ -1081,6 +1078,201 @@
       "headline": "Funcionario de Trump define a América Latina como patio trasero",
       "tldr": "las declaraciones de un funcionario del gobierno de Trump que definió a América Latina como el patio trasero de EE. UU.",
       "url": "https://www.eldiarioar.com/mundo/silencio-milei-funcionario-trump-definio-america-latina-patio-trasero-estados-unidos_1_13767092.html",
+      "sources": [
+        "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-63fba9d421",
+      "date": "2026-12-30",
+      "topic": "arquitectura",
+      "subtopic": "Vivienda",
+      "region": "europa",
+      "headline": "Casa Pala en Pravithanam por Arquitectura Viva",
+      "tldr": "la presentación del proyecto de vivienda Casa Pala ubicado en Pravithanam.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52bG56c3ZsMzJHY3BlVEpTSEdCb0JJcWozSmd1aWcwd3l5RHZhLVYwVUZlcWFGQjFSeWJUWGxjRWhLS0Njbnd3UmwxNWxrVWh0NnJuTFR2Rms0ZkVvdkNRZWFPTWhPSkxYWWF3?oc=5",
+      "sources": [
+        "Arquitectura Viva"
+      ]
+    },
+    {
+      "id": "st-3bb7eeeff4",
+      "date": "2026-12-30",
+      "topic": "arquitectura",
+      "subtopic": "Concursos",
+      "region": "america_norte",
+      "headline": "Smiljan Radić Clarke galardonado con el Premio Pritzker 2026",
+      "tldr": "la concesión del Premio Pritzker 2026 al arquitecto chileno Smiljan Radić Clarke.",
+      "url": "https://bustler.net/news/11261/top-prize-winning-architects-design-leaders-and-academics-of-2026",
+      "sources": [
+        "Bustler (Concursos)"
+      ]
+    },
+    {
+      "id": "st-983846d935",
+      "date": "2026-12-30",
+      "topic": "diseno",
+      "subtopic": "Diseño industrial",
+      "region": "europa",
+      "headline": "Diseñan un robot laboral de IA con apariencia amigable para evitar formas humanoides inquietantes",
+      "tldr": "un estudio de diseño y una start-up crearon un robot con inteligencia artificial pensado para oficinas que busca ser menos intimidante que las máquinas humanoides habituales",
+      "url": "https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/",
+      "sources": [
+        "Dezeen (Design)"
+      ]
+    },
+    {
+      "id": "st-a46e0ff373",
+      "date": "2026-12-30",
+      "topic": "diseno",
+      "subtopic": "Sistemas visuales",
+      "region": "europa",
+      "headline": "Crean una tarjeta bancaria dividida que requiere ambas partes para fomentar el gasto compartido",
+      "tldr": "una tarjeta de crédito ideada por un estudio escocés se divide en dos piezas que deben unirse para autorizar transacciones familiares",
+      "url": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
+      "sources": [
+        "Dezeen (Design)"
+      ]
+    },
+    {
+      "id": "st-237ccefe8a",
+      "date": "2026-12-30",
+      "topic": "ia",
+      "subtopic": "Impacto cultural",
+      "region": "europa",
+      "headline": "Estrenan secciones sobre ética y crisis de la inteligencia artificial ante los retos tecnológicos",
+      "tldr": "una plataforma universitaria incorpora espacios de análisis sobre el significado de ser humano frente al avance de la inteligencia artificial",
+      "url": "https://theconversation.com/ciencia-y-tecnologia-2026-seguir-siendo-humanos-es-el-reto-de-nuestra-era-299603",
+      "sources": [
+        "The Conversation (ES)"
+      ]
+    },
+    {
+      "id": "st-8808a78658",
+      "date": "2026-12-30",
+      "topic": "filosofia",
+      "subtopic": "Ética y conflicto",
+      "region": "europa",
+      "headline": "La transformación de los desacuerdos políticos en cruzadas morales",
+      "tldr": "cómo la descalificación del adversario como malvado obstaculiza la negociación política.",
+      "url": "https://ethic.es/bien-necesita-enemigo",
+      "sources": [
+        "Ethic"
+      ]
+    },
+    {
+      "id": "st-4bad997bf4",
+      "date": "2026-12-30",
+      "topic": "filosofia",
+      "subtopic": "Inteligencia artificial",
+      "region": "europa",
+      "headline": "El error informático de Deep Blue que Garry Kaspárov confundió con conciencia",
+      "tldr": "cómo un fallo en un sistema finito generó la falsa impresión de una mente detrás del tablero.",
+      "url": "https://theconversation.com/el-error-informatico-que-kasparov-confundio-con-un-alma-297870",
+      "sources": [
+        "The Conversation (ES)"
+      ]
+    },
+    {
+      "id": "st-2bf74533cb",
+      "date": "2026-12-30",
+      "topic": "gobiernos",
+      "subtopic": "Guerra y tregua",
+      "region": "europa",
+      "headline": "Comienza una nueva tregua de 48 horas entre Ucrania y Rusia",
+      "tldr": "la entrada en vigor de un alto el fuego temporario por las festividades de Año Nuevo.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "BBC News (World)"
+      ]
+    },
+    {
+      "id": "st-aeee7cd45c",
+      "date": "2026-12-30",
+      "topic": "gobiernos",
+      "subtopic": "Violencia política",
+      "region": "america_norte",
+      "headline": "La violencia de extrema derecha tras mítines respaldados por Netanyahu",
+      "tldr": "los episodios de violencia política derechista vinculados a concentraciones apoyadas por Netanyahu.",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZG92aWVoWXFDZmtMdncxcUxmaWI5NjZaRDVCeUVQS0dtYWozcDRCb2ZsRmhySWdsUzNENWo1ZHA2Z2ZtX3FhX1hLTGFLbTk1Vk5lY1NKSEc0cWFBQl9feU04RlE3Uk9fZ2ZRQ3ZRZ284OXRPWEZra1V2QkF5Qksyc1FobkJyeEhmbnh5bGgyWHhfc1FnZEVySXdtMk9idkFfRE80THV2c0lqMHRCXzFhSHBXLTNIcFM2N2hTc0ktQnp1NGc2OUpEemxYT0o?oc=5",
+      "sources": [
+        "Reuters (Global)"
+      ]
+    },
+    {
+      "id": "st-7828d4756a",
+      "date": "2026-12-30",
+      "topic": "gobiernos",
+      "subtopic": "Seguridad global",
+      "region": "africa",
+      "headline": "Snap pagará hasta 500 millones de dólares y reestructurará Snapchat por acuerdo sobre seguridad",
+      "tldr": "un acuerdo de hasta 500 millones de dólares que Snap pagará para resolver demandas por daños de seguridad en adolescentes.",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-30-snap-to-pay-up-to-500m-overhaul-snapchat-in-us-teen-safety-harm-settlement/",
+      "sources": [
+        "Daily Maverick"
+      ]
+    },
+    {
+      "id": "st-c55c498067",
+      "date": "2026-12-30",
+      "topic": "gobiernos",
+      "subtopic": "Comercio global",
+      "region": "asia_oriental",
+      "headline": "Expertos analizan la estrategia global de Pekin centrada en alianzas sin enredos",
+      "tldr": "el análisis de la estrategia internacional de China orientada a buscar influencia global sin compromisos profundos.",
+      "url": "https://thediplomat.com/2026/12/assessing-beijings-china-first-strategy/",
+      "sources": [
+        "The Diplomat"
+      ]
+    },
+    {
+      "id": "st-13186f7513",
+      "date": "2026-12-30",
+      "topic": "argentina",
+      "subtopic": "Universidad y ciencia",
+      "region": "america_sur",
+      "headline": "Auditoría en Conicet detecta fin claro en la inmensa mayoría de las investigaciones",
+      "tldr": "una auditoría al Conicet que determinó que casi la totalidad de los proyectos científicos tienen objetivos precisos.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2dCY0JLUUU0RzVIUVM5VThVd2hLYlRMSFQtU1IzMk54LTVxemtFMjZ2eHpSTDlET0taZDBfb3NqSlJLWXloWVNhbXlkYTVkdWNNR3E1a3JSUG5LRjlra3dKLWRGRjRnQ3dpNkdJbFphX2I2eHRieXBwNEhLVUQ3ajA5Qld0UHZXM0JWWU9YdVVMVTZUeWhHb2IyQWF4bDlpdWtVUGhNRG9xaWZqWk50OFZIcXlZYXVSaVZrYTVvbVp1UTZQMjFOdXcyeS1aMHYtRko3N2pMOHc1OEstM3ZiS1B1TnotUnRtM0V5MQ?oc=5",
+      "sources": [
+        "Universidad, Ciencia y Cultura AR/BA"
+      ]
+    },
+    {
+      "id": "st-77082010ca",
+      "date": "2026-12-30",
+      "topic": "argentina",
+      "subtopic": "Medios y desinformación",
+      "region": "america_sur",
+      "headline": "La Justicia laboral frenó la derogación del Estatuto del Periodista en Argentina",
+      "tldr": "la decisión judicial de suspender la derogación de la normativa que regula la actividad periodística.",
+      "url": "https://cenital.com/la-justicia-laboral-suspendio-la-derogacion-del-estatuto-del-periodista/",
+      "sources": [
+        "Cenital"
+      ]
+    },
+    {
+      "id": "st-fe5ee293d9",
+      "date": "2026-12-30",
+      "topic": "argentina",
+      "subtopic": "Política nacional",
+      "region": "america_sur",
+      "headline": "Milei expresó su firme respaldo a la ofensiva de Estados Unidos contra Cuba",
+      "tldr": "el apoyo explícito del presidente Javier Milei a la acción militar de Estados Unidos en territorio cubano.",
+      "url": "https://www.eldiarioar.com/politica/milei-dio-ferviente-apoyo-ataque-ee-uu-cuba-factor-horror-terror-zona_1_13765645.html",
+      "sources": [
+        "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-d6793dfd6e",
+      "date": "2026-12-30",
+      "topic": "argentina",
+      "subtopic": "Economía real",
+      "region": "america_sur",
+      "headline": "Causa dólar blue: el juez Lijo citó a indagatoria a más de 70 personas por maniobras financieras",
+      "tldr": "la citación a indagatoria a operadores y empresarios por presuntas operaciones irregulares con dólares en 2023.",
+      "url": "https://www.eldiarioar.com/economia/dolar-blue-lijo-cito-indagatoria-piccirillo-migueles-napoli-vallejo-75-personas-maniobras-us-343-millones_1_13766478.html",
       "sources": [
         "elDiarioAR"
       ]

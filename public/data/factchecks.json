@@ -1,10 +1,28 @@
 {
-  "generated_at": "2026-12-30T17:55:57.998256+00:00",
+  "generated_at": "2026-12-31T01:55:23.666852+00:00",
   "region": "Argentina / Buenos Aires",
   "methodology": "Ventana móvil de las 10 desinformaciones activas más recientes verificadas exclusivamente por organizaciones con metodología IFCN (Chequeado, AFP Factual, Reverso) vía Google Fact Check API (estándar ClaimReview).",
   "collection_mode": "verifier_rss_fallback",
   "count": 10,
   "items": [
+    {
+      "claim": "En esta fotografía no aparece el padre de la presidenta del Congreso de Diputados de España junto al dictador argentino Videla",
+      "headline": "En esta fotografía no aparece el padre de la presidenta del Congreso de Diputados de España junto al dictador argentino Videla",
+      "claimant": "Contenido viral en redes / discurso público",
+      "verdict": "FALSO",
+      "verdict_raw": "FALSO",
+      "verifier": "Chequeado",
+      "verifier_site": "chequeado.com",
+      "scope": "Argentina",
+      "channel": "Redes sociales / Web",
+      "review_date": "2026-12-30T20:46:43+00:00",
+      "claim_date": "2026-12-30T20:46:43+00:00",
+      "explanation": "La afirmación es falsa porque en la fotografía sí aparece el padre de la presidenta del Congreso de Diputados de España junto al dictador argentino Videla.",
+      "url": "https://chequeado.com/ultimas-noticias/en-esta-fotografia-no-aparece-el-padre-de-la-presidenta-del-congreso-de-diputados-de-espana-junto-al-dictador-argentino-videla/",
+      "source_method": "chequeado_rss_direct",
+      "rank": 1,
+      "id": "fc-01"
+    },
     {
       "claim": "Video de una pareja aferrada a una ventana en una inundación fue grabado en Ecuador, no en Argentina",
       "headline": "Video de una pareja aferrada a una ventana en una inundación fue grabado en Ecuador, no en Argentina",
@@ -17,11 +35,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-24T19:34:44+00:00",
       "claim_date": "2026-12-24T19:34:44+00:00",
-      "explanation": "El video de la pareja aferrada a la ventana fue descontextualizado al circular erróneamente sobre su ubicación.",
+      "explanation": "El contenido resulta engañoso ya que el registro de la pareja en la ventana corresponde a Ecuador y no a la Argentina.",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95X2VuRHZxTzRiV1JMZi03YURVb2xkOG5KeWtHc3pTUi10R3Fxd0tJcUprQUEwRGE0WkJEcWlHOWZNWUR6RmR3SEwzSGJBTjliSmRJOEVR?oc=5",
       "source_method": "verifier_rss_fallback",
-      "rank": 1,
-      "id": "fc-01"
+      "rank": 2,
+      "id": "fc-02"
     },
     {
       "claim": "Video de una playa contaminada en Argentina circula erróneamente como si fuera un desastre minero en Chile",
@@ -35,11 +53,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-24T17:29:44+00:00",
       "claim_date": "2026-12-24T17:29:44+00:00",
-      "explanation": "Las imágenes de una playa contaminada en Argentina se difunden equivocadamente atribuyéndolas a un desastre minero en Chile.",
+      "explanation": "La información es engañosa porque se trata de un video de una playa contaminada en Argentina que circula erróneamente vinculado a Chile.",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tazdPYlA1a1ZRSkt6WkZZbkI5SGl6RTYwaHJpTnRtT0U0NUJCSTFQdUM2cU81QXNySXctam45ZkpJaGZEa2pIZzZRc1o2Z2t2WHdiMUFR?oc=5",
       "source_method": "verifier_rss_fallback",
-      "rank": 2,
-      "id": "fc-02"
+      "rank": 3,
+      "id": "fc-03"
     },
     {
       "claim": "Un video de las inundaciones en Paraguay por El Niño circula como si fuera el Litoral argentino",
@@ -53,11 +71,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-22T19:58:55+00:00",
       "claim_date": "2026-12-22T19:58:55+00:00",
-      "explanation": "Un registro audiovisual de las inundaciones en Paraguay provocadas por El Niño se comparte de manera incorrecta como si perteneciera al Litoral argentino.",
+      "explanation": "El contenido es engañoso al difundir un registro de las inundaciones en Paraguay por El Niño como si hubiese ocurrido en el Litoral argentino.",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tZkx5YUVZUWVyTFhpbUwzWFc5dFMtbjFic1NrUGY3YUc2ZERnQmpDUWxFU09WcDlUVVFERWtOZUJLZXJ5VVlYNGJCQ280YzY5TW9SUjRR?oc=5",
       "source_method": "verifier_rss_fallback",
-      "rank": 3,
-      "id": "fc-03"
+      "rank": 4,
+      "id": "fc-04"
     },
     {
       "claim": "Milei compartió un video en un supermercado y en redes señalan que fue un intento de saqueo: qué pasó realmente",
@@ -71,11 +89,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-21T21:13:53+00:00",
       "claim_date": "2026-12-21T21:13:53+00:00",
-      "explanation": "Se tergiversó en redes sociales el contenido del video compartido por Milei sobre lo ocurrido en un supermercado.",
+      "explanation": "Es falso que el video compartido por Milei sobre un supermercado se trate de un intento de saqueo.",
       "url": "https://chequeado.com/ultimas-noticias/milei-compartio-un-video-en-un-supermercado-y-en-redes-senalan-que-fue-un-intento-de-saqueo-que-paso-realmente/",
       "source_method": "chequeado_rss_direct",
-      "rank": 4,
-      "id": "fc-04"
+      "rank": 5,
+      "id": "fc-05"
     },
     {
       "claim": "Es falso que Milei dijo: “Si no me dejan gobernar, renuncio”",
@@ -89,11 +107,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-19T20:47:28+00:00",
       "claim_date": "2026-12-19T20:47:28+00:00",
-      "explanation": "Es incorrecto atribuirle a Javier Milei la frase sobre renunciar si no lo dejan gobernar.",
+      "explanation": "La afirmación es falsa porque Javier Milei nunca pronunció la frase en la que supuestamente amenazaba con renunciar si no lo dejaban gobernar.",
       "url": "https://chequeado.com/ultimas-noticias/es-falso-que-milei-dijo-si-no-me-dejan-gobernar-renuncio/",
       "source_method": "chequeado_rss_direct",
-      "rank": 5,
-      "id": "fc-05"
+      "rank": 6,
+      "id": "fc-06"
     },
     {
       "claim": "Es falso que María Becerra dijo: “Me da tristeza ver a los argentinos en las plazas cazando palomas para comer”",
@@ -107,11 +125,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-17T18:54:47+00:00",
       "claim_date": "2026-12-17T18:54:47+00:00",
-      "explanation": "María Becerra jamás pronunció dichos sobre personas cazando palomas para comer en las plazas argentinas.",
+      "explanation": "Es falso que la cantante María Becerra haya dicho que le da tristeza ver a los argentinos cazando palomas en las plazas para comer.",
       "url": "https://chequeado.com/ultimas-noticias/es-falso-que-maria-becerra-dijo-me-da-tristeza-ver-a-los-argentinos-en-las-plazas-cazando-palomas-para-comer/",
       "source_method": "chequeado_rss_direct",
-      "rank": 6,
-      "id": "fc-06"
+      "rank": 7,
+      "id": "fc-07"
     },
     {
       "claim": "Es falso que el youtuber español Rubius posó con una remera en apoyo Cristina Fernández de Kirchner",
@@ -125,11 +143,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-17T16:31:27+00:00",
       "claim_date": "2026-12-17T16:31:27+00:00",
-      "explanation": "La imagen del youtuber español Rubius con una remera en apoyo a Cristina Fernández de Kirchner es falsa.",
+      "explanation": "La afirmación resulta falsa debido a que el youtuber español Rubius jamás posó con una remera en apoyo a Cristina Fernández de Kirchner.",
       "url": "https://chequeado.com/ultimas-noticias/es-falso-que-el-youtuber-espanol-rubius-poso-con-una-remera-en-apoyo-cristina-fernandez-de-kirchner/",
       "source_method": "chequeado_rss_direct",
-      "rank": 7,
-      "id": "fc-07"
+      "rank": 8,
+      "id": "fc-08"
     },
     {
       "claim": "Es falso este video de Kicillof en el que supuestamente dice “haiga” y comete un error matemático",
@@ -143,11 +161,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-12T17:04:36+00:00",
       "claim_date": "2026-12-12T17:04:36+00:00",
-      "explanation": "El video que muestra a Kicillof diciendo \"haiga\" y cometiendo un error matemático fue alterado.",
+      "explanation": "Es falso el video de Axel Kicillof dado que está adulterado respecto al supuesto uso de la palabra 'haiga' y el error matemático.",
       "url": "https://chequeado.com/ultimas-noticias/es-falso-este-video-de-kicillof-en-el-que-supuestamente-dice-haiga-y-comete-un-error-matematico/",
       "source_method": "chequeado_rss_direct",
-      "rank": 8,
-      "id": "fc-08"
+      "rank": 9,
+      "id": "fc-09"
     },
     {
       "claim": "Es falso este video de Javier Milei con un gorro de papel de aluminio: está manipulado",
@@ -161,26 +179,8 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-05T19:38:06+00:00",
       "claim_date": "2026-12-05T19:38:06+00:00",
-      "explanation": "El registro audiovisual de Javier Milei usando un gorro de papel de aluminio se encuentra manipulado.",
+      "explanation": "El video de Javier Milei con un gorro de papel de aluminio es completamente falso porque fue manipulado.",
       "url": "https://chequeado.com/ultimas-noticias/es-falso-este-video-de-javier-milei-con-un-gorro-de-papel-de-aluminio-esta-manipulado/",
-      "source_method": "chequeado_rss_direct",
-      "rank": 9,
-      "id": "fc-09"
-    },
-    {
-      "claim": "No, la UCA no se retractó de su dato de pobreza: Salvia aclaró que hubo un error al informar el tamaño de la muestra",
-      "headline": "No, la UCA no se retractó de su dato de pobreza: Salvia aclaró que hubo un error al informar el tamaño de la muestra",
-      "claimant": "Contenido viral en redes / discurso público",
-      "verdict": "FALSO",
-      "verdict_raw": "FALSO",
-      "verifier": "Chequeado",
-      "verifier_site": "chequeado.com",
-      "scope": "Argentina",
-      "channel": "Redes sociales / Web",
-      "review_date": "2026-12-04T20:28:54+00:00",
-      "claim_date": "2026-12-04T20:28:54+00:00",
-      "explanation": "La UCA no se retractó sobre su índice de pobreza, ya que Salvia solo especificó que existió un error al informar el tamaño de la muestra.",
-      "url": "https://chequeado.com/ultimas-noticias/no-la-uca-no-se-retracto-de-su-dato-de-pobreza-salvia-aclaro-que-hubo-un-error-al-informar-el-tamano-de-la-muestra/",
       "source_method": "chequeado_rss_direct",
       "rank": 10,
       "id": "fc-10"
