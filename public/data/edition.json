@@ -1,188 +1,83 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-31T18:03:18.642524+00:00",
+  "generated_at": "2027-01-01T02:01:25.811998+00:00",
   "edition_date_ar": "2026-12-31",
-  "edition_time_ar": "15:03 ART",
+  "edition_time_ar": "23:01 ART",
   "edition_label": "Edición Vespertina",
-  "llm_mode": "gemini:gemini-3.5-flash-lite",
-  "longform_story_id": "st-8e23f09e1d",
+  "llm_mode": "gemini:gemini-flash-lite-latest",
+  "longform_story_id": "st-6ac062cd37",
   "cross_connection": {
-    "title": "La fragilidad institucional frente al avance técnico y climático",
-    "synthesis": "Mientras la inteligencia artificial y los modelos de lenguaje transforman los flujos de trabajo globales, las administraciones locales enfrentan crisis estructurales complejas que van desde inundaciones recurrentes hasta tensiones presupuestarias. Este desfasaje expone la distancia entre la velocidad de la innovación tecnológica y la capacidad de respuesta de los estados nacionales.",
+    "title": "La fricción entre el código abierto, la autoría y la geopolítica comercial",
+    "synthesis": "Mientras la automatización y la inteligencia artificial redefinen los flujos de trabajo con llamados a reconocer la autoría intelectual ajena, la geopolítica norteamericana endurece los aranceles y las investigaciones comerciales. Esta tensión expone la paradoja de un sistema global que, por un lado, fomenta la colaboración digital descentralizada y, por el otro, repliega barreras proteccionistas y controles estatales estrictos.",
     "story_ids": [
-      "st-293463539c",
-      "st-1a93f2ed91",
-      "st-c4ee2114b7"
+      "st-d32ff068f2",
+      "st-c06e39a67a"
     ]
   },
   "agenda_items": [
     {
-      "title": "Concurso de diseño de escalera única: Bloque de acceso puntual",
+      "title": "Premio de diseño internacional un DESIGN AWARD 2027",
+      "kind": "Bienal / Premio",
+      "deadline_text": "2027-05-25",
+      "location": "Global",
+      "source_name": "Bustler (Concursos)",
+      "url": "https://bustler.net/competitions/10805/un-design-award-2027"
+    },
+    {
+      "title": "Concurso de diseño de bloques residenciales de escalera única",
       "kind": "Concurso",
-      "deadline_text": "Mar 17, 2027",
+      "deadline_text": "2027-03-17",
       "location": "Global",
       "source_name": "Bustler (Concursos)",
       "url": "https://bustler.net/competitions/10804/point-access-block-a-single-stair-design-competition"
     },
     {
-      "title": "Exposición de diseño arquitectónico en países en desarrollo 2026",
+      "title": "Exhibición de diseño arquitectónico en países en desarrollo",
       "kind": "Exhibición",
-      "deadline_text": "Mar 15, 2027",
+      "deadline_text": "2027-03-15",
       "location": "Global",
       "source_name": "Bustler (Concursos)",
       "url": "https://bustler.net/competitions/10803/exhibition-of-architectural-design-in-developing-countries-2026"
-    },
-    {
-      "title": "El Malba cumple 25 años y repasa su historia en una línea de tiempo digital",
-      "kind": "Muestra CABA",
-      "deadline_text": "Ver fecha en el sitio",
-      "location": "Buenos Aires",
-      "source_name": "Universidad, Ciencia y Cultura AR/BA",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT0k0clN0aEZvSTRoWGNrQzRFWUp1dy13U09nbkxuSUdKdmlPSTl0UVBDbTFSM0hlVllXQklPN0ZMbHZpNld5Yk1zeTY5RW44VUlSMlVzcFBjWktPRUY1VFFSTkJwbVZKUlIxb0dvQVdBQUNKa2M3RU9xWjByQnA0enJHY0pLVlpXdWlhTUNQTE90QWJyTGxEdDRaXy1wT3hPb3lMZHdxb3NrbmtaX1NVQkRfdGM1aUttaFBMZWh0TXpnbGt3NVE?oc=5"
     }
   ],
-  "evolving_story_ids": [],
+  "evolving_story_ids": [
+    "st-c687b297b6"
+  ],
   "stats": {
-    "total_stories": 24,
-    "multi_source_stories": 0,
-    "blindspot_stories": 13,
-    "evolving_stories": 0,
+    "total_stories": 6,
+    "multi_source_stories": 3,
+    "blindspot_stories": 2,
+    "evolving_stories": 1,
     "agenda_items_count": 3,
     "sources_active": 54,
     "sources_total": 73,
-    "total_articles_scanned": 462
+    "total_articles_scanned": 464
   },
   "stories": [
     {
-      "id": "st-3bb7eeeff4",
+      "id": "st-dd491b0c1b",
       "topic": "arquitectura",
-      "subtopic": "Premio Pritzker",
+      "subtopic": "Concursos",
       "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-30T00:00:00+00:00",
+      "published_at": "2026-12-31T00:00:00+00:00",
       "source_count": 1,
-      "lead_image": "https://archinect.gumlet.io/uploads/av/ave95374dkxdzr7i.jpg?fit=crop&auto=compress%2Cformat&w=800",
-      "headline_es": "Smiljan Radić Clarke gana el Premio Pritzker de Arquitectura 2026",
-      "plain_tldr": "el reconocimiento internacional otorgado al arquitecto chileno por su enfoque único en cada proyecto.",
-      "summary_neutral": "El arquitecto chileno Smiljan Radić Clarke fue anunciado como el ganador del Premio Pritzker de Arquitectura 2026. Su enfoque se caracteriza por soluciones singulares para cada obra en lugar de repetir un lenguaje arquitectónico preestablecido. Entre sus trabajos más destacados se encuentra el diseño del Serpentine Pavilion en Londres en 2014.",
+      "lead_image": "https://archinect.gumlet.io/uploads/go/gojjq0pallfmhd79.jpg?fit=crop&auto=compress%2Cformat&w=800",
+      "headline_es": "Bustler destaca los diez concursos de arquitectura y diseño más populares de 2026",
+      "plain_tldr": "un repaso de los desafíos internacionales y conceptos experimentales que atrajeron más atención durante el año.",
+      "summary_neutral": "La plataforma Bustler recopiló los diez concursos de arquitectura y diseño más populares de 2026, entre los que figura el desafío Pavilion Atlas lanzado por Buildner. Este certamen invita a los arquitectos a repensar la representación de los países a través de relatos espaciales en lugar de símbolos tradicionales.",
       "key_points": [
-        "Smiljan Radić Clarke fue nombrado ganador del Premio Pritzker 2026.",
-        "Su metodología prioriza respuestas singulares adaptadas a cada encargo específico.",
-        "Es ampliamente reconocido por diseñar el Serpentine Pavilion de Londres en 2014."
+        "El listado anual recopila los desafíos y conceptos experimentales más populares en la plataforma.",
+        "El concurso Pavilion Atlas 2026 de Buildner encabeza la atención sobre narrativa arquitectónica.",
+        "Se busca explorar cómo un país puede presentarse al mundo mediante el uso del espacio.",
+        "La convocatoria invita a cuestionar los elementos identitarios actuales de cada territorio."
       ],
-      "historical_context": "El Premio Pritzker es considerado el galardón internacional más importante de la disciplina arquitectónica, otorgado anualmente para honrar a arquitectos vivos cuya obra demuestra talento y visión.",
-      "opposing_views": [
-        {
-          "label": "Enfoque singular",
-          "argument": "Prioriza respuestas arquitectónicas únicas frente a la repetición de un lenguaje estandarizado."
-        },
-        {
-          "label": "Reconocimiento global",
-          "argument": "Destaca su trayectoria internacional tras hitos previos como el pabellón londinense de 2014."
-        }
-      ],
-      "key_quotes": [
-        {
-          "quote": "El arquitecto chileno Smiljan Radić Clarke ha sido nombrado ganador del Premio Pritzker de Arquitectura 2026",
-          "speaker": "Bustler (Concursos)"
-        }
-      ],
-      "framing_comparison": "El medio destaca la trayectoria del arquitecto chileno y su obra más visible en Europa, omitiendo detalles sobre otros nominados del certamen.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "La nota se limita a registrar el anuncio formal del ganador del premio sin emitir juicios críticos propios."
-      },
-      "pr_originality": {
-        "verdict": "Cobertura estándar",
-        "reason": "El artículo recopila de manera directa los anuncios oficiales de los premios de arquitectura del año."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "La cobertura se concentra exclusivamente en el ganador de la distinción global sin profundizar en las repercusiones locales en Sudamérica.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "bustler-competitions",
-          "source_name": "Bustler (Concursos)",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Directorio internacional de concursos abiertos, premios y bienales de arquitectura",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Archinect / Bustler (EE. UU.)",
-          "pr_risk": "bajo",
-          "original_title": "News: Top prize-winning architects, design leaders, and academics of 2026",
-          "snippet": "It was another busy year for architecture awards, with 2026 bringing no shortage of big wins, career-defining honors, and well-deserved recognition across the profession. Here's a short, curated selection of some of the year's biggest award winners and most talked-about figures, highlighting the architects, practices, educators, and creative minds that caugh",
-          "body_excerpt": "It was another busy year for architecture awards, with 2026 bringing no shortage of big wins, career-defining honors, and well-deserved recognition across the profession. Here's a short, curated selection of some of the year's biggest award winners and most talked-about figures, highlighting the architects, practices, educators, and creative minds that caught our attention across Archinect and Bustler. Smiljan Radić Clarke announced as 2026 Pritzker Prize winner \"Chilean architect Smiljan Radić Clarke has been named as the winner of the 2026 Pritzker Architecture Prize. Radić's approach is defined by unique, singular approaches to each project rather than adopting a repeatable architectural language. For many, he is best known as the designer of the 2014 Serpentine Pavilion in London, one of the architecture world's most high-profile commissions.\" Smiljan Radić Clarke announced as 2026 Pritzker Prize winner \"Chilean architect Smiljan Radić Clarke has been named as the winner of the 2026 Pritzker Architecture Prize. Radić's approach is defined by unique, singular approaches to each project rather than adopting a repeatable architectural language. For many, he is best known as the designer of the 2014 Serpentine Pavilion in London, one of the architecture world's most high-profile commissions.\" Billie Tsien & Tod Williams awarded 2027 AIA Gold Medal \"The American Institute of Architects has awarded the 2027 AIA Gold Medal to Billie Tsien and Tod Williams. The recognition celebrates the longtime partners' four-decade collaboration and the 'steadfast commitment to architecture ",
-          "image_url": "https://archinect.gumlet.io/uploads/av/ave95374dkxdzr7i.jpg?fit=crop&auto=compress%2Cformat&w=800",
-          "url": "https://bustler.net/news/11261/top-prize-winning-architects-design-leaders-and-academics-of-2026",
-          "published_at": "2026-12-30T00:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-e68ae2e207",
-      "topic": "arquitectura",
-      "subtopic": "Concursos de diseño",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-29T00:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://archinect.gumlet.io/uploads/m2/m21vjnt1t2bhxrsi.jpg?fit=crop&auto=compress%2Cformat&w=800",
-      "headline_es": "Lanzan nuevos concursos internacionales de arquitectura y diseño para 2027",
-      "plain_tldr": "las convocatorias abiertas para propuestas en educación, iluminación ferroviaria y vivienda accesible.",
-      "summary_neutral": "La plataforma Bustler difundió cuatro convocatorias orientadas a la innovación en diseño y arquitectura. Entre ellas figuran el Premio al Desarrollo de Cursos 2027 enfocado en cambio climático, propuestas lumínicas para transporte ferroviario y alternativas habitacionales para Maui.",
-      "key_points": [
-        "Se abrieron las inscripciones para el Premio al Desarrollo de Cursos 2027.",
-        "Las convocatorias abordan temáticas como crisis climática, iluminación nocturna y vivienda.",
-        "Incluye desafíos de diseño residencial adaptados a las condiciones de Maui."
-      ],
-      "historical_context": "Las plataformas especializadas en concursos suelen publicar de manera periódica convocatorias académicas y profesionales para fomentar la investigación en urbanismo y sostenibilidad.",
-      "opposing_views": [
-        {
-          "label": "Énfasis pedagógico",
-          "argument": "Busca reformular la enseñanza de la arquitectura frente a las urgencias climáticas."
-        },
-        {
-          "label": "Enfoque práctico",
-          "argument": "Demanda soluciones habitacionales y de infraestructura adaptadas a contextos locales específicos."
-        }
-      ],
+      "historical_context": "Bustler y Archinect publican habitualmente balances anuales para medir el interés de la comunidad profesional sobre las tendencias de diseño global.",
+      "opposing_views": [],
       "key_quotes": [],
-      "framing_comparison": "El reporte adopta una perspectiva de difusión de convocatorias norteamericanas e internacionales, centrada en la utilidad práctica para profesionales.",
+      "framing_comparison": "El medio destaca la popularidad de los certámenes enfocados en la experimentación conceptual y el replanteamiento de la identidad estatal.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -205,17 +100,17 @@
       "factuality_summary": "Alta",
       "disciplinary_lenses": {
         "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Refrito secundario",
-        "lens_note": "El texto actúa como un canal de difusión institucional para las bases de los concursos."
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "La pieza recopila datos internos de tráfico y popularidad de su propio sitio web."
       },
       "pr_originality": {
         "verdict": "Posible gacetilla replicada",
-        "reason": "Funciona como un directorio curado de bases y fechas límites provenientes de convocatorias externas."
+        "reason": "El texto funciona como un resumen promocional de los contenidos editoriales propios de la plataforma."
       },
       "is_blindspot": true,
       "blindspot_side": "critique_only",
-      "blindspot_reason": "Se omiten las críticas a las bases de los concursos o las limitaciones presupuestarias de los proyectos solicitados.",
+      "blindspot_reason": "Falta una perspectiva crítica sobre la efectividad real de estos concursos conceptuales en la práctica urbana concreta.",
       "thread_label": "",
       "thread_day_span": 0,
       "thread_update_note": "",
@@ -235,233 +130,39 @@
           "ownership_type": "independiente",
           "owner_detail": "Archinect / Bustler (EE. UU.)",
           "pr_risk": "bajo",
-          "original_title": "News: New architecture and design competitions: AZ Awards, After Dark, Course Development Prize, Hawaiʻi Affordable Housing Challenge",
-          "snippet": "For this week's curated picks of architecture and design competitions listed on Bustler, we are featuring four calls seeking innovative course proposals around the study of architecture, climate change, and society; ideas for how lighting can improve the experience of traveling by rail after dark; forward-thinking design projects, products, and ideas; and ho",
-          "body_excerpt": "For this week's curated picks of architecture and design competitions listed on Bustler, we are featuring four calls seeking innovative course proposals around the study of architecture, climate change, and society; ideas for how lighting can improve the experience of traveling by rail after dark; forward-thinking design projects, products, and ideas; and housing proposals that respond to the environmental, cultural, and economic conditions of Maui. To discover the complete directory of newly listed competitions, click here . 2027 Course Development Prize Registration Deadline: Monday, February 1, 2027 Submission Deadline: Thursday, March 4, 2027 \"Education in architecture and urbanism is well-positioned creatively and critically to address the exigencies of climate change. However, pedagogical methods that prioritize immediate applicability—often with a technological emphasis, can come at the expense of teaching and research that explore the sociocultural and geopolitical dimensions of the crisis. This, in turn, ultimately limits the range of approaches addressing climate change in professional practice. Columbia University’s Temple Hoyne Buell Center for the Study of American Architecture is therefore issuing, together with the Association of Collegiate Schools of Architecture, a competitive call for course proposals on the theme of 'Architecture, Climate Change, and Society.'\" 2027 Course Development Prize Registration Deadline: Monday, February 1, 2027 Submission Deadline: Thursday, March 4, 2027 \"Education in architecture and urbanism is well-positioned creatively and ",
-          "image_url": "https://archinect.gumlet.io/uploads/m2/m21vjnt1t2bhxrsi.jpg?fit=crop&auto=compress%2Cformat&w=800",
-          "url": "https://bustler.net/news/11260/new-architecture-and-design-competitions-az-awards-after-dark-course-development-prize-hawai-i-affordable-housing-challenge",
-          "published_at": "2026-12-29T00:00:00+00:00"
+          "original_title": "News: Bustler's top 10 architecture & design competitions of 2026",
+          "snippet": "Happy New Year! As we wrap up our 2026 editorial highlights on Archinect and Bustler , we're taking one last look back at the architecture and design competitions that attracted the most attention on Bustler over the past year. From ambitious international design challenges and ideas for reimagining our cities to student awards and experimental concepts, her",
+          "body_excerpt": "Happy New Year! As we wrap up our 2026 editorial highlights on Archinect and Bustler , we're taking one last look back at the architecture and design competitions that attracted the most attention on Bustler over the past year. From ambitious international design challenges and ideas for reimagining our cities to student awards and experimental concepts, here are the top 10 competitions based on reader popularity. 1. Pavilion Atlas 2026 \"Pavilion Atlas 2026 is a design competition launched by Buildner, calling on architects and designers to reimagine how a country can present itself to the world — not through symbols or spectacle, but through architectural storytelling. Each participant is invited to design a conceptual pavilion for a country of their choice, using space to communicate a meaningful idea rooted in that place. What defines the country today? What questions is it asking? What could it share with the world through design? Whether inspired by cultural traditions, ecological concerns, social values, technological aspirations, or political realities — the pavilion should serve as a spatial narrative. A statement. A story made architecture.\" \"Pavilion Atlas 2026 is a design competition launched by Buildner, calling on architects and designers to reimagine how a country can present itself to the world — not through symbols or spectacle, but through architectural storytelling. Each participant is invited to design a conceptual pavilion for a country of their choice, using space to communicate a meaningful idea rooted in that place. What defines the country today? Wha",
+          "image_url": "https://archinect.gumlet.io/uploads/go/gojjq0pallfmhd79.jpg?fit=crop&auto=compress%2Cformat&w=800",
+          "url": "https://bustler.net/news/11263/bustler-s-top-10-architecture-design-competitions-of-2026",
+          "published_at": "2026-12-31T00:00:00+00:00"
         }
       ]
     },
     {
-      "id": "st-d299af2ee6",
-      "topic": "arquitectura",
-      "subtopic": "Vivienda y normativa",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-29T00:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Concurso de diseño en Filadelfia desafía normativas de escalera única",
-      "plain_tldr": "un certamen arquitectónico para ensayar bloques residenciales de escalera única en lotes urbanos.",
-      "summary_neutral": "Una nueva competencia de diseño en Filadelfia desafía las restricciones vigentes en los códigos de edificación de Estados Unidos respecto a los bloques de acceso por escalera única. La iniciativa busca probar soluciones habitacionales de alta densidad en parcelas urbanas vacías.",
-      "key_points": [
-        "El concurso se centra en bloques residenciales de acceso único o 'point access blocks'.",
-        "Busca visibilizar las limitaciones de los códigos de construcción actuales en Estados Unidos.",
-        "Propone soluciones de vivienda multifamiliar para terrenos de relleno en Filadelfia."
-      ],
-      "historical_context": "Los edificios residenciales de una sola escalera son habituales en Europa y otras ciudades del mundo, pero enfrentan fuertes restricciones en las normativas urbanísticas estadounidenses.",
-      "opposing_views": [
-        {
-          "label": "Modernización regulatoria",
-          "argument": "Busca adaptar los códigos locales para permitir tipologías residenciales más compactas."
-        },
-        {
-          "label": "Restricciones vigentes",
-          "argument": "Las normativas de seguridad actuales en Estados Unidos penalizan el uso de escaleras únicas."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El artículo enfatiza la oportunidad técnica que representan los cambios normativos locales para destrabar el desarrollo inmobiliario urbano.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Describe con precisión los objetivos del comité organizador y las locaciones seleccionadas."
-      },
-      "pr_originality": {
-        "verdict": "Cobertura estándar",
-        "reason": "Presenta los lineamientos de un concurso de arquitectura con enfoque en la normativa local."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "No se incorporan voces de sectores vecinales o de seguridad que cuestionen la flexibilización de los códigos de evacuación.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "bustler-competitions",
-          "source_name": "Bustler (Concursos)",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Directorio internacional de concursos abiertos, premios y bienales de arquitectura",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Archinect / Bustler (EE. UU.)",
-          "pr_risk": "bajo",
-          "original_title": "Competitions: Point Access Block: A Single Stair Design Competition",
-          "snippet": "Registration Deadline: Feb 1, 2027; Submission Deadline Mar 17, 2027 Overview Point access blocks (single stair residential buildings) remain common throughout Europe and global cities but face stringent restrictions under prevailing U.S. building codes. With state and municipal code modernization efforts gaining momentum, this competition challenges partici",
-          "body_excerpt": "Overview Point access blocks (single stair residential buildings) remain common throughout Europe and global cities but face stringent restrictions under prevailing U.S. building codes. With state and municipal code modernization efforts gaining momentum, this competition challenges participants to envision missing middle residential typologies across designated Philadelphia infill sites. Submissions will test how international and modernized egress standards can unlock compact urban parcels, support multi-family housing near transit, and inform statewide regulatory pathways. This initiative provides an open platform for architects, urban designers, emerging practitioners, and students to demonstrate buildable, high-density residential solutions for Philadelphia's unique urban fabric. The full brief and registration are available here. Competition Sites The Housing Committee has selected three Philadelphia infill sites that represent the parcel conditions where point access blocks could have the greatest impact: a narrow, deep mid-block lot in Old City; a compact corner lot in Cobbs Creek; and a larger mid-block lot on the 52nd Street commercial corridor. Each entrant or team will select one site and develop a proposal for it. About the Initiative Competition entries will serve as design case studies for the initiative. Winning and notable entries will be presented alongside the AIA/BIA study at the late April 2027 Awards Gala and Policy Symposium, and will help inform recommendations to state and municipal policymakers. At a Glance Overview Point access blocks (single stai",
-          "image_url": "",
-          "url": "https://bustler.net/competitions/10804/point-access-block-a-single-stair-design-competition",
-          "published_at": "2026-12-29T00:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-02266e7683",
-      "topic": "arquitectura",
-      "subtopic": "Espacio público",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-31T11:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://static-2026.dezeen.com/uploads/2026/12/uns-baku-white-city-pedestrian-bridge-sq_dezeen_2364_col_1-1024x1024.jpg",
-      "headline_es": "Estudio UNS diseña puente peatonal en Bakú para potenciar la vida social",
-      "plain_tldr": "la finalización de una pasarela urbana en Azerbaiyán equipada con asientos para paseantes.",
-      "summary_neutral": "El estudio neerlandés UNS completó el puente peatonal Baku White City en Azerbaiyán. La obra cuenta con una plataforma amplia equipada con sectores de asientos concebidos para incentivar la permanencia de los transeúntes.",
-      "key_points": [
-        "El estudio UNS finalizó la pasarela peatonal en Bakú, Azerbaiyán.",
-        "El diseño incluye una cubierta ancha con mobiliario para alentar la permanencia.",
-        "La intervención apunta a dinamizar la vida social en el área urbana."
-      ],
-      "historical_context": "Bakú viene desarrollando sucesivos proyectos de renovación urbana y espacios públicos en antiguos sectores industriales reconvertidos.",
-      "opposing_views": [
-        {
-          "label": "Activación urbana",
-          "argument": "El diseño prioriza la habitabilidad y el uso recreativo del espacio por sobre el mero tránsito."
-        },
-        {
-          "label": "Intervención formal",
-          "argument": "Introduce arquitectura extranjera estandarizada en la transformación del frente urbano."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "La cobertura se limita a reportar la finalización de la obra por parte del estudio europeo sin contrastar el impacto real en la comunidad local.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
-      },
-      "pr_originality": {
-        "verdict": "Cobertura estándar",
-        "reason": "Nota informativa general sin señales marcadas de comunicado promocional."
-      },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "dezeen-arch",
-          "source_name": "Dezeen (Architecture)",
-          "lang": "en",
-          "region": "europa",
-          "tier": 2,
-          "longform": false,
-          "topic": "arquitectura",
-          "bias": "center",
-          "bias_source": "Cobertura global rápida; mezcla prensa de estudios con debate editorial",
-          "factuality": "high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "JP/Politikens Hus (Dinamarca)",
-          "pr_risk": "medio",
-          "original_title": "UNS designs Baku pedestrian bridge to bolster city's \"social life\"",
-          "snippet": "Dutch architecture studio UNS has completed the Baku White City Pedestrian Bridge in Azerbaijan, creating a wide deck with seating to encourage passersby to linger. The post UNS designs Baku pedestrian bridge to bolster city's \"social life\" appeared first on Dezeen .",
-          "body_excerpt": "",
-          "image_url": "https://static-2026.dezeen.com/uploads/2026/12/uns-baku-white-city-pedestrian-bridge-sq_dezeen_2364_col_1-1024x1024.jpg",
-          "url": "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/",
-          "published_at": "2026-12-31T11:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-b89e9be6bd",
+      "id": "st-f9a7f71851",
       "topic": "diseno",
-      "subtopic": "Resumen anual de diseño",
+      "subtopic": "Exhibiciones",
       "region": "asia_oriental",
-      "geo_coverage": "Voces locales de la región",
+      "geo_coverage": "Contraste local + prensa occidental",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-31T13:22:04+00:00",
-      "source_count": 1,
-      "lead_image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/05/831f2c16dcb597b6c31f566e3604c007-720x480.jpg",
-      "headline_es": "Medio japonés recopila los diez artículos más leídos sobre diseño y arquitectura",
-      "plain_tldr": "una selección anual que repasa desde paraguas con sombra hasta tecnologías de escaneo 3D.",
-      "summary_neutral": "El portal AXIS Web Magazine publicó una selección de diez artículos destacados del año 2026. El relevamiento incluye desarrollos como paraguas infantiles con diseño de sombras, motores de hidrógeno de la marca JCB, la declaración de bienes culturales y la digitalización en 3D del techo de la Expo de Osaka.",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "source_count": 2,
+      "lead_image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/01_Design_Shanghai_2026-720x480.jpg",
+      "headline_es": "Diseño en Asia y nuevas instalaciones artísticas marcan la agenda internacional",
+      "plain_tldr": "la evolución de la escena de diseño en Shanghái y una intervención lumínica inspirada en bolsos en Hong Kong.",
+      "summary_neutral": "La decimotercera edición de Design Shanghai reunió a más de quinientas marcas y miles de visitantes en el centro de exposiciones local, reflejando transformaciones tras años de desaceleración económica. En paralelo, el diseñador Yuji Okitsu presentó una instalación espacial y tienda temporal en Hong Kong basada en la transformación geométrica de los bolsos de Issey Miyake.",
       "key_points": [
-        "El medio japonés seleccionó diez trabajos representativos publicados durante 2026.",
-        "Abarca innovaciones industriales, artesanía tradicional y tecnologías de registro patrimonial.",
-        "Incluye iniciativas como el escaneo tridimensional post-clausura del Gran Ancho de la Expo de Osaka."
+        "Design Shanghai congregó a más de 43.000 asistentes y 500 marcas de veinte regiones.",
+        "El mercado chino busca traducir tradiciones locales hacia el lujo contemporáneo.",
+        "Yuji Okitsu construyó pantallas de lentes triangulares en K11 MUSEA en Hong Kong.",
+        "Las estructuras reflejan la luz ambiental y el paisaje portuario local."
       ],
-      "historical_context": "Los balances de fin de año de medios especializados permiten trazar un mapa de las preocupaciones estéticas, tecnológicas y materiales de la industria creativa.",
-      "opposing_views": [
-        {
-          "label": "Innovación tecnológica",
-          "argument": "Destaca desarrollos de ingeniería avanzada como motores de hidrógeno y escaneos digitales masivos."
-        },
-        {
-          "label": "Rescate patrimonial",
-          "argument": "Valora la conservación de la arquitectura tradicional y las exposiciones de artesanía e historia editorial."
-        }
-      ],
+      "historical_context": "Design Shanghai opera desde 2014 y pasó a formar parte de Clarion Events en 2019, atravesando diversas restricciones económicas y sanitarias regionales.",
+      "opposing_views": [],
       "key_quotes": [],
-      "framing_comparison": "El artículo adopta una mirada editorial amplia y retrospectiva sobre el diseño japonés e internacional, contrastando tecnologías contemporáneas con oficios tradicionales.",
+      "framing_comparison": "Los reportes combinan la perspectiva asiática sobre la maduración de su ecosistema de diseño con la mirada occidental sobre instalaciones artísticas efímeras.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -469,7 +170,7 @@
         "counts": {
           "left": 0,
           "lean_left": 0,
-          "center": 1,
+          "center": 2,
           "lean_right": 0,
           "right": 0
         }
@@ -478,19 +179,24 @@
         {
           "type": "editorial_especializada",
           "count": 1,
-          "pct": 100
+          "pct": 50
+        },
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 50
         }
       ],
       "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
         "primary_source": "Mixto",
-        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+        "lens_note": "El artículo combina crónicas presenciales de ferias con gacetillas de eventos comerciales."
       },
       "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "Enfoque analítico o crítico proveniente de publicación independiente."
+        "verdict": "Cobertura estándar",
+        "reason": "Describe eventos y ferias internacionales mediante la recopilación de datos de la industria."
       },
       "is_blindspot": false,
       "blindspot_side": null,
@@ -514,322 +220,65 @@
           "ownership_type": "editorial_especializada",
           "owner_detail": "AXIS Inc. (Tokio, Japón)",
           "pr_risk": "bajo",
-          "original_title": "2026年AXIS Webで反響を呼んだ記事10選",
-          "snippet": "子どもの足元に落ちる日傘の影から、大阪・関西万博の大屋根リングまで。2026年にAXIS Webで反響を呼んだ記事から、10本を選びました。 01 影と遊ぶ、子どもの日傘 動物のような影を追いかけるうちに、子どもは自然と […]",
-          "body_excerpt": "子どもの足元に落ちる日傘の影から、大阪・関西万博の大屋根リングまで。2026年にAXIS Webで反響を呼んだ記事から、10本を選びました。 動物のような影を追いかけるうちに、子どもは自然と日陰を歩く。torinokoとオールスタジアムが、晴雨兼用傘のかたちに忍ばせた仕掛け。 針を使わずに、どうやって紙をとじるのか。コクヨは「ハリナックス」など3製品のボディを透明にし、動く部品に色を差した。 建設機械メーカーの英国JCBが、米国ユタ州の塩原で陸上速度記録に挑む。全長約9.7mの細長い車体に収めたのは、2基の水素エンジンだ。 車体に描かれていた絵を一部残し、車内には二畳台目の茶室を設えた。高橋理子の《DAZZLES（装光庵 第八理子丸）》をのぞく。 茅葺きの屋根の下に、室町時代の暮らしがどう残るのか。姫路の旧古井家住宅と神戸の箱木家住宅主屋が、民家として初めて国宝に指定された。 マリメッコからSOU・SOUまで。京都・下鴨神社近くの古民家を改修した美術館が、布と原画を通して脇阪克二の約60年の仕事をたどる。 赤い地に小さな点を散らし、表紙には一輪の花。杉浦非水が装幀した『お夏文代』をはじめ、八王子市夢美術館の展覧会から近代日本の出版文化をたどる。 電話ボックスやガソリンスタンドに、次はどんな役割を託せるか。運営の仕組みや制度までを設計の対象にした公募「RED SPACE MUTATIONS #01」。 建物を訪れる人、住む人、手を動かす職人。それぞれの視点から、ピーター・ズントーの建築の内側へと観客を誘うヴィム・ヴェンダースの3D映画。 木の質感や光の移ろいまで記録に残せるか。「Record-RING」は、閉幕直後に上空から3Dスキャンしたデータをもとに大屋根リングを再現する。 Webマガジン「AXIS」の編集チーム。 デザイン専門メディアらしい情報から、日々の業務で溢れ出しそうなことまで、メンバーの有り余るエネルギーをもってお伝えします。",
-          "image_url": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/05/831f2c16dcb597b6c31f566e3604c007-720x480.jpg",
-          "url": "https://www.axismag.jp/posts/2026/12/736034.html",
-          "published_at": "2026-12-31T13:22:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-03db3940f7",
-      "topic": "diseno",
-      "subtopic": "Interfaz y tecnología",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-30T15:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866764_lead_400_146444_.jpg",
-      "headline_es": "Core77 analiza los aciertos y errores de diseño en UI/UX durante 2026",
-      "plain_tldr": "un balance de diseño centrado en las fallas de usabilidad y los aciertos en interfaces digitales.",
-      "summary_neutral": "El portal Core77 publicó un balance sobre los aciertos y tropiezos en el diseño de interfaces y experiencia de usuario (UI/UX) registrados a lo largo de 2026. El relevamiento señala que, mientras la estética suele priorizarse en la venta inicial, las fallas de usabilidad repercuten negativamente después de la compra, con especial incidencia en la industria automotriz.",
-      "key_points": [
-        "El balance anual examina las fallas y aciertos en UI/UX de diferentes sectores industriales.",
-        "Señala que los problemas de usabilidad suelen manifestarse una vez concretada la adquisición del producto.",
-        "Identifica al sector automotriz como uno de los ámbitos con mayores dificultades de diseño en interfaces."
-      ],
-      "historical_context": "El diseño de interfaces digitales en productos de consumo masivo y automóviles ha recibido crecientes críticas por desplazar controles físicos hacia pantallas táctiles complejas.",
-      "opposing_views": [
-        {
-          "label": "Estrategia comercial",
-          "argument": "Las marcas priorizan la estética y el branding superficial para asegurar la venta inicial."
+          "original_title": "Design Shanghai 2026──デザインの生態系を育てる、中国の現在地",
+          "snippet": "1年を通して世界のあちこちで行われる、デザインフェアのサーキットだが、しばらく見ないうちにじわじわと面白くなってきているのが、アジアの動き。デザイン上海の様子から、独自の価値観が生まれつつある、中国のデザインシーンの変化 […]",
+          "body_excerpt": "1年を通して世界のあちこちで行われる、デザインフェアのサーキットだが、しばらく見ないうちにじわじわと面白くなってきているのが、アジアの動き。デザイン上海の様子から、独自の価値観が生まれつつある、中国のデザインシーンの変化を見ておこう。 第13回「デザイン上海」の会場、上海展覧センター。2014年に始まったこのフェアは、2019年に英国の展示会運営会社クラリオン・イベンツの傘下に入った。Courtesy of Design Shanghai 2026 羽田空港から上海までは約3時間。前にデザイン上海を訪れたのは2019年だから、実に7年ぶりとなる。到着してそのまま、中国発のラグジュアリーライフスタイルブランドSHANG XIA（上下）の上海本店で開かれた、ブランド15周年記念のカクテルへ向かった。エルメス、ティファニー、カルティエなど国際的なラグジュアリーブランドが軒を連ねる淮海中路の目抜き通りは、相変わらず煌びやかに輝いている。 けれど、この7年の間に中国を取り巻く環境は大きく変わった。コロナ禍、不動産市場の低迷、米中間の関税引き上げ、海外企業による投資の見直し。長引く停滞のなかで、多くのデザイナーやブランドが姿を消した。その変化のなかで何が残り、何が育ってきているのだろう。 2026年3月19日から22日まで開催されたデザイン上海には、4万3,000人を超える来場者が集まり、20以上の国・地域から500余りのブランドが参加した。会場は、再び上海中心部の上海展覧センターへ戻っている。前回来たときにはイタリアの家具ブランドのオーナーや、ヨーロッパのデザインシーンのキーパーソンたちにも出会った場所だったが、今回はどうだろう。 翌朝、会場に入って、まずは昨夜訪れたSHANG XIAの新作をチェックする。明代の椅子をカーボンファイバーで再解釈した定番の《Da Tian Di（大天地）》に加え、新作の卵殻漆を用いたラバーズチェア、Studio MVWと共同制作した長テーブル、陶磁器の円卓などが並ぶ。中国の伝統を現代のラグジュアリーへ翻訳するその手さばきは、以前よりもさらに洗練されて見えた。 SHANG XIAの《Da Tian Di》。背から肘掛けまでを1本の線がめぐる。明代の椅子に由来する曲線の細さが、色違いの椅子を横一列に並べることでいっそう際立つ。 しかし、今回のデザイン上海を歩いて感じたのは、個々のプロダクトの成熟以上に、展示会そのものの関心が、完成した「もの」から、それを生み出す環境へと広がっていることだった。 そのことを考える手がかりになったのが、若手デザイナーを発掘する「TALENTS」だ。会場ではちょうど授賞式が始まっていた。メンターとしても迎え入れられていたのは、ロンドンのMint Galleryを率いるリナ・カナファニ、デザイナーのアルド・チビック、建築から家具、彫刻まで手がけるチー・ウィング・ロー（盧志栄／Chi Wing Lo）。そして、会場には前回も話を聞いたデザイナー、フランク・チョウ（周宸宸／Frank Chou）の姿があった。 この7年間にチョウも、ルイ・ヴィトンの「オブジェ・ノマド」に参加するなど国際的に活動の場を広げ、今回は35歳未満のデザイナーを対象とするTALENTSのキュレーターを務めていた。 「あの頃の上海は、欧米ブランドの消費地という意味でブームタウンだった。でもいまは、むしろ中国独自のデザイン文化が確実に育ってきている」とチョウ。それを促すように、TALENTSでは「商業」「実験」「アート」という3カテゴリーで若手を審査しているという。 「商業」部門は、家具や照明ブランド、量産のサプライチェーンと協業しうるデザインを評価。今年は、英国のロイヤル・カレッジ・オブ・アートとインペリアル・カレッジ・ロンドンの共",
+          "image_url": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/01_Design_Shanghai_2026-720x480.jpg",
+          "url": "https://www.axismag.jp/posts/2026/12/735628.html",
+          "published_at": "2026-12-29T12:00:00+00:00"
         },
         {
-          "label": "Experiencia de uso",
-          "argument": "Los diseñadores conscientes buscan corregir las deficiencias funcionales que frustran al usuario."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El medio enfatiza la perspectiva crítica del diseño industrial frente a soluciones comerciales deficientes en el mercado estadounidense.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Aporta una mirada analítica propia sobre los problemas de usabilidad en productos de consumo."
-      },
-      "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "El artículo ofrece una evaluación editorial crítica sobre las tendencias de diseño del año."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Se omiten las justificaciones técnicas o económicas de las empresas fabricantes para adoptar determinadas soluciones de interfaz.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "core77",
-          "source_name": "Core77",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "diseno",
-          "bias": "center",
-          "bias_source": "Diseño industrial, fabricación, ergonomía y procesos",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Core77 Inc. (EE. UU.)",
-          "pr_risk": "bajo",
-          "original_title": "UI/UX Hits and Misses Spotted in 2026",
-          "snippet": "In our society, it's often aesthetics or branding that will sell products. User dissatisfaction from poor UI/UX comes later, when the company's already got your money. But thankfully there are conscientious designers out there who focus on improving the UI/UX. (They don't always get it right, particularly in the automotive space.) Here are some UI/UX hits an",
-          "body_excerpt": "In our society, it's often aesthetics or branding that will sell products. User dissatisfaction from poor UI/UX comes later, when the company's already got your money. But thankfully there are conscientious designers out there who focus on improving the UI/UX. (They don't always get it right, particularly in the automotive space.) Here are some UI/UX hits and misses we saw this year, across several different categories: Test it out; it only takes a single click to unsubscribe BOULD DESIGN is a strategic partner for bringing highly functional, beautiful and successful product... Doris Dev is a New York and Hong Kong-based product development agency with a proven track record of... Project Duo brings proven innovation and key assets to clients of all sizes. From mom and pop busine... Zack Group is an award winning brand & package design firm specializing in visual revitalization of ... Brainchild Engineering, based in Northville MI, is a product development and engineering company ded... MILIVOJA is an industrial design, engineering, and prototyping company. It introduces a rather inno... JA Design is a brand architecture and creative direction studio based in Albemarle, NC. Founded in 2... By creating a Core77 account you confirm that you accept the Terms of Use Please enter your email and we will send an email to reset your password. Test it out; it only takes a single click to unsubscribe",
-          "image_url": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866764_lead_400_146444_.jpg",
-          "url": "https://www.core77.com/posts/146444/UIUX-Hits-and-Misses-Spotted-in-2026",
-          "published_at": "2026-12-30T15:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-9a2e4d0ed4",
-      "topic": "diseno",
-      "subtopic": "Fotografía",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-30T14:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866754_lead_400_146451_.jpg",
-      "headline_es": "Innovación en herramientas analógicas y manuales durante 2026",
-      "plain_tldr": "el repunte de soluciones analógicas y herramientas de mano sin motor frente a las eléctricas.",
-      "summary_neutral": "Durante 2026 se registró un crecimiento inusual en la innovación dentro del mercado de herramientas manuales analógicas y sin motor. Diversas agencias y estudios de diseño participaron en el desarrollo de estas soluciones.",
-      "key_points": [
-        "Se observó mayor innovación en herramientas manuales que en equipos eléctricos.",
-        "Participaron agencias de diseño de productos como Bould Design y Doris Dev.",
-        "El listado incluye firmas enfocadas en ingeniería y desarrollo de marca."
-      ],
-      "historical_context": "",
-      "opposing_views": [],
-      "key_quotes": [],
-      "framing_comparison": "El medio destaca la vigencia del diseño analógico frente a la automatización generalizada, omitiendo detalles de los productos específicos mencionados por las agencias.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Refrito secundario",
-        "lens_note": "El artículo funciona principalmente como un directorio o recopilación de marcas y agencias."
-      },
-      "pr_originality": {
-        "verdict": "Posible gacetilla replicada",
-        "reason": "El texto incluye menciones y listados de agencias que sugieren la agregación de gacetillas comerciales."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Falta una perspectiva crítica sobre la viabilidad comercial de estas herramientas analógicas frente a la masificación tecnológica.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "core77",
-          "source_name": "Core77",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "diseno",
-          "bias": "center",
-          "bias_source": "Diseño industrial, fabricación, ergonomía y procesos",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Core77 Inc. (EE. UU.)",
-          "pr_risk": "bajo",
-          "original_title": "Best Analog Tool Designs Spotted in 2026",
-          "snippet": "Surprisingly, this year we saw more innovation in the low-tech, unpowered hand tool space than we did in power tools. Here are the best analog tool solutions from 2026: From Japan, a sexy matte black sledge. The Japanese matte black tool trend came from the L.A. car scene. Inside the design of Craighill's wonderful Metrolog Ruler. An industrial designer's de",
-          "body_excerpt": "Surprisingly, this year we saw more innovation in the low-tech, unpowered hand tool space than we did in power tools. Here are the best analog tool solutions from 2026: Test it out; it only takes a single click to unsubscribe BOULD DESIGN is a strategic partner for bringing highly functional, beautiful and successful product... Doris Dev is a New York and Hong Kong-based product development agency with a proven track record of... Project Duo brings proven innovation and key assets to clients of all sizes. From mom and pop busine... Zack Group is an award winning brand & package design firm specializing in visual revitalization of ... Brainchild Engineering, based in Northville MI, is a product development and engineering company ded... MILIVOJA is an industrial design, engineering, and prototyping company. It introduces a rather inno... JA Design is a brand architecture and creative direction studio based in Albemarle, NC. Founded in 2... By creating a Core77 account you confirm that you accept the Terms of Use Please enter your email and we will send an email to reset your password. Test it out; it only takes a single click to unsubscribe",
-          "image_url": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866754_lead_400_146451_.jpg",
-          "url": "https://www.core77.com/posts/146451/Best-Analog-Tool-Designs-Spotted-in-2026",
-          "published_at": "2026-12-30T14:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-5cf1684c7e",
-      "topic": "diseno",
-      "subtopic": "UX y webs",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-29T10:00:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg",
-      "headline_es": "Pruebas de accesibilidad web: manuales versus automatizadas",
-      "plain_tldr": "las fallas y alcances de las pruebas de accesibilidad manuales y automatizadas.",
-      "summary_neutral": "Las pruebas de accesibilidad digital verifican que plataformas y aplicaciones puedan ser utilizadas por personas con discapacidad. Para ello, los equipos de desarrollo combinan métodos manuales y automatizados, cada uno con limitaciones para detectar distintos tipos de problemas.",
-      "key_points": [
-        "La accesibilidad busca evitar barreras para usuarios con discapacidades visuales, auditivas, motoras o cognitivas.",
-        "Se utilizan dos enfoques principales: pruebas manuales y pruebas automatizadas.",
-        "Cada método detecta fallas diferentes en el desarrollo de software."
-      ],
-      "historical_context": "",
-      "opposing_views": [
-        {
-          "label": "Pruebas manuales",
-          "argument": "Permiten evaluar la experiencia real de navegación humana."
-        },
-        {
-          "label": "Pruebas automatizadas",
-          "argument": "Permiten escalar y verificar estándares de forma masiva."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El artículo aborda un enfoque técnico y práctico sobre estándares de accesibilidad, apoyado por una empresa de automatización.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Mixto",
-        "lens_note": "Combina una introducción conceptual sobre accesibilidad con menciones a herramientas de automatización."
-      },
-      "pr_originality": {
-        "verdict": "Cobertura estándar",
-        "reason": "Presenta conceptos técnicos generales sobre desarrollo web con apoyo de un patrocinador del sector."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "No se profundiza en los costos operativos o tiempos que demanda sostener ambos tipos de pruebas en equipos pequeños.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "smashing-ux",
-          "source_name": "Smashing Magazine (UX / Web)",
+          "source_id": "designboom",
+          "source_name": "Designboom",
           "lang": "en",
           "region": "europa",
-          "tier": 1,
+          "tier": 2,
           "longform": false,
           "topic": "diseno",
           "bias": "center",
-          "bias_source": "Referencia técnica en UX, sistemas visuales, tipografía web e interfaces interactivas",
-          "factuality": "very_high",
-          "ownership_type": "independiente",
-          "owner_detail": "Smashing Media AG (Alemania)",
-          "pr_risk": "bajo",
-          "original_title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
-          "snippet": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues.",
-          "body_excerpt": "Mythili is a Community Contributor at TestMu AI with 3+ years of experience in software testing and marketing. She holds certifications in Automation Testing, … More about Mythili ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at TestMu AI , who help teams automate, scale, and ship quality software faster, end to end. Thank you! Accessibility testing is the process of checking a digital platform, such as a mobile application, website, or other digital content, against recognized accessibility standards. Its purpose is to verify that people with visual, hearing, motor, or cognitive disabilities can access, navigate, and interact with the content without unnecessary barriers. Teams generally rely on two approaches to get there: manual testing and automated testing , each of which catches different problems. This article explores what each method can do, where each one falls short, and why using both together provides a more complete accessibility testing . Manual accessibility testing is a hands-on process in which testers, usually accessibility specialists, designers, or QA engineers, evaluate websites, web applications, mobile applications, or other digital products to identify accessibility barriers that automated tools might overlook. The tester’s job is to recreate the browsing experience of a person with a disability. Drawing on knowledge of accessible design, testers bring a layer of expert human judgment to aspects of accessibility that automated tests cannot fully capture. The goal of manual tes",
-          "image_url": "https://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg",
-          "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
-          "published_at": "2026-12-29T10:00:00+00:00"
+          "bias_source": "Publicación internacional de arquitectura, diseño industrial, exhibiciones y arte",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "DAAily / NZZ Mediengruppe",
+          "pr_risk": "medio",
+          "original_title": "yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong",
+          "snippet": "drawing on the geometric transformation of bao bao issey miyake’s bags, yuji okitsu constructs faceted lens screens that reflect ambient light, mall scenery, and harbor views. The post yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong appeared first on designboom .",
+          "body_excerpt": "drawing on the geometric transformation of bao bao issey miyake’s bags, yuji okitsu constructs faceted lens screens that reflect ambient light, mall scenery, and harbor views. Yuji Okitsu edited by christina vergopoulou December 31, 2026 3 min For BAO BAO ISSEY MIYAKE’s The Motion of Light event in Hong Kong , November 6th to November 30th, 2026, designer YUJI OKITSU created both a temporary retail space and an outdoor spatial installation . Constructed from modular triangular lenses, the two structures translate the brand’s geometric bag construction, which shifts from two-dimensional planes into three-dimensional forms, into architectural scale. Inside the atrium of K11 MUSEA, designer YUJI OKITSU uses screens of triangular lenses to enclose the limited-time store as a freestanding, illuminated volume. As ambient light and surrounding mall scenery reflect across the faceted surfaces, repeating kaleidoscopic patterns shift depending on the viewer’s position. Within the display area, lens-based light objects mirror the screen geometry and are scaled to match the dimensions of the bags. On the outdoor promenade overlooking Victoria Harbor, a second array of triangular lens screens invites visitors to move directly between the layers. Rather than framing a single static view, the overlapping panels fragment and reflect the harbor backdrop, responding to passing movement and changing daylight to connect optical motion with the brand’s structural approach to form.",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/yuji-okitsu-bao-bao-issey-miyake-geometric-bag-optical-lens-installation-hong-kong-designboom-700-500x400-22b08q85r134.jpg",
+          "url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
+          "published_at": "2026-12-31T07:45:07+00:00"
         }
       ]
     },
     {
-      "id": "st-293463539c",
+      "id": "st-d32ff068f2",
       "topic": "ia",
       "subtopic": "Flujos de trabajo",
       "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-30T12:44:22+00:00",
+      "published_at": "2027-01-01T01:39:12+00:00",
       "source_count": 1,
       "lead_image": "",
-      "headline_es": "Debate sobre la posible filtración de pesos en modelos de Google",
-      "plain_tldr": "las declaraciones de Helen Toner respecto a la ambigüedad en los anuncios de Google sobre sus modelos.",
-      "summary_neutral": "Helen Toner señaló que Google debería aclarar de forma inmediata si los pesos de sus modelos de inteligencia artificial fueron o no extraídos sin autorización. Según la cita rescatada, un anuncio ambiguo genera dudas sobre la seguridad de las empresas líderes del sector.",
+      "headline_es": "Simon Willison rescata una reflexión sobre la importancia de reconocer el trabajo ajeno",
+      "plain_tldr": "una resolución personal para enviar agradecimientos a creadores de contenidos y obras inspiradoras.",
+      "summary_neutral": "El desarrollador Simon Willison difundió en su web una cita atribuida a Ben Collins, quien promueve el hábito de contactar a autores, artistas o creadores cuando una obra genera un impacto positivo. El texto señala que los elogios públicos son escasos en el entorno actual y pueden alentar a quienes producen contenidos.",
       "key_points": [
-        "Helen Toner cuestionó la claridad del anuncio oficial de Google.",
-        "Se advierte que podría tratarse del primer caso conocido de exfiltración en una gran empresa de IA.",
-        "El comunicado original fue calificado como confuso y vago."
+        "La iniciativa propone enviar mensajes directos a creadores cuando su trabajo resulte inspirador.",
+        "Se destaca que el entorno digital actual suele carecer de interacciones positivas frecuentes.",
+        "El intercambio busca motivar a las personas que comparten su producción públicamente.",
+        "La cita fue recopilada y publicada por Simon Willison en su bitácora digital."
       ],
-      "historical_context": "Los incidentes de seguridad y la protección de pesos en modelos de frontera son temas sensibles ante el riesgo de espionaje industrial y filtraciones en la industria tecnológica.",
-      "opposing_views": [
-        {
-          "label": "Crítica externa",
-          "argument": "Exige transparencia absoluta para descartar fallas graves de seguridad."
-        },
-        {
-          "label": "Comunicación corporativa",
-          "argument": "Mantiene ambigüedad en sus anuncios oficiales sobre incidentes de prueba."
-        }
-      ],
+      "historical_context": "El blog de Simon Willison funciona de manera independiente para documentar notas técnicas y reflexiones sobre la cultura digital.",
+      "opposing_views": [],
       "key_quotes": [
         {
-          "quote": "If Google's model weights were not stolen, they should make that crystal clear immediately",
-          "speaker": "Helen Toner"
+          "quote": "If an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person",
+          "speaker": "Ben Collins"
         }
       ],
-      "framing_comparison": "El bloguero recopila y enfatiza la necesidad de una postura estricta frente a la opacidad corporativa en ciberseguridad.",
+      "framing_comparison": "El enfoque prioriza una mirada personal sobre la dinámica de la validación y el reconocimiento en la web.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -854,15 +303,15 @@
         "pr_vs_critique": "Crítica independiente",
         "hype_vs_evidence": "Basado en evidencia",
         "primary_source": "Cita fuente primaria",
-        "lens_note": "Analiza una declaración directa y cuestiona la opacidad en la comunicación de incidentes de IA."
+        "lens_note": "El autor reproduce directamente una cita de otra figura pública sin intermediarios corporativos."
       },
       "pr_originality": {
         "verdict": "Reporteo / crítica propia",
-        "reason": "El autor recopila y analiza declaraciones críticas sobre la comunicación de una gran empresa tecnológica."
+        "reason": "Refleja una curaduría y selección de contenido personal realizada por el autor de la bitácora."
       },
       "is_blindspot": true,
       "blindspot_side": "critique_only",
-      "blindspot_reason": "Se desconoce la versión oficial completa de Google ya que el análisis parte únicamente de una cita externa.",
+      "blindspot_reason": "Al ser una entrada de blog personal, omite cualquier análisis sociológico profundo sobre la economía de las plataformas.",
       "thread_label": "",
       "thread_day_span": 0,
       "thread_update_note": "",
@@ -882,238 +331,48 @@
           "ownership_type": "independiente",
           "owner_detail": "Autor independiente (sin patrocinadores)",
           "pr_risk": "bajo",
-          "original_title": "Quoting Helen Toner",
-          "snippet": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from",
-          "body_excerpt": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment This is a quotation collected by Simon Willison, posted on 30th December 2026 .",
+          "original_title": "Quoting Ben Collins",
+          "snippet": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly g",
+          "body_excerpt": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. This is a quotation collected by Simon Willison, posted on 1st January 2027 .",
           "image_url": "",
-          "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-          "published_at": "2026-12-30T12:44:22+00:00"
+          "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+          "published_at": "2027-01-01T01:39:12+00:00"
         }
       ]
     },
     {
-      "id": "st-fe810ad9a3",
-      "topic": "ia",
-      "subtopic": "Modelos nuevos",
-      "region": "america_norte",
+      "id": "st-6ac062cd37",
+      "topic": "filosofia",
+      "subtopic": "Crítica social",
+      "region": "europa",
       "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-30T01:28:11+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Control por voz mediante inteligencia artificial en diseño 3D",
-      "plain_tldr": "la experiencia de modelado 3D por voz utilizando herramientas de OpenAI en Mac.",
-      "summary_neutral": "Un usuario reportó el uso de la función de voz Skydive de OpenAI para controlar Bambu Studio en Mac y modelar objetos 3D mediante descripciones orales. El proceso permite enviar la pieza directamente a una impresora.",
-      "key_points": [
-        "Se utilizó la interfaz de voz Skydive de OpenAI vinculada a Bambu Studio.",
-        "El sistema permite describir un objeto de forma oral para que sea modelado.",
-        "El archivo generado se envía de manera directa a la impresora 3D."
-      ],
-      "historical_context": "La integración de modelos de lenguaje con comandos de voz y software de diseño físico representa una evolución en la automatización de flujos de trabajo locales.",
-      "opposing_views": [
-        {
-          "label": "Innovación práctica",
-          "argument": "Facilita la creación rápida de prototipos mediante lenguaje natural."
-        },
-        {
-          "label": "Cautela técnica",
-          "argument": "Requiere verificar la precisión geométrica de las piezas generadas por voz."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El reporte destaca la experiencia de uso cotidiano e intuitiva, enfocándose en la interacción por voz sin evaluar limitaciones a escala industrial.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Alto hype",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Se basa en una experiencia personal directa con herramientas de software y hardware."
-      },
-      "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "Describe una prueba de concepto y experiencia de uso personal realizada por el propio autor."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "No se mencionan los márgenes de error que presenta la IA al interpretar descripciones geométricas complejas para impresión.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "simon-willison",
-          "source_name": "Simon Willison's Weblog",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "ia",
-          "bias": "center",
-          "bias_source": "Blog técnico independiente de altísima señal sobre LLMs, flujos de trabajo y benchmarks reales",
-          "factuality": "very_high",
-          "ownership_type": "independiente",
-          "owner_detail": "Autor independiente (sin patrocinadores)",
-          "pr_risk": "bajo",
-          "original_title": "Jarvis",
-          "snippet": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
-          "body_excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. This is a note by Simon Willison, posted on 30th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-          "image_url": "",
-          "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-          "published_at": "2026-12-30T01:28:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-1a8dcdf6c5",
-      "topic": "ia",
-      "subtopic": "Regulación",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": false,
-      "published_at": "2026-12-30T01:19:23+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Reflexiones sobre la escritura de código asistida por inteligencia artificial",
-      "plain_tldr": "la transición personal hacia la escritura de código mediada por herramientas de IA.",
-      "summary_neutral": "Amos Wenger reflexionó sobre el cambio en su relación con la programación al utilizar inteligencia artificial, comparándolo con debates pasados sobre indexación. Señaló que la tecnología le otorgó un nuevo nivel de agencia sin necesidad de apegarse al desarrollo manual tradicional.",
-      "key_points": [
-        "El autor compara la programación manual con debates históricos de desarrollo.",
-        "Se destaca una sensación de mayor agencia operativa al delegar tareas en la IA.",
-        "Se cuestiona la romantización del rol de programador artesanal."
-      ],
-      "historical_context": "El debate sobre el impacto de la inteligencia artificial generativa en la profesión de los desarrolladores de software divide entre quienes defienden la escritura manual y quienes adoptan la asistencia automatizada.",
-      "opposing_views": [
-        {
-          "label": "Defensa artesanal",
-          "argument": "Sostiene el valor del dominio humano detallado sobre cada línea de código."
-        },
-        {
-          "label": "Adopción de IA",
-          "argument": "Prioriza la productividad global y la gestión de proyectos por encima del oficio."
-        }
-      ],
-      "key_quotes": [
-        {
-          "quote": "For me, it feels like I've graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder",
-          "speaker": "Amos Wenger"
-        }
-      ],
-      "framing_comparison": "El texto prioriza una visión subjetiva y generacional sobre el fin de la programación tradicional frente a la automatización.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Expone una postura individual sobre los cambios culturales en el desarrollo de software."
-      },
-      "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "Recopila y difunde una reflexión personal de un referente técnico sobre su práctica profesional."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Se omite el impacto laboral y salarial que esta pérdida del rol artesanal puede tener en los programadores junior.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "simon-willison",
-          "source_name": "Simon Willison's Weblog",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "ia",
-          "bias": "center",
-          "bias_source": "Blog técnico independiente de altísima señal sobre LLMs, flujos de trabajo y benchmarks reales",
-          "factuality": "very_high",
-          "ownership_type": "independiente",
-          "owner_detail": "Autor independiente (sin patrocinadores)",
-          "pr_risk": "bajo",
-          "original_title": "Quoting Amos Wenger",
-          "snippet": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal co",
-          "body_excerpt": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. This is a quotation collected by Simon Willison, posted on 30th December 2026 .",
-          "image_url": "",
-          "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-          "published_at": "2026-12-30T01:19:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-8e23f09e1d",
-      "topic": "ia",
-      "subtopic": "Geopolítica de la IA",
-      "region": "asia_oriental",
-      "geo_coverage": "Voces locales de la región",
       "analysis_model": "disciplinary",
       "is_longform": true,
-      "published_at": "2026-12-28T11:00:06+00:00",
-      "source_count": 1,
-      "lead_image": "https://fastly.restofworld.org/uploads/2026/12/iStock-682230150.jpg?width=380&dpr=2&crop=16:9",
-      "headline_es": "Endeudamiento y crisis en el sector no tecnológico de China por la fiebre de la IA",
-      "plain_tldr": "cómo empresas ajenas a la tecnología en China se endeudan para invertir en infraestructura de IA.",
-      "summary_neutral": "Empresas chinas ajenas al sector tecnológico, como fabricantes de juguetes y firmas aeroespaciales, acumulan deuda para comprar chips y servidores de IA con el fin de alquilar capacidad de cálculo. Ante la desaceleración económica, el sector enfrenta proyectos cancelados, capacidad ociosa y problemas financieros.",
+      "published_at": "2026-12-30T17:21:55+00:00",
+      "source_count": 2,
+      "lead_image": "https://images.theconversation.com/files/779941/original/file-20261221-62-xxosht.jpg?ixlib=rb-4.1.1&rect=750%2C0%2C4500%2C3000&q=45&auto=format&w=1050&h=700&fit=crop",
+      "headline_es": "Fundación Adecco impulsa una campaña para visibilizar la diversidad laboral",
+      "plain_tldr": "las barreras y prejuicios que dificultan la inclusión de personas con discapacidad en los empleos.",
+      "summary_neutral": "La campaña titulada 'Lo normal es la diversidad' busca cuestionar el concepto tradicional de normalidad asociado al ámbito laboral. La iniciativa advierte que las personas con discapacidad enfrentan barreras considerables para acceder a puestos de trabajo y propone fomentar una mayor apertura en las empresas.",
       "key_points": [
-        "Compañías tradicionales de sectores diversos incursionan en el mercado de centros de datos de IA.",
-        "Se registra un uso intensivo de deuda para financiar la compra de chips y servidores.",
-        "Se acumulan proyectos cancelados, como la anulación de una compra por 890 millones de yuanes de Maixinlin."
+        "La campaña cuestiona el sesgo por el cual lo convencional se considera sinónimo exclusivo de corrección.",
+        "Se señalan las dificultades persistentes para la inserción laboral de personas con diversidad funcional.",
+        "El objetivo es desactivar prejuicios arraigados en el imaginario colectivo empresarial.",
+        "La propuesta forma parte de las acciones de sensibilización difundidas por entidades sociales."
       ],
-      "historical_context": "La desaceleración de la economía tradicional en China ha llevado a múltiples empresas a buscar nuevas fuentes de ingresos en el mercado de la infraestructura tecnológica impulsado por el auge global de la inteligencia artificial.",
+      "historical_context": "Las organizaciones del tercer sector replican de manera sostenida iniciativas para exigir el cumplimiento de cupos e integración laboral de sectores vulnerables.",
       "opposing_views": [
         {
-          "label": "Inversión especulativa",
-          "argument": "Busca captar rentabilidad rápida en un mercado en pleno crecimiento."
+          "label": "Enfoque tradicional",
+          "argument": "Prioriza criterios operativos estandarizados en la selección de personal."
         },
         {
-          "label": "Riesgo financiero",
-          "argument": "Genera sobreendeudamiento corporativo y hardware subutilizado ante la falta de demanda."
+          "label": "Enfoque inclusivo",
+          "argument": "Demanda adaptar los entornos laborales para garantizar la diversidad."
         }
       ],
       "key_quotes": [],
-      "framing_comparison": "El informe periodístico regional detalla los riesgos económicos y la tensión financiera en empresas no tecnológicas, contrastando con el optimismo habitual de los mercados de hardware.",
+      "framing_comparison": "Los medios especializados en análisis social enfatizan la necesidad de revisar los sesgos culturales en el empleo formal.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1121,7 +380,7 @@
         "counts": {
           "left": 0,
           "lean_left": 0,
-          "center": 1,
+          "center": 2,
           "lean_right": 0,
           "right": 0
         }
@@ -1130,121 +389,54 @@
         {
           "type": "sin_fines_de_lucro",
           "count": 1,
-          "pct": 100
+          "pct": 50
+        },
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 50
         }
       ],
       "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Aporta datos concretos sobre cancelaciones de contratos y endeudamiento corporativo regional."
-      },
-      "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "Investigación periodística original sobre el impacto financiero y industrial de la burbuja de la IA en China."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "No se profundiza en el rol de los subsidios gubernamentales locales que alientan estas inversiones de riesgo en sectores no tecnológicos.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "restofworld",
-          "source_name": "Rest of World",
-          "lang": "en",
-          "region": "asia_oriental",
-          "tier": 1,
-          "longform": true,
-          "topic": "ia",
-          "bias": "center",
-          "bias_source": "Geopolítica tecnológica e IA fuera del eje Silicon Valley-Europa (MBFC Very High)",
-          "factuality": "very_high",
-          "ownership_type": "sin_fines_de_lucro",
-          "owner_detail": "Rest of World (organización sin fines de lucro)",
-          "pr_risk": "bajo",
-          "original_title": "China’s AI data center boom is drawing in non-tech companies — and debt",
-          "snippet": "Young IT engineers inspecting data center servers.",
-          "body_excerpt": "As economy slows, traditional businesses from toys to textiles are loading up on debt to chase the computing boom, risking wasted capital and unused hardware capacity. A rush by Chinese companies to cash in on the AI boom is leaving behind canceled hardware deals, underutilized computing clusters, and mounting corporate debt. Over the past year, dozens of Chinese companies outside the tech sector — including a toymaker, an urban sanitation firm, and an MSG producer — have announced plans to buy AI chips and rent out computing power, often relying on debt to finance the investments. That gold rush is showing signs of strain. Some firms have abandoned their projects midway, citing difficulties securing servers and changing market conditions. Maixinlin, an aerospace equipment company, canceled an 890 million yuan ($133 million) deal to purchase 128 computing servers in December because the supplier failed to deliver them on time. The company did not disclose the type of servers involved. It’s incredibly inefficient. … it seems more like a free-for-all situation.” Kyle Chan, Brookings Institution Entive Smart, a kitchen appliance company that announced its entry into the data center business in 2023, terminated a $17 million deal this year to provide computing power to AI infrastructure company Infinigence AI. It also cut the value of another AI computing deal by 30%. Other companies are taking on record debt as they bet on AI infrastructure. In June and August, toymaker Goldlok announced two deals to purchase computing equipment and rent it out for a combined 6.8 billion yuan ",
-          "image_url": "https://fastly.restofworld.org/uploads/2026/12/iStock-682230150.jpg?width=380&dpr=2&crop=16:9",
-          "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-          "published_at": "2026-12-28T11:00:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-f81c61f893",
-      "topic": "filosofia",
-      "subtopic": "Inclusión laboral",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": true,
-      "published_at": "2026-12-31T12:21:00+00:00",
-      "source_count": 1,
-      "lead_image": "https://ethic.es/wp-content/uploads/2026/12/lo-normal-es-la-diversidad.jpg",
-      "headline_es": "Fundación Adecco impulsa campaña para abrir el empleo a personas con discapacidad",
-      "plain_tldr": "la campaña de la Fundación Adecco para visibilizar y reducir los prejuicios que dificultan la inclusión laboral de personas con discapacidad.",
-      "summary_neutral": "La Fundación Adecco lanzó la campaña de sensibilización 'Lo normal es la diversidad' para reflexionar sobre las barreras que enfrentan las personas con discapacidad en el mercado de trabajo. El informe señala que en el imaginario colectivo lo 'normal' suele asociarse a lo convencional, relegando a quienes salen de esa norma.",
-      "key_points": [
-        "La campaña busca derribar prejuicios que dificultan el acceso a un oficio para personas con discapacidad.",
-        "Se cuestiona la idea preestablecida de normalidad en el entorno laboral.",
-        "La iniciativa apunta a visibilizar y naturalizar la diversidad en las empresas."
-      ],
-      "historical_context": "",
-      "opposing_views": [
-        {
-          "label": "Visión convencional",
-          "argument": "Asocia la normalidad laboral exclusivamente con pautas tradicionales y estandarizadas."
-        },
-        {
-          "label": "Enfoque de diversidad",
-          "argument": "Sostiene que la inclusión laboral requiere aceptar la pluralidad de capacidades como norma."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El medio europeo enfoca el debate desde una perspectiva sociológica sobre el concepto de normalidad en el mercado laboral.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
         "pr_vs_critique": "Comunicado / PR",
         "hype_vs_evidence": "Equilibrado",
         "primary_source": "Mixto",
-        "lens_note": "Se basa en la difusión de una iniciativa institucional con argumentos de interés social."
+        "lens_note": "La nota se basa en los comunicados y ejes conceptuales provistos por la fundación organizadora."
       },
       "pr_originality": {
-        "verdict": "Posible gacetilla replicada",
-        "reason": "El texto promociona explícitamente una campaña institucional y solicita aportes para la revista."
+        "verdict": "Cobertura estándar",
+        "reason": "Difunde los ejes de una campaña de concientización institucional sin investigación propia."
       },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Falta la perspectiva empresarial directa sobre los costos operativos o adaptaciones necesarias en los puestos de trabajo.",
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
       "thread_label": "",
       "thread_day_span": 0,
       "thread_update_note": "",
       "timeline": [],
       "articles": [
+        {
+          "source_id": "the-conversation-es",
+          "source_name": "The Conversation (ES)",
+          "lang": "es",
+          "region": "europa",
+          "tier": 1,
+          "longform": true,
+          "topic": "filosofia",
+          "bias": "center",
+          "bias_source": "Ensayos de investigadores universitarios sobre filosofía, historia, ciencia, IA y sociedad",
+          "factuality": "very_high",
+          "ownership_type": "sin_fines_de_lucro",
+          "owner_detail": "The Conversation (red universitaria sin fines de lucro)",
+          "pr_risk": "bajo",
+          "original_title": "Política y Sociedad 2026: un año que no se entiende con un solo clic",
+          "snippet": "Un recorrido por los acontecimientos más destacados del 2026, desde la detención de Nicolás Maduro hasta las elecciones del 29-N en España, pasando por el accidente de tren en Urda (Toledo).",
+          "body_excerpt": "",
+          "image_url": "https://images.theconversation.com/files/779941/original/file-20261221-62-xxosht.jpg?ixlib=rb-4.1.1&rect=750%2C0%2C4500%2C3000&q=45&auto=format&w=1050&h=700&fit=crop",
+          "url": "https://theconversation.com/politica-y-sociedad-2026-un-ano-que-no-se-entiende-con-un-solo-clic-299412",
+          "published_at": "2026-12-30T17:21:55+00:00"
+        },
         {
           "source_id": "ethic",
           "source_name": "Ethic",
@@ -1269,37 +461,38 @@
       ]
     },
     {
-      "id": "st-c927ec08fb",
-      "topic": "filosofia",
-      "subtopic": "Inteligencia artificial",
-      "region": "europa",
+      "id": "st-c06e39a67a",
+      "topic": "gobiernos",
+      "subtopic": "Geopolítica",
+      "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": true,
-      "published_at": "2026-12-31T10:56:10+00:00",
-      "source_count": 1,
-      "lead_image": "https://ethic.es/wp-content/uploads/2026/12/mirada-humanista.jpg",
-      "headline_es": "Capacidades humanas frente al avance de la inteligencia artificial y la automatización",
-      "plain_tldr": "qué habilidades genuinamente humanas se volverán más valiosas ante el desarrollo de la automatización y la tecnología.",
-      "summary_neutral": "Ante la expansión de la inteligencia artificial y la robótica, diversas universidades replantean sus titulaciones combinando disciplinas técnicas y humanísticas. El análisis propone reflexionar sobre qué competencias humanas mantendrán su valor en la vida cotidiana y laboral.",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-31T23:49:15+00:00",
+      "source_count": 2,
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "headline_es": "Trump eleva aranceles automotrices a Canadá y promueve investigaciones federales",
+      "plain_tldr": "la escalada comercial en Norteamérica y el uso de normativas de la Guerra Fría.",
+      "summary_neutral": "El gobierno estadounidense incrementó los aranceles a los vehículos procedentes de Canadá en el marco de una escalada comercial que afecta al segundo sector automotriz más grande del mundo. Adicionalmente, se impulsaron investigaciones federales utilizando una legislación de la era de la Guerra Fría.",
       "key_points": [
-        "Las tecnologías avanzadas redefinen la forma en que las personas trabajan y aprenden.",
-        "Algunas instituciones educativas reducen carreras humanísticas mientras otras las integran con áreas STEM.",
-        "Se plantea la necesidad de identificar qué habilidades siguen siendo exclusivamente humanas."
+        "La medida arancelaria impacta de lleno en el sector automotriz de América del Norte.",
+        "Especialistas advierten sobre el riesgo de disrupciones en las cadenas logísticas regionales.",
+        "Se solicitó el uso de una ley histórica que en su momento prohibió al Partido Comunista.",
+        "Las decisiones profundizan las tensiones comerciales internacionales."
       ],
-      "historical_context": "",
+      "historical_context": "Las fricciones comerciales en la región norteamericana se han mantenido intermitentes tras las revisiones de los tratados de libre comercio.",
       "opposing_views": [
         {
-          "label": "Reduccionismo técnico",
-          "argument": "Enfoca la educación superior exclusivamente en adaptarse a las demandas del mercado tecnológico."
+          "label": "Proteccionismo estatal",
+          "argument": "Busca resguardar la industria local frente a la competencia externa."
         },
         {
-          "label": "Enfoque humanista",
-          "argument": "Sostiene que las capacidades humanas irremplazables deben ser el núcleo de la formación."
+          "label": "Defensa del libre mercado",
+          "argument": "Advierte que los aranceles encarecen la producción y dañan la cadena regional."
         }
       ],
       "key_quotes": [],
-      "framing_comparison": "El artículo aborda la disyuntiva educativa desde una óptica reflexiva y europea, priorizando el debate filosófico por sobre el impacto económico directo.",
+      "framing_comparison": "Los medios internacionales remarcan el impacto económico de las tarifas sobre la industria automotriz frente al uso político de leyes históricas.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1307,193 +500,7 @@
         "counts": {
           "left": 0,
           "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Utiliza un enfoque ensayístico para cuestionar las tendencias educativas actuales."
-      },
-      "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "Plantea una reflexión analítica propia sobre el rol de las humanidades en la era tecnológica."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Se omite la evaluación de los mercados laborales regionales y su demanda real de perfiles técnicos.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "ethic",
-          "source_name": "Ethic",
-          "lang": "es",
-          "region": "europa",
-          "tier": 1,
-          "longform": true,
-          "topic": "filosofia",
-          "bias": "center",
-          "bias_source": "Pensamiento contemporáneo, filosofía, siglo XXI, capitalismo y crítica cultural en español",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Ethic (Madrid, independiente)",
-          "pr_risk": "bajo",
-          "original_title": "El ser humano como ventaja competitiva: una mirada humanista al siglo de la inteligencia artificial",
-          "snippet": "Mientras algunas universidades reducen titulaciones humanísticas y otras las combinan con disciplinas STEM, ¿qué capacidades seguirán siendo verdaderamente humanas cuando la inteligencia artificial forme parte de nuestra vida cotidiana? La entrada El ser humano como ventaja competitiva: una mirada humanista al siglo de la inteligencia artificial se publicó p",
-          "body_excerpt": "Mientras algunas universidades reducen titulaciones humanísticas y otras las combinan con disciplinas STEM, ¿qué capacidades seguirán siendo verdaderamente humanas cuando la inteligencia artificial forme parte de nuestra vida cotidiana? Si quieres apoyar el periodismo de calidad y comprometido puedes hacerte socio de Ethic y recibir en tu casa los 4 números en papel que editamos al año a partir de una cuota mínima de 35 euros , (IVA y gastos de envío a ESPAÑA incluidos). Cada vez que una nueva tecnología transforma la sociedad nos preguntamos qué conocimientos dejarán de ser útiles. Lo entiendo, pero me parece una reflexión incompleta. Quizá deberíamos preguntarnos también qué capacidades humanas se volverán más valiosas precisamente porque las máquinas avanzan. La inteligencia artificial , la automatización y la robótica están redefiniendo cómo trabajamos, aprendemos y nos relacionamos, a una velocidad inédita. El debate suele oscilar entre el tecnoptimismo, que confía en que toda innovación traerá una sociedad mejor, y el tecnopesimismo, que ve una amenaza para la libertad, el empleo y la autonomía. Ninguna de las dos posturas, aislada, ayuda demasiado. No basta con preguntarnos qué puede hacer la tecnología; tenemos que preguntarnos qué queremos hacer nosotros con ella. Es, sobre todo, una cuestión humana . Los beneficios son indiscutibles: la IA ya ayuda a diagnosticar enfermedades y acelera la investigación científica. Pero tampoco conviene ignorar los riesgos: la cesión de datos personales, los sesgos algorítmicos , los deepfakes que dificultan distinguir lo verdadero",
-          "image_url": "https://ethic.es/wp-content/uploads/2026/12/mirada-humanista.jpg",
-          "url": "https://ethic.es/mirada-humanista-siglo-inteligencia-artificial",
-          "published_at": "2026-12-31T10:56:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-b8aab7e872",
-      "topic": "filosofia",
-      "subtopic": "Vida adulta",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "disciplinary",
-      "is_longform": true,
-      "published_at": "2026-12-31T10:55:04+00:00",
-      "source_count": 1,
-      "lead_image": "https://ethic.es/wp-content/uploads/2026/11/vida-adulta.jpg",
-      "headline_es": "Reflexión sobre los momentos cruciales y las exigencias de la vida adulta",
-      "plain_tldr": "cómo las decisiones y dificultades imprevistas configuran la madurez y la vida adulta.",
-      "summary_neutral": "El relato aborda las complejidades de la madurez a través de vivencias cotidianas y contrastes personales. Expone cómo las situaciones límite suelen sorprender a las personas sin preparación previa.",
-      "key_points": [
-        "La adultez se compone de decisiones inevitables y gestión de problemas en solitario.",
-        "Los momentos cruciales de la vida suelen presentarse de forma imprevista.",
-        "El texto contrasta situaciones cotidianas con eventos históricos de alto impacto."
-      ],
-      "historical_context": "",
-      "opposing_views": [
-        {
-          "label": "Idealización juvenil",
-          "argument": "Concibe el futuro como una proyección lineal y exenta de tropiezos."
-        },
-        {
-          "label": "Realismo adulto",
-          "argument": "Asume la pérdida, el cálculo financiero y la gestión de imprevistos como inevitables."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "La pieza utiliza una narrativa intimista y ensayística para reflexionar sobre la transición hacia la adultez.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Cita fuente primaria",
-        "lens_note": "Se apoya estrictamente en la voz y la vivencia personal del autor."
-      },
-      "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "Es una columna de autor de corte literario y reflexivo."
-      },
-      "is_blindspot": true,
-      "blindspot_side": "critique_only",
-      "blindspot_reason": "Al tratarse de una columna de opinión personal, carece de datos estadísticos o abordajes socioeconómicos amplios.",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "ethic",
-          "source_name": "Ethic",
-          "lang": "es",
-          "region": "europa",
-          "tier": 1,
-          "longform": true,
-          "topic": "filosofia",
-          "bias": "center",
-          "bias_source": "Pensamiento contemporáneo, filosofía, siglo XXI, capitalismo y crítica cultural en español",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Ethic (Madrid, independiente)",
-          "pr_risk": "bajo",
-          "original_title": "La vida adulta",
-          "snippet": "Las primeras arrugas, la imposibilidad de seguir aplazando decisiones, los cálculos para llegar a fin de mes o la muerte de un ser querido. Y entre todo eso: descubrir que el futuro no se parece a lo que imaginamos, gestionar los problemas solos y aprender a despedirse. La entrada La vida adulta se publicó primero en Ethic .",
-          "body_excerpt": "Las primeras arrugas, la imposibilidad de seguir aplazando decisiones, los cálculos para llegar a fin de mes o la muerte de un ser querido. Y entre todo eso: descubrir que el futuro no se parece a lo que imaginamos, gestionar los problemas solos y aprender a despedirse. Si quieres apoyar el periodismo de calidad y comprometido puedes hacerte socio de Ethic y recibir en tu casa los 4 números en papel que editamos al año a partir de una cuota mínima de 35 euros , (IVA y gastos de envío a ESPAÑA incluidos). La noche en la que todo cambió tenía el rímel corrido, los labios pegajosos y no recordaba cómo había perdido el pendiente izquierdo. Del shock, me desplomé en el suelo del baño del bar con la ingravidez de la Torre Norte del World Trade Center el 11S, j unto a un vaso de cubata aguado y el envoltorio de un tampón. Porque los momentos cruciales de la vida siempre te pillan en bragas . También, la vida adulta. Las primeras arrugas , la imposibilidad de seguir aplazando decisiones, los cálculos para llegar a fin de mes o la muerte de un ser querido. Y entre todo eso: descubrir que el futuro no se parece a lo que imaginamos, gestionar los problemas solos y aprender a despedirse. Pero los 30 ahora son los nuevos 20 y hay que vivir el momento. O eso nos decimos para quitarnos la culpa. Aquella noche había bailado hasta la extenuación, como si las malas noticias fuesen solo cosa de los periódicos. Barra, conversación intrascendente, tres vinos, dos gin tonics y vuelta a empezar. Era la rutina de cada viernes en un Madrid en el que el tardeo, las gildas a 4 euros y la música indie",
-          "image_url": "https://ethic.es/wp-content/uploads/2026/11/vida-adulta.jpg",
-          "url": "https://ethic.es/la-vida-adulta",
-          "published_at": "2026-12-31T10:55:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-1a93f2ed91",
-      "topic": "filosofia",
-      "subtopic": "Inundaciones y clima",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "disciplinary",
-      "is_longform": true,
-      "published_at": "2026-12-30T11:55:47+00:00",
-      "source_count": 1,
-      "lead_image": "https://www.revistaanfibia.com/wp-content/uploads/2026/12/El_Nino_02.jpg",
-      "headline_es": "Inundaciones en Argentina: alerta por continuidad del fenómeno de El Niño",
-      "plain_tldr": "la persistencia de inundaciones en Argentina ante la continuidad del fenómeno climático y la falta de respuesta estatal.",
-      "summary_neutral": "El fenómeno de El Niño continuará hasta marzo, manteniendo las cuencas cargadas y el riesgo de inundaciones en Argentina, donde ya hay al menos veinte mil evacuados. El informe advierte sobre la falta de asistencia del Estado nacional y el desfinanciamiento de los organismos públicos.",
-      "key_points": [
-        "El fenómeno climático se extenderá al menos hasta marzo con riesgo de temporales.",
-        "Hay aproximadamente veinte mil personas evacuadas en el país.",
-        "Se registra una ausencia del Estado nacional y desfinanciamiento de organismos públicos."
-      ],
-      "historical_context": "Las recurrentes emergencias hídricas en el país se cruzan históricamente con la falta de infraestructura preventiva adecuada y recortes presupuestarios en áreas de control ambiental.",
-      "opposing_views": [
-        {
-          "label": "Narrativa oficial",
-          "argument": "Minimiza la intervención estatal directa y prioriza la desregulación de organismos públicos."
-        },
-        {
-          "label": "Organizaciones comunitarias",
-          "argument": "Sostienen que la respuesta ante emergencias depende fundamentalmente de la autoorganización local."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El medio regional sudamericano enfatiza la precariedad institucional y la respuesta comunitaria frente a la inacción oficial.",
-      "bias_breakdown": {
-        "left": 100,
-        "center": 0,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
+          "center": 2,
           "lean_right": 0,
           "right": 0
         }
@@ -1502,274 +509,15 @@
         {
           "type": "estatal_publico",
           "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": {
-        "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
-        "primary_source": "Mixto",
-        "lens_note": "Combina datos de afectados por inundaciones con una crítica política estructural."
-      },
-      "pr_originality": {
-        "verdict": "Reporteo / crítica propia",
-        "reason": "La nota realiza un análisis crítico sobre la gestión de la crisis climática y el rol de las organizaciones."
-      },
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "revista-anfibia",
-          "source_name": "Revista Anfibia",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": true,
-          "topic": "filosofia",
-          "bias": "lean_left",
-          "bias_source": "Ensayos y crónicas de pensamiento contemporáneo, cultura y política desde UNSAM (Argentina)",
-          "factuality": "high",
-          "ownership_type": "estatal_publico",
-          "owner_detail": "Universidad Nacional de San Martín (UNSAM)",
-          "pr_risk": "bajo",
-          "original_title": "Nos tapa el agua",
-          "snippet": "El agua lo cubre todo. La sensación es como si se rompiera la trama misma de la vida. Una herida en el orden del mundo. El hogar se vuelve inhabitable, expulsivo, trágico. Todo lo material y lo construido queda reducido a algo inútil, inerte a cualquier contacto. Una inundación destruye viviendas, hogares, trabajos y abastecimientos. ... Leer más La entrada ",
-          "body_excerpt": "El fenómeno del Niño todavía no termina. Las probabilidades de que siga hasta marzo son muy altas, lo que significa que las cuencas del país seguirán cargadas y que, en caso de temporales, las inundaciones pueden continuar. Al cierre de esta nota, al menos veinte mil argentinos están evacuados. Con una ausencia total del Estado nacional, narrativas de conspiracionismo climático en las redes y organismos públicos desfinanciados y cuasi desmantelados, Alejo di Risio se pregunta cómo responder a los eventos de clima extremo. ¿Sirve preparar una mochila de emergencia si no sabemos qué hacer con ella? Las emergencias de hoy y los aprendizajes de inundaciones pasadas enseñan otra cosa. Las herramientas para atravesar una inundación son técnicas y políticas, pero las fundamentales son las que están en la primera línea: las comunitarias.",
-          "image_url": "https://www.revistaanfibia.com/wp-content/uploads/2026/12/El_Nino_02.jpg",
-          "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/",
-          "published_at": "2026-12-30T11:55:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-e23e71899e",
-      "topic": "gobiernos",
-      "subtopic": "Geopolítica en Madagascar",
-      "region": "africa",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": true,
-      "published_at": "2026-12-31T17:16:36+00:00",
-      "source_count": 1,
-      "lead_image": "https://africanarguments.org/wp-content/uploads/2026/12/antananarivo_street-scaled.jpg",
-      "headline_es": "Madagascar se posiciona como nuevo punto de interés geopolítico internacional",
-      "plain_tldr": "la intervención de potencias globales e instituciones financieras en la política interna de Madagascar tras su cambio de gobierno.",
-      "summary_neutral": "Tras un cambio de autoridades a finales de 2025, Madagascar atrajo la atención internacional de Rusia, Estados Unidos, Francia, China y el Fondo Monetario Internacional. La isla, habitualmente reconocida por su vainilla y su fauna, experimenta una nueva centralidad en la disputa geopolítica.",
-      "key_points": [
-        "Madagascar cambió de gobernantes desde finales de 2025.",
-        "Potencias extranjeras y organismos internacionales establecieron presencia en el territorio insular.",
-        "La situación política interna del país suele mantenerse fuera de los grandes medios internacionales."
-      ],
-      "historical_context": "Históricamente marginada en los medios globales más allá de sus recursos naturales, la isla atraviesa recurrentes crisis de gobernabilidad aprovechadas por actores externos.",
-      "opposing_views": [
-        {
-          "label": "Interés de potencias",
-          "argument": "Buscan asegurar influencia estratégica y económica sobre los recursos de la isla."
+          "pct": 50
         },
         {
-          "label": "Población local",
-          "argument": "Los sectores que impulsaron la caída del régimen anterior siguen sin verse representados en el poder."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El artículo ofrece una mirada desde África que contrasta la escasa atención mediática tradicional con la intensa intervención de potencias extranjeras.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "sin_fines_de_lucro",
+          "type": "conglomerado_corporativo",
           "count": 1,
-          "pct": 100
+          "pct": 50
         }
       ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "pr_originality": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "africanarguments",
-          "source_name": "African Arguments",
-          "lang": "en",
-          "region": "africa",
-          "tier": 1,
-          "longform": true,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "Análisis panafricano de políticas públicas, ciudad, pensamiento y democracia",
-          "factuality": "high",
-          "ownership_type": "sin_fines_de_lucro",
-          "owner_detail": "Royal African Society / red de periodistas africanos",
-          "pr_risk": "bajo",
-          "original_title": "Madagascar: the new crossroads",
-          "snippet": "Russia, the United States, France, China and the IMF have all found a place on the island. The people who brought down the old regime have not. Madagascar rarely makes the news. Outsiders tend to know it for vanilla and lemurs, and its politics stay out of view. Yet since late 2025 the island has changed rulers, and Moscow, Washington, Paris, Beijing and int",
-          "body_excerpt": "",
-          "image_url": "https://africanarguments.org/wp-content/uploads/2026/12/antananarivo_street-scaled.jpg",
-          "url": "https://africanarguments.org/2026/12/madagascar-the-new-crossroads/?utm_source=rss&utm_medium=rss&utm_campaign=madagascar-the-new-crossroads",
-          "published_at": "2026-12-31T17:16:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-9556bb011c",
-      "topic": "gobiernos",
-      "subtopic": "Comercio internacional",
-      "region": "africa",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-31T16:19:15+00:00",
-      "source_count": 1,
-      "lead_image": "https://cdn.dailymaverick.co.za/i/2p3Z1sA5LBDkn-5Tt8l_UdnB9HY=/800x0/smart/filters:strip_exif()/file/attachments/orphans/Holly-agoa1_644256.jpg",
-      "headline_es": "Sudáfrica quedará excluida de los beneficios comerciales de la ley Agoa de EE.UU.",
-      "plain_tldr": "la exclusión de Sudáfrica de la ley Agoa de Estados Unidos y su impacto en la política comercial exterior.",
-      "summary_neutral": "A partir del nuevo año, Sudáfrica dejará de ser beneficiaria de la Ley de Crecimiento y Oportunidad para África (Agoa) de Estados Unidos. No obstante, especialistas señalan que esto no representa un colapso definitivo para el comercio y podría incentivar la diversificación de mercados del país africano.",
-      "key_points": [
-        "Sudáfrica pierde su estatus de beneficiaria en el programa Agoa estadounidense.",
-        "La medida entra en vigencia a partir de 2027.",
-        "El cambio comercial podría acelerar la búsqueda de nuevas opciones de intercambio para el país."
-      ],
-      "historical_context": "El acceso preferencial bajo el programa Agoa ha sido un pilar clave en las relaciones comerciales entre Estados Unidos y las naciones africanas subsaharianas durante años.",
-      "opposing_views": [
-        {
-          "label": "Perspectiva restrictiva",
-          "argument": "La pérdida de beneficios en Agoa contrae las exportaciones tradicionales hacia el mercado estadounidense."
-        },
-        {
-          "label": "Perspectiva diversificada",
-          "argument": "La exclusión obliga a Sudáfrica a expandir de manera urgente sus opciones comerciales globales."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El medio sudafricano analiza el impacto comercial local matizando el perjuicio y enfocándolo como un incentivo para la diversificación económica.",
-      "bias_breakdown": {
-        "left": 100,
-        "center": 0,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "pr_originality": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "dailymaverick",
-          "source_name": "Daily Maverick",
-          "lang": "en",
-          "region": "africa",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "lean_left",
-          "bias_source": "MBFC (Left-Center / High Factuality — periodismo investigativo sudafricano)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "Daily Maverick (independiente por membresías, Sudáfrica)",
-          "pr_risk": "bajo",
-          "original_title": "TRADE POLICY: SA loses its Agoa benefits in 2027, but the trade door is still open",
-          "snippet": "South Africa will start the new year excluded as a beneficiary of the US African Growth and Opportunity Act (Agoa). It is not necessarily a death knell for trade, and it could accelerate SA’s drive to expand its options.",
-          "body_excerpt": "",
-          "image_url": "https://cdn.dailymaverick.co.za/i/2p3Z1sA5LBDkn-5Tt8l_UdnB9HY=/800x0/smart/filters:strip_exif()/file/attachments/orphans/Holly-agoa1_644256.jpg",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-31-sa-loses-its-agoa-benefits-in-2027-but-the-trade-door-is-still-open/",
-          "published_at": "2026-12-31T16:19:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-2bf74533cb",
-      "topic": "gobiernos",
-      "subtopic": "Guerra Rusia-Ucrania",
-      "region": "europa",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-31T14:55:56+00:00",
-      "source_count": 1,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "headline_es": "Rusia y Ucrania realizan intercambio de prisioneros en medio de tregua de año nuevo",
-      "plain_tldr": "canjean cientos de prisioneros mientras se registra la muerte de un joven por un dron ruso en Járkov durante la tregua.",
-      "summary_neutral": "Rusia y Ucrania llevaron a cabo un intercambio de cientos de prisioneros en el marco de una tregua de 48 horas por el año nuevo. Sin embargo, la tregua se vio afectada por la muerte de un adolescente a causa de un ataque con un dron ruso en la ciudad ucraniana de Járkov, según informó el alcalde.",
-      "key_points": [
-        "Rusia y Ucrania realizaron un canje de cientos de prisioneros.",
-        "La tregua establecida tiene una duración prevista de 48 horas por el año nuevo.",
-        "Un adolescente murió en la ciudad ucraniana de Járkov por el impacto de un dron ruso.",
-        "El hecho fue reportado por las autoridades locales de Járkov durante el primer día de alto el fuego."
-      ],
-      "historical_context": "El conflicto armado entre Rusia y Ucrania se mantiene desde la invasión rusa de febrero de 2022, con recurrentes combates y esporádicos ceses al fuego que rara vez logran sostenerse a largo plazo.",
-      "opposing_views": [
-        {
-          "label": "Gobierno ucraniano",
-          "argument": "Denuncia ataques rusos y la muerte de civiles a pesar de la tregua vigente."
-        },
-        {
-          "label": "Gobierno ruso",
-          "argument": "Participa del canje de prisioneros en el marco del alto el fuego anunciado."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El medio británico enfatiza tanto la negociación humanitaria del canje de prisioneros como la violación de la tregua mediante el ataque letal en Járkov reportado por la intendencia local.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "estatal_publico",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
+      "factuality_summary": "Muy alta",
       "disciplinary_lenses": null,
       "pr_originality": null,
       "is_blindspot": false,
@@ -1794,77 +542,13 @@
           "ownership_type": "estatal_publico",
           "owner_detail": "British Broadcasting Corporation (Reino Unido)",
           "pr_risk": "bajo",
-          "original_title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-          "snippet": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+          "original_title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "snippet": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
           "body_excerpt": "",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T14:55:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-c0579a5ab4",
-      "topic": "gobiernos",
-      "subtopic": "Inmigración en UK",
-      "region": "america_norte",
-      "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-31T14:28:30+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Las llegadas de migrantes en botes pequeños al Reino Unido caen al nivel más bajo en seis años",
-      "plain_tldr": "la llegada de migrantes en embarcaciones pequeñas al Reino Unido alcanza su menor registro en un sexenio.",
-      "summary_neutral": "El gobierno del Reino Unido informó que las llegadas de migrantes en botes pequeños a través del canal disminuyeron hasta alcanzar su nivel más bajo en los últimos seis años.",
-      "key_points": [
-        "El registro de llegadas de migrantes en botes pequeños descendió considerablemente.",
-        "La cifra actual marca el nivel más bajo registrado en los últimos seis años.",
-        "La información fue comunicada oficialmente por el gobierno británico."
-      ],
-      "historical_context": "La llegada de migrantes en embarcaciones pequeñas a través del canal de la Mancha ha sido un tema central de debate político y de seguridad en el Reino Unido durante sucesivas administraciones.",
-      "opposing_views": [
-        {
-          "label": "Gobierno británico",
-          "argument": "Destaca la baja en las cifras como un resultado positivo de sus políticas migratorias."
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T23:49:15+00:00"
         },
-        {
-          "label": "Organizaciones sociales",
-          "argument": "Suelen cuestionar las restricciones severas y exigen vías seguras para los solicitantes de asilo."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El reporte se limita a replicar la comunicación oficial del gobierno británico sobre las estadísticas de ingreso de migrantes sin contraponer otras fuentes estadísticas.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Muy alta",
-      "disciplinary_lenses": null,
-      "pr_originality": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
         {
           "source_id": "reuters-gn",
           "source_name": "Reuters (Global)",
@@ -1879,47 +563,48 @@
           "ownership_type": "conglomerado_corporativo",
           "owner_detail": "Thomson Reuters Corporation",
           "pr_risk": "bajo",
-          "original_title": "Small boat migrant arrivals in UK fall to six-year low, government says - Reuters",
-          "snippet": "Small boat migrant arrivals in UK fall to six-year low, government says Reuters",
+          "original_title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
+          "snippet": "Trump urges federal probes using Cold War-era law that outlawed Communist Party Reuters",
           "body_excerpt": "",
           "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmQ2UzVrYXc2bU1iM1V3M0lKU0xsZnZ0NExLTjJIWnFIa284UVluNWp6X09zYkQxa1FGYTlVVWx0TkQ3Tm83UlhNZUVzZXdEQmd1N01IS3I5bHdPMjRDLXF5czlvMVBDaFJoUFQtQ0tFTEs5dVBwSE9iR1J1cjdsSkhrMWxGeHJuOWozR3ZEamZicV9yalBNZFh4SGRENjJYQ2plWG5aUVUwdw?oc=5",
-          "published_at": "2026-12-31T14:28:30+00:00"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+          "published_at": "2027-01-01T00:47:09+00:00"
         }
       ]
     },
     {
-      "id": "st-13186f7513",
+      "id": "st-c687b297b6",
       "topic": "argentina",
-      "subtopic": "Auditoría en CONICET",
+      "subtopic": "Universidad y ciencia",
       "region": "america_sur",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-30T16:02:08+00:00",
+      "published_at": "2026-12-31T20:07:48+00:00",
       "source_count": 1,
       "lead_image": "",
-      "headline_es": "Detectan que la gran mayoría de las investigaciones del CONICET tienen un fin claro según auditoría",
-      "plain_tldr": "una auditoría impulsada por el gobierno sobre el CONICET señala que casi la totalidad de los estudios poseen un objetivo definido.",
-      "summary_neutral": "El auditor designado por el gobierno de Javier Milei para revisar el CONICET detectó que el 99,98% de las investigaciones científicas cuentan con un fin claro, según consignó el portal Periferia.",
+      "headline_es": "La Universidad de Buenos Aires lanza una cátedra abierta en honor a Jorge Luis Borges",
+      "plain_tldr": "el regreso simbólico del escritor a la facultad donde ejerció la docencia.",
+      "summary_neutral": "La Universidad de Buenos Aires dispuso la apertura de una cátedra abierta orientada a lectores y abierta a la comunidad en la facultad donde enseñó Jorge Luis Borges. La iniciativa busca recuperar el vínculo institucional con la obra y el legado pedagógico del autor.",
       "key_points": [
-        "El relevamiento fue encargado para auditar el funcionamiento del CONICET.",
-        "El análisis determinó que el 99,98% de los trabajos tienen un propósito definido.",
-        "El reporte fue difundido a través de medios especializados en ciencia y política argentina."
+        "La UBA creó un espacio académico abierto dedicado a la figura de Jorge Luis Borges.",
+        "La propuesta se dictará en la misma unidad académica donde el escritor impartió clases.",
+        "Está dirigida principalmente a lectores interesados en profundizar en su obra literaria.",
+        "La iniciativa rescata el rol histórico del autor en la docencia universitaria."
       ],
-      "historical_context": "El CONICET ha sido blanco constante de cuestionamientos y recortes presupuestarios por parte de la administración nacional actual, que puso bajo revisión el rol y la utilidad de los organismos científicos estatales.",
+      "historical_context": "Jorge Luis Borges mantuvo una histórica vinculación con la docencia y la vida académica argentina durante el siglo XX.",
       "opposing_views": [
         {
-          "label": "Gobierno y auditores",
-          "argument": "Justifican la necesidad de revisar los gastos y la utilidad de las investigaciones del organismo."
+          "label": "Perfil cultural",
+          "argument": "Valora la apertura institucional para acercar la literatura clásica al público general."
         },
         {
-          "label": "Comunidad científica",
-          "argument": "Defienden la relevancia y el impacto estratégico de la ciencia básica y aplicada frente al ajuste."
+          "label": "Perfil académico",
+          "argument": "Exige rigurosidad teórica en el abordaje institucional del legado del autor."
         }
       ],
       "key_quotes": [],
-      "framing_comparison": "El medio destaca los resultados cuantitativos de la auditoría oficial para contrastar con las sospechas previas del oficialismo sobre la utilidad del organismo científico.",
+      "framing_comparison": "Los reportes locales destacan la dimensión cultural del retorno simbólico del autor a la institución educativa.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -1945,10 +630,17 @@
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
+      "thread_label": "Cátedra Borges en la UBA",
+      "thread_day_span": 3,
+      "thread_update_note": "Se formalizó institucionalmente el lanzamiento de la cátedra abierta en honor a Jorge Luis Borges en la Facultad de Filosofía y Letras.",
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "headline": "Jorge Luis Borges regresa a la Universidad de Buenos Aires con una cátedra libre",
+          "summary": "apertura de una cátedra libre sobre Borges abierta al público en la UBA",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFBrZXhCTmtKRjhaXzdLQUY2MzdYbE4wb3A2TWZRVmVoZjlCa3VZMUMxVzFGd2pJOENqOEV1cWZOYnd6elRLY0oxb19DcXhFbDFicVNUdmhFY1MyRHR0Q2R0eGZoWXhGd1RMNEpleGpvaXYzZnI1dDgwaDNGTVRqS2xuSXhZZW85V1R5RS01X3BPM0F2dmloSHFuRktPNjJObmtQNTY0Xy1tTzE3bFZ4SGVfbjBSNmhOalJMcWNOWmxkYnppS3F4em5CLV8?oc=5"
+        }
+      ],
       "articles": [
         {
           "source_id": "cultura-uni-ar",
@@ -1964,267 +656,12 @@
           "ownership_type": "editorial_especializada",
           "owner_detail": "Agregación verificada de medios argentinos",
           "pr_risk": "bajo",
-          "original_title": "El tuitero que mandó Milei a \"auditar\" el CONICET detectó que el 99,98% de las investigaciones tienen un fin claro - https://periferia.com.ar/",
-          "snippet": "El tuitero que mandó Milei a \"auditar\" el CONICET detectó que el 99,98% de las investigaciones tienen un fin claro https://periferia.com.ar/",
+          "original_title": "Borges vuelve a la facultad donde enseñó: la UBA brindará una cátedra abierta para los lectores - Diario Río Negro",
+          "snippet": "Borges vuelve a la facultad donde enseñó: la UBA brindará una cátedra abierta para los lectores Diario Río Negro",
           "body_excerpt": "",
           "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2dCY0JLUUU0RzVIUVM5VThVd2hLYlRMSFQtU1IzMk54LTVxemtFMjZ2eHpSTDlET0taZDBfb3NqSlJLWXloWVNhbXlkYTVkdWNNR3E1a3JSUG5LRjlra3dKLWRGRjRnQ3dpNkdJbFphX2I2eHRieXBwNEhLVUQ3ajA5Qld0UHZXM0JWWU9YdVVMVTZUeWhHb2IyQWF4bDlpdWtVUGhNRG9xaWZqWk50OFZIcXlZYXVSaVZrYTVvbVp1UTZQMjFOdXcyeS1aMHYtRko3N2pMOHc1OEstM3ZiS1B1TnotUnRtM0V5MQ?oc=5",
-          "published_at": "2026-12-30T16:02:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-41aebb51c8",
-      "topic": "argentina",
-      "subtopic": "Comunidad científica",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-30T05:39:00+00:00",
-      "source_count": 1,
-      "lead_image": "",
-      "headline_es": "Señalan complacencia de la comunidad científica frente al deterioro del sistema en el CONICET",
-      "plain_tldr": "un análisis sostiene que el CONICET sufre por la pasividad de sus propios investigadores ante la crisis del sector.",
-      "summary_neutral": "Un análisis publicado por Infobae plantea que el CONICET se ha convertido en víctima de la complacencia de la propia comunidad científica frente al deterioro general del sistema de ciencia y tecnología.",
-      "key_points": [
-        "Se cuestiona la actitud de los propios científicos ante el retroceso del sistema.",
-        "El informe apunta a una falta de reacción corporativa o gremial efectiva.",
-        "El debate se da en un contexto de fuerte tensión presupuestaria para el sector."
-      ],
-      "historical_context": "Las tensiones entre el Ejecutivo nacional y el sector científico argentino se profundizaron con la caída del presupuesto educativo y de investigación tras la asunción de la actual gestión.",
-      "opposing_views": [
-        {
-          "label": "Críticos del sector",
-          "argument": "Afirman que los científicos no defendieron adecuadamente la estructura del sistema ante las reformas."
-        },
-        {
-          "label": "Investigadores y gremios",
-          "argument": "Rechazan el diagnóstico y señalan que han protagonizado numerosas protestas y paros en defensa del organismo."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El enfoque del artículo pone el foco en una supuesta autocrítica o responsabilidad interna del sector científico, alejándose de la confrontación directa con el Ejecutivo.",
-      "bias_breakdown": {
-        "left": 0,
-        "center": 100,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "editorial_especializada",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "pr_originality": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "cultura-uni-ar",
-          "source_name": "Universidad, Ciencia y Cultura AR/BA",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "center",
-          "bias_source": "Cobertura cruzada de universidad pública, ciencia, exhibiciones y cultura en Argentina y CABA",
-          "factuality": "high",
-          "ownership_type": "editorial_especializada",
-          "owner_detail": "Agregación verificada de medios argentinos",
-          "pr_risk": "bajo",
-          "original_title": "El Conicet, víctima de la complacencia de la propia comunidad científica frente al deterioro del sistema - Infobae",
-          "snippet": "El Conicet, víctima de la complacencia de la propia comunidad científica frente al deterioro del sistema Infobae",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hPVUw5Sk5haUdRT0Z4MlRvN012Q0phaHdaZS1tcE1qNl9Qd2VpbnN2TGUzRnhaaXhRTHZiOTZTQm9SZF9UNEt0VF9tdmdQdW1oOXMxT1dhc2hUQUdUTmxjVkFia0ZERGtMeXJkWTVuUjlHdzhkMnVBWG90UEctZ2U0MVktXzJVUFFSdUNHRXVaRlFONk1aaUdmXzJTWVlOb0dkRGJibVVyV3NzRnRQRGFUVWhtRFVOTDFaTG1VUFFqOFhkTDFHb1FFWHRoT3JYM2o5VjhLQWk0dndsb3pIStIB-wFBVV95cUxNdUVyak9aeUNFbGVyMG56eGdDWi0wbnhsckxXZlIwTk02U2NnQTlJWGlFMXJHVG04UmhOYmUzcmNJblVEUWswTWlpSnJnU0dCSFVsR1JPYThzUkZrZEpfT2N3enV4Y3RDNTViakZwd2d1eDE1d0F6WGNmSmNab0h4UU5VZ2NOUlpKb2NVNXR4Tl9uTmozdVRnV0RPekFKQnVCYlNia2t4c0dlQ1JNdG1SQzhucUFjcE8wSDdXU1Y4WlpJWkJTZnYxVk5MdmJ1cm45Rk5tT28tcjFJOUFrbExQMHRxY1pOQnJnUTRHUU1LLWZfQ1U0X3ZsRUxUcw?oc=5",
-          "published_at": "2026-12-30T05:39:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-c4ee2114b7",
-      "topic": "argentina",
-      "subtopic": "Cierre de año político",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-31T17:26:03+00:00",
-      "source_count": 1,
-      "lead_image": "https://static.eldiario.es/clip/44f3ae95-681b-4faa-993c-da5b2c805246_16-9-discover-aspect-ratio_default_1155209.jpg",
-      "headline_es": "Kicillof cuestiona el rumbo económico del Gobierno nacional y defiende el rol del Estado",
-      "plain_tldr": "el gobernador bonaerense cerró el año con críticas a la gestión de Milei y una fuerte reivindicación de las políticas estatales.",
-      "summary_neutral": "El gobernador de la provincia de Buenos Aires, Axel Kicillof, cerró el año político con un mensaje en el que cuestionó severamente el rumbo económico y político del Gobierno nacional, al tiempo que reafirmó la importancia y el rol central del Estado.",
-      "key_points": [
-        "Axel Kicillof realizó un balance crítico del año frente al Ejecutivo nacional.",
-        "Enfatizó la necesidad de mantener un Estado presente frente a las políticas de ajuste.",
-        "El posicionamiento se da en el marco de la puja política entre la provincia y la Casa Rosada."
-      ],
-      "historical_context": "La provincia de Buenos Aires se consolidó como el principal bastión opositor y polo de resistencia institucional contra las medidas de desregulación y achicamiento estatal impulsadas por la administración de Javier Milei.",
-      "opposing_views": [
-        {
-          "label": "Axel Kicillof",
-          "argument": "Reclama un rol activo del Estado para proteger a los sectores afectados por el ajuste nacional."
-        },
-        {
-          "label": "Gobierno nacional",
-          "argument": "Sostiene que el ajuste fiscal y la reducción del Estado son indispensables para ordenar la macroeconomía."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El medio opositor destaca la postura de Kicillof como referente de la resistencia política al oficialismo nacional, contrastando modelos de gestión.",
-      "bias_breakdown": {
-        "left": 100,
-        "center": 0,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "pr_originality": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "eldiarioar",
-          "source_name": "elDiarioAR",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_left",
-          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
-          "pr_risk": "bajo",
-          "original_title": "Kicillof cerró el año con un mensaje en defensa del Estado y críticas al rumbo del Gobierno nacional",
-          "snippet": "El gobernador bonaerense reivindicó su gestión frente al ajuste de la administración de Javier Milei y planteó la necesidad de construir una alternativa política de cara a las elecciones de 2027. El gobernador de la provincia de Buenos Aires, Axel Kicillof , despidió 2026 con un mensaje en el que defendió el rol del Estado, reivindicó las políticas de su adm",
-          "body_excerpt": "Por favor, actualiza tus datos de pago para que podamos renovar tu suscripción y sigas siendo socia/o de elDiario.es. Tu tarjeta caduca el . Te seguimos necesitando, . Parece que tuviste problemas para darte de alta como socio/a en elDiario.es. Termina el proceso en solo unos minutos. Te necesitamos más que nunca. Tus datos de pago son erróneos o incompletos. Actualiza tus datos para renovar la cuota y no causar baja como socio/a de elDiario.es",
-          "image_url": "https://static.eldiario.es/clip/44f3ae95-681b-4faa-993c-da5b2c805246_16-9-discover-aspect-ratio_default_1155209.jpg",
-          "url": "https://www.eldiarioar.com/politica/kicillof-cerro-ano-mensaje-defensa-criticas-rumbo-gobierno-nacional_1_13768711.html",
-          "published_at": "2026-12-31T17:26:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": "st-8686755271",
-      "topic": "argentina",
-      "subtopic": "Alineamientos políticos",
-      "region": "america_sur",
-      "geo_coverage": "Voces locales de la región",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-31T08:39:02+00:00",
-      "source_count": 1,
-      "lead_image": "https://static.eldiario.es/clip/6fd16509-efcc-4748-98f2-0b265eb6bf40_16-9-discover-aspect-ratio_default_0.jpg",
-      "headline_es": "Bullrich y Villarruel preparan el terreno político a la espera de un desgaste de la gestión Milei",
-      "plain_tldr": "la vicepresidenta y otros dirigentes configuran estrategias y lanzan guiños políticos de cara al futuro.",
-      "summary_neutral": "La vicepresidenta Victoria Villarruel rompió un silencio de dos años con una entrevista y finalizó el año preparando el terreno para una posible candidatura, mientras otros sectores evalúan escenarios ante un eventual desgaste del Gobierno nacional.",
-      "key_points": [
-        "Victoria Villarruel retomó las apariciones públicas con una entrevista tras dos años de perfil bajo.",
-        "La vicepresidenta realizó guiños al peronismo de derecha y prepara definiciones políticas para febrero.",
-        "Diferentes actores políticos observan el escenario a la espera de que posibles tensiones en la gestión oficial abran oportunidades electorales."
-      ],
-      "historical_context": "Las diferencias internas dentro de la coalición gobernante y los armados alternativos comenzaron a tomar volumen hacia finales del período, con funcionarios y legisladores que buscan marcar autonomía de la conducción central.",
-      "opposing_views": [
-        {
-          "label": "Entorno de Villarruel",
-          "argument": "Construye una base política propia y explora alianzas al margen de la estructura pura de La Libertad Avanza."
-        },
-        {
-          "label": "Núcleo duro oficialista",
-          "argument": "Mantiene la disciplina partidaria y desestima fisuras internas en el rumbo de la administración."
-        }
-      ],
-      "key_quotes": [],
-      "framing_comparison": "El artículo analiza los movimientos tácticos de figuras del oficialismo y aliados distanciados, interpretándolos como especulaciones de cara a una reconfiguración del mapa político.",
-      "bias_breakdown": {
-        "left": 100,
-        "center": 0,
-        "right": 0,
-        "counts": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        }
-      },
-      "ownership_breakdown": [
-        {
-          "type": "independiente",
-          "count": 1,
-          "pct": 100
-        }
-      ],
-      "factuality_summary": "Alta",
-      "disciplinary_lenses": null,
-      "pr_originality": null,
-      "is_blindspot": false,
-      "blindspot_side": null,
-      "blindspot_reason": "",
-      "thread_label": "",
-      "thread_day_span": 0,
-      "thread_update_note": "",
-      "timeline": [],
-      "articles": [
-        {
-          "source_id": "eldiarioar",
-          "source_name": "elDiarioAR",
-          "lang": "es",
-          "region": "america_sur",
-          "tier": 1,
-          "longform": false,
-          "topic": "argentina",
-          "bias": "lean_left",
-          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
-          "factuality": "high",
-          "ownership_type": "independiente",
-          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
-          "pr_risk": "bajo",
-          "original_title": "Plan B: Bullrich y Villarruel, a la espera de que el desgaste de Milei les abra una oportunidad",
-          "snippet": "La vice lanza guiños al peronismo de derecha y finaliza el 2026 rompiendo el silencio con una entrevista luego de dos años. La senadora, después de autonomizarse del Gobierno, definirá su futuro en febrero. Victoria Villarruel terminó el año preparando el terreno para una candidatura. Después de años de silencio, mandando mensajes encriptados a través de sus",
-          "body_excerpt": "",
-          "image_url": "https://static.eldiario.es/clip/6fd16509-efcc-4748-98f2-0b265eb6bf40_16-9-discover-aspect-ratio_default_0.jpg",
-          "url": "https://www.eldiarioar.com/politica/plan-b-bullrich-villarruel-espera-desgaste-milei-les-abra-oportunidad_1_13767642.html",
-          "published_at": "2026-12-31T08:39:02+00:00"
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcG8tY1JiclF2RDZzeW5KQkxPNnZUNkw2WHpfS2thSWNITnFGUnlVcFZLQXZzSWR1S3RsUEtud2RVSGxpLUJya1pOM0NmeGNEOVdKYzlVdGZ3d2l5MzlFS3NZbGVPeTQ4Ti1VMm4xOHNfcWh3UnI0LVU2aTJ2ODFyU1l0YjZ5aUpFQnQ1T1ZpMVZURThTeWIzcDFUelpoUjNNa3pkeFoxYzFFTm5jckZhdVpCbExyOFI4a2IzQ0lXMEJwMmlvb2JXT09DVFNnNW5OMk14NHZ30gHeAUFVX3lxTE1zdWtlcnZOUWVZdkFHRFVFVGw0b3d2b3Nab1B2Vzhqbk13eERXNUFJMmNkX0pPbjUzZF95VWROT1ZqTXN5c1lFdkNlRWgtRmI3dm9XV1FMSHFEVHptZ2N5bkxQVERvelRGNnF0eU1EOGxRV1MwVzFBWjlCc0c2NUFfSFd3NG5Tb0hnVkVRZXVadlRRblJzWlo1ZjJDbnFScWplV3BzX0tUczFSWTRRbWRiX1NqRTcya2RUQVVOejhYYzlNbXBCZ2RhbW1yd3VVcURPLUszUGtOYXNZc1U4Zw?oc=5",
+          "published_at": "2026-12-31T20:07:48+00:00"
         }
       ]
     }
@@ -2261,7 +698,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 2,
+      "articles_fetched": 1,
       "error": ""
     },
     {
@@ -2349,7 +786,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 5,
+      "articles_fetched": 8,
       "error": ""
     },
     {
@@ -2541,9 +978,9 @@
       "owner_detail": "magCulture (Londres, independiente)",
       "factuality": "very_high",
       "pr_risk": "bajo",
-      "status": "error",
+      "status": "empty",
       "articles_fetched": 0,
-      "error": "403 Client Error: Forbidden for url: https://magculture.com/blogs/journal.atom"
+      "error": ""
     },
     {
       "id": "axismag",
@@ -2715,7 +1152,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 4,
+      "articles_fetched": 7,
       "error": ""
     },
     {
@@ -3206,7 +1643,7 @@
       "factuality": "mixed_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 5,
+      "articles_fetched": 3,
       "error": ""
     },
     {
@@ -3311,7 +1748,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 9,
+      "articles_fetched": 6,
       "error": ""
     },
     {
@@ -3346,7 +1783,7 @@
       "factuality": "mixed_high",
       "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 6,
+      "articles_fetched": 8,
       "error": ""
     },
     {
@@ -3381,7 +1818,7 @@
       "factuality": "mixed_high",
       "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 13,
+      "articles_fetched": 14,
       "error": ""
     },
     {
@@ -3415,7 +1852,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 7,
+      "articles_fetched": 6,
       "error": ""
     },
     {

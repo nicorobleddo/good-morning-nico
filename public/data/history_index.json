@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-31T18:03:18.642524+00:00",
+  "updated_at": "2027-01-01T02:01:25.811998+00:00",
   "window_days": 30,
   "entries": [
     {
@@ -758,19 +758,6 @@
       ]
     },
     {
-      "id": "st-f9a7f71851",
-      "date": "2026-12-30",
-      "topic": "diseno",
-      "subtopic": "Exhibiciones",
-      "region": "asia_oriental",
-      "headline": "Balance y evolución del diseño contemporáneo en la feria Design Shanghai 2026",
-      "tldr": "la decimotercera edición de la feria Design Shanghai y su evolución en el contexto actual.",
-      "url": "https://www.axismag.jp/posts/2026/12/735628.html",
-      "sources": [
-        "AXIS Web Magazine"
-      ]
-    },
-    {
       "id": "st-8d10023f33",
       "date": "2026-12-30",
       "topic": "arquitectura",
@@ -872,19 +859,6 @@
       "url": "https://ethic.es/entrevista-kyle-chayka-gusto",
       "sources": [
         "Ethic"
-      ]
-    },
-    {
-      "id": "st-6ac062cd37",
-      "date": "2026-12-30",
-      "topic": "filosofia",
-      "subtopic": "Política y Sociedad",
-      "region": "europa",
-      "headline": "Un recorrido por los acontecimientos políticos y sociales destacados del año 2026",
-      "tldr": "un balance de los hechos políticos y sociales más relevantes ocurridos durante el año 2026.",
-      "url": "https://theconversation.com/politica-y-sociedad-2026-un-ano-que-no-se-entiende-con-un-solo-clic-299412",
-      "sources": [
-        "The Conversation (ES)"
       ]
     },
     {
@@ -1158,6 +1132,34 @@
       "url": "https://www.eldiarioar.com/economia/dolar-blue-lijo-cito-indagatoria-piccirillo-migueles-napoli-vallejo-75-personas-maniobras-us-343-millones_1_13766478.html",
       "sources": [
         "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-f9a7f71851",
+      "date": "2026-12-31",
+      "topic": "diseno",
+      "subtopic": "Exhibiciones",
+      "region": "asia_oriental",
+      "headline": "Diseño en Asia y nuevas instalaciones artísticas marcan la agenda internacional",
+      "tldr": "la evolución de la escena de diseño en Shanghái y una intervención lumínica inspirada en bolsos en Hong Kong.",
+      "url": "https://www.axismag.jp/posts/2026/12/735628.html",
+      "sources": [
+        "AXIS Web Magazine",
+        "Designboom"
+      ]
+    },
+    {
+      "id": "st-6ac062cd37",
+      "date": "2026-12-31",
+      "topic": "filosofia",
+      "subtopic": "Crítica social",
+      "region": "europa",
+      "headline": "Fundación Adecco impulsa una campaña para visibilizar la diversidad laboral",
+      "tldr": "las barreras y prejuicios que dificultan la inclusión de personas con discapacidad en los empleos.",
+      "url": "https://theconversation.com/politica-y-sociedad-2026-un-ano-que-no-se-entiende-con-un-solo-clic-299412",
+      "sources": [
+        "The Conversation (ES)",
+        "Ethic"
       ]
     },
     {
@@ -1470,6 +1472,59 @@
       "url": "https://www.eldiarioar.com/politica/plan-b-bullrich-villarruel-espera-desgaste-milei-les-abra-oportunidad_1_13767642.html",
       "sources": [
         "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-dd491b0c1b",
+      "date": "2026-12-31",
+      "topic": "arquitectura",
+      "subtopic": "Concursos",
+      "region": "america_norte",
+      "headline": "Bustler destaca los diez concursos de arquitectura y diseño más populares de 2026",
+      "tldr": "un repaso de los desafíos internacionales y conceptos experimentales que atrajeron más atención durante el año.",
+      "url": "https://bustler.net/news/11263/bustler-s-top-10-architecture-design-competitions-of-2026",
+      "sources": [
+        "Bustler (Concursos)"
+      ]
+    },
+    {
+      "id": "st-d32ff068f2",
+      "date": "2026-12-31",
+      "topic": "ia",
+      "subtopic": "Flujos de trabajo",
+      "region": "america_norte",
+      "headline": "Simon Willison rescata una reflexión sobre la importancia de reconocer el trabajo ajeno",
+      "tldr": "una resolución personal para enviar agradecimientos a creadores de contenidos y obras inspiradoras.",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "sources": [
+        "Simon Willison's Weblog"
+      ]
+    },
+    {
+      "id": "st-c06e39a67a",
+      "date": "2026-12-31",
+      "topic": "gobiernos",
+      "subtopic": "Geopolítica",
+      "region": "america_norte",
+      "headline": "Trump eleva aranceles automotrices a Canadá y promueve investigaciones federales",
+      "tldr": "la escalada comercial en Norteamérica y el uso de normativas de la Guerra Fría.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "BBC News (World)",
+        "Reuters (Global)"
+      ]
+    },
+    {
+      "id": "st-c687b297b6",
+      "date": "2026-12-31",
+      "topic": "argentina",
+      "subtopic": "Universidad y ciencia",
+      "region": "america_sur",
+      "headline": "La Universidad de Buenos Aires lanza una cátedra abierta en honor a Jorge Luis Borges",
+      "tldr": "el regreso simbólico del escritor a la facultad donde ejerció la docencia.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcG8tY1JiclF2RDZzeW5KQkxPNnZUNkw2WHpfS2thSWNITnFGUnlVcFZLQXZzSWR1S3RsUEtud2RVSGxpLUJya1pOM0NmeGNEOVdKYzlVdGZ3d2l5MzlFS3NZbGVPeTQ4Ti1VMm4xOHNfcWh3UnI0LVU2aTJ2ODFyU1l0YjZ5aUpFQnQ1T1ZpMVZURThTeWIzcDFUelpoUjNNa3pkeFoxYzFFTm5jckZhdVpCbExyOFI4a2IzQ0lXMEJwMmlvb2JXT09DVFNnNW5OMk14NHZ30gHeAUFVX3lxTE1zdWtlcnZOUWVZdkFHRFVFVGw0b3d2b3Nab1B2Vzhqbk13eERXNUFJMmNkX0pPbjUzZF95VWROT1ZqTXN5c1lFdkNlRWgtRmI3dm9XV1FMSHFEVHptZ2N5bkxQVERvelRGNnF0eU1EOGxRV1MwVzFBWjlCc0c2NUFfSFd3NG5Tb0hnVkVRZXVadlRRblJzWlo1ZjJDbnFScWplV3BzX0tUczFSWTRRbWRiX1NqRTcya2RUQVVOejhYYzlNbXBCZ2RhbW1yd3VVcURPLUszUGtOYXNZc1U4Zw?oc=5",
+      "sources": [
+        "Universidad, Ciencia y Cultura AR/BA"
       ]
     }
   ]

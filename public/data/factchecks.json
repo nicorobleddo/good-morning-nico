@@ -1,10 +1,28 @@
 {
-  "generated_at": "2026-12-31T18:03:25.438408+00:00",
+  "generated_at": "2027-01-01T02:01:29.842534+00:00",
   "region": "Argentina / Buenos Aires",
   "methodology": "Ventana móvil de las 10 desinformaciones activas más recientes verificadas exclusivamente por organizaciones con metodología IFCN (Chequeado, AFP Factual, Reverso) vía Google Fact Check API (estándar ClaimReview).",
   "collection_mode": "verifier_rss_fallback",
   "count": 10,
   "items": [
+    {
+      "claim": "El video que compartió Gerardo Zamora de Javier Milei bailando en Estados Unidos es de marzo de 2026",
+      "headline": "El video que compartió Gerardo Zamora de Javier Milei bailando en Estados Unidos es de marzo de 2026",
+      "claimant": "Contenido viral en redes / discurso público",
+      "verdict": "FALSO",
+      "verdict_raw": "FALSO",
+      "verifier": "Chequeado",
+      "verifier_site": "chequeado.com",
+      "scope": "Argentina",
+      "channel": "Redes sociales / Web",
+      "review_date": "2026-12-31T19:38:28+00:00",
+      "claim_date": "2026-12-31T19:38:28+00:00",
+      "explanation": "Es falso que el video de Javier Milei bailando en Estados Unidos sea de marzo de 2026.",
+      "url": "https://chequeado.com/ultimas-noticias/el-video-que-compartio-gerardo-zamora-de-javier-milei-bailando-en-estados-unidos-es-de-marzo-de-2026/",
+      "source_method": "chequeado_rss_direct",
+      "rank": 1,
+      "id": "fc-01"
+    },
     {
       "claim": "En esta fotografía no aparece el padre de la presidenta del Congreso de Diputados de España junto al dictador argentino Videla",
       "headline": "En esta fotografía no aparece el padre de la presidenta del Congreso de Diputados de España junto al dictador argentino Videla",
@@ -17,11 +35,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-30T20:46:43+00:00",
       "claim_date": "2026-12-30T20:46:43+00:00",
-      "explanation": "La afirmación es falsa porque en la fotografía sí aparece el padre de la presidenta del Congreso de Diputados de España junto al dictador argentino Videla.",
+      "explanation": "Es falso que en la fotografía no aparezca el padre de la presidenta del Congreso de Diputados de España junto a Videla.",
       "url": "https://chequeado.com/ultimas-noticias/en-esta-fotografia-no-aparece-el-padre-de-la-presidenta-del-congreso-de-diputados-de-espana-junto-al-dictador-argentino-videla/",
       "source_method": "chequeado_rss_direct",
-      "rank": 1,
-      "id": "fc-01"
+      "rank": 2,
+      "id": "fc-02"
     },
     {
       "claim": "Video de una pareja aferrada a una ventana en una inundación fue grabado en Ecuador, no en Argentina",
@@ -35,11 +53,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-24T19:34:44+00:00",
       "claim_date": "2026-12-24T19:34:44+00:00",
-      "explanation": "El contenido es engañoso ya que el video de la pareja aferrada a la ventana durante una inundación fue grabado en Ecuador y no en Argentina.",
+      "explanation": "El video de la pareja aferrada a la ventana en una inundación es engañoso porque fue grabado en Ecuador y no en Argentina.",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95X2VuRHZxTzRiV1JMZi03YURVb2xkOG5KeWtHc3pTUi10R3Fxd0tJcUprQUEwRGE0WkJEcWlHOWZNWUR6RmR3SEwzSGJBTjliSmRJOEVR?oc=5",
       "source_method": "verifier_rss_fallback",
-      "rank": 2,
-      "id": "fc-02"
+      "rank": 3,
+      "id": "fc-03"
     },
     {
       "claim": "Video de una playa contaminada en Argentina circula erróneamente como si fuera un desastre minero en Chile",
@@ -53,11 +71,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-24T17:29:44+00:00",
       "claim_date": "2026-12-24T17:29:44+00:00",
-      "explanation": "La afirmación resulta engañosa porque el registro de la playa contaminada en Argentina circula erróneamente atribuyéndose a un desastre minero en Chile.",
+      "explanation": "Resulta engañoso que un video de una playa contaminada en Argentina circule como si fuera un desastre minero en Chile.",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tazdPYlA1a1ZRSkt6WkZZbkI5SGl6RTYwaHJpTnRtT0U0NUJCSTFQdUM2cU81QXNySXctam45ZkpJaGZEa2pIZzZRc1o2Z2t2WHdiMUFR?oc=5",
       "source_method": "verifier_rss_fallback",
-      "rank": 3,
-      "id": "fc-03"
+      "rank": 4,
+      "id": "fc-04"
     },
     {
       "claim": "Un video de las inundaciones en Paraguay por El Niño circula como si fuera el Litoral argentino",
@@ -71,11 +89,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-22T19:58:55+00:00",
       "claim_date": "2026-12-22T19:58:55+00:00",
-      "explanation": "Es engañoso porque se difunde una grabación de las inundaciones ocurridas en Paraguay a causa del fenómeno de El Niño haciéndola pasar por el Litoral argentino.",
+      "explanation": "Es engañoso porque el video corresponde a inundaciones en Paraguay por El Niño y circula erróneamente como si fuera el Litoral argentino.",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tZkx5YUVZUWVyTFhpbUwzWFc5dFMtbjFic1NrUGY3YUc2ZERnQmpDUWxFU09WcDlUVVFERWtOZUJLZXJ5VVlYNGJCQ280YzY5TW9SUjRR?oc=5",
       "source_method": "verifier_rss_fallback",
-      "rank": 4,
-      "id": "fc-04"
+      "rank": 5,
+      "id": "fc-05"
     },
     {
       "claim": "Milei compartió un video en un supermercado y en redes señalan que fue un intento de saqueo: qué pasó realmente",
@@ -89,11 +107,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-21T21:13:53+00:00",
       "claim_date": "2026-12-21T21:13:53+00:00",
-      "explanation": "La afirmación es falsa porque el video compartido por Milei sobre un supermercado no corresponde a un intento de saqueo como se señaló en las redes.",
+      "explanation": "Es falso que el video en un supermercado compartido por Milei se trate de un intento de saqueo.",
       "url": "https://chequeado.com/ultimas-noticias/milei-compartio-un-video-en-un-supermercado-y-en-redes-senalan-que-fue-un-intento-de-saqueo-que-paso-realmente/",
       "source_method": "chequeado_rss_direct",
-      "rank": 5,
-      "id": "fc-05"
+      "rank": 6,
+      "id": "fc-06"
     },
     {
       "claim": "Es falso que Milei dijo: “Si no me dejan gobernar, renuncio”",
@@ -107,11 +125,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-19T20:47:28+00:00",
       "claim_date": "2026-12-19T20:47:28+00:00",
-      "explanation": "Es falso que Javier Milei haya pronunciado la frase sobre renunciar si no lo dejan gobernar.",
+      "explanation": "Es falso que Javier Milei haya pronunciado la frase \"Si no me dejan gobernar, renuncio\".",
       "url": "https://chequeado.com/ultimas-noticias/es-falso-que-milei-dijo-si-no-me-dejan-gobernar-renuncio/",
       "source_method": "chequeado_rss_direct",
-      "rank": 6,
-      "id": "fc-06"
+      "rank": 7,
+      "id": "fc-07"
     },
     {
       "claim": "Es falso que María Becerra dijo: “Me da tristeza ver a los argentinos en las plazas cazando palomas para comer”",
@@ -125,11 +143,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-17T18:54:47+00:00",
       "claim_date": "2026-12-17T18:54:47+00:00",
-      "explanation": "La declaración atribuida a María Becerra sobre ver a argentinos cazando palomas para comer es completamente falsa.",
+      "explanation": "Es falso que la cantante María Becerra haya dicho que le da tristeza ver a los argentinos cazando palomas para comer en las plazas.",
       "url": "https://chequeado.com/ultimas-noticias/es-falso-que-maria-becerra-dijo-me-da-tristeza-ver-a-los-argentinos-en-las-plazas-cazando-palomas-para-comer/",
       "source_method": "chequeado_rss_direct",
-      "rank": 7,
-      "id": "fc-07"
+      "rank": 8,
+      "id": "fc-08"
     },
     {
       "claim": "Es falso que el youtuber español Rubius posó con una remera en apoyo Cristina Fernández de Kirchner",
@@ -143,11 +161,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-17T16:31:27+00:00",
       "claim_date": "2026-12-17T16:31:27+00:00",
-      "explanation": "Es falso que el streamer español Rubius haya posado vistiendo una remera en apoyo a Cristina Fernández de Kirchner.",
+      "explanation": "Es falso que el youtuber español Rubius haya posado con una remera apoyando a Cristina Fernández de Kirchner.",
       "url": "https://chequeado.com/ultimas-noticias/es-falso-que-el-youtuber-espanol-rubius-poso-con-una-remera-en-apoyo-cristina-fernandez-de-kirchner/",
       "source_method": "chequeado_rss_direct",
-      "rank": 8,
-      "id": "fc-08"
+      "rank": 9,
+      "id": "fc-09"
     },
     {
       "claim": "Es falso este video de Kicillof en el que supuestamente dice “haiga” y comete un error matemático",
@@ -161,26 +179,8 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-12T17:04:36+00:00",
       "claim_date": "2026-12-12T17:04:36+00:00",
-      "explanation": "El video de Axel Kicillof es falso al adjudicarle de manera apócrifa la palabra 'haiga' y un error matemático.",
+      "explanation": "Es falso el video de Kicillof en el que supuestamente dice \"haiga\" y comete un error matemático.",
       "url": "https://chequeado.com/ultimas-noticias/es-falso-este-video-de-kicillof-en-el-que-supuestamente-dice-haiga-y-comete-un-error-matematico/",
-      "source_method": "chequeado_rss_direct",
-      "rank": 9,
-      "id": "fc-09"
-    },
-    {
-      "claim": "Es falso este video de Javier Milei con un gorro de papel de aluminio: está manipulado",
-      "headline": "Es falso este video de Javier Milei con un gorro de papel de aluminio: está manipulado",
-      "claimant": "Contenido viral en redes / discurso público",
-      "verdict": "FALSO",
-      "verdict_raw": "FALSO",
-      "verifier": "Chequeado",
-      "verifier_site": "chequeado.com",
-      "scope": "Argentina",
-      "channel": "Redes sociales / Web",
-      "review_date": "2026-12-05T19:38:06+00:00",
-      "claim_date": "2026-12-05T19:38:06+00:00",
-      "explanation": "La afirmación es falsa porque el video de Javier Milei luciendo un gorro de papel de aluminio se encuentra manipulado.",
-      "url": "https://chequeado.com/ultimas-noticias/es-falso-este-video-de-javier-milei-con-un-gorro-de-papel-de-aluminio-esta-manipulado/",
       "source_method": "chequeado_rss_direct",
       "rank": 10,
       "id": "fc-10"
