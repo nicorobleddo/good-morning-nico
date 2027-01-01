@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2027-01-01T02:01:25.811998+00:00",
+  "updated_at": "2027-01-01T18:25:46.503395+00:00",
   "window_days": 30,
   "entries": [
     {
@@ -849,19 +849,6 @@
       ]
     },
     {
-      "id": "st-80cd74b96b",
-      "date": "2026-12-30",
-      "topic": "filosofia",
-      "subtopic": "Algoritmos y redes",
-      "region": "europa",
-      "headline": "Los algoritmos de recomendación redefinan lo que vemos en redes sociales",
-      "tldr": "cómo los sistemas de recomendación priorizan contenidos de desconocidos para retener al usuario.",
-      "url": "https://ethic.es/entrevista-kyle-chayka-gusto",
-      "sources": [
-        "Ethic"
-      ]
-    },
-    {
       "id": "st-57253e0263",
       "date": "2026-12-30",
       "topic": "filosofia",
@@ -937,19 +924,6 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeS11YS1PSzVEdlQtOXZxTFpUODJYRVRsaDZwV05tQnFjN1otWDRzMVVITWJHeC02bE9lTVY4bGFmRmo4V0s3XzlPNUJTUmNXLUJUUzgtb3U1emtJMFdCMnNlYjFvZlVvOHJ6bng5bnhvRHFyaDRDcURySGktanczZW9NZU9xX2tRRk5kcTFodnNxSkdwVzF1RzVWLTlKMGfSAboBQVVfeXFMUHlyZnlDOGhDRV9tc0FzSFhGVDBzY2pHRDZUa1pqS0lrMEhUdDdpellZZTUwY29Kc015VkV2cWN3Z1hDVVV3dGE5WlpBXzhWendsNE5UcnVNcGd3U0dkRjFwYUxNblU0a1RsQ1d4SDY4dld6dm1TOWR2WmFYdHViWUJibjJxaWtEQWJjRDFOYkFpQmNmRTg2dkJEZHd1dHZjUU1oZkdzOENDTFFUNlF1YVNMSUhObGNQamJR?oc=5",
       "sources": [
         "Universidad, Ciencia y Cultura AR/BA"
-      ]
-    },
-    {
-      "id": "st-987acd0270",
-      "date": "2026-12-30",
-      "topic": "argentina",
-      "subtopic": "Política nacional",
-      "region": "america_sur",
-      "headline": "Milei asiste a cena con Trump y suma respaldos internacionales",
-      "tldr": "el regreso de Javier Milei al país tras participar en una cena convocada por Donald Trump en Estados Unidos.",
-      "url": "https://cenital.com/milei-el-gran-aliado-de-trump/",
-      "sources": [
-        "Cenital"
       ]
     },
     {
@@ -1228,19 +1202,6 @@
       ]
     },
     {
-      "id": "st-1a93f2ed91",
-      "date": "2026-12-31",
-      "topic": "filosofia",
-      "subtopic": "Inundaciones y clima",
-      "region": "america_sur",
-      "headline": "Inundaciones en Argentina: alerta por continuidad del fenómeno de El Niño",
-      "tldr": "la persistencia de inundaciones en Argentina ante la continuidad del fenómeno climático y la falta de respuesta estatal.",
-      "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/",
-      "sources": [
-        "Revista Anfibia"
-      ]
-    },
-    {
       "id": "st-3bb7eeeff4",
       "date": "2026-12-31",
       "topic": "arquitectura",
@@ -1264,19 +1225,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "sources": [
         "BBC News (World)"
-      ]
-    },
-    {
-      "id": "st-13186f7513",
-      "date": "2026-12-31",
-      "topic": "argentina",
-      "subtopic": "Auditoría en CONICET",
-      "region": "america_sur",
-      "headline": "Detectan que la gran mayoría de las investigaciones del CONICET tienen un fin claro según auditoría",
-      "tldr": "una auditoría impulsada por el gobierno sobre el CONICET señala que casi la totalidad de los estudios poseen un objetivo definido.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2dCY0JLUUU0RzVIUVM5VThVd2hLYlRMSFQtU1IzMk54LTVxemtFMjZ2eHpSTDlET0taZDBfb3NqSlJLWXloWVNhbXlkYTVkdWNNR3E1a3JSUG5LRjlra3dKLWRGRjRnQ3dpNkdJbFphX2I2eHRieXBwNEhLVUQ3ajA5Qld0UHZXM0JWWU9YdVVMVTZUeWhHb2IyQWF4bDlpdWtVUGhNRG9xaWZqWk50OFZIcXlZYXVSaVZrYTVvbVp1UTZQMjFOdXcyeS1aMHYtRko3N2pMOHc1OEstM3ZiS1B1TnotUnRtM0V5MQ?oc=5",
-      "sources": [
-        "Universidad, Ciencia y Cultura AR/BA"
       ]
     },
     {
@@ -1306,32 +1254,6 @@
       ]
     },
     {
-      "id": "st-b89e9be6bd",
-      "date": "2026-12-31",
-      "topic": "diseno",
-      "subtopic": "Resumen anual de diseño",
-      "region": "asia_oriental",
-      "headline": "Medio japonés recopila los diez artículos más leídos sobre diseño y arquitectura",
-      "tldr": "una selección anual que repasa desde paraguas con sombra hasta tecnologías de escaneo 3D.",
-      "url": "https://www.axismag.jp/posts/2026/12/736034.html",
-      "sources": [
-        "AXIS Web Magazine"
-      ]
-    },
-    {
-      "id": "st-9a2e4d0ed4",
-      "date": "2026-12-31",
-      "topic": "diseno",
-      "subtopic": "Fotografía",
-      "region": "america_norte",
-      "headline": "Innovación en herramientas analógicas y manuales durante 2026",
-      "tldr": "el repunte de soluciones analógicas y herramientas de mano sin motor frente a las eléctricas.",
-      "url": "https://www.core77.com/posts/146451/Best-Analog-Tool-Designs-Spotted-in-2026",
-      "sources": [
-        "Core77"
-      ]
-    },
-    {
       "id": "st-293463539c",
       "date": "2026-12-31",
       "topic": "ia",
@@ -1355,19 +1277,6 @@
       "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
       "sources": [
         "Simon Willison's Weblog"
-      ]
-    },
-    {
-      "id": "st-f81c61f893",
-      "date": "2026-12-31",
-      "topic": "filosofia",
-      "subtopic": "Inclusión laboral",
-      "region": "europa",
-      "headline": "Fundación Adecco impulsa campaña para abrir el empleo a personas con discapacidad",
-      "tldr": "la campaña de la Fundación Adecco para visibilizar y reducir los prejuicios que dificultan la inclusión laboral de personas con discapacidad.",
-      "url": "https://ethic.es/lo-normal-es-la-diversidad-abrir-las-puertas-del-empleo/",
-      "sources": [
-        "Ethic"
       ]
     },
     {
@@ -1475,46 +1384,6 @@
       ]
     },
     {
-      "id": "st-dd491b0c1b",
-      "date": "2026-12-31",
-      "topic": "arquitectura",
-      "subtopic": "Concursos",
-      "region": "america_norte",
-      "headline": "Bustler destaca los diez concursos de arquitectura y diseño más populares de 2026",
-      "tldr": "un repaso de los desafíos internacionales y conceptos experimentales que atrajeron más atención durante el año.",
-      "url": "https://bustler.net/news/11263/bustler-s-top-10-architecture-design-competitions-of-2026",
-      "sources": [
-        "Bustler (Concursos)"
-      ]
-    },
-    {
-      "id": "st-d32ff068f2",
-      "date": "2026-12-31",
-      "topic": "ia",
-      "subtopic": "Flujos de trabajo",
-      "region": "america_norte",
-      "headline": "Simon Willison rescata una reflexión sobre la importancia de reconocer el trabajo ajeno",
-      "tldr": "una resolución personal para enviar agradecimientos a creadores de contenidos y obras inspiradoras.",
-      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
-      "sources": [
-        "Simon Willison's Weblog"
-      ]
-    },
-    {
-      "id": "st-c06e39a67a",
-      "date": "2026-12-31",
-      "topic": "gobiernos",
-      "subtopic": "Geopolítica",
-      "region": "america_norte",
-      "headline": "Trump eleva aranceles automotrices a Canadá y promueve investigaciones federales",
-      "tldr": "la escalada comercial en Norteamérica y el uso de normativas de la Guerra Fría.",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        "BBC News (World)",
-        "Reuters (Global)"
-      ]
-    },
-    {
       "id": "st-c687b297b6",
       "date": "2026-12-31",
       "topic": "argentina",
@@ -1525,6 +1394,318 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcG8tY1JiclF2RDZzeW5KQkxPNnZUNkw2WHpfS2thSWNITnFGUnlVcFZLQXZzSWR1S3RsUEtud2RVSGxpLUJya1pOM0NmeGNEOVdKYzlVdGZ3d2l5MzlFS3NZbGVPeTQ4Ti1VMm4xOHNfcWh3UnI0LVU2aTJ2ODFyU1l0YjZ5aUpFQnQ1T1ZpMVZURThTeWIzcDFUelpoUjNNa3pkeFoxYzFFTm5jckZhdVpCbExyOFI4a2IzQ0lXMEJwMmlvb2JXT09DVFNnNW5OMk14NHZ30gHeAUFVX3lxTE1zdWtlcnZOUWVZdkFHRFVFVGw0b3d2b3Nab1B2Vzhqbk13eERXNUFJMmNkX0pPbjUzZF95VWROT1ZqTXN5c1lFdkNlRWgtRmI3dm9XV1FMSHFEVHptZ2N5bkxQVERvelRGNnF0eU1EOGxRV1MwVzFBWjlCc0c2NUFfSFd3NG5Tb0hnVkVRZXVadlRRblJzWlo1ZjJDbnFScWplV3BzX0tUczFSWTRRbWRiX1NqRTcya2RUQVVOejhYYzlNbXBCZ2RhbW1yd3VVcURPLUszUGtOYXNZc1U4Zw?oc=5",
       "sources": [
         "Universidad, Ciencia y Cultura AR/BA"
+      ]
+    },
+    {
+      "id": "st-80cd74b96b",
+      "date": "2027-01-01",
+      "topic": "filosofia",
+      "subtopic": "Algoritmos y belleza",
+      "region": "europa",
+      "headline": "Los algoritmos redefinen la belleza y la atención digital",
+      "tldr": "cómo los sistemas de recomendación deciden qué contenidos consumimos en las redes sociales.",
+      "url": "https://ethic.es/entrevista-kyle-chayka-gusto",
+      "sources": [
+        "Ethic"
+      ]
+    },
+    {
+      "id": "st-987acd0270",
+      "date": "2027-01-01",
+      "topic": "argentina",
+      "subtopic": "Política exterior",
+      "region": "america_sur",
+      "headline": "Milei participó en una cena convocada por Trump en Florida para respaldar a EE. UU.",
+      "tldr": "el viaje del presidente Milei a Estados Unidos para reunirse con Donald Trump.",
+      "url": "https://cenital.com/milei-el-gran-aliado-de-trump/",
+      "sources": [
+        "Cenital"
+      ]
+    },
+    {
+      "id": "st-1a93f2ed91",
+      "date": "2027-01-01",
+      "topic": "filosofia",
+      "subtopic": "Inundaciones y clima",
+      "region": "america_sur",
+      "headline": "Desafíos ante eventos climáticos extremos y crisis hídricas",
+      "tldr": "las inundaciones en Argentina y la respuesta comunitaria frente al clima extremo.",
+      "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/",
+      "sources": [
+        "Revista Anfibia"
+      ]
+    },
+    {
+      "id": "st-13186f7513",
+      "date": "2027-01-01",
+      "topic": "argentina",
+      "subtopic": "Ciencia y Estado",
+      "region": "america_sur",
+      "headline": "Auditoría en el CONICET detecta que casi la totalidad de investigaciones tienen fin claro",
+      "tldr": "los resultados de la auditoría ordenada por el Gobierno sobre las investigaciones del CONICET.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2dCY0JLUUU0RzVIUVM5VThVd2hLYlRMSFQtU1IzMk54LTVxemtFMjZ2eHpSTDlET0taZDBfb3NqSlJLWXloWVNhbXlkYTVkdWNNR3E1a3JSUG5LRjlra3dKLWRGRjRnQ3dpNkdJbFphX2I2eHRieXBwNEhLVUQ3ajA5Qld0UHZXM0JWWU9YdVVMVTZUeWhHb2IyQWF4bDlpdWtVUGhNRG9xaWZqWk50OFZIcXlZYXVSaVZrYTVvbVp1UTZQMjFOdXcyeS1aMHYtRko3N2pMOHc1OEstM3ZiS1B1TnotUnRtM0V5MQ?oc=5",
+      "sources": [
+        "Universidad, Ciencia y Cultura AR/BA"
+      ]
+    },
+    {
+      "id": "st-b89e9be6bd",
+      "date": "2027-01-01",
+      "topic": "diseno",
+      "subtopic": "Balance de diseño en Japón",
+      "region": "asia_oriental",
+      "headline": "AXIS Web difunde las diez notas más leídas sobre diseño durante 2026",
+      "tldr": "un balance anual de la revista japonesa Axis que repasa hitos de diseño, desde paraguas infantiles hasta tesoros nacionales.",
+      "url": "https://www.axismag.jp/posts/2026/12/736034.html",
+      "sources": [
+        "AXIS Web Magazine"
+      ]
+    },
+    {
+      "id": "st-9a2e4d0ed4",
+      "date": "2027-01-01",
+      "topic": "diseno",
+      "subtopic": "Diseño industrial",
+      "region": "america_norte",
+      "headline": "Innovación en herramientas analógicas sin motor durante 2026",
+      "tldr": "el repunte de soluciones creativas en herramientas manuales y de baja tecnología observado durante 2026.",
+      "url": "https://www.core77.com/posts/146451/Best-Analog-Tool-Designs-Spotted-in-2026",
+      "sources": [
+        "Core77"
+      ]
+    },
+    {
+      "id": "st-f81c61f893",
+      "date": "2027-01-01",
+      "topic": "filosofia",
+      "subtopic": "Diversidad laboral",
+      "region": "europa",
+      "headline": "Campaña de sensibilización sobre la inclusión laboral de personas con discapacidad",
+      "tldr": "las barreras y prejuicios que dificultan el acceso al empleo de las personas con discapacidad.",
+      "url": "https://ethic.es/lo-normal-es-la-diversidad-abrir-las-puertas-del-empleo/",
+      "sources": [
+        "Ethic"
+      ]
+    },
+    {
+      "id": "st-dd491b0c1b",
+      "date": "2027-01-01",
+      "topic": "arquitectura",
+      "subtopic": "Concursos de arquitectura",
+      "region": "america_norte",
+      "headline": "Bustler repasa los diez concursos de arquitectura y diseño más populares de 2026",
+      "tldr": "un resumen anual de los certámenes de diseño más convocantes del año pasado según la plataforma especializada Bustler.",
+      "url": "https://bustler.net/news/11263/bustler-s-top-10-architecture-design-competitions-of-2026",
+      "sources": [
+        "Bustler (Concursos)"
+      ]
+    },
+    {
+      "id": "st-d32ff068f2",
+      "date": "2027-01-01",
+      "topic": "ia",
+      "subtopic": "Flujos de trabajo",
+      "region": "america_norte",
+      "headline": "Simon Willison destaca la importancia de enviar elogios públicos a creadores",
+      "tldr": "una reflexión compartida por Ben Collins y difundida por Simon Willison acerca de valorar el trabajo ajeno.",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "sources": [
+        "Simon Willison's Weblog"
+      ]
+    },
+    {
+      "id": "st-c06e39a67a",
+      "date": "2027-01-01",
+      "topic": "gobiernos",
+      "subtopic": "Comercio global",
+      "region": "europa",
+      "headline": "Trump aumenta los aranceles automotrices a Canadá en una escalada comercial",
+      "tldr": "la suba de aranceles a vehículos aplicada por Estados Unidos a Canadá.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "BBC News (World)"
+      ]
+    },
+    {
+      "id": "st-becb065c3b",
+      "date": "2027-01-01",
+      "topic": "arquitectura",
+      "subtopic": "Eventos de arquitectura",
+      "region": "america_norte",
+      "headline": "Seleccionan eventos y muestras de arquitectura y diseño para enero de 2027",
+      "tldr": "una agenda curada de exposiciones y festivales arquitectónicos en diversas ciudades internacionales para este enero.",
+      "url": "https://bustler.net/news/11262/10-architecture-design-events-to-see-this-january-in-toronto-nyc-la-chicago-london-paris-new-haven-columbus-and-new-canaan",
+      "sources": [
+        "Bustler (Concursos)"
+      ]
+    },
+    {
+      "id": "st-4a71265f28",
+      "date": "2027-01-01",
+      "topic": "arquitectura",
+      "subtopic": "Arrecifes artificiales",
+      "region": "europa",
+      "headline": "Módulos de bioconcreto con conchas de ostras restauran arrecifes en China",
+      "tldr": "un sistema modular de arrecifes artificiales diseñado por Chengjun Li para recuperar la vida marina en Weizhou Island.",
+      "url": "https://www.designboom.com/design/self-locking-oyster-shell-bioconcrete-modules-artificial-coral-reef-system-china-waters-chengjun-li/",
+      "sources": [
+        "Designboom"
+      ]
+    },
+    {
+      "id": "st-3a645dc14c",
+      "date": "2027-01-01",
+      "topic": "arquitectura",
+      "subtopic": "Exhibiciones globales",
+      "region": "europa",
+      "headline": "Designboom recopila exposiciones de arte, diseño y arquitectura para enero",
+      "tldr": "un recorrido mensual por muestras internacionales que abarca desde iglesias brutalistas hasta cúpulas geodésicas.",
+      "url": "https://www.designboom.com/art/january-2026-exhibition-radar/",
+      "sources": [
+        "Designboom"
+      ]
+    },
+    {
+      "id": "st-6265e178c7",
+      "date": "2027-01-01",
+      "topic": "diseno",
+      "subtopic": "Recursos visuales UX",
+      "region": "europa",
+      "headline": "Smashing Magazine publica su edición mensual de fondos de escritorio",
+      "tldr": "una colección gratuita de diseños y fondos de pantalla para motivar a diseñadores y desarrolladores en el inicio de 2027.",
+      "url": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+      "sources": [
+        "Smashing Magazine (UX / Web)"
+      ]
+    },
+    {
+      "id": "st-29eaf2f9f2",
+      "date": "2027-01-01",
+      "topic": "diseno",
+      "subtopic": "Sistemas visuales",
+      "region": "europa",
+      "headline": "Yuji Okitsu transforma bolsos de Issey Miyake en instalación de lentes ópticos en Hong Kong",
+      "tldr": "la instalación arquitectónica inspirada en los bolsos geométricos de Bao Bao Issey Miyake creada por Yuji Okitsu.",
+      "url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
+      "sources": [
+        "Designboom"
+      ]
+    },
+    {
+      "id": "st-2f68f57eba",
+      "date": "2027-01-01",
+      "topic": "ia",
+      "subtopic": "Impacto cultural",
+      "region": "america_norte",
+      "headline": "404 Media repasa las historias más leídas de 2026",
+      "tldr": "el recuento de los artículos más populares del año pasado publicado por el medio 404 Media.",
+      "url": "https://www.404media.co/our-favorite-moments-of-2026/",
+      "sources": [
+        "404 Media"
+      ]
+    },
+    {
+      "id": "st-39139cfe7f",
+      "date": "2027-01-01",
+      "topic": "ia",
+      "subtopic": "Modelos nuevos",
+      "region": "america_norte",
+      "headline": "SpaceX Super Intelligence anuncia el modelo de inteligencia artificial Grok 5",
+      "tldr": "el lanzamiento del modelo Grok 5 por parte del laboratorio SpaceX Super Intelligence a fines de 2026.",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "sources": [
+        "Simon Willison's Weblog"
+      ]
+    },
+    {
+      "id": "st-3ec29ef9f1",
+      "date": "2027-01-01",
+      "topic": "ia",
+      "subtopic": "Regulación",
+      "region": "america_norte",
+      "headline": "Entran en vigor nuevas leyes tecnológicas sobre IA y redes sociales en Estados Unidos",
+      "tldr": "la entrada en vigencia de normativas estatales para limitar riesgos de salud mental y regular la inteligencia artificial.",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "sources": [
+        "The Verge (AI)"
+      ]
+    },
+    {
+      "id": "st-40f5c55594",
+      "date": "2027-01-01",
+      "topic": "filosofia",
+      "subtopic": "Cultura en español",
+      "region": "europa",
+      "headline": "El desarrollo de la cultura en español durante 2026",
+      "tldr": "el protagonismo de la cultura y las humanidades en lengua española.",
+      "url": "https://theconversation.com/arte-y-humanidades-2026-la-cultura-habla-en-espanol-299232",
+      "sources": [
+        "The Conversation (ES)"
+      ]
+    },
+    {
+      "id": "st-dfc99cd05e",
+      "date": "2027-01-01",
+      "topic": "gobiernos",
+      "subtopic": "Economía de Arabia Saudita",
+      "region": "america_norte",
+      "headline": "Arabia Saudita aprueba plan de endeudamiento por 67 mil millones de dólares",
+      "tldr": "la aprobación de un plan de préstamos para 2027 debido a presiones económicas.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+      "sources": [
+        "Reuters (Global)"
+      ]
+    },
+    {
+      "id": "st-df62e77456",
+      "date": "2027-01-01",
+      "topic": "gobiernos",
+      "subtopic": "Protestas en Líbano",
+      "region": "europa",
+      "headline": "Heridos en protestas durante las celebraciones de Año Nuevo en Líbano",
+      "tldr": "el saldo de heridos entre el personal de seguridad durante manifestaciones de Año Nuevo.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5",
+      "sources": [
+        "Reuters (Global)"
+      ]
+    },
+    {
+      "id": "st-fdcefd48a6",
+      "date": "2027-01-01",
+      "topic": "gobiernos",
+      "subtopic": "Elecciones",
+      "region": "asia_oriental",
+      "headline": "Desafíos e inflación ponen a prueba la reelección de Takaichi",
+      "tldr": "los obstáculos políticos y económicos que enfrenta la candidatura de Takaichi en Japón.",
+      "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals",
+      "sources": [
+        "Nikkei Asia"
+      ]
+    },
+    {
+      "id": "st-5c31126861",
+      "date": "2027-01-01",
+      "topic": "argentina",
+      "subtopic": "Cultura",
+      "region": "america_sur",
+      "headline": "El Malba cumple 25 años y lanza una línea de tiempo digital",
+      "tldr": "el aniversario del Malba y el repaso de su historia institucional.",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT0k0clN0aEZvSTRoWGNrQzRFWUp1dy13U09nbkxuSUdKdmlPSTl0UVBDbTFSM0hlVllXQklPN0ZMbHZpNld5Yk1zeTY5RW44VUlSMlVzcFBjWktPRUY1VFFSTkJwbVZKUlIxb0dvQVdBQUNKa2M3RU9xWjByQnA0enJHY0pLVlpXdWlhTUNQTE90QWJyTGxEdDRaXy1wT3hPb3lMZHdxb3NrbmtaX1NVQkRfdGM1aUttaFBMZWh0TXpnbGt3NVE?oc=5",
+      "sources": [
+        "Universidad, Ciencia y Cultura AR/BA"
+      ]
+    },
+    {
+      "id": "st-c3b7a91d2f",
+      "date": "2027-01-01",
+      "topic": "argentina",
+      "subtopic": "Emergencia climática",
+      "region": "america_sur",
+      "headline": "Inundaciones y calor extremo afectan a seis provincias del Litoral",
+      "tldr": "las inundaciones y la crecida de ríos en el Litoral argentino.",
+      "url": "https://www.eldiarioar.com/sociedad/medio-ambiente/argentina-recibe-2027-inundaciones-rios-desbordados-calor-extremo-provincias-afectadas_1_13768184.html",
+      "sources": [
+        "elDiarioAR"
       ]
     }
   ]

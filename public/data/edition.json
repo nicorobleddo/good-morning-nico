@@ -1,63 +1,61 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2027-01-01T02:01:25.811998+00:00",
-  "edition_date_ar": "2026-12-31",
-  "edition_time_ar": "23:01 ART",
+  "generated_at": "2027-01-01T18:25:46.503395+00:00",
+  "edition_date_ar": "2027-01-01",
+  "edition_time_ar": "15:25 ART",
   "edition_label": "Edición Vespertina",
   "llm_mode": "gemini:gemini-flash-lite-latest",
-  "longform_story_id": "st-6ac062cd37",
+  "longform_story_id": "st-f81c61f893",
   "cross_connection": {
-    "title": "La fricción entre el código abierto, la autoría y la geopolítica comercial",
-    "synthesis": "Mientras la automatización y la inteligencia artificial redefinen los flujos de trabajo con llamados a reconocer la autoría intelectual ajena, la geopolítica norteamericana endurece los aranceles y las investigaciones comerciales. Esta tensión expone la paradoja de un sistema global que, por un lado, fomenta la colaboración digital descentralizada y, por el otro, repliega barreras proteccionistas y controles estatales estrictos.",
+    "title": "La restauración material frente a la automatización del entorno",
+    "synthesis": "Mientras la arquitectura modular busca recuperar los arrecifes marinos mediante bioconcreto en China, el ecosistema digital consolida la automatización algorítmica de la atención y la estética en las plataformas. Esta tensión revela el contraste entre una intervención material orientada a la sostenibilidad biológica y una infraestructura tecnológica enfocada en la optimización del comportamiento humano.",
     "story_ids": [
-      "st-d32ff068f2",
-      "st-c06e39a67a"
+      "st-4a71265f28",
+      "st-80cd74b96b"
     ]
   },
   "agenda_items": [
     {
-      "title": "Premio de diseño internacional un DESIGN AWARD 2027",
+      "title": "Premio Internacional de Diseño un DESIGN AWARD 2027",
       "kind": "Bienal / Premio",
-      "deadline_text": "2027-05-25",
+      "deadline_text": "May 25, 2027",
       "location": "Global",
       "source_name": "Bustler (Concursos)",
       "url": "https://bustler.net/competitions/10805/un-design-award-2027"
     },
     {
-      "title": "Concurso de diseño de bloques residenciales de escalera única",
+      "title": "Concurso de Diseño de Bloques de Acceso Puntual de Escalera Única",
       "kind": "Concurso",
-      "deadline_text": "2027-03-17",
+      "deadline_text": "Mar 17, 2027",
       "location": "Global",
       "source_name": "Bustler (Concursos)",
       "url": "https://bustler.net/competitions/10804/point-access-block-a-single-stair-design-competition"
     },
     {
-      "title": "Exhibición de diseño arquitectónico en países en desarrollo",
-      "kind": "Exhibición",
-      "deadline_text": "2027-03-15",
+      "title": "Exhibición de Diseño Arquitectónico en Países en Desarrollo",
+      "kind": "Muestra CABA",
+      "deadline_text": "Mar 15, 2027",
       "location": "Global",
       "source_name": "Bustler (Concursos)",
       "url": "https://bustler.net/competitions/10803/exhibition-of-architectural-design-in-developing-countries-2026"
     }
   ],
-  "evolving_story_ids": [
-    "st-c687b297b6"
-  ],
+  "evolving_story_ids": [],
   "stats": {
-    "total_stories": 6,
-    "multi_source_stories": 3,
-    "blindspot_stories": 2,
-    "evolving_stories": 1,
+    "total_stories": 24,
+    "multi_source_stories": 0,
+    "blindspot_stories": 10,
+    "evolving_stories": 0,
     "agenda_items_count": 3,
-    "sources_active": 54,
+    "sources_active": 53,
     "sources_total": 73,
-    "total_articles_scanned": 464
+    "total_articles_scanned": 458
   },
   "stories": [
     {
       "id": "st-dd491b0c1b",
       "topic": "arquitectura",
-      "subtopic": "Concursos",
+      "subtopic": "Concursos de arquitectura",
       "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
@@ -65,19 +63,28 @@
       "published_at": "2026-12-31T00:00:00+00:00",
       "source_count": 1,
       "lead_image": "https://archinect.gumlet.io/uploads/go/gojjq0pallfmhd79.jpg?fit=crop&auto=compress%2Cformat&w=800",
-      "headline_es": "Bustler destaca los diez concursos de arquitectura y diseño más populares de 2026",
-      "plain_tldr": "un repaso de los desafíos internacionales y conceptos experimentales que atrajeron más atención durante el año.",
-      "summary_neutral": "La plataforma Bustler recopiló los diez concursos de arquitectura y diseño más populares de 2026, entre los que figura el desafío Pavilion Atlas lanzado por Buildner. Este certamen invita a los arquitectos a repensar la representación de los países a través de relatos espaciales en lugar de símbolos tradicionales.",
+      "headline_es": "Bustler repasa los diez concursos de arquitectura y diseño más populares de 2026",
+      "plain_tldr": "un resumen anual de los certámenes de diseño más convocantes del año pasado según la plataforma especializada Bustler.",
+      "summary_neutral": "La plataforma Bustler publicó su balance anual con los diez concursos de arquitectura y diseño que generaron mayor interés en sus lectores durante 2026. Entre los proyectos destacados figura el certamen Pavilion Atlas 2026, enfocado en repensar cómo un país se presenta al mundo mediante la narrativa espacial.",
       "key_points": [
-        "El listado anual recopila los desafíos y conceptos experimentales más populares en la plataforma.",
-        "El concurso Pavilion Atlas 2026 de Buildner encabeza la atención sobre narrativa arquitectónica.",
-        "Se busca explorar cómo un país puede presentarse al mundo mediante el uso del espacio.",
-        "La convocatoria invita a cuestionar los elementos identitarios actuales de cada territorio."
+        "El listado recopila desafíos internacionales de diseño, ideas urbanas, premios estudiantiles y conceptos experimentales.",
+        "Se priorizaron aquellos concursos que atrajeron mayor atención y popularidad entre la audiencia de la plataforma.",
+        "Pavilion Atlas 2026 convoca a los arquitectos a diseñar pabellones conceptuales basados en la identidad actual de un país.",
+        "La iniciativa busca comunicar ideas arraigadas en el territorio en lugar de recurrir a meros símbolos o espectáculos."
       ],
-      "historical_context": "Bustler y Archinect publican habitualmente balances anuales para medir el interés de la comunidad profesional sobre las tendencias de diseño global.",
-      "opposing_views": [],
+      "historical_context": "Bustler y su sitio hermano Archinect realizan habitualmente balances de fin de año para destacar las tendencias y propuestas conceptuales que marcaron la agenda de los lectores en los meses previos.",
+      "opposing_views": [
+        {
+          "label": "Enfoque conceptual",
+          "argument": "Priorizar la narrativa espacial y las preguntas identitarias por sobre los símbolos tradicionales."
+        },
+        {
+          "label": "Espectáculo visual",
+          "argument": "Apelar a elementos vistosos y grandes despliegues formales para la representación estatal."
+        }
+      ],
       "key_quotes": [],
-      "framing_comparison": "El medio destaca la popularidad de los certámenes enfocados en la experimentación conceptual y el replanteamiento de la identidad estatal.",
+      "framing_comparison": "El medio anglosajón enfatiza la popularidad digital de los certámenes de ideas, omitiendo valoraciones críticas sobre la efectividad real de estos concursos conceptuales en la política pública.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -99,18 +106,18 @@
       ],
       "factuality_summary": "Alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Comunicado / PR",
-        "hype_vs_evidence": "Alto hype",
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
         "primary_source": "Cita fuente primaria",
-        "lens_note": "La pieza recopila datos internos de tráfico y popularidad de su propio sitio web."
+        "lens_note": "Se limita a enumerar los contenidos más leídos de su propia plataforma sin profundizar en un análisis crítico."
       },
       "pr_originality": {
-        "verdict": "Posible gacetilla replicada",
-        "reason": "El texto funciona como un resumen promocional de los contenidos editoriales propios de la plataforma."
+        "verdict": "Cobertura estándar",
+        "reason": "El artículo recopila y resume contenido propio ya publicado a lo largo del año pasado."
       },
       "is_blindspot": true,
       "blindspot_side": "critique_only",
-      "blindspot_reason": "Falta una perspectiva crítica sobre la efectividad real de estos concursos conceptuales en la práctica urbana concreta.",
+      "blindspot_reason": "Falta una perspectiva crítica sobre si estos concursos de ideas logran influir en la arquitectura real o quedan en ejercicios académicos.",
       "thread_label": "",
       "thread_day_span": 0,
       "thread_update_note": "",
@@ -140,29 +147,43 @@
       ]
     },
     {
-      "id": "st-f9a7f71851",
-      "topic": "diseno",
-      "subtopic": "Exhibiciones",
-      "region": "asia_oriental",
-      "geo_coverage": "Contraste local + prensa occidental",
+      "id": "st-becb065c3b",
+      "topic": "arquitectura",
+      "subtopic": "Eventos de arquitectura",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
       "is_longform": false,
-      "published_at": "2026-12-29T12:00:00+00:00",
-      "source_count": 2,
-      "lead_image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/01_Design_Shanghai_2026-720x480.jpg",
-      "headline_es": "Diseño en Asia y nuevas instalaciones artísticas marcan la agenda internacional",
-      "plain_tldr": "la evolución de la escena de diseño en Shanghái y una intervención lumínica inspirada en bolsos en Hong Kong.",
-      "summary_neutral": "La decimotercera edición de Design Shanghai reunió a más de quinientas marcas y miles de visitantes en el centro de exposiciones local, reflejando transformaciones tras años de desaceleración económica. En paralelo, el diseñador Yuji Okitsu presentó una instalación espacial y tienda temporal en Hong Kong basada en la transformación geométrica de los bolsos de Issey Miyake.",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://archinect.gumlet.io/uploads/j2/j2s6a2ztfhu8h86x.jpg?fit=crop&auto=compress%2Cformat&w=800",
+      "headline_es": "Seleccionan eventos y muestras de arquitectura y diseño para enero de 2027",
+      "plain_tldr": "una agenda curada de exposiciones y festivales arquitectónicos en diversas ciudades internacionales para este enero.",
+      "summary_neutral": "La plataforma Bustler difundió una selección de eventos, festivales y exposiciones de arquitectura previstos para este enero en distintas ciudades como Toronto, Nueva York, Londres y París. Entre las propuestas se destaca un ciclo de cine de invierno organizado por Grace Farms y el Architecture & Design Film Festival.",
       "key_points": [
-        "Design Shanghai congregó a más de 43.000 asistentes y 500 marcas de veinte regiones.",
-        "El mercado chino busca traducir tradiciones locales hacia el lujo contemporáneo.",
-        "Yuji Okitsu construyó pantallas de lentes triangulares en K11 MUSEA en Hong Kong.",
-        "Las estructuras reflejan la luz ambiental y el paisaje portuario local."
+        "La agenda incluye actividades en nueve ciudades del mundo durante el primer mes de 2027.",
+        "Grace Farms y el ADFF presentan una serie de documentales centrados en la relación entre arquitectura, naturaleza y comunidad.",
+        "Las proyecciones buscan explorar el impacto del entorno construido en la mejora de la experiencia humana.",
+        "La programación forma parte de las recomendaciones curatoriales mensuales del medio."
       ],
-      "historical_context": "Design Shanghai opera desde 2014 y pasó a formar parte de Clarion Events en 2019, atravesando diversas restricciones económicas y sanitarias regionales.",
-      "opposing_views": [],
-      "key_quotes": [],
-      "framing_comparison": "Los reportes combinan la perspectiva asiática sobre la maduración de su ecosistema de diseño con la mirada occidental sobre instalaciones artísticas efímeras.",
+      "historical_context": "Las instituciones culturales organizan ciclos cinematográficos y muestras estacionales al comienzo de cada año para incentivar el debate sobre el diseño y el urbanismo.",
+      "opposing_views": [
+        {
+          "label": "Enfoque comunitario",
+          "argument": "Destacar el impacto social positivo de la arquitectura y la naturaleza en las comunidades."
+        },
+        {
+          "label": "Enfoque técnico",
+          "argument": "Centrar la atención exclusivamente en los aspectos constructivos y materiales de las obras."
+        }
+      ],
+      "key_quotes": [
+        {
+          "quote": "Estas películas exploran el poder del entorno construido y el paisaje que nos rodea para enriquecer nuestra experiencia humana",
+          "speaker": "Organizadores del ciclo en Grace Farms y ADFF"
+        }
+      ],
+      "framing_comparison": "El artículo adopta un tono promocional y de agenda cultural, omitiendo cualquier debate sobre los costos o la accesibilidad de estos festivales.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -170,7 +191,289 @@
         "counts": {
           "left": 0,
           "lean_left": 0,
-          "center": 2,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Reproduce casi textualmente el comunicado conjunto de los organizadores del festival de cine."
+      },
+      "pr_originality": {
+        "verdict": "Posible gacetilla replicada",
+        "reason": "La selección funciona como difusión directa de las actividades institucionales anunciadas por los organizadores."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Se presenta una agenda curada sin cuestionar el sesgo geográfico de las ciudades elegidas, mayoritariamente occidentales.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "bustler-competitions",
+          "source_name": "Bustler (Concursos)",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Directorio internacional de concursos abiertos, premios y bienales de arquitectura",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Archinect / Bustler (EE. UU.)",
+          "pr_risk": "bajo",
+          "original_title": "News: 10 architecture & design events to see this January in Toronto, NYC, LA, Chicago, London, Paris, New Haven, Columbus, and New Canaan",
+          "snippet": "Get 2027 started on the right foot with this exciting collection of architecture and design events, exhibitions, and festivals. From the roster of ongoing and upcoming events listed on Bustler , here is a brief, curated selection of recommendations worth seeing this January. UPCOMING EVENTS Read the full post on Bustler",
+          "body_excerpt": "Get 2027 started on the right foot with this exciting collection of architecture and design events, exhibitions, and festivals. From the roster of ongoing and upcoming events listed on Bustler , here is a brief, curated selection of recommendations worth seeing this January. Grace Farms x ADFF | January 9, New Canaan \" Grace Farms and Architecture & Design Film Festival (ADFF) present a winter film series exploring the intersection of architecture and humanity. Join us throughout the season for a curated selection of documentary films that celebrate architecture, nature, and their impact on people and communities. These films explore the power of the built environment and the landscape around us to enrich our human experience and remind us of our capacity to create positive change in the world.\" \" Grace Farms and Architecture & Design Film Festival (ADFF) present a winter film series exploring the intersection of architecture and humanity. Join us throughout the season for a curated selection of documentary films that celebrate architecture, nature, and their impact on people and communities. These films explore the power of the built environment and the landscape around us to enrich our human experience and remind us of our capacity to create positive change in the world.\" Maison&Objet Paris 2027 | January 14–18, Paris \"What makes you want to take an object in hand, to stop by a store or to linger in a place? With Sensory Shift, explore the role of sensations in the choice of products and the experience of spaces. At Maison&Objet, observe the materials and finishes in situ",
+          "image_url": "https://archinect.gumlet.io/uploads/j2/j2s6a2ztfhu8h86x.jpg?fit=crop&auto=compress%2Cformat&w=800",
+          "url": "https://bustler.net/news/11262/10-architecture-design-events-to-see-this-january-in-toronto-nyc-la-chicago-london-paris-new-haven-columbus-and-new-canaan",
+          "published_at": "2026-12-31T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-4a71265f28",
+      "topic": "arquitectura",
+      "subtopic": "Arrecifes artificiales",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2027-01-01T10:35:57+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.designboom.com/wp-content/uploads/2027/01/xreef-modular-artificial-coral-reef-system-china-weizhou-island-designboom-700-500x400-22b08q85r504.jpg",
+      "headline_es": "Módulos de bioconcreto con conchas de ostras restauran arrecifes en China",
+      "plain_tldr": "un sistema modular de arrecifes artificiales diseñado por Chengjun Li para recuperar la vida marina en Weizhou Island.",
+      "summary_neutral": "El diseñador Chengjun Li desarrolló XREEF, un sistema modular de arrecifes artificiales fabricado con bioconcreto de conchas de ostras destinado a recuperar los ecosistemas marinos degradados frente a la isla de Weizhou, en China. El proyecto fue co-diseñado junto a buzos locales, pescadores y biólogos marinos para ajustarse a las condiciones ecológicas y operativas de la zona.",
+      "key_points": [
+        "La cobertura de coral vivo en la región cayó del 42% en 1984 al 10% en 2015, motivando el desarrollo del proyecto.",
+        "El diseño incorpora las sugerencias de buzos sobre límites de peso manual, de biólogos sobre alturas y de pescadores sobre el clima marítimo.",
+        "Cada módulo mide 750 × 450 × 300 mm y pesa aproximadamente 72 kilos en tierra firme.",
+        "El sistema fue instalado en la costa noroccidental de la isla de Weizhou como una estructura de tres niveles."
+      ],
+      "historical_context": "La degradación de los arrecifes de coral en las costas chinas durante las últimas décadas impulsó la búsqueda de soluciones técnicas basadas en la restauración ecológica participativa.",
+      "opposing_views": [
+        {
+          "label": "Criterio biológico",
+          "argument": "Priorizar la optimización de cavidades y alturas para favorecer la biodiversidad marina."
+        },
+        {
+          "label": "Criterio operativo",
+          "argument": "Adaptar el peso y tamaño de los módulos a las capacidades físicas de los buzos locales."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "El medio europeo destaca la colaboración interdisciplinaria y el uso de materiales locales, contrastando con la falta de datos sobre la escalabilidad económica del proyecto a gran escala.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Aporta datos duros, mediciones y testimonios de diferentes actores involucrados en el co-diseño."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "El reporte detalla datos técnicos y metodológicos específicos aportados por el autor del proyecto y fuentes especializadas."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "designboom",
+          "source_name": "Designboom",
+          "lang": "en",
+          "region": "europa",
+          "tier": 2,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Publicación internacional de arquitectura, diseño industrial, exhibiciones y arte",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "DAAily / NZZ Mediengruppe",
+          "pr_risk": "medio",
+          "original_title": "self-locking oyster-shell bioconcrete modules form artificial coral reef system in china’s waters",
+          "snippet": "co-designed with local divers, fishers, and marine biologists, chengjun li’s xreef restores degraded coral reefs off china’s weizhou island. The post self-locking oyster-shell bioconcrete modules form artificial coral reef system in china’s waters appeared first on designboom .",
+          "body_excerpt": "co-designed with local divers, fishers, and marine biologists, chengjun li’s xreef restores degraded coral reefs off china’s weizhou island. Chengjun Li edited by christina vergopoulou January 1, 2027 3 min Developed by Chengjun Li, XREEF is a modular artificial coral reef system designed to support the recovery of degraded reef ecosystems off China’s Weizhou Island, where average live coral cover declined from approximately 42% in 1984 to 10% in 2015. Shaped through field surveys and a co-design workshop at the Weizhou Island Coral Museum, the system incorporates input from local divers regarding manual weight limits, marine biologists on height and cavity layouts, and fishers on seasonal sea conditions. XREEF’s three-tier artificial reef on the seabed off the northwestern coast of Weizhou Island | all images © Chengjun Li Measuring 750 × 450 × 300 mm and weighing roughly 72 kg on land, each wave-inspired module, developed by designer Chengjun Li, can be lowered from a small boat and positioned by two divers. When stacked, protrusions on an upper unit interlock into recesses across two adjacent units below, self-locking under their own weight without metal fasteners. The modules are cast locally in reusable, CNC-machined wooden molds using a bioconcrete mix where discarded oyster shells replace part of the natural sand and silica fume improves density and strength. The crushed shell creates a textured surface intended to encourage coral larval settlement. an overhead view reveals the staggered layout of the reef units Each unit contains six interconnected internal cavities",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2027/01/xreef-modular-artificial-coral-reef-system-china-weizhou-island-designboom-700-500x400-22b08q85r504.jpg",
+          "url": "https://www.designboom.com/design/self-locking-oyster-shell-bioconcrete-modules-artificial-coral-reef-system-china-waters-chengjun-li/",
+          "published_at": "2027-01-01T10:35:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-3a645dc14c",
+      "topic": "arquitectura",
+      "subtopic": "Exhibiciones globales",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2027-01-01T07:15:28+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.designboom.com/wp-content/uploads/2026/12/january-exhibition-radar-2027-designboom-700-500x400-22b08q85r357.jpg",
+      "headline_es": "Designboom recopila exposiciones de arte, diseño y arquitectura para enero",
+      "plain_tldr": "un recorrido mensual por muestras internacionales que abarca desde iglesias brutalistas hasta cúpulas geodésicas.",
+      "summary_neutral": "La publicación Designboom presentó su selección mensual de exposiciones imperdibles de arquitectura, arte y diseño alrededor del mundo para enero. La agenda incluye una muestra en una iglesia brutalista de Ámsterdam con obras de Pierre Huyghe, habitaciones espejadas en Seúl y cúpulas geodésicas de secuoya en San Francisco.",
+      "key_points": [
+        "En Ámsterdam, una iglesia brutalista alberga una obra cinematográfica vinculada a la física cuántica.",
+        "Seúl expone una sala espejada construida a partir de registros visuales de la exploración espacial.",
+        "Viena exhibe en el MAK maquetas arquitectónicas armadas con bloques de otro siglo.",
+        "San Francisco recuerda a las comunidades experimentales de la contracultura estadounidense mediante una cúpula geodésica."
+      ],
+      "historical_context": "Los medios especializados en diseño actualizan mensualmente sus agendas globales para captar el flujo de visitantes a exposiciones temporales en museos y centros culturales.",
+      "opposing_views": [
+        {
+          "label": "Mirada histórica",
+          "argument": "Revisitar los orígenes del arte generado por computadora y la contracultura del siglo pasado."
+        },
+        {
+          "label": "Mirada contemporánea",
+          "argument": "Explorar tecnologías actuales como la física cuántica y los registros de exploración espacial."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "El medio se centra en la diversidad geográfica y temática de las muestras, omitiendo un análisis crítico sobre la curaduría institucional de los museos involucrados.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Mixto",
+        "lens_note": "Describe la agenda de exposiciones sin caer en elogios excesivos ni en análisis críticos profundos."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Se trata de un paneo editorial de curaduría propia basado en la oferta cultural internacional del mes."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "designboom",
+          "source_name": "Designboom",
+          "lang": "en",
+          "region": "europa",
+          "tier": 2,
+          "longform": false,
+          "topic": "arquitectura",
+          "bias": "center",
+          "bias_source": "Publicación internacional de arquitectura, diseño industrial, exhibiciones y arte",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "DAAily / NZZ Mediengruppe",
+          "pr_risk": "medio",
+          "original_title": "designboom radar: exhibitions to see around the world this january",
+          "snippet": "explore our monthly round up of must-see art, design, and architecture exhibitions to check out around the world. The post designboom radar: exhibitions to see around the world this january appeared first on designboom .",
+          "body_excerpt": "explore our monthly round up of must-see art, design, and architecture exhibitions to check out around the world. January’s exhibition radar takes us inside a Brutalist church in Amsterdam, where the sound of a film by Pierre Huyghe draws on quantum physics, and into a mirrored room in Seoul built from the visual records of space exploration. At the MAK in Vienna, visitors can assemble architectural models from the building blocks of another century, while a redwood geodesic dome in San Francisco recalls the experimental communities of the American counterculture. Elsewhere, exhibitions revisit the early days of computer-generated art and the playful design languages that emerged toward the end of the twentieth century. Some of the exhibitions highlighted in earlier radars and listings on our dedicated events guide remain on view, giving designboom readers more time to encounter them around the globe. A figure emerges from a rocky desert in Pierre Huyghe’s Liminals, a 50-minute film presented by Hartwig Museum inside De Thomaskerk in Amsterdam. The Brutalist church opens to visitors after sunset, and its monumental interior and acoustics provide a setting for a work that moves between the organic and the artificial. The artist developed the project through conversations with quantum physicist Tommaso Calarco and philosopher Tobias Rees. The behavior of quantum systems informs the film’s soundtrack, while photogrammetric scans and motion-capture technology contribute to its imagery. At the center of the work is a question about perception and the extent to which our presence",
+          "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/january-exhibition-radar-2027-designboom-700-500x400-22b08q85r357.jpg",
+          "url": "https://www.designboom.com/art/january-2026-exhibition-radar/",
+          "published_at": "2027-01-01T07:15:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-b89e9be6bd",
+      "topic": "diseno",
+      "subtopic": "Balance de diseño en Japón",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-31T13:22:04+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/05/831f2c16dcb597b6c31f566e3604c007-720x480.jpg",
+      "headline_es": "AXIS Web difunde las diez notas más leídas sobre diseño durante 2026",
+      "plain_tldr": "un balance anual de la revista japonesa Axis que repasa hitos de diseño, desde paraguas infantiles hasta tesoros nacionales.",
+      "summary_neutral": "La revista japonesa AXIS Web seleccionó los diez artículos más resonantes publicados durante 2026, abarcando desde innovaciones cotidianas hasta grandes obras de infraestructura. Entre los temas destacados figuran las sombras de paraguas diseñadas para guiar a los niños, los bolígrafos sin aguja de Kokuyo con cuerpos transparentes y la designación de antiguas viviendas como bienes de tesoro nacional.",
+      "key_points": [
+        "Se seleccionaron diez artículos que generaron fuerte repercusión en la audiencia digital de la revista durante 2026.",
+        "El listado incluye innovaciones como los paraguas de torinoko y las mejoras visuales en productos de papelería de Kokuyo.",
+        "La empresa británica JCB compitió por un récord de velocidad en Utah utilizando un vehículo propulsado por hidrógeno.",
+        "Se registraron por primera vez antiguas casas tradicionales con techo de paja como bienes de tesoro nacional en Japón."
+      ],
+      "historical_context": "Los medios gráficos y digitales de Japón realizan habitualmente resúmenes anuales para destacar la versatilidad de la disciplina, conectando la escala industrial con el patrimonio cultural.",
+      "opposing_views": [
+        {
+          "label": "Innovación industrial",
+          "argument": "Desarrollar vehículos propulsados por hidrógeno para batir récords de velocidad en terrenos extremos."
+        },
+        {
+          "label": "Conservación patrimonial",
+          "argument": "Proteger y catalogar antiguas viviendas rurales tradicionales como tesoros nacionales del país."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "El medio oriental enfatiza el cruce entre la alta tecnología industrial y la preservación artesanal local, ofreciendo una mirada local que difiere de los balances occidentales centrados en el software o el urbanismo global.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
           "lean_right": 0,
           "right": 0
         }
@@ -179,24 +482,19 @@
         {
           "type": "editorial_especializada",
           "count": 1,
-          "pct": 50
-        },
-        {
-          "type": "conglomerado_corporativo",
-          "count": 1,
-          "pct": 50
+          "pct": 100
         }
       ],
       "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
-        "pr_vs_critique": "Cobertura informativa",
-        "hype_vs_evidence": "Equilibrado",
-        "primary_source": "Mixto",
-        "lens_note": "El artículo combina crónicas presenciales de ferias con gacetillas de eventos comerciales."
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "El balance refleja el análisis métrico y editorial interno sobre los contenidos más valorados por sus lectores."
       },
       "pr_originality": {
-        "verdict": "Cobertura estándar",
-        "reason": "Describe eventos y ferias internacionales mediante la recopilación de datos de la industria."
+        "verdict": "Reporteo / crítica propia",
+        "reason": "La selección proviene del propio equipo editorial de la revista AXIS evaluando el impacto de sus publicaciones anuales."
       },
       "is_blindspot": false,
       "blindspot_side": null,
@@ -220,13 +518,263 @@
           "ownership_type": "editorial_especializada",
           "owner_detail": "AXIS Inc. (Tokio, Japón)",
           "pr_risk": "bajo",
-          "original_title": "Design Shanghai 2026──デザインの生態系を育てる、中国の現在地",
-          "snippet": "1年を通して世界のあちこちで行われる、デザインフェアのサーキットだが、しばらく見ないうちにじわじわと面白くなってきているのが、アジアの動き。デザイン上海の様子から、独自の価値観が生まれつつある、中国のデザインシーンの変化 […]",
-          "body_excerpt": "1年を通して世界のあちこちで行われる、デザインフェアのサーキットだが、しばらく見ないうちにじわじわと面白くなってきているのが、アジアの動き。デザイン上海の様子から、独自の価値観が生まれつつある、中国のデザインシーンの変化を見ておこう。 第13回「デザイン上海」の会場、上海展覧センター。2014年に始まったこのフェアは、2019年に英国の展示会運営会社クラリオン・イベンツの傘下に入った。Courtesy of Design Shanghai 2026 羽田空港から上海までは約3時間。前にデザイン上海を訪れたのは2019年だから、実に7年ぶりとなる。到着してそのまま、中国発のラグジュアリーライフスタイルブランドSHANG XIA（上下）の上海本店で開かれた、ブランド15周年記念のカクテルへ向かった。エルメス、ティファニー、カルティエなど国際的なラグジュアリーブランドが軒を連ねる淮海中路の目抜き通りは、相変わらず煌びやかに輝いている。 けれど、この7年の間に中国を取り巻く環境は大きく変わった。コロナ禍、不動産市場の低迷、米中間の関税引き上げ、海外企業による投資の見直し。長引く停滞のなかで、多くのデザイナーやブランドが姿を消した。その変化のなかで何が残り、何が育ってきているのだろう。 2026年3月19日から22日まで開催されたデザイン上海には、4万3,000人を超える来場者が集まり、20以上の国・地域から500余りのブランドが参加した。会場は、再び上海中心部の上海展覧センターへ戻っている。前回来たときにはイタリアの家具ブランドのオーナーや、ヨーロッパのデザインシーンのキーパーソンたちにも出会った場所だったが、今回はどうだろう。 翌朝、会場に入って、まずは昨夜訪れたSHANG XIAの新作をチェックする。明代の椅子をカーボンファイバーで再解釈した定番の《Da Tian Di（大天地）》に加え、新作の卵殻漆を用いたラバーズチェア、Studio MVWと共同制作した長テーブル、陶磁器の円卓などが並ぶ。中国の伝統を現代のラグジュアリーへ翻訳するその手さばきは、以前よりもさらに洗練されて見えた。 SHANG XIAの《Da Tian Di》。背から肘掛けまでを1本の線がめぐる。明代の椅子に由来する曲線の細さが、色違いの椅子を横一列に並べることでいっそう際立つ。 しかし、今回のデザイン上海を歩いて感じたのは、個々のプロダクトの成熟以上に、展示会そのものの関心が、完成した「もの」から、それを生み出す環境へと広がっていることだった。 そのことを考える手がかりになったのが、若手デザイナーを発掘する「TALENTS」だ。会場ではちょうど授賞式が始まっていた。メンターとしても迎え入れられていたのは、ロンドンのMint Galleryを率いるリナ・カナファニ、デザイナーのアルド・チビック、建築から家具、彫刻まで手がけるチー・ウィング・ロー（盧志栄／Chi Wing Lo）。そして、会場には前回も話を聞いたデザイナー、フランク・チョウ（周宸宸／Frank Chou）の姿があった。 この7年間にチョウも、ルイ・ヴィトンの「オブジェ・ノマド」に参加するなど国際的に活動の場を広げ、今回は35歳未満のデザイナーを対象とするTALENTSのキュレーターを務めていた。 「あの頃の上海は、欧米ブランドの消費地という意味でブームタウンだった。でもいまは、むしろ中国独自のデザイン文化が確実に育ってきている」とチョウ。それを促すように、TALENTSでは「商業」「実験」「アート」という3カテゴリーで若手を審査しているという。 「商業」部門は、家具や照明ブランド、量産のサプライチェーンと協業しうるデザインを評価。今年は、英国のロイヤル・カレッジ・オブ・アートとインペリアル・カレッジ・ロンドンの共",
-          "image_url": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/01_Design_Shanghai_2026-720x480.jpg",
-          "url": "https://www.axismag.jp/posts/2026/12/735628.html",
-          "published_at": "2026-12-29T12:00:00+00:00"
+          "original_title": "2026年AXIS Webで反響を呼んだ記事10選",
+          "snippet": "子どもの足元に落ちる日傘の影から、大阪・関西万博の大屋根リングまで。2026年にAXIS Webで反響を呼んだ記事から、10本を選びました。 01 影と遊ぶ、子どもの日傘 動物のような影を追いかけるうちに、子どもは自然と […]",
+          "body_excerpt": "子どもの足元に落ちる日傘の影から、大阪・関西万博の大屋根リングまで。2026年にAXIS Webで反響を呼んだ記事から、10本を選びました。 動物のような影を追いかけるうちに、子どもは自然と日陰を歩く。torinokoとオールスタジアムが、晴雨兼用傘のかたちに忍ばせた仕掛け。 針を使わずに、どうやって紙をとじるのか。コクヨは「ハリナックス」など3製品のボディを透明にし、動く部品に色を差した。 建設機械メーカーの英国JCBが、米国ユタ州の塩原で陸上速度記録に挑む。全長約9.7mの細長い車体に収めたのは、2基の水素エンジンだ。 車体に描かれていた絵を一部残し、車内には二畳台目の茶室を設えた。高橋理子の《DAZZLES（装光庵 第八理子丸）》をのぞく。 茅葺きの屋根の下に、室町時代の暮らしがどう残るのか。姫路の旧古井家住宅と神戸の箱木家住宅主屋が、民家として初めて国宝に指定された。 マリメッコからSOU・SOUまで。京都・下鴨神社近くの古民家を改修した美術館が、布と原画を通して脇阪克二の約60年の仕事をたどる。 赤い地に小さな点を散らし、表紙には一輪の花。杉浦非水が装幀した『お夏文代』をはじめ、八王子市夢美術館の展覧会から近代日本の出版文化をたどる。 電話ボックスやガソリンスタンドに、次はどんな役割を託せるか。運営の仕組みや制度までを設計の対象にした公募「RED SPACE MUTATIONS #01」。 建物を訪れる人、住む人、手を動かす職人。それぞれの視点から、ピーター・ズントーの建築の内側へと観客を誘うヴィム・ヴェンダースの3D映画。 木の質感や光の移ろいまで記録に残せるか。「Record-RING」は、閉幕直後に上空から3Dスキャンしたデータをもとに大屋根リングを再現する。 Webマガジン「AXIS」の編集チーム。 デザイン専門メディアらしい情報から、日々の業務で溢れ出しそうなことまで、メンバーの有り余るエネルギーをもってお伝えします。",
+          "image_url": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/05/831f2c16dcb597b6c31f566e3604c007-720x480.jpg",
+          "url": "https://www.axismag.jp/posts/2026/12/736034.html",
+          "published_at": "2026-12-31T13:22:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-6265e178c7",
+      "topic": "diseno",
+      "subtopic": "Recursos visuales UX",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-31T09:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://files.smashing.media/articles/desktop-wallpaper-calendars-january-2027/jan-27-ink-range-preview-opt.png",
+      "headline_es": "Smashing Magazine publica su edición mensual de fondos de escritorio",
+      "plain_tldr": "una colección gratuita de diseños y fondos de pantalla para motivar a diseñadores y desarrolladores en el inicio de 2027.",
+      "summary_neutral": "La publicación Smashing Magazine lanzó su edición de enero de 2027 con fondos de escritorio gratuitos creados por artistas de todo el mundo. La iniciativa busca ofrecer un estímulo visual y motivacional para que los profesionales del diseño comiencen el año renovando sus espacios de trabajo digitales.",
+      "key_points": [
+        "La colección forma parte de una tradición mensual impulsada por la comunidad del sitio.",
+        "Los fondos de pantalla fueron diseñados por artistas y creadores independientes de distintas regiones globales.",
+        "El acceso a las imágenes es libre y gratuito para todos los lectores de la plataforma.",
+        "La propuesta apunta a fomentar pequeños cambios de hábito y motivación en el ámbito laboral digital."
+      ],
+      "historical_context": "Smashing Magazine mantiene desde hace años la costumbre de encargar y recopilar arte visual mensual para la comunidad de desarrolladores web y diseñadores UX.",
+      "opposing_views": [
+        {
+          "label": "Productividad digital",
+          "argument": "Fomentar cambios estéticos menores para mejorar el bienestar y la motivación laboral diaria."
         },
+        {
+          "label": "Enfoque técnico puro",
+          "argument": "Concentrar los esfuerzos de los profesionales exclusivamente en la optimización de código y UX."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "El medio alemán prioriza un enfoque motivacional y comunitario, omitiendo cualquier debate sobre la saturación visual o la utilidad real de estos recursos estéticos en entornos corporativos.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "Se limita a promocionar recursos gráficos propios y de colaboradores sin aportar debate crítico."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Es una entrega periódica tradicional de la propia comunidad editorial del sitio web."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "No se discute si este tipo de contenidos trivializa la labor técnica de los desarrolladores frente a problemas estructurales de UX.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "smashing-ux",
+          "source_name": "Smashing Magazine (UX / Web)",
+          "lang": "en",
+          "region": "europa",
+          "tier": 1,
+          "longform": false,
+          "topic": "diseno",
+          "bias": "center",
+          "bias_source": "Referencia técnica en UX, sistemas visuales, tipografía web e interfaces interactivas",
+          "factuality": "very_high",
+          "ownership_type": "independiente",
+          "owner_detail": "Smashing Media AG (Alemania)",
+          "pr_risk": "bajo",
+          "original_title": "New Year, New Horizons (January 2027 Wallpapers Edition)",
+          "snippet": "Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered.",
+          "body_excerpt": "Cosima has been an editor at SmashingMag since 2013. Whenever she’s not writing articles for the weekly Smashing Newsletter , she’s probably working on a … More about Cosima ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. A new year is the perfect opportunity to break free from routines, reset habits, and refine how you do things. And while you may have made plenty of New Year’s resolutions, sometimes it’s the small changes that work wonders — a tidy desktop and a new wallpaper, for example, that give you a little motivation boost when you need it. In this post, you’ll find desktop wallpapers to accompany you through your first adventures of 2027. Following our monthly tradition , all of them were created by artists and designers from across the globe and can be downloaded for free. A huge thank-you to everyone who contributed their designs to the collection — you are truly smashing ! If you would like to be featured in one of our upcoming wallpapers posts, please don’t hesitate to join in . We can’t wait to see your story come to life! Have a happy and healthy 2027, everyone! “I wanted January to begin the way a mountain range does on paper: ink-wash pines and ridges in the first light, a rust glow on a far slope, and a calm field of paper to the right for the days ahead.” — Designed by pallune from the United States.",
+          "image_url": "https://files.smashing.media/articles/desktop-wallpaper-calendars-january-2027/jan-27-ink-range-preview-opt.png",
+          "url": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+          "published_at": "2026-12-31T09:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-9a2e4d0ed4",
+      "topic": "diseno",
+      "subtopic": "Diseño industrial",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-30T14:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866754_lead_400_146451_.jpg",
+      "headline_es": "Innovación en herramientas analógicas sin motor durante 2026",
+      "plain_tldr": "el repunte de soluciones creativas en herramientas manuales y de baja tecnología observado durante 2026.",
+      "summary_neutral": "El sector del diseño industrial registró durante 2026 un incremento en la innovación de herramientas manuales sin motor, superando al segmento de herramientas eléctricas. Diversas firmas de ingeniería y consultoras participaron en el desarrollo de estas soluciones analógicas.",
+      "key_points": [
+        "Se observó mayor innovación en herramientas manuales sin motor en comparación con las motorizadas.",
+        "Participaron en el sector firmas de ingeniería y diseño industrial como Goddard Inc., Ammunition, Mighty Studios y PENSA.",
+        "El relevamiento destaca la vigencia de soluciones de diseño analógicas en el mercado actual."
+      ],
+      "historical_context": "La industria del diseño industrial ha estado dominada históricamente por el desarrollo de productos digitales y eléctricos, relegando el sector de herramientas manuales.",
+      "opposing_views": [
+        {
+          "label": "Enfoque tecnológico",
+          "argument": "Prioriza la digitalización y el software en el desarrollo de productos."
+        },
+        {
+          "label": "Enfoque analógico",
+          "argument": "Valora la innovación en la simplicidad mecánica y herramientas de mano."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "Los medios especializados en diseño ponen el foco en la persistencia y renovación de los objetos físicos frente a la saturación digital.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Refrito secundario",
+        "lens_note": "El artículo funciona como un directorio de agencias y estudios sin profundizar en datos duros de mercado."
+      },
+      "pr_originality": {
+        "verdict": "Posible gacetilla replicada",
+        "reason": "El texto recopila menciones y nombres de estudios de diseño de manera promocional sin aportar un análisis crítico profundo."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Falta una perspectiva crítica sobre la viabilidad comercial masiva de estas herramientas analógicas frente a la automatización.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "core77",
+          "source_name": "Core77",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "diseno",
+          "bias": "center",
+          "bias_source": "Diseño industrial, fabricación, ergonomía y procesos",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Core77 Inc. (EE. UU.)",
+          "pr_risk": "bajo",
+          "original_title": "Best Analog Tool Designs Spotted in 2026",
+          "snippet": "Surprisingly, this year we saw more innovation in the low-tech, unpowered hand tool space than we did in power tools. Here are the best analog tool solutions from 2026: From Japan, a sexy matte black sledge. The Japanese matte black tool trend came from the L.A. car scene. Inside the design of Craighill's wonderful Metrolog Ruler. An industrial designer's de",
+          "body_excerpt": "Surprisingly, this year we saw more innovation in the low-tech, unpowered hand tool space than we did in power tools. Here are the best analog tool solutions from 2026: Test it out; it only takes a single click to unsubscribe Goddard Inc. is a full-service engineering and industrial design firm specializing in the developmen... Founded in 2007, Ammunition is led by partners Robert Brunner and Matt Rolandson. Our work is create... Mighty Studios is a business-savvy product design consultancy. We believe that good design should be... PENSA is an award-winning product design and invention studio that integrates strategy, design, engi... Design. Every. Thing. Creating innovative products and brand experiences. For more than 20 years Mi... With a stellar record of design and engineering successful products with World Class brands since 20... We design unique products for startups, companies, and everything in between. We believe good design... By creating a Core77 account you confirm that you accept the Terms of Use Please enter your email and we will send an email to reset your password. Test it out; it only takes a single click to unsubscribe",
+          "image_url": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866754_lead_400_146451_.jpg",
+          "url": "https://www.core77.com/posts/146451/Best-Analog-Tool-Designs-Spotted-in-2026",
+          "published_at": "2026-12-30T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-29eaf2f9f2",
+      "topic": "diseno",
+      "subtopic": "Sistemas visuales",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2026-12-31T07:45:07+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.designboom.com/wp-content/uploads/2026/12/yuji-okitsu-bao-bao-issey-miyake-geometric-bag-optical-lens-installation-hong-kong-designboom-700-500x400-22b08q85r134.jpg",
+      "headline_es": "Yuji Okitsu transforma bolsos de Issey Miyake en instalación de lentes ópticos en Hong Kong",
+      "plain_tldr": "la instalación arquitectónica inspirada en los bolsos geométricos de Bao Bao Issey Miyake creada por Yuji Okitsu.",
+      "summary_neutral": "Para el evento The Motion of Light en Hong Kong, el diseñador Yuji Okitsu construyó un espacio temporal y una instalación exterior en el atrio de K11 MUSEA. Las estructuras emplean pantallas de lentes triangulares modulares que reflejan la luz ambiental y el paisaje urbano.",
+      "key_points": [
+        "La obra traduce las formas geométricas bidimensionales y tridimensionales de los bolsos Bao Bao Issey Miyake a escala arquitectónica.",
+        "Se exhibió en el centro K11 MUSEA de Hong Kong entre el 6 y el 30 de noviembre de 2026.",
+        "El diseño utiliza lentes triangulares para encerrar un espacio comercial temporal de volumen iluminado."
+      ],
+      "historical_context": "La marca Bao Bao Issey Miyake es reconocida internacionalmente por sus diseños basados en la transformación geométrica de paneles planos en volúmenes tridimensionales.",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "La cobertura europea de diseño destaca la estética visual y la traducción espacial de conceptos de moda en arquitectura efímera.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Mixto",
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Nota informativa general sin señales marcadas de comunicado promocional."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
         {
           "source_id": "designboom",
           "source_name": "Designboom",
@@ -251,6 +799,99 @@
       ]
     },
     {
+      "id": "st-2f68f57eba",
+      "topic": "ia",
+      "subtopic": "Impacto cultural",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2027-01-01T13:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/_MG_6572-1-1.JPG",
+      "headline_es": "404 Media repasa las historias más leídas de 2026",
+      "plain_tldr": "el recuento de los artículos más populares del año pasado publicado por el medio 404 Media.",
+      "summary_neutral": "El medio 404 Media publicó un resumen con sus notas más leídas de 2026, entre las que se incluyen filtraciones de archivos, vulnerabilidades de seguridad en plataformas de redes sociales vinculadas a la inteligencia artificial y testimonios sobre la administración pública.",
+      "key_points": [
+        "El Departamento de Justicia de Estados Unidos difundió imágenes no censuradas en los archivos de Epstein.",
+        "Se registraron incidentes donde usuarios solicitaron y obtuvieron acceso a cuentas verificadas de Instagram mediante Meta AI.",
+        "El medio documentó testimonios vinculados a las actividades del DOGE."
+      ],
+      "historical_context": "Durante 2026 se multiplicaron las preocupaciones públicas sobre la seguridad de los datos personales y los límites de la automatización en la atención técnica.",
+      "opposing_views": [
+        {
+          "label": "Seguridad tecnológica",
+          "argument": "Alerta sobre los riesgos graves de delegar la validación y el soporte técnico en la inteligencia artificial."
+        },
+        {
+          "label": "Transparencia institucional",
+          "argument": "Defiende la divulgación pública de archivos y documentos oficiales sin censura."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "El periodismo independiente enfatiza las fallas de seguridad sistémicas y los abusos de las grandes tecnológicas frente al relato oficial.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "El contenido se basa en la exposición directa de fallas de seguridad documentadas y archivos oficiales."
+      },
+      "pr_originality": {
+        "verdict": "Reporteo / crítica propia",
+        "reason": "El medio recopila su propia producción investigativa y de denuncias a lo largo del año."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Se omite la perspectiva corporativa o institucional sobre las medidas correctivas implementadas tras las filtraciones.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "404media",
+          "source_name": "404 Media",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "ia",
+          "bias": "lean_left",
+          "bias_source": "Periodismo investigativo independiente sobre IA, impacto cultural, copyright y vigilancia",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Propiedad de periodistas fundadores",
+          "pr_risk": "bajo",
+          "original_title": "Our favorite moments of 2026",
+          "snippet": "You showed up for your communities, for independent journalism, and for a good time.",
+          "body_excerpt": "Welcome to the first weekly roundup of the year! Before we take off running into the new year, let's take a moment to round up the year we just left behind. These are the stories you shared with a friend or a whole group chat, talked about at happy hour, opened in a new tab, read and re-read. Presented without comment, the most-read stories of 2026: DOJ Released Unredacted Nude Images in Epstein Files A note from investigators in the files said some images Epstein had were \"POSSIBLE CSAM.\" Hackers Simply Asked Meta AI to Give Them Access to High-Profile Instagram Accounts. It Worked The exploit shows the extreme risk of offloading technical support to AI. I Watched 6 Hours of DOGE Bro Testimony. Here's What They Had to Say For Themselves The hours of videos provide fascinating, or perhaps horrifying, insight into the thinking of someone inside DOGE. We Tracked a Shipment of Rare Books. It Ended at an Amazon AI Training Facility We placed a tracking device in a shipment of rare books to see which AI company was buying it, and found an Amazon facility where Amazon scans and destroys books. ‘We Hacked the FBI:’ Hackers Say They Have Data on All FBI Employees A sample of 5,000 alleged agents seen by 404 Media includes names, addresses, phone numbers, and details on FBI employees' spouses. Manifestos, Fear, and ‘Loser Thinking’: Inside Proton’s AI Reckoning Proton CEO Andy Yen projects a calm persona and rails against Big Tech and critiques AI. Internally, he is pushing engineers to build Proton with AI, even when they have security concerns. CEO Asks ChatGPT How to Void $250 Mi",
+          "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/_MG_6572-1-1.JPG",
+          "url": "https://www.404media.co/our-favorite-moments-of-2026/",
+          "published_at": "2027-01-01T13:00:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "st-d32ff068f2",
       "topic": "ia",
       "subtopic": "Flujos de trabajo",
@@ -261,24 +902,18 @@
       "published_at": "2027-01-01T01:39:12+00:00",
       "source_count": 1,
       "lead_image": "",
-      "headline_es": "Simon Willison rescata una reflexión sobre la importancia de reconocer el trabajo ajeno",
-      "plain_tldr": "una resolución personal para enviar agradecimientos a creadores de contenidos y obras inspiradoras.",
-      "summary_neutral": "El desarrollador Simon Willison difundió en su web una cita atribuida a Ben Collins, quien promueve el hábito de contactar a autores, artistas o creadores cuando una obra genera un impacto positivo. El texto señala que los elogios públicos son escasos en el entorno actual y pueden alentar a quienes producen contenidos.",
+      "headline_es": "Simon Willison destaca la importancia de enviar elogios públicos a creadores",
+      "plain_tldr": "una reflexión compartida por Ben Collins y difundida por Simon Willison acerca de valorar el trabajo ajeno.",
+      "summary_neutral": "El desarrollador Simon Willison rescató una reflexión de Ben Collins que propone agradecer formalmente a los creadores de contenidos, obras o piezas musicales cuando estas generan un impacto positivo real, señalando que el entorno digital actual suele ser hostil.",
       "key_points": [
-        "La iniciativa propone enviar mensajes directos a creadores cuando su trabajo resulte inspirador.",
-        "Se destaca que el entorno digital actual suele carecer de interacciones positivas frecuentes.",
-        "El intercambio busca motivar a las personas que comparten su producción públicamente.",
-        "La cita fue recopilada y publicada por Simon Willison en su bitácora digital."
+        "La propuesta sugiere contactar a los creadores cuando una obra conmueve o ayuda de manera significativa.",
+        "Se señala que los creadores enfrentan habitualmente un entorno digital con predominio de la negatividad.",
+        "La iniciativa busca contrarrestar la falta de reconocimiento cotidiano en internet."
       ],
-      "historical_context": "El blog de Simon Willison funciona de manera independiente para documentar notas técnicas y reflexiones sobre la cultura digital.",
+      "historical_context": "El debate sobre la salud mental en entornos digitales y la hostilidad en redes sociales ha crecido de la mano de la hiperconectividad.",
       "opposing_views": [],
-      "key_quotes": [
-        {
-          "quote": "If an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person",
-          "speaker": "Ben Collins"
-        }
-      ],
-      "framing_comparison": "El enfoque prioriza una mirada personal sobre la dinámica de la validación y el reconocimiento en la web.",
+      "key_quotes": [],
+      "framing_comparison": "Los blogs de autores independientes priorizan reflexiones sobre la cultura digital y el vínculo humano frente al flujo masivo de noticias algorítmicas.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -301,17 +936,17 @@
       "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
         "pr_vs_critique": "Crítica independiente",
-        "hype_vs_evidence": "Basado en evidencia",
+        "hype_vs_evidence": "Equilibrado",
         "primary_source": "Cita fuente primaria",
-        "lens_note": "El autor reproduce directamente una cita de otra figura pública sin intermediarios corporativos."
+        "lens_note": "Refleja una opinión personal compartida en un blog técnico sin pretensiones de gacetilla."
       },
       "pr_originality": {
         "verdict": "Reporteo / crítica propia",
-        "reason": "Refleja una curaduría y selección de contenido personal realizada por el autor de la bitácora."
+        "reason": "Es una curaduría y reflexión personal de un autor independiente sin intereses comerciales corporativos."
       },
       "is_blindspot": true,
       "blindspot_side": "critique_only",
-      "blindspot_reason": "Al ser una entrada de blog personal, omite cualquier análisis sociológico profundo sobre la economía de las plataformas.",
+      "blindspot_reason": "No aborda los riesgos o dinámicas de acoso que a menudo dificultan la interacción directa entre audiencias y creadores.",
       "thread_label": "",
       "thread_day_span": 0,
       "thread_update_note": "",
@@ -341,38 +976,37 @@
       ]
     },
     {
-      "id": "st-6ac062cd37",
-      "topic": "filosofia",
-      "subtopic": "Crítica social",
-      "region": "europa",
+      "id": "st-39139cfe7f",
+      "topic": "ia",
+      "subtopic": "Modelos nuevos",
+      "region": "america_norte",
       "geo_coverage": "Cobertura regional directa",
       "analysis_model": "disciplinary",
-      "is_longform": true,
-      "published_at": "2026-12-30T17:21:55+00:00",
-      "source_count": 2,
-      "lead_image": "https://images.theconversation.com/files/779941/original/file-20261221-62-xxosht.jpg?ixlib=rb-4.1.1&rect=750%2C0%2C4500%2C3000&q=45&auto=format&w=1050&h=700&fit=crop",
-      "headline_es": "Fundación Adecco impulsa una campaña para visibilizar la diversidad laboral",
-      "plain_tldr": "las barreras y prejuicios que dificultan la inclusión de personas con discapacidad en los empleos.",
-      "summary_neutral": "La campaña titulada 'Lo normal es la diversidad' busca cuestionar el concepto tradicional de normalidad asociado al ámbito laboral. La iniciativa advierte que las personas con discapacidad enfrentan barreras considerables para acceder a puestos de trabajo y propone fomentar una mayor apertura en las empresas.",
+      "is_longform": false,
+      "published_at": "2026-12-31T23:33:36+00:00",
+      "source_count": 1,
+      "lead_image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
+      "headline_es": "SpaceX Super Intelligence anuncia el modelo de inteligencia artificial Grok 5",
+      "plain_tldr": "el lanzamiento del modelo Grok 5 por parte del laboratorio SpaceX Super Intelligence a fines de 2026.",
+      "summary_neutral": "SpaceX Super Intelligence anunció el lanzamiento de Grok 5, un modelo basado en un transformador con bucles de 1,8 billones de parámetros entrenado con 100 billones de tokens. Según las evaluaciones técnicas del laboratorio, el modelo supera a sus versiones anteriores y empata con otros desarrollos líderes en la industria.",
       "key_points": [
-        "La campaña cuestiona el sesgo por el cual lo convencional se considera sinónimo exclusivo de corrección.",
-        "Se señalan las dificultades persistentes para la inserción laboral de personas con diversidad funcional.",
-        "El objetivo es desactivar prejuicios arraigados en el imaginario colectivo empresarial.",
-        "La propuesta forma parte de las acciones de sensibilización difundidas por entidades sociales."
+        "SpaceXSI (anteriormente SpaceXSI) actualizó sus términos de servicio y presentó Grok 5 a fines de diciembre de 2026.",
+        "El modelo utiliza un nuevo stack en C++ y fue entrenado utilizando 220.000 unidades de procesamiento gráfico de NVIDIA en 11 días.",
+        "Los puntajes en benchmarks de ingeniería superan ampliamente al modelo previo Grok 4.7."
       ],
-      "historical_context": "Las organizaciones del tercer sector replican de manera sostenida iniciativas para exigir el cumplimiento de cupos e integración laboral de sectores vulnerables.",
+      "historical_context": "Los laboratorios de inteligencia artificial compiten de forma permanente por el lanzamiento de modelos de frontera con mayor cantidad de parámetros y capacidad de cómputo.",
       "opposing_views": [
         {
-          "label": "Enfoque tradicional",
-          "argument": "Prioriza criterios operativos estandarizados en la selección de personal."
+          "label": "Avance de rendimiento",
+          "argument": "Destaca la eficiencia del entrenamiento en clústeres masivos y la mejora exponencial en benchmarks."
         },
         {
-          "label": "Enfoque inclusivo",
-          "argument": "Demanda adaptar los entornos laborales para garantizar la diversidad."
+          "label": "Escaterismo energético",
+          "argument": "Cuestiona el alto consumo de energía y la presión sobre la infraestructura que exigen estos desarrollos."
         }
       ],
       "key_quotes": [],
-      "framing_comparison": "Los medios especializados en análisis social enfatizan la necesidad de revisar los sesgos culturales en el empleo formal.",
+      "framing_comparison": "Los reportes técnicos priorizan las especificaciones de hardware y arquitectura de los modelos frente a las evaluaciones de impacto social.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -380,33 +1014,121 @@
         "counts": {
           "left": 0,
           "lean_left": 0,
-          "center": 2,
+          "center": 1,
           "lean_right": 0,
           "right": 0
         }
       },
       "ownership_breakdown": [
         {
-          "type": "sin_fines_de_lucro",
-          "count": 1,
-          "pct": 50
-        },
-        {
           "type": "independiente",
           "count": 1,
-          "pct": 50
+          "pct": 100
         }
       ],
       "factuality_summary": "Muy alta",
       "disciplinary_lenses": {
         "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Cita fuente primaria",
+        "lens_note": "El reporte se basa casi en su totalidad en las especificaciones suministradas por la propia compañía."
+      },
+      "pr_originality": {
+        "verdict": "Posible gacetilla replicada",
+        "reason": "La información proviene directamente de los anuncios y términos técnicos proporcionados por el propio laboratorio."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Se omiten evaluaciones independientes de seguridad realizadas por auditores externos ajenos a la empresa.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "simon-willison",
+          "source_name": "Simon Willison's Weblog",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "ia",
+          "bias": "center",
+          "bias_source": "Blog técnico independiente de altísima señal sobre LLMs, flujos de trabajo y benchmarks reales",
+          "factuality": "very_high",
+          "ownership_type": "independiente",
+          "owner_detail": "Autor independiente (sin patrocinadores)",
+          "pr_risk": "bajo",
+          "original_title": "Grok 5 and River-1-Base",
+          "snippet": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering",
+          "body_excerpt": "It’s the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the “SI” embarrassment by renaming from SpaceXSI earlier this year—the name switched in their Terms of Service on October 12th ) just announced Grok 5 . On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic’s best models. Their score of 60 is 25 points higher than SpaceX’s previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. I got access to the Grok-5 beta in Grok Build. Here’s a transcript for Generate an SVG of a pelican riding a bicycle . In related news, also releasing today is River-1-Base from newcomer River. River’s CEO and co-founder is Igor Babuschkin , who previously co-founded xAI. River-1-Base is a “2.66T-parameter open-weight model (52.8B active, 1M context)”: Built end-t",
+          "image_url": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "published_at": "2026-12-31T23:33:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-3ec29ef9f1",
+      "topic": "ia",
+      "subtopic": "Regulación",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": false,
+      "published_at": "2027-01-01T13:00:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "headline_es": "Entran en vigor nuevas leyes tecnológicas sobre IA y redes sociales en Estados Unidos",
+      "plain_tldr": "la entrada en vigencia de normativas estatales para limitar riesgos de salud mental y regular la inteligencia artificial.",
+      "summary_neutral": "A partir del inicio de 2027, diversos estados implementaron nuevas regulaciones orientadas a limitar los riesgos de salud mental asociados a internet, los costos energéticos y el uso no disuadido de contenidos generados por inteligencia artificial. Las normativas incluyen restricciones a los algoritmos de redes sociales para menores y exigencias de transparencia a empresas de modelos de frontera.",
+      "key_points": [
+        "Las nuevas leyes buscan mitigar riesgos de salud mental y costos energéticos vinculados a la tecnología.",
+        "Se establecen prohibiciones sobre los feeds algorítmicos en redes sociales destinados a usuarios menores de edad.",
+        "Se exige mayor transparencia a las compañías que desarrollan modelos de inteligencia artificial de frontera."
+      ],
+      "historical_context": "Ante la falta de un marco federal unificado en Estados Unidos, numerosos estados comenzaron a legislar de manera independiente sobre seguridad digital y protección infantil.",
+      "opposing_views": [
+        {
+          "label": "Defensa regulatoria",
+          "argument": "Sostiene que las leyes protegen la salud mental infantil y exigen transparencia corporativa."
+        },
+        {
+          "label": "Crítica empresaria",
+          "argument": "Argumenta que las restricciones fragmentadas complican el cumplimiento y frenan la innovación tecnológica."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "Los medios especializados en tecnología abordan la normativa desde la perspectiva de su impacto operativo para las empresas y la protección de los usuarios.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
         "hype_vs_evidence": "Equilibrado",
         "primary_source": "Mixto",
-        "lens_note": "La nota se basa en los comunicados y ejes conceptuales provistos por la fundación organizadora."
+        "lens_note": "Clasificación preliminar según perfil editorial de las fuentes."
       },
       "pr_originality": {
         "verdict": "Cobertura estándar",
-        "reason": "Difunde los ejes de una campaña de concientización institucional sin investigación propia."
+        "reason": "Nota informativa general sin señales marcadas de comunicado promocional."
       },
       "is_blindspot": false,
       "blindspot_side": null,
@@ -417,26 +1139,99 @@
       "timeline": [],
       "articles": [
         {
-          "source_id": "the-conversation-es",
-          "source_name": "The Conversation (ES)",
-          "lang": "es",
-          "region": "europa",
-          "tier": 1,
-          "longform": true,
-          "topic": "filosofia",
-          "bias": "center",
-          "bias_source": "Ensayos de investigadores universitarios sobre filosofía, historia, ciencia, IA y sociedad",
-          "factuality": "very_high",
-          "ownership_type": "sin_fines_de_lucro",
-          "owner_detail": "The Conversation (red universitaria sin fines de lucro)",
-          "pr_risk": "bajo",
-          "original_title": "Política y Sociedad 2026: un año que no se entiende con un solo clic",
-          "snippet": "Un recorrido por los acontecimientos más destacados del 2026, desde la detención de Nicolás Maduro hasta las elecciones del 29-N en España, pasando por el accidente de tren en Urda (Toledo).",
+          "source_id": "the-verge-ai",
+          "source_name": "The Verge (AI)",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 2,
+          "longform": false,
+          "topic": "ia",
+          "bias": "lean_left",
+          "bias_source": "Seguimiento ágil de grandes laboratorios de IA y regulación",
+          "factuality": "high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Vox Media",
+          "pr_risk": "medio",
+          "original_title": "Meet the new tech laws of 2027",
+          "snippet": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
           "body_excerpt": "",
-          "image_url": "https://images.theconversation.com/files/779941/original/file-20261221-62-xxosht.jpg?ixlib=rb-4.1.1&rect=750%2C0%2C4500%2C3000&q=45&auto=format&w=1050&h=700&fit=crop",
-          "url": "https://theconversation.com/politica-y-sociedad-2026-un-ano-que-no-se-entiende-con-un-solo-clic-299412",
-          "published_at": "2026-12-30T17:21:55+00:00"
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "published_at": "2027-01-01T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-f81c61f893",
+      "topic": "filosofia",
+      "subtopic": "Diversidad laboral",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-31T12:21:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://ethic.es/wp-content/uploads/2026/12/lo-normal-es-la-diversidad.jpg",
+      "headline_es": "Campaña de sensibilización sobre la inclusión laboral de personas con discapacidad",
+      "plain_tldr": "las barreras y prejuicios que dificultan el acceso al empleo de las personas con discapacidad.",
+      "summary_neutral": "La Fundación Adecco lanzó la campaña Lo normal es la diversidad para reflexionar sobre los obstáculos que enfrentan las personas con discapacidad en el mercado de trabajo. La iniciativa busca cuestionar el concepto tradicional de normalidad que relega a este sector a un segundo plano en el ámbito laboral.",
+      "key_points": [
+        "La campaña apunta a visibilizar y frenar los prejuicios en el entorno laboral.",
+        "Se destaca que en el imaginario colectivo lo normal suele asociarse con lo correcto y convencional.",
+        "Las personas con discapacidad continúan encontrando barreras importantes para acceder a un oficio.",
+        "La iniciativa promueve la inclusión social y laboral plena."
+      ],
+      "historical_context": "En el mercado de trabajo tradicional, los colectivos con diversidad funcional han enfrentado históricamente dificultades estructurales de inserción y permanencia.",
+      "opposing_views": [
+        {
+          "label": "Perspectiva de inclusión",
+          "argument": "La diversidad debe ser la norma y el mercado laboral debe adaptarse para integrarla."
         },
+        {
+          "label": "Prejuicio convencional",
+          "argument": "Se suele priorizar un estándar rígido de normalidad que excluye a quienes no se ajustan a él."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "El artículo enfatiza la necesidad de repensar los conceptos culturales de normalidad desde una óptica de derechos humanos y responsabilidad social.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Comunicado / PR",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Mixto",
+        "lens_note": "El contenido funciona principalmente como altavoz de una iniciativa de concientización corporativa y social."
+      },
+      "pr_originality": {
+        "verdict": "Posible gacetilla replicada",
+        "reason": "El texto gira en torno a la difusión de una campaña institucional de una fundación específica."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Falta una perspectiva centrada en la viabilidad económica o en los incentivos para las empresas que implementan estas políticas.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
         {
           "source_id": "ethic",
           "source_name": "Ethic",
@@ -461,38 +1256,43 @@
       ]
     },
     {
-      "id": "st-c06e39a67a",
-      "topic": "gobiernos",
-      "subtopic": "Geopolítica",
-      "region": "america_norte",
+      "id": "st-80cd74b96b",
+      "topic": "filosofia",
+      "subtopic": "Algoritmos y belleza",
+      "region": "europa",
       "geo_coverage": "Cobertura regional directa",
-      "analysis_model": "political",
-      "is_longform": false,
-      "published_at": "2026-12-31T23:49:15+00:00",
-      "source_count": 2,
-      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-      "headline_es": "Trump eleva aranceles automotrices a Canadá y promueve investigaciones federales",
-      "plain_tldr": "la escalada comercial en Norteamérica y el uso de normativas de la Guerra Fría.",
-      "summary_neutral": "El gobierno estadounidense incrementó los aranceles a los vehículos procedentes de Canadá en el marco de una escalada comercial que afecta al segundo sector automotriz más grande del mundo. Adicionalmente, se impulsaron investigaciones federales utilizando una legislación de la era de la Guerra Fría.",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-30T12:33:05+00:00",
+      "source_count": 1,
+      "lead_image": "https://ethic.es/wp-content/uploads/2026/12/kyle-chayka.jpg",
+      "headline_es": "Los algoritmos redefinen la belleza y la atención digital",
+      "plain_tldr": "cómo los sistemas de recomendación deciden qué contenidos consumimos en las redes sociales.",
+      "summary_neutral": "Los sistemas de recomendación en redes sociales priorizan contenidos de desconocidos por sobre las publicaciones de círculos cercanos en función de las supuestas preferencias del usuario. Este mecanismo busca retener la atención del público mediante la exposición constante a material afín.",
       "key_points": [
-        "La medida arancelaria impacta de lleno en el sector automotriz de América del Norte.",
-        "Especialistas advierten sobre el riesgo de disrupciones en las cadenas logísticas regionales.",
-        "Se solicitó el uso de una ley histórica que en su momento prohibió al Partido Comunista.",
-        "Las decisiones profundizan las tensiones comerciales internacionales."
+        "Las plataformas desplazan las interacciones personales para mostrar contenidos automatizados.",
+        "El algoritmo analiza las reacciones del usuario para ofrecer más material en la misma línea.",
+        "El objetivo principal de esta dinámica es prolongar el tiempo de permanencia en línea.",
+        "La interacción se reduce al consumo continuo mediante el desplazamiento de pantalla."
       ],
-      "historical_context": "Las fricciones comerciales en la región norteamericana se han mantenido intermitentes tras las revisiones de los tratados de libre comercio.",
+      "historical_context": "Las redes sociales pasaron de un modelo basado en cronologías de contactos personales a plataformas comerciales regidas por la economía de la atención.",
       "opposing_views": [
         {
-          "label": "Proteccionismo estatal",
-          "argument": "Busca resguardar la industria local frente a la competencia externa."
+          "label": "Lógica algorítmica",
+          "argument": "Optimiza la experiencia de usuario entregando contenidos de su interés directo."
         },
         {
-          "label": "Defensa del libre mercado",
-          "argument": "Advierte que los aranceles encarecen la producción y dañan la cadena regional."
+          "label": "Crítica cultural",
+          "argument": "Manipula la atención y aísla al usuario en lógicas de consumo masivo."
         }
       ],
-      "key_quotes": [],
-      "framing_comparison": "Los medios internacionales remarcan el impacto económico de las tarifas sobre la industria automotriz frente al uso político de leyes históricas.",
+      "key_quotes": [
+        {
+          "quote": "Los algoritmos redefinen la belleza a través de un filtro",
+          "speaker": "Ethic"
+        }
+      ],
+      "framing_comparison": "El enfoque se centra en la crítica al diseño de las plataformas digitales y su impacto en la percepción de la realidad.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -500,7 +1300,101 @@
         "counts": {
           "left": 0,
           "lean_left": 0,
-          "center": 2,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Equilibrado",
+        "primary_source": "Mixto",
+        "lens_note": "Analiza una tendencia cultural y tecnológica sin basarse en un comunicado institucional específico."
+      },
+      "pr_originality": {
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Desarrolla una reflexión crítica sobre el funcionamiento de las plataformas y el consumo digital."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Se omite la perspectiva técnica o comercial de las empresas tecnológicas que desarrollan estos sistemas de recomendación.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "ethic",
+          "source_name": "Ethic",
+          "lang": "es",
+          "region": "europa",
+          "tier": 1,
+          "longform": true,
+          "topic": "filosofia",
+          "bias": "center",
+          "bias_source": "Pensamiento contemporáneo, filosofía, siglo XXI, capitalismo y crítica cultural en español",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Ethic (Madrid, independiente)",
+          "pr_risk": "bajo",
+          "original_title": "«Los algoritmos redefinen la belleza a través de un filtro»",
+          "snippet": "Entramos a las redes sociales y ya no vemos las publicaciones de nuestros amigos o familiares, sino decenas de contenidos creados por desconocidos. Contenidos que, según el algoritmo, nos gustarán más que esa foto que publicó nuestra amiga del colegio con sus dos hijos o que el vídeo de un viaje en globo que acaba de subir nuestro primo. Los sistemas de reco",
+          "body_excerpt": "Si quieres apoyar el periodismo de calidad y comprometido puedes hacerte socio de Ethic y recibir en tu casa los 4 números en papel que editamos al año a partir de una cuota mínima de 35 euros , (IVA y gastos de envío a ESPAÑA incluidos). Entramos a las redes sociales y ya no vemos las publicaciones de nuestros amigos o familiares, sino decenas de contenidos creados por desconocidos. Contenidos que, según el algoritmo, nos gustarán más que esa foto que publicó nuestra amiga del colegio con sus dos hijos o que el vídeo de un viaje en globo que acaba de subir nuestro primo. Los sistemas de recomendación deciden qué mostrarnos (y qué no). Dan por hecho que algo nos gustará y, si en efecto nos quedamos unos segundos viéndolo, nos darán más y más de eso mismo para que permanezcamos más tiempo en línea, para que sigamos haciendo ‘scroll’. El mecanismo sencillo: así es como opera el algoritmo del gusto. Pero, ¿qué impacto tiene esto sobre la experiencia estética? ¿Quedará en manos de la IA la curaduría de lo bello, de lo deseable, de lo «auténtico»? Para ahondar en estos temas que están marcando nuestra experiencia digital, consultamos a Kyle Chayka (Portland, Estados Unidos, 1988), periodista especializado en tecnología y autor del libro ‘ Mundo filtro ‘ (Gatopardo Ediciones), en el que se pregunta cómo los algoritmos han aplanado la cultura. Hace un par de años publicó el ensayo Mundo filtro , en el que afirma que los algoritmos han uniformizado la cultura. ¿Están los «algoritmos del gusto» conduciendo a una homogeneización del gusto? ¿En la que acabaremos queriendo ir todos a l",
+          "image_url": "https://ethic.es/wp-content/uploads/2026/12/kyle-chayka.jpg",
+          "url": "https://ethic.es/entrevista-kyle-chayka-gusto",
+          "published_at": "2026-12-30T12:33:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-1a93f2ed91",
+      "topic": "filosofia",
+      "subtopic": "Inundaciones y clima",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-30T11:55:47+00:00",
+      "source_count": 1,
+      "lead_image": "https://www.revistaanfibia.com/wp-content/uploads/2026/12/El_Nino_02.jpg",
+      "headline_es": "Desafíos ante eventos climáticos extremos y crisis hídricas",
+      "plain_tldr": "las inundaciones en Argentina y la respuesta comunitaria frente al clima extremo.",
+      "summary_neutral": "El fenómeno de El Niño persiste y mantiene las cuencas cargadas, lo que genera riesgo de inundaciones y mantiene a unos veinte mil argentinos evacuados. El análisis señala un escenario de desfinanciamiento estatal y ausencia nacional, donde las herramientas comunitarias cobran un rol central.",
+      "key_points": [
+        "El fenómeno climático se extiende y afecta a diversas cuencas del país.",
+        "Se registra un número significativo de personas evacuadas en distintas regiones.",
+        "El informe advierte sobre la falta de respuesta y desfinanciamiento de los organismos públicos.",
+        "Las respuestas comunitarias de primera línea se posicionan como herramientas fundamentales."
+      ],
+      "historical_context": "Las recurrentes crisis hídricas en el país han dejado aprendizajes sobre la necesidad de respuestas organizadas más allá de la asistencia estatal inmediata.",
+      "opposing_views": [
+        {
+          "label": "Organización comunitaria",
+          "argument": "Las respuestas colectivas locales son las únicas efectivas en la emergencia inmediata."
+        },
+        {
+          "label": "Ausencia estatal",
+          "argument": "El desmantelamiento de organismos públicos agrava la vulnerabilidad ante eventos extremos."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "El medio enfatiza la precariedad institucional y la importancia de la solidaridad territorial frente a la inacción oficial.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
           "lean_right": 0,
           "right": 0
         }
@@ -509,15 +1403,442 @@
         {
           "type": "estatal_publico",
           "count": 1,
-          "pct": 50
-        },
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Crítica independiente",
+        "hype_vs_evidence": "Basado en evidencia",
+        "primary_source": "Mixto",
+        "lens_note": "Combina datos de la coyuntura con una lectura política y social propia de un ensayo periodístico."
+      },
+      "pr_originality": {
+        "verdict": "Reporteo / crítica propia",
+        "reason": "Plantea un ensayo analítico sobre la coyuntura climática y social sin responder a gacetillas."
+      },
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
         {
-          "type": "conglomerado_corporativo",
+          "source_id": "revista-anfibia",
+          "source_name": "Revista Anfibia",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": true,
+          "topic": "filosofia",
+          "bias": "lean_left",
+          "bias_source": "Ensayos y crónicas de pensamiento contemporáneo, cultura y política desde UNSAM (Argentina)",
+          "factuality": "high",
+          "ownership_type": "estatal_publico",
+          "owner_detail": "Universidad Nacional de San Martín (UNSAM)",
+          "pr_risk": "bajo",
+          "original_title": "Nos tapa el agua",
+          "snippet": "El agua lo cubre todo. La sensación es como si se rompiera la trama misma de la vida. Una herida en el orden del mundo. El hogar se vuelve inhabitable, expulsivo, trágico. Todo lo material y lo construido queda reducido a algo inútil, inerte a cualquier contacto. Una inundación destruye viviendas, hogares, trabajos y abastecimientos. ... Leer más La entrada ",
+          "body_excerpt": "El fenómeno del Niño todavía no termina. Las probabilidades de que siga hasta marzo son muy altas, lo que significa que las cuencas del país seguirán cargadas y que, en caso de temporales, las inundaciones pueden continuar. Al cierre de esta nota, al menos veinte mil argentinos están evacuados. Con una ausencia total del Estado nacional, narrativas de conspiracionismo climático en las redes y organismos públicos desfinanciados y cuasi desmantelados, Alejo di Risio se pregunta cómo responder a los eventos de clima extremo. ¿Sirve preparar una mochila de emergencia si no sabemos qué hacer con ella? Las emergencias de hoy y los aprendizajes de inundaciones pasadas enseñan otra cosa. Las herramientas para atravesar una inundación son técnicas y políticas, pero las fundamentales son las que están en la primera línea: las comunitarias.",
+          "image_url": "https://www.revistaanfibia.com/wp-content/uploads/2026/12/El_Nino_02.jpg",
+          "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/",
+          "published_at": "2026-12-30T11:55:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-40f5c55594",
+      "topic": "filosofia",
+      "subtopic": "Cultura en español",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "disciplinary",
+      "is_longform": true,
+      "published_at": "2026-12-30T17:23:04+00:00",
+      "source_count": 1,
+      "lead_image": "https://counter.theconversation.com/content/299232/count.gif",
+      "headline_es": "El desarrollo de la cultura en español durante 2026",
+      "plain_tldr": "el protagonismo de la cultura y las humanidades en lengua española.",
+      "summary_neutral": "La sección de Arte y Humanidades destacó el impacto y la relevancia de la cultura en español a lo largo del último año, posicionando al idioma como eje de producción intelectual.",
+      "key_points": [
+        "Se analiza el posicionamiento del español en el ámbito cultural global.",
+        "Las humanidades y las artes reflejan un crecimiento en su circulación e influencia.",
+        "El balance anual resalta la vitalidad de la creación en este idioma."
+      ],
+      "historical_context": "La expansión y visibilidad de los contenidos culturales en español han sido objeto de seguimiento constante por parte de publicaciones académicas y universitarias.",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "El artículo adopta un tono celebratorio y de balance institucional sobre la producción artística regional.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "sin_fines_de_lucro",
           "count": 1,
-          "pct": 50
+          "pct": 100
         }
       ],
       "factuality_summary": "Muy alta",
+      "disciplinary_lenses": {
+        "pr_vs_critique": "Cobertura informativa",
+        "hype_vs_evidence": "Alto hype",
+        "primary_source": "Refrito secundario",
+        "lens_note": "Funciona como una introducción editorial de balance sin aportar datos duros o entrevistas."
+      },
+      "pr_originality": {
+        "verdict": "Cobertura estándar",
+        "reason": "Presenta un resumen editorial genérico sobre la agenda cultural del año."
+      },
+      "is_blindspot": true,
+      "blindspot_side": "critique_only",
+      "blindspot_reason": "Falta profundizar en las dificultades económicas o de distribución que atraviesa el sector cultural.",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "the-conversation-es",
+          "source_name": "The Conversation (ES)",
+          "lang": "es",
+          "region": "europa",
+          "tier": 1,
+          "longform": true,
+          "topic": "filosofia",
+          "bias": "center",
+          "bias_source": "Ensayos de investigadores universitarios sobre filosofía, historia, ciencia, IA y sociedad",
+          "factuality": "very_high",
+          "ownership_type": "sin_fines_de_lucro",
+          "owner_detail": "The Conversation (red universitaria sin fines de lucro)",
+          "pr_risk": "bajo",
+          "original_title": "Arte y Humanidades 2026: la cultura habla en español",
+          "snippet": "En la sección de Arte y Humanidades de 2026 hablamos, sobre todo, del triunfo de la cultura en español en este último año.",
+          "body_excerpt": "",
+          "image_url": "https://counter.theconversation.com/content/299232/count.gif",
+          "url": "https://theconversation.com/arte-y-humanidades-2026-la-cultura-habla-en-espanol-299232",
+          "published_at": "2026-12-30T17:23:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-dfc99cd05e",
+      "topic": "gobiernos",
+      "subtopic": "Economía de Arabia Saudita",
+      "region": "america_norte",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2027-01-01T16:08:07+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "Arabia Saudita aprueba plan de endeudamiento por 67 mil millones de dólares",
+      "plain_tldr": "la aprobación de un plan de préstamos para 2027 debido a presiones económicas.",
+      "summary_neutral": "El gobierno de Arabia Saudita aprobó un plan de endeudamiento por 67 mil millones de dólares para el año 2027. La medida se adopta en un contexto en el cual la economía del país atraviesa diversas presiones financieras.",
+      "key_points": [
+        "El plan de endeudamiento asciende a 67 mil millones de dólares.",
+        "La medida está proyectada para el ejercicio fiscal de 2027.",
+        "Responde a las presiones que enfrenta actualmente la economía saudí."
+      ],
+      "historical_context": "Arabia Saudita impulsa transformaciones económicas profundas mientras gestiona las fluctuaciones en los ingresos vinculados al mercado energético global.",
+      "opposing_views": [
+        {
+          "label": "Necesidad fiscal",
+          "argument": "El endeudamiento es necesario para sostener los proyectos de transformación económica."
+        },
+        {
+          "label": "Presión financiera",
+          "argument": "Las restricciones presupuestarias limitan el margen de maniobra del gasto público."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "La agencia internacional se limita a reportar el hecho económico basándose en los anuncios oficiales.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": null,
+      "pr_originality": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "reuters-gn",
+          "source_name": "Reuters (Global)",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Thomson Reuters Corporation",
+          "pr_risk": "bajo",
+          "original_title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
+          "snippet": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure Reuters",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+          "published_at": "2027-01-01T16:08:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-df62e77456",
+      "topic": "gobiernos",
+      "subtopic": "Protestas en Líbano",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2027-01-01T14:09:12+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "Heridos en protestas durante las celebraciones de Año Nuevo en Líbano",
+      "plain_tldr": "el saldo de heridos entre el personal de seguridad durante manifestaciones de Año Nuevo.",
+      "summary_neutral": "Las autoridades de Líbano informaron que 24 efectivos de seguridad resultaron heridos durante las protestas registradas en la noche de Año Nuevo.",
+      "key_points": [
+        "El incidente involucró a personal de seguridad en Líbano.",
+        "Se contabilizaron 24 heridos entre las fuerzas del orden.",
+        "Los hechos ocurrieron en el marco de manifestaciones por los festejos de Año Nuevo."
+      ],
+      "historical_context": "Líbano atraviesa una prolongada crisis socioeconómica y política que suele detonar tensiones y protestas en fechas clave.",
+      "opposing_views": [
+        {
+          "label": "Autoridades de seguridad",
+          "argument": "Los efectivos sufrieron agresiones mientras cumplían tareas de control durante las protestas."
+        },
+        {
+          "label": "Manifestantes",
+          "argument": "Las protestas reflejan el descontento social acumulado ante la crisis del país."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "El reporte informativo se centra estrictamente en el parte oficial sobre los daños al personal de seguridad sin profundizar en las demandas de los manifestantes.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": null,
+      "pr_originality": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "reuters-gn",
+          "source_name": "Reuters (Global)",
+          "lang": "en",
+          "region": "america_norte",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Thomson Reuters Corporation",
+          "pr_risk": "bajo",
+          "original_title": "Lebanon says 24 security personnel were wounded in New Year's Eve protests - Reuters",
+          "snippet": "Lebanon says 24 security personnel were wounded in New Year's Eve protests Reuters",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5",
+          "published_at": "2027-01-01T14:09:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-fdcefd48a6",
+      "topic": "gobiernos",
+      "subtopic": "Elecciones",
+      "region": "asia_oriental",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2027-01-01T18:24:19.565820+00:00",
+      "source_count": 1,
+      "lead_image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F0%2F4%2F6%2F13686401-1-eng-GB%2F869e23da301c-20261231N-Takaichi.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+      "headline_es": "Desafíos e inflación ponen a prueba la reelección de Takaichi",
+      "plain_tldr": "los obstáculos políticos y económicos que enfrenta la candidatura de Takaichi en Japón.",
+      "summary_neutral": "La postulación a la reelección de Takaichi enfrenta diversas pruebas en Japón. La situación está condicionada por la inflación, los comicios locales y escándalos recientes.",
+      "key_points": [
+        "La candidatura de Takaichi afronta un escenario electoral desafiante en Japón.",
+        "La inflación y los escándalos políticos actúan como factores de fricción para su gestión.",
+        "Las elecciones locales marcan el termómetro de su nivel de apoyo actual."
+      ],
+      "historical_context": "Las disputas por el liderazgo en la política japonesa suelen definirse en contextos de alta volatilidad económica y presión inflacionaria.",
+      "opposing_views": [
+        {
+          "label": "Sectores oficialistas",
+          "argument": "Apoyan la continuidad de Takaichi para estabilizar la economía."
+        },
+        {
+          "label": "Oposición política",
+          "argument": "Cuestionan su gestión debido a los escándalos y la inflación."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "Nikkei Asia aborda los comicios desde una óptica local, poniendo el foco en los factores internos que erosionan el capital político del liderazgo vigente.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "conglomerado_corporativo",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Muy alta",
+      "disciplinary_lenses": null,
+      "pr_originality": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "nikkei-asia",
+          "source_name": "Nikkei Asia",
+          "lang": "en",
+          "region": "asia_oriental",
+          "tier": 1,
+          "longform": false,
+          "topic": "gobiernos",
+          "bias": "center",
+          "bias_source": "MBFC (Least Biased / High Factuality — referencia económica y tech de Asia)",
+          "factuality": "very_high",
+          "ownership_type": "conglomerado_corporativo",
+          "owner_detail": "Nikkei Inc. (Japón)",
+          "pr_risk": "bajo",
+          "original_title": "Takaichi's reelection bid tested by inflation, local elections, scandals",
+          "snippet": "",
+          "body_excerpt": "",
+          "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F0%2F4%2F6%2F13686401-1-eng-GB%2F869e23da301c-20261231N-Takaichi.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+          "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals",
+          "published_at": "2027-01-01T18:24:19.565820+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-c06e39a67a",
+      "topic": "gobiernos",
+      "subtopic": "Comercio global",
+      "region": "europa",
+      "geo_coverage": "Cobertura regional directa",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2027-01-01T04:10:27+00:00",
+      "source_count": 1,
+      "lead_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "headline_es": "Trump aumenta los aranceles automotrices a Canadá en una escalada comercial",
+      "plain_tldr": "la suba de aranceles a vehículos aplicada por Estados Unidos a Canadá.",
+      "summary_neutral": "El presidente estadounidense Donald Trump incrementó los aranceles a los automóviles provenientes de Canadá. Especialistas advierten que estas medidas pueden generar disrupciones profundas en el sector automotor norteamericano.",
+      "key_points": [
+        "Estados Unidos elevó los gravámenes a la industria automotriz canadiense.",
+        "La decisión intensifica una disputa comercial directa entre ambos socios norteamericanos.",
+        "Especialistas señalan que la medida afecta al segundo mercado automotor más grande del mundo."
+      ],
+      "historical_context": "Las tensiones comerciales en Norteamérica se enmarcan en las constantes revisiones y conflictos arancelarios impulsados por Washington.",
+      "opposing_views": [
+        {
+          "label": "Gobierno de EE. UU.",
+          "argument": "Justifica los aranceles como defensa de la industria nacional."
+        },
+        {
+          "label": "Especialistas y sector",
+          "argument": "Advierten sobre el daño a las cadenas de suministro regionales."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "La cobertura internacional prioriza el impacto económico global de las medidas proteccionistas por sobre la disputa diplomática bilateral.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "estatal_publico",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
       "disciplinary_lenses": null,
       "pr_originality": null,
       "is_blindspot": false,
@@ -547,64 +1868,42 @@
           "body_excerpt": "",
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
           "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T23:49:15+00:00"
-        },
-        {
-          "source_id": "reuters-gn",
-          "source_name": "Reuters (Global)",
-          "lang": "en",
-          "region": "america_norte",
-          "tier": 1,
-          "longform": false,
-          "topic": "gobiernos",
-          "bias": "center",
-          "bias_source": "AllSides / Ad Fontes / MBFC (Center / Very High)",
-          "factuality": "very_high",
-          "ownership_type": "conglomerado_corporativo",
-          "owner_detail": "Thomson Reuters Corporation",
-          "pr_risk": "bajo",
-          "original_title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
-          "snippet": "Trump urges federal probes using Cold War-era law that outlawed Communist Party Reuters",
-          "body_excerpt": "",
-          "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
-          "published_at": "2027-01-01T00:47:09+00:00"
+          "published_at": "2027-01-01T04:10:27+00:00"
         }
       ]
     },
     {
-      "id": "st-c687b297b6",
+      "id": "st-13186f7513",
       "topic": "argentina",
-      "subtopic": "Universidad y ciencia",
+      "subtopic": "Ciencia y Estado",
       "region": "america_sur",
       "geo_coverage": "Voces locales de la región",
       "analysis_model": "political",
       "is_longform": false,
-      "published_at": "2026-12-31T20:07:48+00:00",
+      "published_at": "2026-12-30T16:02:08+00:00",
       "source_count": 1,
       "lead_image": "",
-      "headline_es": "La Universidad de Buenos Aires lanza una cátedra abierta en honor a Jorge Luis Borges",
-      "plain_tldr": "el regreso simbólico del escritor a la facultad donde ejerció la docencia.",
-      "summary_neutral": "La Universidad de Buenos Aires dispuso la apertura de una cátedra abierta orientada a lectores y abierta a la comunidad en la facultad donde enseñó Jorge Luis Borges. La iniciativa busca recuperar el vínculo institucional con la obra y el legado pedagógico del autor.",
+      "headline_es": "Auditoría en el CONICET detecta que casi la totalidad de investigaciones tienen fin claro",
+      "plain_tldr": "los resultados de la auditoría ordenada por el Gobierno sobre las investigaciones del CONICET.",
+      "summary_neutral": "El relevamiento dispuesto por la administración nacional sobre el CONICET arrojó que una proporción casi absoluta de los proyectos cuenta con un objetivo definido. La información fue difundida a partir de la revisión encargada por el oficialismo.",
       "key_points": [
-        "La UBA creó un espacio académico abierto dedicado a la figura de Jorge Luis Borges.",
-        "La propuesta se dictará en la misma unidad académica donde el escritor impartió clases.",
-        "Está dirigida principalmente a lectores interesados en profundizar en su obra literaria.",
-        "La iniciativa rescata el rol histórico del autor en la docencia universitaria."
+        "Se auditaron las investigaciones en curso dentro del CONICET.",
+        "El relevamiento oficial determinó que el 99,98% de los trabajos poseen un fin claro.",
+        "El informe surge tras la designación de un auditor por parte del Poder Ejecutivo."
       ],
-      "historical_context": "Jorge Luis Borges mantuvo una histórica vinculación con la docencia y la vida académica argentina durante el siglo XX.",
+      "historical_context": "El organismo científico ha sido eje de tensiones presupuestarias y cuestionamientos políticos por parte del actual gobierno desde el inicio de su gestión.",
       "opposing_views": [
         {
-          "label": "Perfil cultural",
-          "argument": "Valora la apertura institucional para acercar la literatura clásica al público general."
+          "label": "Gobierno nacional",
+          "argument": "Impulsó la auditoría para revisar el destino de los fondos públicos."
         },
         {
-          "label": "Perfil académico",
-          "argument": "Exige rigurosidad teórica en el abordaje institucional del legado del autor."
+          "label": "Comunidad científica",
+          "argument": "Defiende la utilidad y relevancia de las investigaciones realizadas."
         }
       ],
       "key_quotes": [],
-      "framing_comparison": "Los reportes locales destacan la dimensión cultural del retorno simbólico del autor a la institución educativa.",
+      "framing_comparison": "Los medios especializados locales replican los datos oficiales contrastándolos con las previas descalificaciones hacia el organismo.",
       "bias_breakdown": {
         "left": 0,
         "center": 100,
@@ -630,17 +1929,10 @@
       "is_blindspot": false,
       "blindspot_side": null,
       "blindspot_reason": "",
-      "thread_label": "Cátedra Borges en la UBA",
-      "thread_day_span": 3,
-      "thread_update_note": "Se formalizó institucionalmente el lanzamiento de la cátedra abierta en honor a Jorge Luis Borges en la Facultad de Filosofía y Letras.",
-      "timeline": [
-        {
-          "date": "2026-12-29",
-          "headline": "Jorge Luis Borges regresa a la Universidad de Buenos Aires con una cátedra libre",
-          "summary": "apertura de una cátedra libre sobre Borges abierta al público en la UBA",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFBrZXhCTmtKRjhaXzdLQUY2MzdYbE4wb3A2TWZRVmVoZjlCa3VZMUMxVzFGd2pJOENqOEV1cWZOYnd6elRLY0oxb19DcXhFbDFicVNUdmhFY1MyRHR0Q2R0eGZoWXhGd1RMNEpleGpvaXYzZnI1dDgwaDNGTVRqS2xuSXhZZW85V1R5RS01X3BPM0F2dmloSHFuRktPNjJObmtQNTY0Xy1tTzE3bFZ4SGVfbjBSNmhOalJMcWNOWmxkYnppS3F4em5CLV8?oc=5"
-        }
-      ],
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
       "articles": [
         {
           "source_id": "cultura-uni-ar",
@@ -656,12 +1948,258 @@
           "ownership_type": "editorial_especializada",
           "owner_detail": "Agregación verificada de medios argentinos",
           "pr_risk": "bajo",
-          "original_title": "Borges vuelve a la facultad donde enseñó: la UBA brindará una cátedra abierta para los lectores - Diario Río Negro",
-          "snippet": "Borges vuelve a la facultad donde enseñó: la UBA brindará una cátedra abierta para los lectores Diario Río Negro",
+          "original_title": "El tuitero que mandó Milei a \"auditar\" el CONICET detectó que el 99,98% de las investigaciones tienen un fin claro - https://periferia.com.ar/",
+          "snippet": "El tuitero que mandó Milei a \"auditar\" el CONICET detectó que el 99,98% de las investigaciones tienen un fin claro https://periferia.com.ar/",
           "body_excerpt": "",
           "image_url": "",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcG8tY1JiclF2RDZzeW5KQkxPNnZUNkw2WHpfS2thSWNITnFGUnlVcFZLQXZzSWR1S3RsUEtud2RVSGxpLUJya1pOM0NmeGNEOVdKYzlVdGZ3d2l5MzlFS3NZbGVPeTQ4Ti1VMm4xOHNfcWh3UnI0LVU2aTJ2ODFyU1l0YjZ5aUpFQnQ1T1ZpMVZURThTeWIzcDFUelpoUjNNa3pkeFoxYzFFTm5jckZhdVpCbExyOFI4a2IzQ0lXMEJwMmlvb2JXT09DVFNnNW5OMk14NHZ30gHeAUFVX3lxTE1zdWtlcnZOUWVZdkFHRFVFVGw0b3d2b3Nab1B2Vzhqbk13eERXNUFJMmNkX0pPbjUzZF95VWROT1ZqTXN5c1lFdkNlRWgtRmI3dm9XV1FMSHFEVHptZ2N5bkxQVERvelRGNnF0eU1EOGxRV1MwVzFBWjlCc0c2NUFfSFd3NG5Tb0hnVkVRZXVadlRRblJzWlo1ZjJDbnFScWplV3BzX0tUczFSWTRRbWRiX1NqRTcya2RUQVVOejhYYzlNbXBCZ2RhbW1yd3VVcURPLUszUGtOYXNZc1U4Zw?oc=5",
-          "published_at": "2026-12-31T20:07:48+00:00"
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2dCY0JLUUU0RzVIUVM5VThVd2hLYlRMSFQtU1IzMk54LTVxemtFMjZ2eHpSTDlET0taZDBfb3NqSlJLWXloWVNhbXlkYTVkdWNNR3E1a3JSUG5LRjlra3dKLWRGRjRnQ3dpNkdJbFphX2I2eHRieXBwNEhLVUQ3ajA5Qld0UHZXM0JWWU9YdVVMVTZUeWhHb2IyQWF4bDlpdWtVUGhNRG9xaWZqWk50OFZIcXlZYXVSaVZrYTVvbVp1UTZQMjFOdXcyeS1aMHYtRko3N2pMOHc1OEstM3ZiS1B1TnotUnRtM0V5MQ?oc=5",
+          "published_at": "2026-12-30T16:02:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-5c31126861",
+      "topic": "argentina",
+      "subtopic": "Cultura",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2026-12-31T16:28:30+00:00",
+      "source_count": 1,
+      "lead_image": "",
+      "headline_es": "El Malba cumple 25 años y lanza una línea de tiempo digital",
+      "plain_tldr": "el aniversario del Malba y el repaso de su historia institucional.",
+      "summary_neutral": "El Museo de Arte Latinoamericano de Buenos Aires celebra su vigésimo quinto aniversario. Para conmemorar la fecha, la institución presentó un recorrido interactivo de su trayectoria en formato digital.",
+      "key_points": [
+        "El Malba alcanza los 25 años de funcionamiento cultural en la Ciudad de Buenos Aires.",
+        "Se habilitó una línea de tiempo digital para repasar los hitos de la institución.",
+        "El espacio repasa su historia institucional ligada al arte latinoamericano."
+      ],
+      "historical_context": "Fundado a principios de los años 2000, el museo se consolidó como uno de los centros de exhibición y conservación artística más importantes de la región.",
+      "opposing_views": [],
+      "key_quotes": [],
+      "framing_comparison": "La nota se concentra en el recorrido histórico institucional sin contraposiciones políticas.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "editorial_especializada",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "pr_originality": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "cultura-uni-ar",
+          "source_name": "Universidad, Ciencia y Cultura AR/BA",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "center",
+          "bias_source": "Cobertura cruzada de universidad pública, ciencia, exhibiciones y cultura en Argentina y CABA",
+          "factuality": "high",
+          "ownership_type": "editorial_especializada",
+          "owner_detail": "Agregación verificada de medios argentinos",
+          "pr_risk": "bajo",
+          "original_title": "El Malba cumple 25 años y repasa su historia en una línea de tiempo digital - El Argentino Diario",
+          "snippet": "El Malba cumple 25 años y repasa su historia en una línea de tiempo digital El Argentino Diario",
+          "body_excerpt": "",
+          "image_url": "",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT0k0clN0aEZvSTRoWGNrQzRFWUp1dy13U09nbkxuSUdKdmlPSTl0UVBDbTFSM0hlVllXQklPN0ZMbHZpNld5Yk1zeTY5RW44VUlSMlVzcFBjWktPRUY1VFFSTkJwbVZKUlIxb0dvQVdBQUNKa2M3RU9xWjByQnA0enJHY0pLVlpXdWlhTUNQTE90QWJyTGxEdDRaXy1wT3hPb3lMZHdxb3NrbmtaX1NVQkRfdGM1aUttaFBMZWh0TXpnbGt3NVE?oc=5",
+          "published_at": "2026-12-31T16:28:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-987acd0270",
+      "topic": "argentina",
+      "subtopic": "Política exterior",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": true,
+      "published_at": "2026-12-30T11:15:00+00:00",
+      "source_count": 1,
+      "lead_image": "https://cenital.com/wp-content/uploads/2026/12/261229913.jpg",
+      "headline_es": "Milei participó en una cena convocada por Trump en Florida para respaldar a EE. UU.",
+      "plain_tldr": "el viaje del presidente Milei a Estados Unidos para reunirse con Donald Trump.",
+      "summary_neutral": "El presidente Javier Milei participó en una cena en Mar-a-Lago convocada por Donald Trump tras el ataque a Cuba. El mandatario argentino formó parte del grupo reducido de líderes que respaldó públicamente la medida estadounidense, en una cumbre donde la mitad de los invitados estuvieron ausentes.",
+      "key_points": [
+        "Javier Milei viajó a Estados Unidos para asistir a la cena organizada por Donald Trump.",
+        "Solo los gobiernos de Argentina, Colombia y Albania apoyaron de forma pública la acción en Cuba.",
+        "La mitad de los presidentes invitados no asistieron y enviaron representantes en su lugar."
+      ],
+      "historical_context": "La administración libertaria mantiene un alineamiento geopolítico estricto con la Casa Blanca desde el inicio de su mandato.",
+      "opposing_views": [
+        {
+          "label": "Gobierno argentino",
+          "argument": "Sostiene un respaldo incondicional a la política exterior de Estados Unidos."
+        },
+        {
+          "label": "Críticos y oposición",
+          "argument": "Cuestionan el alineamiento automático y la falta de consenso regional."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "Cenital enmarca el viaje en la estrategia de alineamiento internacional del Gobierno, contrastando la baja asistencia global con el fuerte respaldo de la Casa Rosada.",
+      "bias_breakdown": {
+        "left": 0,
+        "center": 100,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "pr_originality": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "cenital",
+          "source_name": "Cenital",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": true,
+          "topic": "argentina",
+          "bias": "center",
+          "bias_source": "Referencia editorial Argentina (Centro / Análisis político-económico)",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "Cenital (independiente por membresías)",
+          "pr_risk": "bajo",
+          "original_title": "Milei, el gran aliado de Trump",
+          "snippet": "La mitad de los presidentes invitados a cenar en Mar-a-Lago estuvo ausente, tras el ataque a Cuba. Milei asistió y fue el gran compañero.",
+          "body_excerpt": "La mitad de los presidentes invitados a cenar en Mar-a-Lago estuvo ausente, tras el ataque a Cuba. Milei asistió y fue el gran compañero. Sólo los gobiernos de Argentina, Colombia y Albania apoyaron en público el ataque de EE. UU. a Cuba. PBA manda ayuda para los inundados. Novedades judiciales por $Libra y Adorni. Marcha a 6 años del aborto legal. Las farmacias dejarán de usar los troqueles. Intercambio de prisioneros entre Rusia y Ucrania. El rey de España nominó a Feijóo como presidente. Javier Milei regresará hoy de su viaje número 21 a los Estados Unidos: fue a una cena convocada por su par Donald Trump para que los presidentes del Escudo de las Américas le muestren su apoyo tras el ataque a Cuba. Asistió la mitad de los invitados; el resto mandó representantes. Si te gusta Primera mañana podés suscribirte y recibirlo en tu casilla de lunes a viernes. ¿ Qué mandatarios fueron ? De Argentina, Bolivia (Rodrigo Paz), Panamá (José Raúl Mulino), El Salvador (Nayib Bukele), República Dominicana (Luis Abinader), Guyana (Mohamed Irfaan Ali) y Trinidad y Tobago (en este último caso, la primera ministra, Kamla Persad-Bissessar). Algunos avisaron que no iban por los efectos del fenómeno de El Niño en sus países. ¿Qué hace falta para convencerte? La fuente de ingresos más importante de Cenital es el aporte voluntario de su audiencia. Ese apoyo nos permite hacer el periodismo que creemos necesario sin condicionamientos. Este esquema solidario —los que pueden pagan para que todos puedan seguir leyendo gratis— nos llena de orgullo. Por",
+          "image_url": "https://cenital.com/wp-content/uploads/2026/12/261229913.jpg",
+          "url": "https://cenital.com/milei-el-gran-aliado-de-trump/",
+          "published_at": "2026-12-30T11:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "st-c3b7a91d2f",
+      "topic": "argentina",
+      "subtopic": "Emergencia climática",
+      "region": "america_sur",
+      "geo_coverage": "Voces locales de la región",
+      "analysis_model": "political",
+      "is_longform": false,
+      "published_at": "2027-01-01T03:01:36+00:00",
+      "source_count": 1,
+      "lead_image": "https://static.eldiario.es/clip/9d6f0eed-a26d-4c32-90f6-b9061c612db2_16-9-discover-aspect-ratio_default_0.jpg",
+      "headline_es": "Inundaciones y calor extremo afectan a seis provincias del Litoral",
+      "plain_tldr": "las inundaciones y la crecida de ríos en el Litoral argentino.",
+      "summary_neutral": "Las crecidas extraordinarias de los ríos Paraná, Paraguay y Uruguay mantienen en situación de emergencia a seis provincias argentinas. La crisis por el avance del agua y las altas temperaturas afecta con severidad a Formosa, Corrientes y Chaco.",
+      "key_points": [
+        "Seis provincias del Litoral registran emergencias por crecidas de ríos y calor extremo.",
+        "Formosa reporta registros históricos y Corrientes tiene localidades parcialmente sumergidas.",
+        "Chaco contabiliza miles de evacuados debido al avance sostenido del agua."
+      ],
+      "historical_context": "Las crecidas fluviales en la región mesopotámica suelen intensificarse durante los ciclos climáticos estacionales agravados por factores meteorológicos.",
+      "opposing_views": [
+        {
+          "label": "Defensa Civil y provincias",
+          "argument": "Despliegan operativos de asistencia y evacuación de pobladores."
+        },
+        {
+          "label": "Pobladores afectados",
+          "argument": "Reclaman mayor rapidez en la llegada de recursos y ayuda estatal."
+        }
+      ],
+      "key_quotes": [],
+      "framing_comparison": "elDiarioAR enfatiza el impacto social y territorial de la crisis climática en las provincias, contrastando con la agenda de política nacional.",
+      "bias_breakdown": {
+        "left": 100,
+        "center": 0,
+        "right": 0,
+        "counts": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        }
+      },
+      "ownership_breakdown": [
+        {
+          "type": "independiente",
+          "count": 1,
+          "pct": 100
+        }
+      ],
+      "factuality_summary": "Alta",
+      "disciplinary_lenses": null,
+      "pr_originality": null,
+      "is_blindspot": false,
+      "blindspot_side": null,
+      "blindspot_reason": "",
+      "thread_label": "",
+      "thread_day_span": 0,
+      "thread_update_note": "",
+      "timeline": [],
+      "articles": [
+        {
+          "source_id": "eldiarioar",
+          "source_name": "elDiarioAR",
+          "lang": "es",
+          "region": "america_sur",
+          "tier": 1,
+          "longform": false,
+          "topic": "argentina",
+          "bias": "lean_left",
+          "bias_source": "Referencia editorial Argentina (Centro-izquierda / Financiado por socios)",
+          "factuality": "high",
+          "ownership_type": "independiente",
+          "owner_detail": "elDiarioAR (socios lectores + red elDiario.es)",
+          "pr_risk": "bajo",
+          "original_title": "Argentina recibe 2027 entre inundaciones, ríos desbordados y calor extremo: las provincias más afectadas",
+          "snippet": "Las crecidas extraordinarias de los ríos Paraná, Paraguay y Uruguay mantienen en emergencia a seis provincias del Litoral, mientras el avance del agua amenaza con extenderse durante enero. Formosa enfrenta registros históricos, Corrientes tiene localidades parcialmente sumergidas y Chaco contabiliza miles de evacuados. En el Noroeste, la ola de calor provocó",
+          "body_excerpt": "",
+          "image_url": "https://static.eldiario.es/clip/9d6f0eed-a26d-4c32-90f6-b9061c612db2_16-9-discover-aspect-ratio_default_0.jpg",
+          "url": "https://www.eldiarioar.com/sociedad/medio-ambiente/argentina-recibe-2027-inundaciones-rios-desbordados-calor-extremo-provincias-afectadas_1_13768184.html",
+          "published_at": "2027-01-01T03:01:36+00:00"
         }
       ]
     }
@@ -697,8 +2235,8 @@
       "owner_detail": "Arquitectura Viva S.L. (Madrid)",
       "factuality": "very_high",
       "pr_risk": "bajo",
-      "status": "ok",
-      "articles_fetched": 1,
+      "status": "empty",
+      "articles_fetched": 0,
       "error": ""
     },
     {
@@ -873,7 +2411,7 @@
       "factuality": "high",
       "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 14,
+      "articles_fetched": 13,
       "error": ""
     },
     {
@@ -978,9 +2516,9 @@
       "owner_detail": "magCulture (Londres, independiente)",
       "factuality": "very_high",
       "pr_risk": "bajo",
-      "status": "empty",
+      "status": "error",
       "articles_fetched": 0,
-      "error": ""
+      "error": "403 Client Error: Forbidden for url: https://magculture.com/blogs/journal.atom"
     },
     {
       "id": "axismag",
@@ -1015,7 +2553,7 @@
       "factuality": "high",
       "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 3,
+      "articles_fetched": 4,
       "error": ""
     },
     {
@@ -1084,7 +2622,7 @@
       "factuality": "high",
       "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 5,
+      "articles_fetched": 6,
       "error": ""
     },
     {
@@ -1101,7 +2639,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 1,
+      "articles_fetched": 2,
       "error": ""
     },
     {
@@ -1168,8 +2706,8 @@
       "owner_detail": "Condé Nast (Advance Publications)",
       "factuality": "very_high",
       "pr_risk": "bajo",
-      "status": "ok",
-      "articles_fetched": 1,
+      "status": "empty",
+      "articles_fetched": 0,
       "error": ""
     },
     {
@@ -1204,7 +2742,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 2,
+      "articles_fetched": 1,
       "error": ""
     },
     {
@@ -1272,7 +2810,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 4,
+      "articles_fetched": 3,
       "error": ""
     },
     {
@@ -1289,7 +2827,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 5,
+      "articles_fetched": 3,
       "error": ""
     },
     {
@@ -1325,7 +2863,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 9,
+      "articles_fetched": 10,
       "error": ""
     },
     {
@@ -1343,7 +2881,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 7,
+      "articles_fetched": 5,
       "error": ""
     },
     {
@@ -1433,7 +2971,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 2,
+      "articles_fetched": 1,
       "error": ""
     },
     {
@@ -1451,8 +2989,8 @@
       "owner_detail": "e-flux (Nueva York)",
       "factuality": "high",
       "pr_risk": "bajo",
-      "status": "empty",
-      "articles_fetched": 0,
+      "status": "ok",
+      "articles_fetched": 1,
       "error": ""
     },
     {
@@ -1486,7 +3024,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 12,
+      "articles_fetched": 10,
       "error": ""
     },
     {
@@ -1503,7 +3041,7 @@
       "factuality": "very_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 5,
+      "articles_fetched": 3,
       "error": ""
     },
     {
@@ -1590,7 +3128,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 11,
+      "articles_fetched": 12,
       "error": ""
     },
     {
@@ -1643,7 +3181,7 @@
       "factuality": "mixed_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 3,
+      "articles_fetched": 4,
       "error": ""
     },
     {
@@ -1713,7 +3251,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 2,
+      "articles_fetched": 3,
       "error": ""
     },
     {
@@ -1783,7 +3321,7 @@
       "factuality": "mixed_high",
       "pr_risk": "medio",
       "status": "ok",
-      "articles_fetched": 8,
+      "articles_fetched": 10,
       "error": ""
     },
     {
@@ -1852,7 +3390,7 @@
       "factuality": "high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 6,
+      "articles_fetched": 5,
       "error": ""
     },
     {
@@ -1886,7 +3424,7 @@
       "factuality": "mixed_high",
       "pr_risk": "bajo",
       "status": "ok",
-      "articles_fetched": 14,
+      "articles_fetched": 13,
       "error": ""
     },
     {
