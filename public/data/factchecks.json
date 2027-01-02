@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:25:49.548567+00:00",
+  "generated_at": "2027-01-02T02:09:43.167938+00:00",
   "region": "Argentina / Buenos Aires",
   "methodology": "Ventana móvil de las 10 desinformaciones activas más recientes verificadas exclusivamente por organizaciones con metodología IFCN (Chequeado, AFP Factual, Reverso) vía Google Fact Check API (estándar ClaimReview).",
   "collection_mode": "verifier_rss_fallback",
@@ -17,11 +17,29 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-31T19:38:28+00:00",
       "claim_date": "2026-12-31T19:38:28+00:00",
-      "explanation": "Es falso porque la fecha mencionada no coincide con la realidad del registro compartido por Gerardo Zamora.",
+      "explanation": "La afirmación es falsa porque el video compartido por Gerardo Zamora sobre Javier Milei bailando en Estados Unidos no corresponde a marzo de 2026.",
       "url": "https://chequeado.com/ultimas-noticias/el-video-que-compartio-gerardo-zamora-de-javier-milei-bailando-en-estados-unidos-es-de-marzo-de-2026/",
       "source_method": "chequeado_rss_direct",
       "rank": 1,
       "id": "fc-01"
+    },
+    {
+      "claim": "Video atribuido a la erupción del volcán Kilauea en Hawái en diciembre de 2026 se hizo con IA",
+      "headline": "Video atribuido a la erupción del volcán Kilauea en Hawái en diciembre de 2026 se hizo con IA",
+      "claimant": "Contenido viral en redes / discurso público",
+      "verdict": "ENGAÑOSO",
+      "verdict_raw": "ENGAÑOSO",
+      "verifier": "AFP Factual",
+      "verifier_site": "factual.afp.com",
+      "scope": "Argentina",
+      "channel": "Redes sociales / Web",
+      "review_date": "2026-12-31T17:18:52+00:00",
+      "claim_date": "2026-12-31T17:18:52+00:00",
+      "explanation": "El contenido es engañoso ya que se le atribuye falsamente a la erupción del volcán Kilauea en Hawái en diciembre de 2026 un video que fue hecho con inteligencia artificial.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HYWdyMFlpN2N2NzAzYUJoLV9XRWJNSGgwTFhOZ1U0Q1A1cDlGRi1RQzhsV0pscG9rR280RDk0TnJ6VWlJTWlGTGpsWnptVlpSaHdqYkFn?oc=5",
+      "source_method": "verifier_rss_fallback",
+      "rank": 2,
+      "id": "fc-02"
     },
     {
       "claim": "En esta fotografía no aparece el padre de la presidenta del Congreso de Diputados de España junto al dictador argentino Videla",
@@ -35,11 +53,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-30T20:46:43+00:00",
       "claim_date": "2026-12-30T20:46:43+00:00",
-      "explanation": "Es falso ya que en la fotografía sí se encuentra el padre de la funcionaria junto al dictador argentino Videla.",
+      "explanation": "La afirmación es falsa porque en la fotografía sí aparece el padre de la presidenta del Congreso de Diputados de España junto al dictador argentino Videla.",
       "url": "https://chequeado.com/ultimas-noticias/en-esta-fotografia-no-aparece-el-padre-de-la-presidenta-del-congreso-de-diputados-de-espana-junto-al-dictador-argentino-videla/",
       "source_method": "chequeado_rss_direct",
-      "rank": 2,
-      "id": "fc-02"
+      "rank": 3,
+      "id": "fc-03"
     },
     {
       "claim": "Video de una pareja aferrada a una ventana en una inundación fue grabado en Ecuador, no en Argentina",
@@ -53,11 +71,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-24T19:34:44+00:00",
       "claim_date": "2026-12-24T19:34:44+00:00",
-      "explanation": "Es engañoso porque las imágenes de la pareja en la ventana corresponden a Ecuador y no a la Argentina.",
+      "explanation": "Es engañoso porque el video de la pareja aferrada a una ventana durante una inundación fue grabado en Ecuador y no en la Argentina.",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95X2VuRHZxTzRiV1JMZi03YURVb2xkOG5KeWtHc3pTUi10R3Fxd0tJcUprQUEwRGE0WkJEcWlHOWZNWUR6RmR3SEwzSGJBTjliSmRJOEVR?oc=5",
       "source_method": "verifier_rss_fallback",
-      "rank": 3,
-      "id": "fc-03"
+      "rank": 4,
+      "id": "fc-04"
     },
     {
       "claim": "Video de una playa contaminada en Argentina circula erróneamente como si fuera un desastre minero en Chile",
@@ -71,11 +89,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-24T17:29:44+00:00",
       "claim_date": "2026-12-24T17:29:44+00:00",
-      "explanation": "Es engañoso al circular el registro de una playa argentina bajo la falsa atribución de un desastre minero en Chile.",
+      "explanation": "Resulta engañoso porque un video que muestra una playa contaminada en la Argentina circula erróneamente como si se tratara de un desastre minero ocurrido en Chile.",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tazdPYlA1a1ZRSkt6WkZZbkI5SGl6RTYwaHJpTnRtT0U0NUJCSTFQdUM2cU81QXNySXctam45ZkpJaGZEa2pIZzZRc1o2Z2t2WHdiMUFR?oc=5",
       "source_method": "verifier_rss_fallback",
-      "rank": 4,
-      "id": "fc-04"
+      "rank": 5,
+      "id": "fc-05"
     },
     {
       "claim": "Un video de las inundaciones en Paraguay por El Niño circula como si fuera el Litoral argentino",
@@ -89,11 +107,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-22T19:58:55+00:00",
       "claim_date": "2026-12-22T19:58:55+00:00",
-      "explanation": "Es engañoso porque se difunden imágenes de inundaciones ocurridas en Paraguay como si hubiesen sido en el Litoral argentino.",
+      "explanation": "La afirmación es engañosa debido a que un video de las inundaciones registradas en Paraguay a causa del fenómeno de El Niño circula de manera equivocada como si fuera el Litoral argentino.",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tZkx5YUVZUWVyTFhpbUwzWFc5dFMtbjFic1NrUGY3YUc2ZERnQmpDUWxFU09WcDlUVVFERWtOZUJLZXJ5VVlYNGJCQ280YzY5TW9SUjRR?oc=5",
       "source_method": "verifier_rss_fallback",
-      "rank": 5,
-      "id": "fc-05"
+      "rank": 6,
+      "id": "fc-06"
     },
     {
       "claim": "Milei compartió un video en un supermercado y en redes señalan que fue un intento de saqueo: qué pasó realmente",
@@ -107,11 +125,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-21T21:13:53+00:00",
       "claim_date": "2026-12-21T21:13:53+00:00",
-      "explanation": "Es falso que las imágenes compartidas por Milei sobre el supermercado correspondan a un intento de saqueo.",
+      "explanation": "Es falso que el video compartido por Milei sobre un supermercado se tratara de un intento de saqueo, tal como señalaban erróneamente en las redes sociales.",
       "url": "https://chequeado.com/ultimas-noticias/milei-compartio-un-video-en-un-supermercado-y-en-redes-senalan-que-fue-un-intento-de-saqueo-que-paso-realmente/",
       "source_method": "chequeado_rss_direct",
-      "rank": 6,
-      "id": "fc-06"
+      "rank": 7,
+      "id": "fc-07"
     },
     {
       "claim": "Es falso que Milei dijo: “Si no me dejan gobernar, renuncio”",
@@ -125,11 +143,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-19T20:47:28+00:00",
       "claim_date": "2026-12-19T20:47:28+00:00",
-      "explanation": "Es falso porque Javier Milei nunca pronunció la frase sobre renunciar si no lo dejan gobernar.",
+      "explanation": "La afirmación es falsa porque Javier Milei nunca pronunció la frase \"Si no me dejan gobernar, renuncio\" que se le adjudica.",
       "url": "https://chequeado.com/ultimas-noticias/es-falso-que-milei-dijo-si-no-me-dejan-gobernar-renuncio/",
       "source_method": "chequeado_rss_direct",
-      "rank": 7,
-      "id": "fc-07"
+      "rank": 8,
+      "id": "fc-08"
     },
     {
       "claim": "Es falso que María Becerra dijo: “Me da tristeza ver a los argentinos en las plazas cazando palomas para comer”",
@@ -143,11 +161,11 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-17T18:54:47+00:00",
       "claim_date": "2026-12-17T18:54:47+00:00",
-      "explanation": "Es falso que la cantante María Becerra haya dicho que le da tristeza ver a gente cazando palomas para comer en las plazas.",
+      "explanation": "Es falso que la cantante María Becerra haya dicho que le da tristeza ver a los argentinos cazando palomas en las plazas para comer.",
       "url": "https://chequeado.com/ultimas-noticias/es-falso-que-maria-becerra-dijo-me-da-tristeza-ver-a-los-argentinos-en-las-plazas-cazando-palomas-para-comer/",
       "source_method": "chequeado_rss_direct",
-      "rank": 8,
-      "id": "fc-08"
+      "rank": 9,
+      "id": "fc-09"
     },
     {
       "claim": "Es falso que el youtuber español Rubius posó con una remera en apoyo Cristina Fernández de Kirchner",
@@ -161,26 +179,8 @@
       "channel": "Redes sociales / Web",
       "review_date": "2026-12-17T16:31:27+00:00",
       "claim_date": "2026-12-17T16:31:27+00:00",
-      "explanation": "Es falso que el streamer español Rubius haya posado con una remera en apoyo a Cristina Fernández de Kirchner.",
+      "explanation": "La afirmación es falsa porque el popular youtuber español Rubius jamás posó vistiendo una remera en apoyo a Cristina Fernández de Kirchner.",
       "url": "https://chequeado.com/ultimas-noticias/es-falso-que-el-youtuber-espanol-rubius-poso-con-una-remera-en-apoyo-cristina-fernandez-de-kirchner/",
-      "source_method": "chequeado_rss_direct",
-      "rank": 9,
-      "id": "fc-09"
-    },
-    {
-      "claim": "Es falso este video de Kicillof en el que supuestamente dice “haiga” y comete un error matemático",
-      "headline": "Es falso este video de Kicillof en el que supuestamente dice “haiga” y comete un error matemático",
-      "claimant": "Contenido viral en redes / discurso público",
-      "verdict": "FALSO",
-      "verdict_raw": "FALSO",
-      "verifier": "Chequeado",
-      "verifier_site": "chequeado.com",
-      "scope": "Buenos Aires / AMBA",
-      "channel": "Redes sociales / Web",
-      "review_date": "2026-12-12T17:04:36+00:00",
-      "claim_date": "2026-12-12T17:04:36+00:00",
-      "explanation": "Es falso ya que el video de Axel Kicillof donde supuestamente dice \"haiga\" y erra en matemática fue adulterado.",
-      "url": "https://chequeado.com/ultimas-noticias/es-falso-este-video-de-kicillof-en-el-que-supuestamente-dice-haiga-y-comete-un-error-matematico/",
       "source_method": "chequeado_rss_direct",
       "rank": 10,
       "id": "fc-10"

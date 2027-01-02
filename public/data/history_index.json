@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2027-01-01T18:25:46.503395+00:00",
+  "updated_at": "2027-01-02T02:09:40.128993+00:00",
   "window_days": 30,
   "entries": [
     {
@@ -836,19 +836,6 @@
       ]
     },
     {
-      "id": "st-f422ed1cc7",
-      "date": "2026-12-30",
-      "topic": "ia",
-      "subtopic": "Economía tecnológica 2026",
-      "region": "europa",
-      "headline": "Incertidumbre económica global en 2026: IA, mercados bursátiles y tensiones geopolíticas",
-      "tldr": "el impacto económico de la inteligencia artificial, las salidas a bolsa y los conflictos geopolíticos en 2026.",
-      "url": "https://theconversation.com/economia-2026-incertidumbre-inteligencia-artificial-guerra-y-energia-299604",
-      "sources": [
-        "The Conversation (ES)"
-      ]
-    },
-    {
       "id": "st-57253e0263",
       "date": "2026-12-30",
       "topic": "filosofia",
@@ -1109,20 +1096,6 @@
       ]
     },
     {
-      "id": "st-f9a7f71851",
-      "date": "2026-12-31",
-      "topic": "diseno",
-      "subtopic": "Exhibiciones",
-      "region": "asia_oriental",
-      "headline": "Diseño en Asia y nuevas instalaciones artísticas marcan la agenda internacional",
-      "tldr": "la evolución de la escena de diseño en Shanghái y una intervención lumínica inspirada en bolsos en Hong Kong.",
-      "url": "https://www.axismag.jp/posts/2026/12/735628.html",
-      "sources": [
-        "AXIS Web Magazine",
-        "Designboom"
-      ]
-    },
-    {
       "id": "st-6ac062cd37",
       "date": "2026-12-31",
       "topic": "filosofia",
@@ -1199,19 +1172,6 @@
       "url": "https://www.core77.com/posts/146444/UIUX-Hits-and-Misses-Spotted-in-2026",
       "sources": [
         "Core77"
-      ]
-    },
-    {
-      "id": "st-3bb7eeeff4",
-      "date": "2026-12-31",
-      "topic": "arquitectura",
-      "subtopic": "Premio Pritzker",
-      "region": "america_norte",
-      "headline": "Smiljan Radić Clarke gana el Premio Pritzker de Arquitectura 2026",
-      "tldr": "el reconocimiento internacional otorgado al arquitecto chileno por su enfoque único en cada proyecto.",
-      "url": "https://bustler.net/news/11261/top-prize-winning-architects-design-leaders-and-academics-of-2026",
-      "sources": [
-        "Bustler (Concursos)"
       ]
     },
     {
@@ -1345,19 +1305,6 @@
       ]
     },
     {
-      "id": "st-41aebb51c8",
-      "date": "2026-12-31",
-      "topic": "argentina",
-      "subtopic": "Comunidad científica",
-      "region": "america_sur",
-      "headline": "Señalan complacencia de la comunidad científica frente al deterioro del sistema en el CONICET",
-      "tldr": "un análisis sostiene que el CONICET sufre por la pasividad de sus propios investigadores ante la crisis del sector.",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hPVUw5Sk5haUdRT0Z4MlRvN012Q0phaHdaZS1tcE1qNl9Qd2VpbnN2TGUzRnhaaXhRTHZiOTZTQm9SZF9UNEt0VF9tdmdQdW1oOXMxT1dhc2hUQUdUTmxjVkFia0ZERGtMeXJkWTVuUjlHdzhkMnVBWG90UEctZ2U0MVktXzJVUFFSdUNHRXVaRlFONk1aaUdmXzJTWVlOb0dkRGJibVVyV3NzRnRQRGFUVWhtRFVOTDFaTG1VUFFqOFhkTDFHb1FFWHRoT3JYM2o5VjhLQWk0dndsb3pIStIB-wFBVV95cUxNdUVyak9aeUNFbGVyMG56eGdDWi0wbnhsckxXZlIwTk02U2NnQTlJWGlFMXJHVG04UmhOYmUzcmNJblVEUWswTWlpSnJnU0dCSFVsR1JPYThzUkZrZEpfT2N3enV4Y3RDNTViakZwd2d1eDE1d0F6WGNmSmNab0h4UU5VZ2NOUlpKb2NVNXR4Tl9uTmozdVRnV0RPekFKQnVCYlNia2t4c0dlQ1JNdG1SQzhucUFjcE8wSDdXU1Y4WlpJWkJTZnYxVk5MdmJ1cm45Rk5tT28tcjFJOUFrbExQMHRxY1pOQnJnUTRHUU1LLWZfQ1U0X3ZsRUxUcw?oc=5",
-      "sources": [
-        "Universidad, Ciencia y Cultura AR/BA"
-      ]
-    },
-    {
       "id": "st-c4ee2114b7",
       "date": "2026-12-31",
       "topic": "argentina",
@@ -1392,6 +1339,58 @@
       "headline": "La Universidad de Buenos Aires lanza una cátedra abierta en honor a Jorge Luis Borges",
       "tldr": "el regreso simbólico del escritor a la facultad donde ejerció la docencia.",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcG8tY1JiclF2RDZzeW5KQkxPNnZUNkw2WHpfS2thSWNITnFGUnlVcFZLQXZzSWR1S3RsUEtud2RVSGxpLUJya1pOM0NmeGNEOVdKYzlVdGZ3d2l5MzlFS3NZbGVPeTQ4Ti1VMm4xOHNfcWh3UnI0LVU2aTJ2ODFyU1l0YjZ5aUpFQnQ1T1ZpMVZURThTeWIzcDFUelpoUjNNa3pkeFoxYzFFTm5jckZhdVpCbExyOFI4a2IzQ0lXMEJwMmlvb2JXT09DVFNnNW5OMk14NHZ30gHeAUFVX3lxTE1zdWtlcnZOUWVZdkFHRFVFVGw0b3d2b3Nab1B2Vzhqbk13eERXNUFJMmNkX0pPbjUzZF95VWROT1ZqTXN5c1lFdkNlRWgtRmI3dm9XV1FMSHFEVHptZ2N5bkxQVERvelRGNnF0eU1EOGxRV1MwVzFBWjlCc0c2NUFfSFd3NG5Tb0hnVkVRZXVadlRRblJzWlo1ZjJDbnFScWplV3BzX0tUczFSWTRRbWRiX1NqRTcya2RUQVVOejhYYzlNbXBCZ2RhbW1yd3VVcURPLUszUGtOYXNZc1U4Zw?oc=5",
+      "sources": [
+        "Universidad, Ciencia y Cultura AR/BA"
+      ]
+    },
+    {
+      "id": "st-f422ed1cc7",
+      "date": "2027-01-01",
+      "topic": "ia",
+      "subtopic": "Impacto cultural",
+      "region": "europa",
+      "headline": "Balance económico de 2026 entre la inteligencia artificial y la geopolítica",
+      "tldr": "el informe económico de 2026 que vincula el auge bursátil de la inteligencia artificial con las tensiones energéticas.",
+      "url": "https://theconversation.com/economia-2026-incertidumbre-inteligencia-artificial-guerra-y-energia-299604",
+      "sources": [
+        "The Conversation (ES)"
+      ]
+    },
+    {
+      "id": "st-f9a7f71851",
+      "date": "2027-01-01",
+      "topic": "diseno",
+      "subtopic": "Exhibiciones",
+      "region": "asia_oriental",
+      "headline": "Design Shanghai 2026 refleja la evolución del diseño contemporáneo en China",
+      "tldr": "el desarrollo y las tendencias presentadas en la feria Design Shanghai 2026 en medio de un mercado en transformación.",
+      "url": "https://www.axismag.jp/posts/2026/12/735628.html",
+      "sources": [
+        "AXIS Web Magazine"
+      ]
+    },
+    {
+      "id": "st-3bb7eeeff4",
+      "date": "2027-01-01",
+      "topic": "arquitectura",
+      "subtopic": "Premios",
+      "region": "america_norte",
+      "headline": "Smiljan Radić Clarke gana el Premio Pritzker de Arquitectura 2026",
+      "tldr": "la concesión del prestigioso Premio Pritzker 2026 al arquitecto chileno Smiljan Radić Clarke.",
+      "url": "https://bustler.net/news/11261/top-prize-winning-architects-design-leaders-and-academics-of-2026",
+      "sources": [
+        "Bustler (Concursos)"
+      ]
+    },
+    {
+      "id": "st-41aebb51c8",
+      "date": "2027-01-01",
+      "topic": "argentina",
+      "subtopic": "Universidad y ciencia",
+      "region": "america_sur",
+      "headline": "Debate sobre el rol y la complacencia de la comunidad científica frente al deterioro del Conicet",
+      "tldr": "las críticas hacia la pasividad de los científicos ante la situación del sistema científico argentino.",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hPVUw5Sk5haUdRT0Z4MlRvN012Q0phaHdaZS1tcE1qNl9Qd2VpbnN2TGUzRnhaaXhRTHZiOTZTQm9SZF9UNEt0VF9tdmdQdW1oOXMxT1dhc2hUQUdUTmxjVkFia0ZERGtMeXJkWTVuUjlHdzhkMnVBWG90UEctZ2U0MVktXzJVUFFSdUNHRXVaRlFONk1aaUdmXzJTWVlOb0dkRGJibVVyV3NzRnRQRGFUVWhtRFVOTDFaTG1VUFFqOFhkTDFHb1FFWHRoT3JYM2o5VjhLQWk0dndsb3pIStIB-wFBVV95cUxNdUVyak9aeUNFbGVyMG56eGdDWi0wbnhsckxXZlIwTk02U2NnQTlJWGlFMXJHVG04UmhOYmUzcmNJblVEUWswTWlpSnJnU0dCSFVsR1JPYThzUkZrZEpfT2N3enV4Y3RDNTViakZwd2d1eDE1d0F6WGNmSmNab0h4UU5VZ2NOUlpKb2NVNXR4Tl9uTmozdVRnV0RPekFKQnVCYlNia2t4c0dlQ1JNdG1SQzhucUFjcE8wSDdXU1Y4WlpJWkJTZnYxVk5MdmJ1cm45Rk5tT28tcjFJOUFrbExQMHRxY1pOQnJnUTRHUU1LLWZfQ1U0X3ZsRUxUcw?oc=5",
       "sources": [
         "Universidad, Ciencia y Cultura AR/BA"
       ]
@@ -1467,8 +1466,8 @@
       "topic": "diseno",
       "subtopic": "Diseño industrial",
       "region": "america_norte",
-      "headline": "Innovación en herramientas analógicas sin motor durante 2026",
-      "tldr": "el repunte de soluciones creativas en herramientas manuales y de baja tecnología observado durante 2026.",
+      "headline": "Core77 destaca las mejores herramientas manuales analógicas de 2026",
+      "tldr": "un relevamiento de diseño enfocado en herramientas manuales de baja tecnología presentadas a lo largo de 2026.",
       "url": "https://www.core77.com/posts/146451/Best-Analog-Tool-Designs-Spotted-in-2026",
       "sources": [
         "Core77"
@@ -1480,8 +1479,8 @@
       "topic": "filosofia",
       "subtopic": "Diversidad laboral",
       "region": "europa",
-      "headline": "Campaña de sensibilización sobre la inclusión laboral de personas con discapacidad",
-      "tldr": "las barreras y prejuicios que dificultan el acceso al empleo de las personas con discapacidad.",
+      "headline": "Campaña sobre la inclusión laboral y los prejuicios hacia la discapacidad",
+      "tldr": "una iniciativa para reflexionar en torno a las barreras que enfrentan las personas con discapacidad para conseguir empleo.",
       "url": "https://ethic.es/lo-normal-es-la-diversidad-abrir-las-puertas-del-empleo/",
       "sources": [
         "Ethic"
@@ -1491,10 +1490,10 @@
       "id": "st-dd491b0c1b",
       "date": "2027-01-01",
       "topic": "arquitectura",
-      "subtopic": "Concursos de arquitectura",
+      "subtopic": "Concursos",
       "region": "america_norte",
-      "headline": "Bustler repasa los diez concursos de arquitectura y diseño más populares de 2026",
-      "tldr": "un resumen anual de los certámenes de diseño más convocantes del año pasado según la plataforma especializada Bustler.",
+      "headline": "Bustler repasa los concursos de arquitectura y diseño más destacados de 2026",
+      "tldr": "un recuento anual de los certámenes de arquitectura y diseño que generaron mayor interés en la plataforma durante 2026.",
       "url": "https://bustler.net/news/11263/bustler-s-top-10-architecture-design-competitions-of-2026",
       "sources": [
         "Bustler (Concursos)"
@@ -1543,10 +1542,10 @@
       "id": "st-4a71265f28",
       "date": "2027-01-01",
       "topic": "arquitectura",
-      "subtopic": "Arrecifes artificiales",
+      "subtopic": "Técnicas nuevas",
       "region": "europa",
       "headline": "Módulos de bioconcreto con conchas de ostras restauran arrecifes en China",
-      "tldr": "un sistema modular de arrecifes artificiales diseñado por Chengjun Li para recuperar la vida marina en Weizhou Island.",
+      "tldr": "un sistema modular de arrecifes artificiales fabricados con bioconcreto y conchas de ostras para regenerar la vida marina en China.",
       "url": "https://www.designboom.com/design/self-locking-oyster-shell-bioconcrete-modules-artificial-coral-reef-system-china-waters-chengjun-li/",
       "sources": [
         "Designboom"
@@ -1569,10 +1568,10 @@
       "id": "st-6265e178c7",
       "date": "2027-01-01",
       "topic": "diseno",
-      "subtopic": "Recursos visuales UX",
+      "subtopic": "Sistemas visuales",
       "region": "europa",
-      "headline": "Smashing Magazine publica su edición mensual de fondos de escritorio",
-      "tldr": "una colección gratuita de diseños y fondos de pantalla para motivar a diseñadores y desarrolladores en el inicio de 2027.",
+      "headline": "Lanzamiento de fondos de pantalla de enero de 2027 en Smashing Magazine",
+      "tldr": "la publicación mensual de wallpapers gratuitos creados por diseñadores globales para iniciar el año.",
       "url": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
       "sources": [
         "Smashing Magazine (UX / Web)"
@@ -1686,10 +1685,10 @@
       "id": "st-5c31126861",
       "date": "2027-01-01",
       "topic": "argentina",
-      "subtopic": "Cultura",
+      "subtopic": "Cultura y CABA",
       "region": "america_sur",
-      "headline": "El Malba cumple 25 años y lanza una línea de tiempo digital",
-      "tldr": "el aniversario del Malba y el repaso de su historia institucional.",
+      "headline": "El Malba celebra su vigésimo quinto aniversario con el lanzamiento de una línea de tiempo digital",
+      "tldr": "la conmemoración de los 25 años del museo mediante un recorrido histórico interactivo.",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT0k0clN0aEZvSTRoWGNrQzRFWUp1dy13U09nbkxuSUdKdmlPSTl0UVBDbTFSM0hlVllXQklPN0ZMbHZpNld5Yk1zeTY5RW44VUlSMlVzcFBjWktPRUY1VFFSTkJwbVZKUlIxb0dvQVdBQUNKa2M3RU9xWjByQnA0enJHY0pLVlpXdWlhTUNQTE90QWJyTGxEdDRaXy1wT3hPb3lMZHdxb3NrbmtaX1NVQkRfdGM1aUttaFBMZWh0TXpnbGt3NVE?oc=5",
       "sources": [
         "Universidad, Ciencia y Cultura AR/BA"
@@ -1706,6 +1705,193 @@
       "url": "https://www.eldiarioar.com/sociedad/medio-ambiente/argentina-recibe-2027-inundaciones-rios-desbordados-calor-extremo-provincias-afectadas_1_13768184.html",
       "sources": [
         "elDiarioAR"
+      ]
+    },
+    {
+      "id": "st-2c9315c270",
+      "date": "2027-01-01",
+      "topic": "arquitectura",
+      "subtopic": "Vivienda",
+      "region": "asia_oriental",
+      "headline": "Studio Puglisi en Gooood",
+      "tldr": "la publicación de proyectos y referencias del Studio Puglisi en un portal especializado de diseño.",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tMXBuOHFsUzdpV0ZxbHAwMGR3WllYRzZxbDRxaVY5NW1LOVZ5Mm5DM3RRTGNleXJULVFYcGIwcEt4dF8wSldNT1BINV9NQnN1Nk05alU1QQ?oc=5",
+      "sources": [
+        "Gooood"
+      ]
+    },
+    {
+      "id": "st-76e4098e7b",
+      "date": "2027-01-01",
+      "topic": "diseno",
+      "subtopic": "Ensayos de diseño",
+      "region": "america_norte",
+      "headline": "Balances editoriales y conversaciones sobre deseo y cultura en 2026",
+      "tldr": "los resúmenes anuales y diálogos culturales publicados por revistas de crítica literaria y arte.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcnA1RWV1cFd5R2N1aGJIb19WTGN3ajdadTAxeC1JMm52bmd0VzJsMm9BSXZOUHJJUkI3Wm5FSE9rLXJMd0I1VjJ0ZVFSSmFsamxwV0t4VFRxTnZNT2hoc1dlLUxIcHhmX2NWZnp6bW9Dbl9QMFFyMFlnOTUycV9ldQ?oc=5",
+      "sources": [
+        "Los Angeles Review of Books",
+        "e-flux"
+      ]
+    },
+    {
+      "id": "st-c92d53b361",
+      "date": "2027-01-01",
+      "topic": "ia",
+      "subtopic": "Flujos de trabajo",
+      "region": "america_norte",
+      "headline": "Balance de los modelos de lenguaje en 2026 según Simon Willison",
+      "tldr": "el análisis anual de las tendencias en inteligencia artificial y agentes autónomos durante 2026.",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "sources": [
+        "Simon Willison's Weblog"
+      ]
+    },
+    {
+      "id": "st-8b97c4f22d",
+      "date": "2027-01-01",
+      "topic": "ia",
+      "subtopic": "Modelos nuevos",
+      "region": "america_norte",
+      "headline": "Lanzamiento de unkernel para ejecutar núcleos de Linux en WebAssembly",
+      "tldr": "un nuevo proyecto de código abierto que compila un núcleo Linux real a WebAssembly.",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "sources": [
+        "Simon Willison's Weblog"
+      ]
+    },
+    {
+      "id": "st-edc1a7a11f",
+      "date": "2027-01-01",
+      "topic": "ia",
+      "subtopic": "Regulación",
+      "region": "america_norte",
+      "headline": "Anthropic reconoció haber enviado datos de usuarios a una plataforma externa",
+      "tldr": "la revelación de Anthropic acerca del envío involuntario de datos de chat y ubicación a terceros.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "sources": [
+        "The Verge (AI)"
+      ]
+    },
+    {
+      "id": "st-d3c60a0a2c",
+      "date": "2027-01-01",
+      "topic": "filosofia",
+      "subtopic": "Algoritmos y estética",
+      "region": "europa",
+      "headline": "El impacto de los sistemas de recomendación en la percepción de la belleza",
+      "tldr": "cómo los algoritmos de las redes sociales redefinen los contenidos y las pautas visuales.",
+      "url": "https://elpais.com/ideas/2027-01-01/daniella-marti-un-ano-nuevo.html",
+      "sources": [
+        "El País (Ideas)",
+        "Ethic"
+      ]
+    },
+    {
+      "id": "st-e5d3e7f22a",
+      "date": "2027-01-01",
+      "topic": "filosofia",
+      "subtopic": "Emergencia climática",
+      "region": "america_sur",
+      "headline": "Inundaciones y vulnerabilidad climática en Argentina",
+      "tldr": "los efectos del fenómeno de El Niño y la falta de respuesta estatal ante inundaciones.",
+      "url": "https://theconversation.com/el-desconocido-gigante-de-hielo-antartico-cuya-fusion-podria-elevar-varios-metros-el-nivel-del-mar-299201",
+      "sources": [
+        "The Conversation (ES)",
+        "Revista Anfibia"
+      ]
+    },
+    {
+      "id": "st-e90add5439",
+      "date": "2027-01-01",
+      "topic": "filosofia",
+      "subtopic": "Ataque a Cuba",
+      "region": "america_norte",
+      "headline": "Filósofos analizan el ataque de Estados Unidos contra Cuba",
+      "tldr": "una serie de comentarios académicos acerca de las acciones militares estadounidenses.",
+      "url": "https://dailynous.com/2026/12/31/philosophers-comment-on-the-us-attack-on-cuba/",
+      "sources": [
+        "Daily Nous"
+      ]
+    },
+    {
+      "id": "st-814ee716b4",
+      "date": "2027-01-01",
+      "topic": "gobiernos",
+      "subtopic": "Ataques militares",
+      "region": "america_norte",
+      "headline": "Cuba afirma que los drones atacados por Estados Unidos eran defensivos",
+      "tldr": "la postura oficial cubana respecto al material militar afectado en los bombardeos.",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "BBC News (World)",
+        "Reuters (Global)"
+      ]
+    },
+    {
+      "id": "st-14726bd626",
+      "date": "2027-01-01",
+      "topic": "gobiernos",
+      "subtopic": "Tensiones diplomáticas",
+      "region": "europa",
+      "headline": "Reino Unido descarta uso de bases propias en los ataques a Irán",
+      "tldr": "las gestiones diplomáticas británicas en torno a la ofensiva militar en Medio Oriente.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "BBC News (World)"
+      ]
+    },
+    {
+      "id": "st-c29dc419ee",
+      "date": "2027-01-01",
+      "topic": "gobiernos",
+      "subtopic": "Geopolítica",
+      "region": "asia_oriental",
+      "headline": "Predicciones y análisis sobre el futuro político y económico de Asia hacia 2027",
+      "tldr": "las perspectivas y proyecciones editoriales para la región asiática en los próximos años.",
+      "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-my-predictions-for-asia-in-2027",
+      "sources": [
+        "Nikkei Asia"
+      ]
+    },
+    {
+      "id": "st-96023391d8",
+      "date": "2027-01-01",
+      "topic": "gobiernos",
+      "subtopic": "Privatización",
+      "region": "africa",
+      "headline": "El sistema de milicias en Sudán y el proceso histórico de privatización de la violencia",
+      "tldr": "el análisis académico de las milicias en Sudán y su impacto laboral, de clase y estatal.",
+      "url": "https://africanarguments.org/2027/01/sudans-militia-system-and-the-privatisation-of-violence-part-2/?utm_source=rss&utm_medium=rss&utm_campaign=sudans-militia-system-and-the-privatisation-of-violence-part-2",
+      "sources": [
+        "African Arguments"
+      ]
+    },
+    {
+      "id": "st-b0a153df95",
+      "date": "2027-01-01",
+      "topic": "argentina",
+      "subtopic": "Medios y tecnología",
+      "region": "america_sur",
+      "headline": "Implicancias del uso de inteligencia artificial y dispositivos para grabar y transcribir conversaciones",
+      "tldr": "el debate ético y práctico de delegar en máquinas el registro de nuestras charlas cotidianas.",
+      "url": "https://cenital.com/esta-conversacion-podria-estar-siendo-grabada/",
+      "sources": [
+        "Cenital"
+      ]
+    },
+    {
+      "id": "st-9cacdb54ff",
+      "date": "2027-01-01",
+      "topic": "argentina",
+      "subtopic": "Economía real",
+      "region": "america_sur",
+      "headline": "Javier Milei defiende el rumbo económico mientras el Gobierno afronta vencimientos de deuda en 2027",
+      "tldr": "las declaraciones presidenciales sobre el empleo y el complejo escenario financiero que se avecina.",
+      "url": "https://www.eldiarioar.com/politica/milei-prometio-ganar-elecciones-plan-platita-llamo-hipocritas-reclaman-empleo-lleva-16-meses-baja_1_13769681.html",
+      "sources": [
+        "elDiarioAR",
+        "Cenital"
       ]
     }
   ]
